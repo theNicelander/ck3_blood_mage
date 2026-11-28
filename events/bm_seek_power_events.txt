@@ -416,19 +416,11 @@ seek_power.003 = {
                 limit = { exists = scope:escort_knight }
                 scope:escort_knight = {
                     save_scope_as = duel_opponent
-                    set_variable = {
-                        name = bm_is_seek_power_duel_target
-                        value = yes
-                    }
                 }
             }
             else = {
                 scope:recipient = {
                     save_scope_as = duel_opponent
-                    set_variable = {
-                        name = bm_is_seek_power_duel_target
-                        value = yes
-                    }
                 }
             }
             set_variable = {

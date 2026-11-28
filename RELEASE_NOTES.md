@@ -77,7 +77,7 @@ Net player-facing changes since v1.15 (2025 baseline), grouped by feature area. 
 
 ## Blood Golems & Dynasty
 
-- Forge albino golems with Superior Lifeforce and a shaping duel; they join the dynasty as cadet house `bm_house_golem` with the decaying leveled **Blood Golem** trait (starts at 100 XP, decays `-2` XP/year across 10 steps of Life Expectancy, Prowess, and Health; refuelable by granting Lifeforce or through golem maintenance events).
+- Forge albino golems with Superior Lifeforce and a shaping duel (re-openable anytime via the **Enhance Blood Golem** character interaction); they join the dynasty as cadet house `bm_house_golem` with the decaying leveled **Blood Golem** trait (starts at 100 XP, `+10` base / `+20` max Prowess across 5 steps, decays `-2` XP/year; bald, no commander traits, cannot become Blood Mages; refuelable by granting Lifeforce or through golem maintenance events).
 - **Blood Magic Artifacts**: **Forge Blood Artifact** decision (250 Piety, 100 Gold, 1 Major Lifeforce; 3-year cooldown) creates a Masterwork Blood Artifact in any of 5 inventory slots (Weapon, Regalia, Armor, Crown, Trinket) attuned to any of the 6 Blood Disciplines. Blood Mages carrying an untempered Blood Artifact and Superior Lifeforce can travel to Reykjavik or Tsushima to **Challenge Egill to Temper Blood Artifact** in a Prowess or Learning duel, upgrading it to Illustrious with an added Tempered discipline modifier.
 - Seven house modifiers stack realm-wide bonuses to fertility, health, prowess and administration.
 - **Bless Bloodline** (children, kin, knights) with role-specific blessings.
@@ -157,6 +157,7 @@ Annual pulse (3-year cooldown) for player Blood Mages:
 
 ## Version history
 
+- v1.21.16: Polish Blood Golems (+10 base / +20 top Prowess across 5 steps, baldness via `bald_head`, strip commander traits, block becoming Blood Mages, concise `"Grant X"` shaping options, reusable **Enhance Blood Golem** interaction, and missing `trait_track_bm_blood_golem` loc) and fix 3 `error.log` bugs (`lifestyle_scholar`, `medicine` theme on `bm_interpersonal_events.0006`, dead `bm_is_seek_power_duel_target` variable).
 - v1.21.15: Add AI game rules for Trait Drain, Memory Drain, and Grant Blood Mage (Yes / Landed Rulers Only / No); AI blesses itself first, favours skilled councillors, never grants Lifeforce, prefers Trait > Memory > Life drain on prisoners, and uses self buffs less often.
 - v1.21.13: Add decaying leveled Blood Golem trait with Lifeforce refueling, Blood Mage Lifeforce Shield & tier-scaled drain harvest, Forge Blood Artifact decision (5 slots x 6 disciplines) + Egill tempering duel at Reykjavik/Tsushima, and remove `witch` from Blóðtrú sins.
 - v1.21.11: Rebalance battle Lifeforce (linear total-combatant chances, separate 90d CDs), battle Fury XP (60d CD, victory-only), and duel/sparring XP.

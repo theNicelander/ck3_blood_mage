@@ -9,20 +9,20 @@
   blood_golem.002.title: "Enhance Blood Golem"
   blood_golem.002.desc: "Your blood golem stands before you, awaiting further refinement. Through your blood magic, you can enhance various aspects of your creation, molding it to better serve your purposes."
 
-  blood_golem.002.athletic: "Grant physical agility"
-  blood_golem.002.blademaster: "Imbue combat mastery"
-  blood_golem.002.berserker: "Infuse with battle rage"
-  blood_golem.002.viking: "Bestow raiding spirit"
-  blood_golem.002.hunter: "Instill hunting instincts"
-  blood_golem.002.physique: "Strengthen its form"
-  blood_golem.002.prowess: "Grant it prowess education"
+  blood_golem.002.athletic: "Grant Athletic"
+  blood_golem.002.blademaster: "Grant Blademaster"
+  blood_golem.002.berserker: "Grant Berserker"
+  blood_golem.002.viking: "Grant Raider"
+  blood_golem.002.hunter: "Grant Hunter"
+  blood_golem.002.physique: "Grant Physique"
+  blood_golem.002.prowess: "Grant Prowess Education"
 
   blood_golem.002.success: "@bm_ancient_discipline_icon! Blood Golem Enhanced"
   blood_golem.002.fail: "@bm_ancient_discipline_icon! Enhancement fails"
   blood_golem.002.fail_crit: "@bm_ancient_discipline_icon! Enhancement critically fails"
 
-  blood_golem.002.complete: "Complete the ritual and bind the golem to my service"
-  blood_golem.002.complete.tooltip: "Your blood golem will remain as it is, with its current traits permanently bound"
+  blood_golem.002.complete: "Done"
+  blood_golem.002.complete.tooltip: "End the enhancement ritual"
 
   # Decision
   blood_golem_creation_decision: "Create Blood Golem"
@@ -47,3 +47,10 @@
   trait_bm_blood_golem: "Blood Golem"
   trait_bm_blood_golem_desc: "A clay-and-bone construct animated by Superior Lifeforce. Its vitality decays by 2 XP each year and can be restored by granting it Lifeforce."
   trait_bm_blood_golem_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a clay-and-bone construct animated by Superior Lifeforce, slowly losing potency each year unless sustained."
+  trait_track_bm_blood_golem: "Blood Golem"
+  trait_track_bm_blood_golem_desc: "The Superior Lifeforce animating this construct, decaying by 2 XP each year unless replenished."
+
+  # Enhance Blood Golem Interaction
+  bm_enhance_blood_golem_interaction: "Enhance Blood Golem"
+  bm_enhance_blood_golem_interaction_desc: "Open the blood-shaping ritual to infuse [recipient.GetShortUINameNoTooltip] with additional combat and physical traits."
+  bm_enhance_blood_golem_has_missing_traits_tt: "Can still receive additional Blood Golem traits"

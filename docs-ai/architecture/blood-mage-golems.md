@@ -9,7 +9,7 @@ Living technical specification for the Blood Golem construct subsystem.
   - **Requirements:** `lifestyle_blood_mage`, Devotion Rank 3 (`piety_level >= 3`), `lifeforce_modifier_superior`.
   - **Cost & Cooldown:** 500 Piety + 1 Superior Lifeforce (inflicts 3-year Superior exhaustion). Cooldown: 3 years (`bm_blood_golem_cooldown`).
   - **XP Gain:** `+5` `fortune` XP.
-- **How to shape:** Event `blood_golem.002` loops repeatedly after creation (`blood_golem.001`), letting the creator spend Piety in contested Learning duels (`golem_duel_effect` / `golem_duel_effect_level`) to mold combat and physical traits onto the golem until the creator chooses to complete the ritual.
+- **How to shape:** Event `blood_golem.002` loops repeatedly after creation (`blood_golem.001`) and can be reopened anytime via the **Enhance Blood Golem** character interaction (`bm_enhance_blood_golem_interaction`), letting the creator spend Piety in contested Learning duels (`golem_duel_effect` / `golem_duel_effect_level`) to mold combat and physical traits onto the golem.
 
 ### Golem Lifecycle & Base Template (`blood_golem_template`)
 
@@ -19,8 +19,8 @@ Living technical specification for the Blood Golem construct subsystem.
 | **Age & Gender** | Male, spawned at age 18–30 in creator's capital (`culture = root.culture`, `faith = root.faith`) |
 | **Base Skills** | **15 Prowess**, 1 Diplomacy, 1 Martial, 1 Stewardship, 1 Intrigue, 1 Learning |
 | **Innate Personality** | `content`, `brave`, `trusting`, `loyal` (+100 loyalty/opinion synergy, never schemes against creator) |
-| **Innate Physical / Status** | `education_martial_1`, `bm_blood_golem` (blocks marriage, children, and inheritance via `can_not_marry`, `can_have_children = no`, `inheritance_blocker = all`, `claim_inheritance_blocker = all`; base `+2` Prowess, `-100%` Stress Gain, `+15` Dread, `-10` General Opinion, `-15` Attraction Opinion, `+20` Same Opinion, `no_prowess_loss_from_age = yes`, `+15` Epidemic Res; starts at `100` XP, decays `-2` XP/yr via `bm_blood_golem_yearly_decay`, 10 steps at every 10 XP granting `+10` Life Exp, `+1` Prowess, `+0.2` Health each; refuelable via Cast Blood Blessing Grant Lifeforce `+20/+50/+100` XP and `bm_interpersonal_events.0009` `+25/+15` XP) |
-| **Portrait Model** | `bm_blood_golem_physique` & `bm_blood_golem_appearance` in `gfx/portraits/trait_portrait_modifiers/bm_trait_modifiers.txt` (giant stature, pale scaly skin, vivid blood-red eyes, completely bald/hairless/beardless; gated by `NOT = { has_game_rule = bm_physical_alteration_off }`, independent of XP) |
+| **Innate Physical / Status** | `education_martial_1`, `bm_blood_golem` (blocks marriage, children, inheritance, and Blood Mage initiation via `opposites` + interaction/decision guards; base `+10` Prowess, `-100%` Stress Gain, `+15` Dread, `-10` General Opinion, `-15` Attraction Opinion, `+20` Same Opinion, `no_prowess_loss_from_age = yes`, `+15` Epidemic Res; starts at `100` XP, decays `-2` XP/yr via `bm_blood_golem_yearly_decay`, 5 steps at `20/40/60/80/100` XP granting `+20` Life Exp, `+2` Prowess, `+0.4` Health each for `+20` max Prowess / `+100` Life Exp / `+2.0` Health; strips any commander traits on creation and yearly; refuelable via Cast Blood Blessing Grant Lifeforce `+20/+50/+100` XP and `bm_interpersonal_events.0009` `+25/+15` XP) |
+| **Portrait Model** | `bm_blood_golem_physique` & `bm_blood_golem_appearance` in `gfx/portraits/trait_portrait_modifiers/bm_trait_modifiers.txt` + vanilla `bald_head` character flag (giant stature, pale scaly skin, vivid blood-red eyes, completely bald/beardless; gated by `NOT = { has_game_rule = bm_physical_alteration_off }`, independent of XP) |
 | **Rune Synergy** | Eligible target for `bm_inscribe_rune_other_interaction` (e.g. carving **Ægishjálmur** onto a golem) |
 
 ### Golem Shaping Options & Dynamic Piety Cost (`blood_golem.002`)
