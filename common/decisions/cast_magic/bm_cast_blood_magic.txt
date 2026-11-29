@@ -273,7 +273,11 @@
 				is_incapable = no
 				OR = {
 					bm_is_at_blood_magic_initiation_site_trigger = yes
-					is_travelling = no
+					AND = {
+						is_travelling = no
+						is_commanding_army = no
+						NOT = { exists = involved_activity }
+					}
 				}
 			}
 			ai_chance = {

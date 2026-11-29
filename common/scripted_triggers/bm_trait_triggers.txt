@@ -93,7 +93,7 @@ bm_has_any_discipline_track_xp_trigger = {
 
 bm_is_at_blood_magic_initiation_site_trigger = {
 	OR = {
-		location.county ?= title:c_vestisland
+		location.duchy ?= title:d_iceland
 		location.county ?= title:c_tsushima
 	}
 }
