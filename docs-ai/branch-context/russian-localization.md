@@ -1,4 +1,4 @@
-# russian-localization: Add complete Russian localization for v1.21.14
+# russian-localization: Add complete Russian localization for v1.21.17
 
 ## Motivation
 
@@ -8,8 +8,8 @@
 
 ### Key changes
 
-- Cover all 2,875 English localization keys with consistent Russian terminology.
-- Translate Blood Artifacts, Blood Golem changes, mod compatibility events, and updated Lifeforce mechanics.
+- Cover all 2,896 English localization keys with consistent Russian terminology.
+- Align Russian UI wording with concise upstream localization and translate the new AI behavior game rules.
 - Update tooltips and remove obsolete keys.
 
 ### Other changes
