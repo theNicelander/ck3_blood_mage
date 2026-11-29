@@ -26,6 +26,13 @@
 			custom_tooltip = {
 				text = bm_enhance_blood_golem_has_missing_traits_tt
 				OR = {
+					AND = {
+						has_trait = bm_blood_golem
+						has_trait_xp = {
+							trait = bm_blood_golem
+							value < 100
+						}
+					}
 					NOT = { has_trait = athletic }
 					NOT = { has_trait = lifestyle_blademaster }
 					NOT = { has_trait = berserker }
