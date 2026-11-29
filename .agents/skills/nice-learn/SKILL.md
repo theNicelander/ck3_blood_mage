@@ -13,7 +13,8 @@ Capture reusable CK3 engine/mod learnings from this session and apply them direc
 ## Hard Rules
 
 - **Never read `error.log` or `debug.log`** unless the user explicitly instructed it (offline/cloud dev has no game logs). If log snippets are already in the conversation, you may learn from them.
-- **Auto-apply directly**: edit target files immediately without creating a proposal artifact or asking for confirmation.
+- **Auto-apply learnings directly**: edit target files immediately without creating a proposal artifact or asking for confirmation.
+- **Suggest larger structural changes**: in the final reply, also suggest new docs/skills/rules or refactors to existing documentation, rules, skills, or pre-commit hooks when warranted (do not perform large restructures or hook changes unasked).
 - **Terse & single source of truth**: 1-3 lines per item, concrete `WRONG:` / `RIGHT:` snippets over prose, link instead of duplicating, no em-dashes (`U+2014`).
 
 ## Steps
@@ -46,4 +47,5 @@ Capture reusable CK3 engine/mod learnings from this session and apply them direc
 5. **Commit & report**:
    - Check `git branch --show-current` (if on `main` or detached `HEAD`, branch off `origin/main` first per root `AGENTS.md`).
    - Explicitly `git add` only the files you edited, commit, and push.
-   - Output a short summary (Finding | Repeat? | Applied to) with clickable file links.
+   - Output a short summary (`Finding | Repeat? | Applied to`) with clickable file links.
+   - If the session revealed broader friction (oversized/duplicated docs, missing skill/rule, or a recurring mistake best blocked at commit time), add a brief **Suggested Refactors / New Additions** section covering docs, rules, skills, or pre-commit hooks.
