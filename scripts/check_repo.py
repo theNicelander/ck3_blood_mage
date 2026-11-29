@@ -394,6 +394,15 @@ if git diff --cached --name-only | grep -E '^(\.agents/(rules|skills)/|(.*/)?AGE
     fi
 fi
 
+# 4. Sync Steam Workshop description.txt from README.md
+if git diff --cached --name-only | grep -E '^(README\.md|description\.txt|scripts/sync_description\.py)$' > /dev/null 2>&1; then
+    if command -v uv > /dev/null 2>&1; then
+        uv run scripts/sync_description.py && git add description.txt
+    else
+        python3 scripts/sync_description.py && git add description.txt
+    fi
+fi
+
 exit 0
 """
     try:
@@ -491,6 +500,14 @@ def main():
         res = subprocess.run(mod_cmd, cwd=repo_root)
         if res.returncode != 0:
             total_errors += 1
+
+    # Check README.md -> description.txt sync on full repo runs
+    if not args.staged and not args.files:
+        desc_sync = repo_root / "scripts" / "sync_description.py"
+        if desc_sync.is_file():
+            res = subprocess.run([sys.executable, str(desc_sync), "--check"], cwd=repo_root)
+            if res.returncode != 0:
+                total_errors += 1
 
     if total_errors > 0:
         print(
