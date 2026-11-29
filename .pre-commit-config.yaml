@@ -31,3 +31,9 @@ repos:
         language: system
         files: '^((.*/)?AGENTS\.md|\.agents/(rules|skills)/.*)$'
         pass_filenames: false
+      - id: sync-description
+        name: Generate description.txt from README.md
+        entry: python3 scripts/sync_description.py
+        language: system
+        files: '^(README\.md|description\.txt|scripts/sync_description\.py)$'
+        pass_filenames: false
