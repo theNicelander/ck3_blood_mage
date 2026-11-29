@@ -415,8 +415,11 @@ bm_cast_blood_magic_major_decision = {
 	}
 
 	is_valid_showing_failures_only = {
-		has_character_modifier = lifeforce_modifier_major
-		piety_level >= 1
+		OR = {
+			has_character_modifier = lifeforce_modifier_minor
+			has_character_modifier = lifeforce_modifier_major
+			has_character_modifier = lifeforce_modifier_superior
+		}
 	}
 
 	widget = {
@@ -473,6 +476,7 @@ bm_cast_blood_magic_major_decision = {
 					text = bm_split_major_lifeforce_cooldown_tt
 					NOT = { has_character_flag = bm_split_major_lifeforce_cooldown }
 				}
+				piety_level >= 1
 				piety >= 50
 				has_character_modifier = lifeforce_modifier_major
 			}
@@ -508,6 +512,7 @@ bm_cast_blood_magic_major_decision = {
 					bm_can_enhance_education_devotion_trigger = yes
 				}
 				piety >= scaled_education_enhancement_cost
+				has_character_modifier = lifeforce_modifier_major
 				custom_tooltip = {
 					text = bm_improve_education_trait_req
 					OR = {
@@ -566,6 +571,7 @@ bm_cast_blood_magic_major_decision = {
 				}
 				piety_level >= 3
 				piety >= 200
+				has_character_modifier = lifeforce_modifier_major
 			}
 			ai_chance = {
 				value = 100
@@ -592,6 +598,7 @@ bm_cast_blood_magic_major_decision = {
 				}
 				piety_level >= 2
 				piety >= 250
+				has_character_modifier = lifeforce_modifier_major
 				custom_tooltip = {
 					text = bm_manifest_traits_max_rank_3_tt
 					NOT = {
@@ -626,6 +633,7 @@ bm_cast_blood_magic_major_decision = {
 					text = NOT_bm_forge_artifact_cooldown_tt
 					NOT = { has_character_flag = bm_forge_artifact_cooldown }
 				}
+				piety_level >= 1
 				piety >= 250
 				gold >= 100
 				has_character_modifier = lifeforce_modifier_major
@@ -648,6 +656,27 @@ bm_cast_blood_magic_major_decision = {
 					}
 					multiply = 0
 				}
+			}
+		}
+
+		# Burn Lifeforce
+		item = {
+			value = bm_major_burn_lifeforce
+			current_description = bm_major_burn_lifeforce
+			localization = bm_major_burn_lifeforce
+			icon = "gfx/interface/icons/bm_blood_magic_icon.dds"
+			is_shown = {
+				is_blood_mage_any_tier_trigger = yes
+			}
+			is_valid = {
+				OR = {
+					has_character_modifier = lifeforce_modifier_minor
+					has_character_modifier = lifeforce_modifier_major
+					has_character_modifier = lifeforce_modifier_superior
+				}
+			}
+			ai_chance = {
+				value = 0
 			}
 		}
 	}
@@ -731,6 +760,11 @@ bm_cast_blood_magic_major_decision = {
 			add_piety = -250
 			add_gold = -100
 			trigger_event = { id = bm_blood_artifact.0001 }
+		}
+		else_if = {
+			limit = { scope:bm_major_burn_lifeforce = yes }
+			debug_log = "BloodMageDecision: bm_cast_blood_magic_major_decision (burn_lifeforce)"
+			trigger_event = { id = bm_transmute_lifeforce.0005 }
 		}
 		else = {
 			custom_tooltip = bm_cast_blood_magic_major_decision_tooltip
