@@ -117,6 +117,48 @@ bm_blood_artifact.0002 = {
 	}
 }
 
+# Step 2b: Choose Travel Destination for Egill's Tempering Trial
+bm_blood_artifact.0009 = {
+	type = character_event
+	title = bm_blood_artifact.0009.title
+	desc = bm_blood_artifact.0009.desc
+	theme = learning
+	override_icon = {
+		reference = "gfx/interface/icons/bm_blood_magic_icon.dds"
+	}
+
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+
+	option = {
+		name = bm_blood_artifact.0009.reykjavik
+		start_travel_plan = {
+			destination = title:c_vestisland.title_province
+			players_use_planner = yes
+			return_trip = yes
+			on_arrival_event = bm_blood_artifact.0010
+			on_arrival_destinations = all_but_last
+		}
+	}
+
+	option = {
+		name = bm_blood_artifact.0009.tsushima
+		start_travel_plan = {
+			destination = title:c_tsushima.title_province
+			players_use_planner = yes
+			return_trip = yes
+			on_arrival_event = bm_blood_artifact.0010
+			on_arrival_destinations = all_but_last
+		}
+	}
+
+	option = {
+		name = bm_blood_artifact.back
+	}
+}
+
 # Step 3: Select Untempered Forged Blood Artifact to Temper with Egill
 bm_blood_artifact.0010 = {
 	type = character_event
@@ -183,7 +225,6 @@ bm_blood_artifact.0010 = {
 
 	option = {
 		name = bm_blood_artifact.back
-		add_piety_no_experience = 250
 		hidden_effect = { bm_vanish_egill_effect = yes }
 	}
 }
@@ -211,10 +252,13 @@ bm_blood_artifact.0011 = {
 	option = {
 		name = bm_blood_artifact.0011.prowess
 		trigger = {
+			piety >= 250
+			has_character_modifier = lifeforce_modifier_superior
 			can_start_single_combat_trigger = yes
 			scope:bm_egill = { can_start_single_combat_trigger = yes }
 		}
 		show_as_unavailable = { always = yes }
+		add_piety = -250
 		blood_magic_used_superior = yes
 		add_character_flag = {
 			flag = bm_temper_artifact_cooldown
@@ -236,6 +280,12 @@ bm_blood_artifact.0011 = {
 	# Option B: Arcane Contest (Learning) Duel
 	option = {
 		name = bm_blood_artifact.0011.learning
+		trigger = {
+			piety >= 250
+			has_character_modifier = lifeforce_modifier_superior
+		}
+		show_as_unavailable = { always = yes }
+		add_piety = -250
 		blood_magic_used_superior = yes
 		add_character_flag = {
 			flag = bm_temper_artifact_cooldown
@@ -269,7 +319,6 @@ bm_blood_artifact.0011 = {
 
 	option = {
 		name = bm_blood_artifact.back
-		add_piety_no_experience = 250
 	}
 
 	# Egill stays alive only while the SCE duel is pending

@@ -3,20 +3,13 @@
   bm_blood_drain_shield_toast: "@bm_ancient_discipline_icon! Lifeforce Shield Stripped"
   bm_blood_drain_mage_harvest_toast: "@bm_ancient_discipline_icon! Blood Mage Essence Harvested"
 
-  # Decisions
-  bm_forge_blood_artifact_decision: "Forge Blood Artifact"
-  bm_forge_blood_artifact_decision_desc: "Bind Major Lifeforce into steel, gold, or bone to forge a personal Blood Artifact attuned to one of the six disciplines. Only Blood Mages draw its full power."
-  bm_forge_blood_artifact_decision_tooltip: "Forge a Masterwork Blood Artifact for any inventory slot"
-  bm_forge_blood_artifact_decision_confirm: "Forge Artifact"
-  bm_forge_blood_artifact_decision_effect_tt: "Choose an inventory slot and a Blood Discipline to forge a Masterwork Blood Artifact (consumes 1 Major Lifeforce, 3-year cooldown)"
+  # Grimoire Options
+  bm_major_forge_blood_artifact: "Forge Blood Artifact"
+  bm_major_forge_blood_artifact_desc: "Attempt a Learning challenge to forge a Masterwork Blood Artifact (250 Piety, 100 Gold, 1 Major Lifeforce, 5-year cooldown; refunds 1 Minor Lifeforce on failure)."
+  bm_superior_temper_blood_artifact: "Temper Blood Artifact"
+  bm_superior_temper_blood_artifact_desc: "Travel to Reykjavik or Tsushima to challenge Egill Skallagrimsson and temper a Blood Artifact to Illustrious (250 Piety, 1 Superior Lifeforce, 5-year cooldown)."
 
-  bm_temper_blood_artifact_decision: "Temper Blood Artifact"
-  bm_temper_blood_artifact_decision_desc: "Bring an untempered Blood Artifact and Superior Lifeforce to Reykjavik or Tsushima to face Egill Skallagrimsson. Victory tempers your relic into an Illustrious artifact."
-  bm_temper_blood_artifact_decision_tooltip: "Duel Egill Skallagrimsson to upgrade a forged Blood Artifact to Illustrious"
-  bm_temper_blood_artifact_decision_confirm: "Challenge Egill"
-  bm_temper_blood_artifact_decision_effect_tt: "Choose an untempered Blood Artifact and challenge Egill in a Prowess or Learning duel (consumes 1 Superior Lifeforce, 5-year cooldown)"
-
-  NOT_bm_forge_artifact_cooldown_tt: "Has not forged a Blood Artifact in the last 3 years"
+  NOT_bm_forge_artifact_cooldown_tt: "Has not forged a Blood Artifact in the last 5 years"
   NOT_bm_temper_artifact_cooldown_tt: "Has not challenged Egill to temper a Blood Artifact in the last 5 years"
 
   # Events
@@ -38,6 +31,14 @@
   bm_blood_artifact.0002.wisdom: "Wisdom (Learning & Piety)"
   bm_blood_artifact.0002.ancient: "Ancient (Health, Lifespan & Fertility)"
 
+  bm_blood_artifact.0009.title: "Temper Blood Artifact: Choose Destination"
+  bm_blood_artifact.0009.desc: "Egill Skallagrimsson awaits at the blood-soaked springs of Reykjavik or the island shrine of Tsushima. Choose where to travel for his tempering trial."
+  bm_blood_artifact.0009.reykjavik: "Travel to Reykjavik"
+  bm_blood_artifact.0009.tsushima: "Travel to Tsushima"
+
+  bm_blood_artifact_forge_success_tt: "You bind the Major Lifeforce and forge a Masterwork Blood Artifact"
+  bm_blood_artifact_forge_fail_tt: "The crucible fractures and the forging fails"
+
   bm_blood_artifact.0010.title: "Temper Blood Artifact: Choose Relic"
   bm_blood_artifact.0010.desc: "Egill Skallagrimsson eyes the Superior Lifeforce burning in your veins and spits into the steaming earth. 'Bring forth the vessel you mean to temper, mage. Show me what you wager.'"
   bm_blood_artifact.0010.opt1: "Temper [bm_art_opt_1.GetName]"
@@ -52,6 +53,7 @@
   bm_blood_artifact.0011.learning_loss: "Egill's runes shatter your focus"
 
   bm_blood_artifact_forged_toast: "@bm_ancient_discipline_icon! Blood Artifact Forged"
+  bm_blood_artifact_forge_failed_toast: "@bm_ancient_discipline_icon! Blood Artifact Forging Failed"
   bm_blood_artifact_tempered_toast: "@bm_ancient_discipline_icon! Blood Artifact Tempered to Illustrious"
   bm_blood_artifact_temper_failed_toast: "@bm_ancient_discipline_icon! Egill's Trial Failed"
 

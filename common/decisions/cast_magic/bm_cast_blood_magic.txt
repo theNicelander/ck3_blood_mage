@@ -248,6 +248,38 @@
 				}
 			}
 		}
+
+		# Temper Blood Artifact with Egill
+		item = {
+			value = bm_superior_temper_blood_artifact
+			current_description = bm_superior_temper_blood_artifact_desc
+			localization = bm_superior_temper_blood_artifact
+			icon = "gfx/interface/icons/bm_blood_magic_icon.dds"
+			is_shown = {
+				is_blood_mage_any_tier_trigger = yes
+				any_character_artifact = {
+					has_variable = bm_is_forged_blood_artifact
+					NOT = { has_variable = bm_artifact_tempered }
+				}
+			}
+			is_valid = {
+				custom_tooltip = {
+					text = NOT_bm_temper_artifact_cooldown_tt
+					NOT = { has_character_flag = bm_temper_artifact_cooldown }
+				}
+				piety >= 250
+				has_character_modifier = lifeforce_modifier_superior
+				is_imprisoned = no
+				is_incapable = no
+				OR = {
+					bm_is_at_blood_magic_initiation_site_trigger = yes
+					is_travelling = no
+				}
+			}
+			ai_chance = {
+				value = 0
+			}
+		}
 	}
 
 	effect = {
@@ -321,6 +353,17 @@
 					TRACK = wisdom
 					XP = 2
 				}
+			}
+		}
+		else_if = {
+			limit = { scope:bm_superior_temper_blood_artifact = yes }
+			debug_log = "BloodMageDecision: bm_cast_blood_magic_superior_decision (temper_blood_artifact)"
+			if = {
+				limit = { bm_is_at_blood_magic_initiation_site_trigger = yes }
+				trigger_event = { id = bm_blood_artifact.0010 }
+			}
+			else = {
+				trigger_event = { id = bm_blood_artifact.0009 }
 			}
 		}
 		else = {
@@ -564,6 +607,45 @@ bm_cast_blood_magic_major_decision = {
 				}
 			}
 		}
+
+		# Forge Blood Artifact
+		item = {
+			value = bm_major_forge_blood_artifact
+			current_description = bm_major_forge_blood_artifact_desc
+			localization = bm_major_forge_blood_artifact
+			icon = "gfx/interface/icons/bm_blood_magic_icon.dds"
+			is_shown = {
+				is_blood_mage_any_tier_trigger = yes
+			}
+			is_valid = {
+				custom_tooltip = {
+					text = NOT_bm_forge_artifact_cooldown_tt
+					NOT = { has_character_flag = bm_forge_artifact_cooldown }
+				}
+				piety >= 250
+				gold >= 100
+				has_character_modifier = lifeforce_modifier_major
+				is_imprisoned = no
+				is_incapable = no
+			}
+			ai_chance = {
+				value = 10
+				if = {
+					limit = {
+						OR = {
+							health <= fine_health
+							gold < 300
+							piety < 500
+							any_character_artifact = {
+								count >= 2
+								has_variable = bm_is_forged_blood_artifact
+							}
+						}
+					}
+					multiply = 0
+				}
+			}
+		}
 	}
 
 	effect = {
@@ -638,6 +720,13 @@ bm_cast_blood_magic_major_decision = {
 			limit = { scope:bm_major_manifest_traits = yes }
 			debug_log = "BloodMageDecision: bm_cast_blood_magic_major_decision (manifest_traits)"
 			trigger_event = { id = bm_channel_manifest_traits.001 }
+		}
+		else_if = {
+			limit = { scope:bm_major_forge_blood_artifact = yes }
+			debug_log = "BloodMageDecision: bm_cast_blood_magic_major_decision (forge_blood_artifact)"
+			add_piety = -250
+			add_gold = -100
+			trigger_event = { id = bm_blood_artifact.0001 }
 		}
 		else = {
 			custom_tooltip = bm_cast_blood_magic_major_decision_tooltip

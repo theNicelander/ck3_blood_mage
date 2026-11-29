@@ -18,53 +18,83 @@ bm_create_forged_blood_artifact_effect = {
 bm_forge_blood_artifact_effect = {
 	# Expects flag:weapon/regalia/armor/crown/trinket saved in var:bm_forge_slot
 	# and $DISCIPLINE$ = radiance | fury | fortune | cunning | wisdom | ancient
-	send_interface_toast = {
-		type = bm_event_toast_effect_good
-		title = bm_blood_artifact_forged_toast
-		left_icon = root
-		blood_magic_used_major = yes
-		add_character_flag = {
-			flag = bm_forge_artifact_cooldown
-			years = 3
-		}
-		add_xp_bm_dynamic = {
-			TRACK = wisdom
-			XP = 3
-		}
-
-		if = {
-			limit = { var:bm_forge_slot ?= flag:weapon }
-			bm_create_forged_blood_artifact_effect = { SLOT = weapon TYPE = sword VISUALS = sword DISCIPLINE = $DISCIPLINE$ }
-		}
-		else_if = {
-			limit = { var:bm_forge_slot ?= flag:regalia }
-			bm_create_forged_blood_artifact_effect = { SLOT = regalia TYPE = regalia_simple VISUALS = regalia DISCIPLINE = $DISCIPLINE$ }
-		}
-		else_if = {
-			limit = { var:bm_forge_slot ?= flag:armor }
-			bm_create_forged_blood_artifact_effect = { SLOT = armor TYPE = armor_plate VISUALS = armor DISCIPLINE = $DISCIPLINE$ }
-		}
-		else_if = {
-			limit = { var:bm_forge_slot ?= flag:crown }
-			bm_create_forged_blood_artifact_effect = { SLOT = crown TYPE = helmet_simple VISUALS = crown DISCIPLINE = $DISCIPLINE$ }
-		}
-		else = {
-			bm_create_forged_blood_artifact_effect = { SLOT = trinket TYPE = miscellaneous VISUALS = ring DISCIPLINE = $DISCIPLINE$ }
-		}
-
-		scope:newly_created_artifact = {
-			set_artifact_rarity = masterwork
-			set_variable = {
-				name = bm_is_forged_blood_artifact
-				value = yes
-			}
-			set_variable = {
-				name = bm_blood_artifact_discipline
-				value = flag:$DISCIPLINE$
-			}
-		}
-		remove_variable = bm_forge_slot
+	blood_magic_used_major = yes
+	add_character_flag = {
+		flag = bm_forge_artifact_cooldown
+		years = 5
 	}
+	duel = {
+		skill = learning
+		value = 20
+		50 = {
+			desc = bm_blood_artifact_forge_success_tt
+			compare_modifier = {
+				value = scope:duel_value
+				multiplier = 1.333
+				min = -40
+				max = 40
+			}
+			send_interface_toast = {
+				type = bm_event_toast_effect_good
+				title = bm_blood_artifact_forged_toast
+				left_icon = root
+				add_xp_bm_dynamic = {
+					TRACK = wisdom
+					XP = 3
+				}
+
+				if = {
+					limit = { var:bm_forge_slot ?= flag:weapon }
+					bm_create_forged_blood_artifact_effect = { SLOT = weapon TYPE = sword VISUALS = sword DISCIPLINE = $DISCIPLINE$ }
+				}
+				else_if = {
+					limit = { var:bm_forge_slot ?= flag:regalia }
+					bm_create_forged_blood_artifact_effect = { SLOT = regalia TYPE = regalia_simple VISUALS = regalia DISCIPLINE = $DISCIPLINE$ }
+				}
+				else_if = {
+					limit = { var:bm_forge_slot ?= flag:armor }
+					bm_create_forged_blood_artifact_effect = { SLOT = armor TYPE = armor_plate VISUALS = armor DISCIPLINE = $DISCIPLINE$ }
+				}
+				else_if = {
+					limit = { var:bm_forge_slot ?= flag:crown }
+					bm_create_forged_blood_artifact_effect = { SLOT = crown TYPE = helmet_simple VISUALS = crown DISCIPLINE = $DISCIPLINE$ }
+				}
+				else = {
+					bm_create_forged_blood_artifact_effect = { SLOT = trinket TYPE = miscellaneous VISUALS = ring DISCIPLINE = $DISCIPLINE$ }
+				}
+
+				scope:newly_created_artifact = {
+					set_artifact_rarity = masterwork
+					set_variable = {
+						name = bm_is_forged_blood_artifact
+						value = yes
+					}
+					set_variable = {
+						name = bm_blood_artifact_discipline
+						value = flag:$DISCIPLINE$
+					}
+				}
+			}
+		}
+		50 = {
+			desc = bm_blood_artifact_forge_fail_tt
+			compare_modifier = {
+				value = scope:duel_value
+				multiplier = -1.333
+				min = -40
+				max = 40
+			}
+			send_interface_toast = {
+				type = bm_event_toast_effect_bad
+				title = bm_blood_artifact_forge_failed_toast
+				left_icon = root
+				add_character_modifier = { modifier = lifeforce_modifier_minor }
+				temporary_negative_lifeforce_effect_minor = yes
+				add_stress = 20
+			}
+		}
+	}
+	remove_variable = bm_forge_slot
 }
 
 bm_temper_blood_artifact_effect = {
