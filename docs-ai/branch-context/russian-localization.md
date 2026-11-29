@@ -1,4 +1,4 @@
-# russian-localization: Add complete Russian localization for v1.21.17
+# russian-localization: Add complete Russian localization for v1.21.18
 
 ## Motivation
 
