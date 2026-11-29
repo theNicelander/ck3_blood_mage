@@ -419,6 +419,12 @@ bm_cast_blood_magic_major_decision = {
 			has_character_modifier = lifeforce_modifier_minor
 			has_character_modifier = lifeforce_modifier_major
 			has_character_modifier = lifeforce_modifier_superior
+			has_character_modifier = lifeforce_modifier_radiant
+			has_character_modifier = lifeforce_modifier_furious
+			has_character_modifier = lifeforce_modifier_fortunate
+			has_character_modifier = lifeforce_modifier_cunning
+			has_character_modifier = lifeforce_modifier_wise
+			has_character_modifier = lifeforce_modifier_ancient
 		}
 	}
 
@@ -679,6 +685,35 @@ bm_cast_blood_magic_major_decision = {
 				value = 0
 			}
 		}
+
+		# Transmute Lifeforce
+		item = {
+			value = bm_major_transmute_lifeforce
+			current_description = bm_major_transmute_lifeforce
+			localization = bm_major_transmute_lifeforce
+			icon = "gfx/interface/icons/bm_blood_magic_icon.dds"
+			is_shown = {
+				is_blood_mage_any_tier_trigger = yes
+			}
+			is_valid = {
+				OR = {
+					has_character_modifier = lifeforce_modifier_major
+					has_character_modifier = lifeforce_modifier_radiant
+					has_character_modifier = lifeforce_modifier_furious
+					has_character_modifier = lifeforce_modifier_fortunate
+					has_character_modifier = lifeforce_modifier_cunning
+					has_character_modifier = lifeforce_modifier_wise
+					has_character_modifier = lifeforce_modifier_ancient
+				}
+			}
+			ai_chance = {
+				value = 25
+				if = {
+					limit = { health <= fine_health }
+					multiply = 0
+				}
+			}
+		}
 	}
 
 	effect = {
@@ -765,6 +800,11 @@ bm_cast_blood_magic_major_decision = {
 			limit = { scope:bm_major_burn_lifeforce = yes }
 			debug_log = "BloodMageDecision: bm_cast_blood_magic_major_decision (burn_lifeforce)"
 			trigger_event = { id = bm_transmute_lifeforce.0005 }
+		}
+		else_if = {
+			limit = { scope:bm_major_transmute_lifeforce = yes }
+			debug_log = "BloodMageDecision: bm_cast_blood_magic_major_decision (transmute_lifeforce)"
+			trigger_event = { id = bm_transmute_lifeforce.0001 }
 		}
 		else = {
 			custom_tooltip = bm_cast_blood_magic_major_decision_tooltip
@@ -990,6 +1030,39 @@ bm_cast_blood_magic_minor_decision = {
 				value = 0
 			}
 		}
+
+		# Blood Distillation
+		item = {
+			value = bm_minor_blood_distillation
+			current_description = bm_minor_blood_distillation
+			localization = bm_minor_blood_distillation
+			icon = "gfx/interface/icons/trait_level_tracks/ancient.dds"
+			is_shown = {
+				is_blood_mage_any_tier_trigger = yes
+				NOT = { has_trait = lifestyle_bm_archmage }
+			}
+			is_valid = {
+				custom_tooltip = {
+					text = bm_blood_distillation_ancient_not_maxed_req
+					NOT = { bm_has_track_xp_any_tier_trigger = { TRACK = ancient VALUE = 100 } }
+				}
+				custom_tooltip = {
+					text = bm_blood_distillation_min_discipline_xp_req
+					bm_has_any_discipline_track_xp_trigger = { VALUE = 10 }
+				}
+				has_character_modifier = lifeforce_modifier_minor
+				trigger_if = {
+					limit = { has_trait = lifestyle_bm_acolyte }
+					piety >= 50
+				}
+				trigger_else = {
+					piety >= 100
+				}
+			}
+			ai_chance = {
+				value = 0
+			}
+		}
 	}
 
 	effect = {
@@ -1110,6 +1183,15 @@ bm_cast_blood_magic_minor_decision = {
 			debug_log = "BloodMageDecision: bm_cast_blood_magic_minor_decision (blood_blessing)"
 			open_interaction_window = {
 				interaction = bm_cast_blood_blessing_interaction
+				actor = root
+				recipient = root
+			}
+		}
+		else_if = {
+			limit = { scope:bm_minor_blood_distillation = yes }
+			debug_log = "BloodMageDecision: bm_cast_blood_magic_minor_decision (blood_distillation)"
+			open_interaction_window = {
+				interaction = bm_blood_distillation_interaction
 				actor = root
 				recipient = root
 			}
