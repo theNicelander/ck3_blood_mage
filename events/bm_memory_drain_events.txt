@@ -306,6 +306,14 @@ bm_memory_drain.0003 = {
 	}
 
 	option = {
+		name = bm_memory_drain.trait.winter_soldier
+		trigger = { bm_can_afford_memory_drain_single_track_trigger = { TRAIT = winter_soldier } }
+		show_as_unavailable = { bm_can_drain_memory_single_track_trigger = { TRAIT = winter_soldier } }
+		bm_memory_drain_execute_single_track_effect = { TRAIT = winter_soldier }
+		ai_chance = { base = 100 }
+	}
+
+	option = {
 		name = bm_memory_drain.back
 		ai_chance = { base = 0 }
 	}
