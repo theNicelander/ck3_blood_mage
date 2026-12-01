@@ -148,6 +148,24 @@ blood_golem.002 = {
         golem_duel_effect_level = {TRAIT = education_martial_prowess }
     }
 
+    # Replenish Blood Golem track XP
+    option = {
+        name = blood_golem.002.refuel
+        trigger = {
+            scope:blood_golem = {
+                has_trait = bm_blood_golem
+                has_trait_xp = {
+                    trait = bm_blood_golem
+                    value < 100
+                }
+            }
+        }
+        show_as_unavailable = {
+            always = yes
+        }
+        trigger_event = { id = blood_golem.003 }
+    }
+
     # Complete ritual option
     option = {
         name = blood_golem.002.complete
@@ -155,6 +173,111 @@ blood_golem.002 = {
     }
 
     # Portraits
+    left_portrait = { character = root animation = personality_rational }
+    right_portrait = { character = scope:blood_golem animation = idle }
+}
+
+blood_golem.003 = {
+    type = character_event
+    title = blood_golem.003.title
+    desc = blood_golem.003.desc
+    theme = witchcraft
+    override_icon = {
+        reference = "gfx/interface/icons/bm_blood_magic_icon.dds"
+    }
+
+    option = {
+        name = blood_golem.003.minor
+        trigger = {
+            has_character_modifier = lifeforce_modifier_minor
+            scope:blood_golem = {
+                has_trait = bm_blood_golem
+                has_trait_xp = {
+                    trait = bm_blood_golem
+                    value < 100
+                }
+            }
+        }
+        show_as_unavailable = {
+            always = yes
+        }
+        send_interface_toast = {
+            type = bm_event_toast_effect_good
+            title = blood_golem.003.toast
+            left_icon = root
+            right_icon = scope:blood_golem
+            blood_magic_used_minor = yes
+            add_xp_bm_dynamic = { TRACK = radiance XP = 2 }
+            scope:blood_golem = {
+                bm_refuel_blood_golem_effect = { XP = 20 }
+            }
+        }
+        trigger_event = { id = blood_golem.002 }
+    }
+
+    option = {
+        name = blood_golem.003.major
+        trigger = {
+            has_character_modifier = lifeforce_modifier_major
+            scope:blood_golem = {
+                has_trait = bm_blood_golem
+                has_trait_xp = {
+                    trait = bm_blood_golem
+                    value < 100
+                }
+            }
+        }
+        show_as_unavailable = {
+            always = yes
+        }
+        send_interface_toast = {
+            type = bm_event_toast_effect_good
+            title = blood_golem.003.toast
+            left_icon = root
+            right_icon = scope:blood_golem
+            blood_magic_used_major = yes
+            add_xp_bm_dynamic = { TRACK = radiance XP = 4 }
+            scope:blood_golem = {
+                bm_refuel_blood_golem_effect = { XP = 50 }
+            }
+        }
+        trigger_event = { id = blood_golem.002 }
+    }
+
+    option = {
+        name = blood_golem.003.superior
+        trigger = {
+            has_character_modifier = lifeforce_modifier_superior
+            scope:blood_golem = {
+                has_trait = bm_blood_golem
+                has_trait_xp = {
+                    trait = bm_blood_golem
+                    value < 100
+                }
+            }
+        }
+        show_as_unavailable = {
+            always = yes
+        }
+        send_interface_toast = {
+            type = bm_event_toast_effect_good
+            title = blood_golem.003.toast
+            left_icon = root
+            right_icon = scope:blood_golem
+            blood_magic_used_superior = yes
+            add_xp_bm_dynamic = { TRACK = radiance XP = 6 }
+            scope:blood_golem = {
+                bm_refuel_blood_golem_effect = { XP = 100 }
+            }
+        }
+        trigger_event = { id = blood_golem.002 }
+    }
+
+    option = {
+        name = blood_golem.003.back
+        trigger_event = { id = blood_golem.002 }
+    }
+
     left_portrait = { character = root animation = personality_rational }
     right_portrait = { character = scope:blood_golem animation = idle }
 }

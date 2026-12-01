@@ -2,13 +2,15 @@
 # All EK2-only references are isolated here and gated behind bm_is_ek2_loaded_trigger.
 
 # Shared EK2 helpers
-bm_compat_ek2_has_transformation_trigger = {
+bm_compat_ek2_is_immortal_trigger = {
 	OR = {
+		has_trait = lifespan_6
+		has_trait = lifespan_magic_6
 		has_trait = vampire_character
-		has_trait = lycan_character
+		has_trait = reclusive_vampire
 		has_trait = lich_character
-		has_trait = briarheart
 		has_trait = hagraven
+		has_trait = undead_character
 	}
 }
 
@@ -26,6 +28,31 @@ bm_compat_ek2_can_afford_tier4_trigger = {
 	}
 	trigger_else_if = {
 		limit = { has_trait_rank = { trait = $TRAIT$ rank >= 2 } }
+		piety >= 350
+	}
+	trigger_else = {
+		piety >= 200
+	}
+}
+
+bm_compat_ek2_can_afford_lifespan_trigger = {
+	trigger_if = {
+		limit = {
+			OR = {
+				has_trait_rank = { trait = lifespan rank >= 3 }
+				has_trait_rank = { trait = lifespan_magic rank >= 3 }
+			}
+		}
+		piety >= 500
+		piety_level >= 2
+	}
+	trigger_else_if = {
+		limit = {
+			OR = {
+				has_trait_rank = { trait = lifespan rank >= 2 }
+				has_trait_rank = { trait = lifespan_magic rank >= 2 }
+			}
+		}
 		piety >= 350
 	}
 	trigger_else = {
@@ -61,37 +88,21 @@ bm_compat_ek2_can_drain_magickal_trigger = {
 }
 
 bm_compat_ek2_can_drain_lifespan_trigger = {
-	bm_compat_ek2_can_drain_ranked_trigger = { TRAIT = lifespan MAX_RANK = 4 }
-	NOR = {
-		has_trait = lifespan_6
-		has_trait = lifespan_magic_6
-		has_trait = vampire_character
-		has_trait = lich_character
-	}
-}
-
-bm_compat_ek2_can_drain_dragonborn_trigger = {
-	bm_is_ek2_loaded_trigger = yes
-	NOT = { has_trait = dragonborn }
-	scope:recipient = { has_trait = dragonborn }
-}
-
-bm_compat_ek2_can_drain_vampire_trigger = {
 	bm_is_ek2_loaded_trigger = yes
 	NOR = {
-		bm_compat_ek2_has_transformation_trigger = yes
-		has_trait = reclusive_vampire
+		has_trait_rank = { trait = lifespan rank >= 4 }
+		has_trait_rank = { trait = lifespan_magic rank >= 4 }
+		bm_compat_ek2_is_immortal_trigger = yes
+		has_trait = tsaesci
 	}
-	scope:recipient = { has_trait = vampire_character }
-}
-
-bm_compat_ek2_can_drain_lycan_trigger = {
-	bm_is_ek2_loaded_trigger = yes
-	NOR = {
-		bm_compat_ek2_has_transformation_trigger = yes
-		has_trait = irritable_lycan
+	scope:recipient = {
+		OR = {
+			has_trait = lifespan
+			has_trait = lifespan_magic
+			has_trait = lifespan_6
+			has_trait = lifespan_magic_6
+		}
 	}
-	scope:recipient = { has_trait = lycan_character }
 }
 
 bm_compat_ek2_can_drain_necromancer_trigger = {
@@ -103,44 +114,45 @@ bm_compat_ek2_can_drain_necromancer_trigger = {
 	scope:recipient = { has_trait = necromancer }
 }
 
-bm_compat_ek2_can_drain_lich_trigger = {
-	bm_is_ek2_loaded_trigger = yes
-	NOR = {
-		bm_compat_ek2_has_transformation_trigger = yes
-		has_trait = undead_character
-	}
-	scope:recipient = { has_trait = lich_character }
-}
-
-bm_compat_ek2_can_drain_briarheart_trigger = {
-	bm_is_ek2_loaded_trigger = yes
-	NOR = {
-		bm_compat_ek2_has_transformation_trigger = yes
-		has_trait = undead_character
-	}
-	scope:recipient = { has_trait = briarheart }
-}
-
-bm_compat_ek2_can_drain_hagraven_trigger = {
-	bm_is_ek2_loaded_trigger = yes
-	NOR = {
-		bm_compat_ek2_has_transformation_trigger = yes
-		has_trait = undead_character
-	}
-	scope:recipient = { has_trait = hagraven }
-}
-
 bm_compat_ek2_can_drain_tsaesci_trigger = {
 	bm_compat_ek2_can_drain_ranked_trigger = { TRAIT = tsaesci MAX_RANK = 4 }
+	NOR = {
+		bm_compat_ek2_is_immortal_trigger = yes
+		has_trait = lifespan
+		has_trait = lifespan_magic
+	}
+}
+
+bm_compat_ek2_can_drain_ghost_scale_trigger = {
+	bm_compat_ek2_can_drain_ranked_trigger = { TRAIT = ghost_scale MAX_RANK = 3 }
+	NOR = {
+		has_trait = amber_blessed
+		has_trait = sun_blessed
+	}
+}
+
+bm_compat_ek2_can_drain_amber_blessed_trigger = {
+	bm_compat_ek2_can_drain_ranked_trigger = { TRAIT = amber_blessed MAX_RANK = 3 }
+	NOR = {
+		has_trait = ghost_scale
+		has_trait = sun_blessed
+	}
+}
+
+bm_compat_ek2_can_drain_sun_blessed_trigger = {
+	bm_compat_ek2_can_drain_ranked_trigger = { TRAIT = sun_blessed MAX_RANK = 3 }
+	NOR = {
+		has_trait = ghost_scale
+		has_trait = amber_blessed
+	}
 }
 
 bm_compat_ek2_can_drain_hist_trigger = {
 	bm_is_ek2_loaded_trigger = yes
 	OR = {
-		bm_compat_ek2_can_drain_ranked_trigger = { TRAIT = argonian_behemoth MAX_RANK = 3 }
-		bm_compat_ek2_can_drain_ranked_trigger = { TRAIT = ghost_scale MAX_RANK = 3 }
-		bm_compat_ek2_can_drain_ranked_trigger = { TRAIT = amber_blessed MAX_RANK = 3 }
-		bm_compat_ek2_can_drain_ranked_trigger = { TRAIT = sun_blessed MAX_RANK = 3 }
+		bm_compat_ek2_can_drain_ghost_scale_trigger = yes
+		bm_compat_ek2_can_drain_amber_blessed_trigger = yes
+		bm_compat_ek2_can_drain_sun_blessed_trigger = yes
 	}
 }
 
@@ -150,13 +162,7 @@ bm_compat_ek2_can_drain_traits_from_target_trigger = {
 		bm_compat_ek2_can_drain_arcana_trigger = yes
 		bm_compat_ek2_can_drain_magickal_trigger = yes
 		bm_compat_ek2_can_drain_lifespan_trigger = yes
-		bm_compat_ek2_can_drain_dragonborn_trigger = yes
-		bm_compat_ek2_can_drain_vampire_trigger = yes
-		bm_compat_ek2_can_drain_lycan_trigger = yes
 		bm_compat_ek2_can_drain_necromancer_trigger = yes
-		bm_compat_ek2_can_drain_lich_trigger = yes
-		bm_compat_ek2_can_drain_briarheart_trigger = yes
-		bm_compat_ek2_can_drain_hagraven_trigger = yes
 		bm_compat_ek2_can_drain_tsaesci_trigger = yes
 		bm_compat_ek2_can_drain_hist_trigger = yes
 	}

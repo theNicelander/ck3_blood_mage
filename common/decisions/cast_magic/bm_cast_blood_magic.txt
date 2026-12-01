@@ -248,6 +248,42 @@
 				}
 			}
 		}
+
+		# Temper Blood Artifact with Egill
+		item = {
+			value = bm_superior_temper_blood_artifact
+			current_description = bm_superior_temper_blood_artifact_desc
+			localization = bm_superior_temper_blood_artifact
+			icon = "gfx/interface/icons/bm_blood_magic_icon.dds"
+			is_shown = {
+				is_blood_mage_any_tier_trigger = yes
+				any_character_artifact = {
+					has_variable = bm_is_forged_blood_artifact
+					NOT = { has_variable = bm_artifact_tempered }
+				}
+			}
+			is_valid = {
+				custom_tooltip = {
+					text = NOT_bm_temper_artifact_cooldown_tt
+					NOT = { has_character_flag = bm_temper_artifact_cooldown }
+				}
+				piety >= 250
+				has_character_modifier = lifeforce_modifier_superior
+				is_imprisoned = no
+				is_incapable = no
+				OR = {
+					bm_is_at_blood_magic_initiation_site_trigger = yes
+					AND = {
+						is_travelling = no
+						is_commanding_army = no
+						NOT = { exists = involved_activity }
+					}
+				}
+			}
+			ai_chance = {
+				value = 0
+			}
+		}
 	}
 
 	effect = {
@@ -323,6 +359,17 @@
 				}
 			}
 		}
+		else_if = {
+			limit = { scope:bm_superior_temper_blood_artifact = yes }
+			debug_log = "BloodMageDecision: bm_cast_blood_magic_superior_decision (temper_blood_artifact)"
+			if = {
+				limit = { bm_is_at_blood_magic_initiation_site_trigger = yes }
+				trigger_event = { id = bm_blood_artifact.0010 }
+			}
+			else = {
+				trigger_event = { id = bm_blood_artifact.0009 }
+			}
+		}
 		else = {
 			custom_tooltip = bm_cast_blood_magic_superior_decision_tooltip
 		}
@@ -368,8 +415,17 @@ bm_cast_blood_magic_major_decision = {
 	}
 
 	is_valid_showing_failures_only = {
-		has_character_modifier = lifeforce_modifier_major
-		piety_level >= 1
+		OR = {
+			has_character_modifier = lifeforce_modifier_minor
+			has_character_modifier = lifeforce_modifier_major
+			has_character_modifier = lifeforce_modifier_superior
+			has_character_modifier = lifeforce_modifier_radiant
+			has_character_modifier = lifeforce_modifier_furious
+			has_character_modifier = lifeforce_modifier_fortunate
+			has_character_modifier = lifeforce_modifier_cunning
+			has_character_modifier = lifeforce_modifier_wise
+			has_character_modifier = lifeforce_modifier_ancient
+		}
 	}
 
 	widget = {
@@ -426,6 +482,7 @@ bm_cast_blood_magic_major_decision = {
 					text = bm_split_major_lifeforce_cooldown_tt
 					NOT = { has_character_flag = bm_split_major_lifeforce_cooldown }
 				}
+				piety_level >= 1
 				piety >= 50
 				has_character_modifier = lifeforce_modifier_major
 			}
@@ -461,6 +518,7 @@ bm_cast_blood_magic_major_decision = {
 					bm_can_enhance_education_devotion_trigger = yes
 				}
 				piety >= scaled_education_enhancement_cost
+				has_character_modifier = lifeforce_modifier_major
 				custom_tooltip = {
 					text = bm_improve_education_trait_req
 					OR = {
@@ -519,6 +577,7 @@ bm_cast_blood_magic_major_decision = {
 				}
 				piety_level >= 3
 				piety >= 200
+				has_character_modifier = lifeforce_modifier_major
 			}
 			ai_chance = {
 				value = 100
@@ -545,6 +604,7 @@ bm_cast_blood_magic_major_decision = {
 				}
 				piety_level >= 2
 				piety >= 250
+				has_character_modifier = lifeforce_modifier_major
 				custom_tooltip = {
 					text = bm_manifest_traits_max_rank_3_tt
 					NOT = {
@@ -558,6 +618,96 @@ bm_cast_blood_magic_major_decision = {
 			}
 			ai_chance = {
 				value = 50
+				if = {
+					limit = { health <= fine_health }
+					multiply = 0
+				}
+			}
+		}
+
+		# Forge Blood Artifact
+		item = {
+			value = bm_major_forge_blood_artifact
+			current_description = bm_major_forge_blood_artifact_desc
+			localization = bm_major_forge_blood_artifact
+			icon = "gfx/interface/icons/bm_blood_magic_icon.dds"
+			is_shown = {
+				is_blood_mage_any_tier_trigger = yes
+			}
+			is_valid = {
+				custom_tooltip = {
+					text = NOT_bm_forge_artifact_cooldown_tt
+					NOT = { has_character_flag = bm_forge_artifact_cooldown }
+				}
+				piety_level >= 1
+				piety >= 250
+				gold >= 100
+				has_character_modifier = lifeforce_modifier_major
+				is_imprisoned = no
+				is_incapable = no
+			}
+			ai_chance = {
+				value = 10
+				if = {
+					limit = {
+						OR = {
+							health <= fine_health
+							gold < 300
+							piety < 500
+							any_character_artifact = {
+								count >= 2
+								has_variable = bm_is_forged_blood_artifact
+							}
+						}
+					}
+					multiply = 0
+				}
+			}
+		}
+
+		# Burn Lifeforce
+		item = {
+			value = bm_major_burn_lifeforce
+			current_description = bm_major_burn_lifeforce
+			localization = bm_major_burn_lifeforce
+			icon = "gfx/interface/icons/bm_blood_magic_icon.dds"
+			is_shown = {
+				is_blood_mage_any_tier_trigger = yes
+			}
+			is_valid = {
+				OR = {
+					has_character_modifier = lifeforce_modifier_minor
+					has_character_modifier = lifeforce_modifier_major
+					has_character_modifier = lifeforce_modifier_superior
+				}
+			}
+			ai_chance = {
+				value = 0
+			}
+		}
+
+		# Transmute Lifeforce
+		item = {
+			value = bm_major_transmute_lifeforce
+			current_description = bm_major_transmute_lifeforce
+			localization = bm_major_transmute_lifeforce
+			icon = "gfx/interface/icons/bm_blood_magic_icon.dds"
+			is_shown = {
+				is_blood_mage_any_tier_trigger = yes
+			}
+			is_valid = {
+				OR = {
+					has_character_modifier = lifeforce_modifier_major
+					has_character_modifier = lifeforce_modifier_radiant
+					has_character_modifier = lifeforce_modifier_furious
+					has_character_modifier = lifeforce_modifier_fortunate
+					has_character_modifier = lifeforce_modifier_cunning
+					has_character_modifier = lifeforce_modifier_wise
+					has_character_modifier = lifeforce_modifier_ancient
+				}
+			}
+			ai_chance = {
+				value = 25
 				if = {
 					limit = { health <= fine_health }
 					multiply = 0
@@ -638,6 +788,23 @@ bm_cast_blood_magic_major_decision = {
 			limit = { scope:bm_major_manifest_traits = yes }
 			debug_log = "BloodMageDecision: bm_cast_blood_magic_major_decision (manifest_traits)"
 			trigger_event = { id = bm_channel_manifest_traits.001 }
+		}
+		else_if = {
+			limit = { scope:bm_major_forge_blood_artifact = yes }
+			debug_log = "BloodMageDecision: bm_cast_blood_magic_major_decision (forge_blood_artifact)"
+			add_piety = -250
+			remove_short_term_gold = 100
+			trigger_event = { id = bm_blood_artifact.0001 }
+		}
+		else_if = {
+			limit = { scope:bm_major_burn_lifeforce = yes }
+			debug_log = "BloodMageDecision: bm_cast_blood_magic_major_decision (burn_lifeforce)"
+			trigger_event = { id = bm_transmute_lifeforce.0005 }
+		}
+		else_if = {
+			limit = { scope:bm_major_transmute_lifeforce = yes }
+			debug_log = "BloodMageDecision: bm_cast_blood_magic_major_decision (transmute_lifeforce)"
+			trigger_event = { id = bm_transmute_lifeforce.0001 }
 		}
 		else = {
 			custom_tooltip = bm_cast_blood_magic_major_decision_tooltip
@@ -863,6 +1030,39 @@ bm_cast_blood_magic_minor_decision = {
 				value = 0
 			}
 		}
+
+		# Blood Distillation
+		item = {
+			value = bm_minor_blood_distillation
+			current_description = bm_minor_blood_distillation
+			localization = bm_minor_blood_distillation
+			icon = "gfx/interface/icons/trait_level_tracks/ancient.dds"
+			is_shown = {
+				is_blood_mage_any_tier_trigger = yes
+				NOT = { has_trait = lifestyle_bm_archmage }
+			}
+			is_valid = {
+				custom_tooltip = {
+					text = bm_blood_distillation_ancient_not_maxed_req
+					NOT = { bm_has_track_xp_any_tier_trigger = { TRACK = ancient VALUE = 100 } }
+				}
+				custom_tooltip = {
+					text = bm_blood_distillation_min_discipline_xp_req
+					bm_has_any_discipline_track_xp_trigger = { VALUE = 10 }
+				}
+				has_character_modifier = lifeforce_modifier_minor
+				trigger_if = {
+					limit = { has_trait = lifestyle_bm_acolyte }
+					piety >= 50
+				}
+				trigger_else = {
+					piety >= 100
+				}
+			}
+			ai_chance = {
+				value = 0
+			}
+		}
 	}
 
 	effect = {
@@ -983,6 +1183,15 @@ bm_cast_blood_magic_minor_decision = {
 			debug_log = "BloodMageDecision: bm_cast_blood_magic_minor_decision (blood_blessing)"
 			open_interaction_window = {
 				interaction = bm_cast_blood_blessing_interaction
+				actor = root
+				recipient = root
+			}
+		}
+		else_if = {
+			limit = { scope:bm_minor_blood_distillation = yes }
+			debug_log = "BloodMageDecision: bm_cast_blood_magic_minor_decision (blood_distillation)"
+			open_interaction_window = {
+				interaction = bm_blood_distillation_interaction
 				actor = root
 				recipient = root
 			}

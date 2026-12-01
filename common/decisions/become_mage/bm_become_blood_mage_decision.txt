@@ -9,6 +9,7 @@
 		bm_meets_blood_mage_initiation_faith_requirement_trigger = yes
 		is_adult = yes
 		NOT = { is_blood_mage_any_tier_trigger = yes }
+		NOT = { bm_is_blood_golem_trigger = yes }
 	}
 
 	is_valid = {
@@ -55,6 +56,7 @@ bm_enhance_blood_ritual_decision = {
 	is_shown = {
 		is_adult = yes
 		NOT = { is_blood_mage_any_tier_trigger = yes }
+		NOT = { bm_is_blood_golem_trigger = yes }
 	}
 
 	is_valid = {

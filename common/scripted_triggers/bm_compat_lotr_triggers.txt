@@ -19,18 +19,11 @@ bm_compat_lotr_can_drain_sorcerer_trigger = {
 	scope:recipient = { has_trait = sorcerer }
 }
 
-bm_compat_lotr_can_drain_twotrees_trigger = {
-	bm_is_lotr_loaded_trigger = yes
-	NOT = { has_trait = twotreeslight }
-	scope:recipient = { has_trait = twotreeslight }
-}
-
 bm_compat_lotr_can_drain_traits_from_target_trigger = {
 	bm_is_lotr_loaded_trigger = yes
 	OR = {
 		bm_compat_lotr_can_drain_numenor_trigger = yes
 		bm_compat_lotr_can_drain_skinchanger_trigger = yes
 		bm_compat_lotr_can_drain_sorcerer_trigger = yes
-		bm_compat_lotr_can_drain_twotrees_trigger = yes
 	}
 }

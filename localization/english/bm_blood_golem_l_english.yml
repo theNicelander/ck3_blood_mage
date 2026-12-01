@@ -16,6 +16,7 @@
   blood_golem.002.hunter: "Grant Hunter"
   blood_golem.002.physique: "Grant Physique"
   blood_golem.002.prowess: "Grant Prowess Education"
+  blood_golem.002.refuel: "Replenish Golem"
 
   blood_golem.002.success: "@bm_ancient_discipline_icon! Blood Golem Enhanced"
   blood_golem.002.fail: "@bm_ancient_discipline_icon! Enhancement Failed"
@@ -23,6 +24,14 @@
 
   blood_golem.002.complete: "Finish"
   blood_golem.002.complete.tooltip: "Finish enhancing your Blood Golem."
+
+  blood_golem.003.title: "Replenish Blood Golem"
+  blood_golem.003.desc: "Channel Lifeforce directly into your blood golem's animating vessel to restore its decaying potency."
+  blood_golem.003.minor: "Infuse Minor Lifeforce"
+  blood_golem.003.major: "Infuse Major Lifeforce"
+  blood_golem.003.superior: "Infuse Superior Lifeforce"
+  blood_golem.003.back: "Back"
+  blood_golem.003.toast: "@bm_ancient_discipline_icon! Blood Golem Replenished"
 
   # Decision
   blood_golem_creation_decision: "Create Blood Golem"
@@ -47,3 +56,10 @@
   trait_bm_blood_golem: "Blood Golem"
   trait_bm_blood_golem_desc: "A clay-and-bone construct animated by Superior Lifeforce. Its Lifeforce decays by 2 XP each year and can be restored by granting it Lifeforce."
   trait_bm_blood_golem_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a clay-and-bone construct animated by Superior Lifeforce, slowly losing potency each year unless sustained."
+  trait_track_bm_blood_golem: "Blood Golem"
+  trait_track_bm_blood_golem_desc: "The Superior Lifeforce animating this construct, decaying by 2 XP each year unless replenished."
+
+  # Enhance Blood Golem Interaction
+  bm_enhance_blood_golem_interaction: "Enhance Blood Golem"
+  bm_enhance_blood_golem_interaction_desc: "Open the blood-shaping ritual to infuse [recipient.GetShortUINameNoTooltip] with additional traits or replenish its Blood Golem Lifeforce."
+  bm_enhance_blood_golem_has_missing_traits_tt: "Can receive additional Blood Golem traits or replenish Blood Golem XP"
