@@ -258,6 +258,43 @@ bm_memory_drain_execute_quad_track_effect = {
 	}
 }
 
+bm_memory_drain_execute_named_track_xp_effect = {
+	bm_memory_drain_commit_cost_and_cooldown_effect = { PIETY_COST = bm_memory_drain_xp_piety_cost_negative }
+	duel = {
+		skill = learning
+		target = scope:recipient
+		50 = {
+			desc = bm_memory_drain.success
+			compare_modifier = {
+				value = scope:duel_value
+				multiplier = 5
+				min = -40
+			}
+			modifier = { add = bm_memory_drain_duel_modifier }
+			send_interface_toast = {
+				type = bm_event_toast_effect_good
+				title = bm_memory_drain.success
+				left_icon = root
+				right_icon = scope:recipient
+				add_trait_xp = {
+					trait = $TRAIT$
+					track = $TRACK$
+					value = 20
+				}
+				add_xp_bm_dynamic = {
+					TRACK = wisdom
+					XP = 4
+				}
+			}
+			bm_memory_drain_apply_victim_toll_effect = yes
+		}
+		50 = {
+			desc = bm_memory_drain.fail
+			bm_memory_drain_fail_toast_effect = yes
+		}
+	}
+}
+
 bm_compat_open_memory_drain_event_effect = {
 	if = {
 		limit = { bm_compat_has_multiple_memory_buckets_trigger = yes }

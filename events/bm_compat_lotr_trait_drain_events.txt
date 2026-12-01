@@ -244,32 +244,6 @@ bm_compat_lotr_trait_drain.0001 = {
 		}
 	}
 
-	# 4. Drain Light of the Two Trees
-	option = {
-		name = bm_compat_lotr_trait_drain.0001.twotrees
-		trigger = {
-			bm_compat_lotr_can_drain_twotrees_trigger = yes
-			piety >= 750
-			piety_level >= 3
-		}
-		show_as_unavailable = {
-			bm_compat_lotr_can_drain_twotrees_trigger = yes
-		}
-
-		bm_trait_drain_execute_single_dual_xp_effect = {
-			TRAIT = twotreeslight
-			PIETY_COST = -750
-			DUEL_PENALTY = -100
-			XP_CUNNING = 5
-			EXTRA_TRACK = ancient
-			EXTRA_XP = 5
-		}
-		ai_chance = {
-			base = 50
-			bm_ai_trait_drain_safety_modifier = yes
-		}
-	}
-
 	# Back
 	option = {
 		name = bm_compat_lotr_trait_drain.0001.back

@@ -65,10 +65,34 @@ bm_compat_memory_drain.0002 = {
 	}
 
 	option = {
-		name = bm_compat_memory_drain.trait.fire_obsessed
-		trigger = { bm_can_afford_memory_drain_no_track_trigger = { TRAIT = fire_obsessed } }
-		show_as_unavailable = { bm_can_drain_memory_no_track_trigger = { TRAIT = fire_obsessed } }
-		bm_memory_drain_execute_no_track_effect = { TRAIT = fire_obsessed }
+		name = bm_compat_memory_drain.trait.lifestyle_nw_builder
+		trigger = { bm_can_afford_memory_drain_single_track_trigger = { TRAIT = lifestyle_nw_builder } }
+		show_as_unavailable = { bm_can_drain_memory_single_track_trigger = { TRAIT = lifestyle_nw_builder } }
+		bm_memory_drain_execute_single_track_effect = { TRAIT = lifestyle_nw_builder }
+		ai_chance = { base = 100 }
+	}
+
+	option = {
+		name = bm_compat_memory_drain.trait.lifestyle_nw_ranger
+		trigger = { bm_can_afford_memory_drain_single_track_trigger = { TRAIT = lifestyle_nw_ranger } }
+		show_as_unavailable = { bm_can_drain_memory_single_track_trigger = { TRAIT = lifestyle_nw_ranger } }
+		bm_memory_drain_execute_single_track_effect = { TRAIT = lifestyle_nw_ranger }
+		ai_chance = { base = 100 }
+	}
+
+	option = {
+		name = bm_compat_memory_drain.trait.lifestyle_nw_steward
+		trigger = { bm_can_afford_memory_drain_single_track_trigger = { TRAIT = lifestyle_nw_steward } }
+		show_as_unavailable = { bm_can_drain_memory_single_track_trigger = { TRAIT = lifestyle_nw_steward } }
+		bm_memory_drain_execute_single_track_effect = { TRAIT = lifestyle_nw_steward }
+		ai_chance = { base = 100 }
+	}
+
+	option = {
+		name = bm_compat_memory_drain.trait.knight
+		trigger = { bm_can_afford_memory_drain_no_track_trigger = { TRAIT = knight } }
+		show_as_unavailable = { bm_can_drain_memory_no_track_trigger = { TRAIT = knight } }
+		bm_memory_drain_execute_no_track_effect = { TRAIT = knight }
 		ai_chance = { base = 100 }
 	}
 
@@ -122,26 +146,10 @@ bm_compat_memory_drain.0003 = {
 	}
 
 	option = {
-		name = bm_compat_memory_drain.trait.artificer
-		trigger = { bm_can_afford_memory_drain_no_track_trigger = { TRAIT = artificer } }
-		show_as_unavailable = { bm_can_drain_memory_no_track_trigger = { TRAIT = artificer } }
-		bm_memory_drain_execute_no_track_effect = { TRAIT = artificer }
-		ai_chance = { base = 100 }
-	}
-
-	option = {
-		name = bm_compat_memory_drain.trait.enchanter
-		trigger = { bm_can_afford_memory_drain_no_track_trigger = { TRAIT = enchanter } }
-		show_as_unavailable = { bm_can_drain_memory_no_track_trigger = { TRAIT = enchanter } }
-		bm_memory_drain_execute_no_track_effect = { TRAIT = enchanter }
-		ai_chance = { base = 100 }
-	}
-
-	option = {
-		name = bm_compat_memory_drain.trait.excavator
-		trigger = { bm_can_afford_memory_drain_no_track_trigger = { TRAIT = excavator } }
-		show_as_unavailable = { bm_can_drain_memory_no_track_trigger = { TRAIT = excavator } }
-		bm_memory_drain_execute_no_track_effect = { TRAIT = excavator }
+		name = bm_compat_memory_drain.trait.lifestyle_trans_haradric_merchant
+		trigger = { bm_can_afford_memory_drain_single_track_trigger = { TRAIT = lifestyle_trans_haradric_merchant } }
+		show_as_unavailable = { bm_can_drain_memory_single_track_trigger = { TRAIT = lifestyle_trans_haradric_merchant } }
+		bm_memory_drain_execute_single_track_effect = { TRAIT = lifestyle_trans_haradric_merchant }
 		ai_chance = { base = 100 }
 	}
 
@@ -162,26 +170,10 @@ bm_compat_memory_drain.0003 = {
 	}
 
 	option = {
-		name = bm_compat_memory_drain.trait.banner_orc
-		trigger = { bm_can_afford_memory_drain_no_track_trigger = { TRAIT = banner_orc } }
-		show_as_unavailable = { bm_can_drain_memory_no_track_trigger = { TRAIT = banner_orc } }
-		bm_memory_drain_execute_no_track_effect = { TRAIT = banner_orc }
-		ai_chance = { base = 100 }
-	}
-
-	option = {
-		name = bm_compat_memory_drain.trait.whip_master
-		trigger = { bm_can_afford_memory_drain_no_track_trigger = { TRAIT = whip_master } }
-		show_as_unavailable = { bm_can_drain_memory_no_track_trigger = { TRAIT = whip_master } }
-		bm_memory_drain_execute_no_track_effect = { TRAIT = whip_master }
-		ai_chance = { base = 100 }
-	}
-
-	option = {
-		name = bm_compat_memory_drain.trait.explosive_engineer
-		trigger = { bm_can_afford_memory_drain_no_track_trigger = { TRAIT = explosive_engineer } }
-		show_as_unavailable = { bm_can_drain_memory_no_track_trigger = { TRAIT = explosive_engineer } }
-		bm_memory_drain_execute_no_track_effect = { TRAIT = explosive_engineer }
+		name = bm_compat_memory_drain.trait.mundburgian
+		trigger = { bm_can_afford_memory_drain_no_track_trigger = { TRAIT = mundburgian } }
+		show_as_unavailable = { bm_can_drain_memory_no_track_trigger = { TRAIT = mundburgian } }
+		bm_memory_drain_execute_no_track_effect = { TRAIT = mundburgian }
 		ai_chance = { base = 100 }
 	}
 
@@ -211,18 +203,48 @@ bm_compat_memory_drain.0004 = {
 	}
 
 	option = {
-		name = bm_compat_memory_drain.trait.plunderer
-		trigger = { bm_can_afford_memory_drain_no_track_trigger = { TRAIT = plunderer } }
-		show_as_unavailable = { bm_can_drain_memory_no_track_trigger = { TRAIT = plunderer } }
-		bm_memory_drain_execute_no_track_effect = { TRAIT = plunderer }
+		name = bm_compat_memory_drain.trait.magickal_education
+		trigger = { bm_can_afford_memory_drain_single_track_trigger = { TRAIT = magickal_education } }
+		show_as_unavailable = { bm_can_drain_memory_single_track_trigger = { TRAIT = magickal_education } }
+		bm_memory_drain_execute_single_track_effect = { TRAIT = magickal_education }
 		ai_chance = { base = 100 }
 	}
 
 	option = {
-		name = bm_compat_memory_drain.trait.crimeboss
-		trigger = { bm_can_afford_memory_drain_no_track_trigger = { TRAIT = crimeboss } }
-		show_as_unavailable = { bm_can_drain_memory_no_track_trigger = { TRAIT = crimeboss } }
-		bm_memory_drain_execute_no_track_effect = { TRAIT = crimeboss }
+		name = bm_compat_memory_drain.trait.pirate
+		trigger = { bm_can_afford_memory_drain_no_track_trigger = { TRAIT = pirate } }
+		show_as_unavailable = { bm_can_drain_memory_no_track_trigger = { TRAIT = pirate } }
+		bm_memory_drain_execute_no_track_effect = { TRAIT = pirate }
+		ai_chance = { base = 100 }
+	}
+
+	option = {
+		name = bm_compat_memory_drain.trait.mananaut
+		trigger = { bm_can_afford_memory_drain_no_track_trigger = { TRAIT = mananaut } }
+		show_as_unavailable = { bm_can_drain_memory_no_track_trigger = { TRAIT = mananaut } }
+		bm_memory_drain_execute_no_track_effect = { TRAIT = mananaut }
+		ai_chance = { base = 100 }
+	}
+
+	option = {
+		name = bm_compat_memory_drain.trait.ek2_alchemist_xp
+		trigger = {
+			bm_can_drain_memory_single_track_xp_trigger = { TRAIT = lifestyle_herbalist }
+			piety >= bm_memory_drain_xp_piety_cost
+		}
+		show_as_unavailable = { bm_can_drain_memory_single_track_xp_trigger = { TRAIT = lifestyle_herbalist } }
+		bm_memory_drain_execute_single_track_effect = { TRAIT = lifestyle_herbalist }
+		ai_chance = { base = 100 }
+	}
+
+	option = {
+		name = bm_compat_memory_drain.trait.ek2_tourney_magic_xp
+		trigger = {
+			bm_compat_ek2_can_drain_tourney_magic_xp_trigger = yes
+			piety >= bm_memory_drain_xp_piety_cost
+		}
+		show_as_unavailable = { bm_compat_ek2_can_drain_tourney_magic_xp_trigger = yes }
+		bm_memory_drain_execute_named_track_xp_effect = { TRAIT = tourney_participant TRACK = magic }
 		ai_chance = { base = 100 }
 	}
 
