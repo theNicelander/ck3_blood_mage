@@ -93,16 +93,6 @@ bm_compat_can_drain_memory_from_target_trigger = {
 	}
 }
 
-bm_compat_has_multiple_memory_buckets_trigger = {
-	calc_true_if = {
-		amount >= 2
-		bm_compat_agot_can_drain_memory_trigger = yes
-		bm_compat_lotr_can_drain_memory_trigger = yes
-		bm_compat_ek2_can_drain_memory_trigger = yes
-		bm_compat_commander_plus_can_drain_memory_trigger = yes
-	}
-}
-
 bm_compat_has_xp_drainable_memory_trait_trigger = {
 	OR = {
 		# AGOT & LotR tracked traits
