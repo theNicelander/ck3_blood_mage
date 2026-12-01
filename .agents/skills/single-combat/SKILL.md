@@ -13,7 +13,7 @@ Two systems: **Skill duel (`duel = {}`)** (1-tick stat check, no rounds/fataliti
 configure_start_single_combat_effect = {
 	SC_INITIATOR = <char>  SC_ATTACKER = <char>  SC_DEFENDER = <char>
 	FATALITY = <no|possible|default|always|practice>  FIXED = <no|sc_attacker|sc_defender>
-	LOCALE = <terrain|battlefield|courtyard|throne_room>
+	LOCALE = <terrain_scope|battlefield|courtyard|throne_room>
 	OUTPUT_EVENT = <id>  INVALIDATION_EVENT = <id>
 }
 ```

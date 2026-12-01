@@ -136,7 +136,10 @@ bm_temper_duel_win_effect = {
 		title = bm_blood_artifact_tempered_toast
 		left_icon = root
 		right_icon = scope:bm_egill
-		bm_temper_blood_artifact_effect = { ARTIFACT = scope:bm_temper_target }
+		custom_tooltip = bm_blood_artifact_tempered_tt
+		hidden_effect = {
+			bm_temper_blood_artifact_effect = { ARTIFACT = scope:bm_temper_target }
+		}
 		add_xp_bm_dynamic = { TRACK = $TRACK$ XP = 5 }
 	}
 }

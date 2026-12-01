@@ -37,6 +37,7 @@ bm_compat_ek2_can_drain_memory_trigger = {
 }
 
 bm_compat_commander_plus_can_drain_memory_trigger = {
+	bm_is_commander_plus_loaded_trigger = yes
 	OR = {
 		bm_can_drain_memory_single_track_trigger = { TRAIT = mapper }
 		bm_can_drain_memory_single_track_trigger = { TRAIT = observant_pathfinder }
@@ -110,34 +111,39 @@ bm_compat_has_xp_drainable_memory_trait_trigger = {
 			}
 		}
 		# Commander+ 1.21
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = mapper }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = observant_pathfinder }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = respected_leader }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = sea_raider }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = seasoned_rover }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = resolute_localist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = relentless_pursuer }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = infiltration_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = battlefield_medic }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = dauntless_leader }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = crafty_commander }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = cautious_planner }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = bannerlord }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = focus_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = master_ambusher }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = navigator }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = zealot }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = patriot }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = military_savior }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = combined_arms }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = levies_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = skirmishers_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = archers_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = heavy_cav_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = light_cav_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = heavy_infantry_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = archer_cav_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = pikemen_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = knights_specialist }
+		AND = {
+			bm_is_commander_plus_loaded_trigger = yes
+			OR = {
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = mapper }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = observant_pathfinder }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = respected_leader }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = sea_raider }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = seasoned_rover }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = resolute_localist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = relentless_pursuer }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = infiltration_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = battlefield_medic }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = dauntless_leader }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = crafty_commander }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = cautious_planner }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = bannerlord }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = focus_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = master_ambusher }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = navigator }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = zealot }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = patriot }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = military_savior }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = combined_arms }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = levies_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = skirmishers_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = archers_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = heavy_cav_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = light_cav_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = heavy_infantry_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = archer_cav_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = pikemen_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = knights_specialist }
+			}
+		}
 	}
 }

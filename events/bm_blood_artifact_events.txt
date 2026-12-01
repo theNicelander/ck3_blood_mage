@@ -273,7 +273,7 @@ bm_blood_artifact.0011 = {
 			SC_DEFENDER = scope:bm_egill
 			FATALITY = practice
 			FIXED = no
-			LOCALE = wilderness
+			LOCALE = terrain_scope
 			OUTPUT_EVENT = bm_blood_artifact.0012
 			INVALIDATION_EVENT = bm_blood_artifact.0013
 		}
@@ -348,7 +348,7 @@ bm_blood_artifact.0012 = {
 			bm_temper_duel_fail_effect = yes
 		}
 		remove_character_flag = bm_temper_sce_pending
-		hidden_effect = { bm_vanish_egill_effect = yes }
+		trigger_event = { id = bm_blood_artifact.0014 days = 1 }
 	}
 }
 
@@ -362,6 +362,16 @@ bm_blood_artifact.0013 = {
 		add_piety_no_experience = 250
 		remove_character_flag = bm_temper_artifact_cooldown
 		remove_character_flag = bm_temper_sce_pending
+		trigger_event = { id = bm_blood_artifact.0014 days = 1 }
+	}
+}
+
+# Delayed Egill cleanup so vanilla single_combat.0031/0041 finishes rendering before Egill vanishes
+bm_blood_artifact.0014 = {
+	type = character_event
+	hidden = yes
+
+	immediate = {
 		hidden_effect = { bm_vanish_egill_effect = yes }
 	}
 }

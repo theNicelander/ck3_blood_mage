@@ -793,7 +793,7 @@ bm_cast_blood_magic_major_decision = {
 			limit = { scope:bm_major_forge_blood_artifact = yes }
 			debug_log = "BloodMageDecision: bm_cast_blood_magic_major_decision (forge_blood_artifact)"
 			add_piety = -250
-			add_gold = -100
+			remove_short_term_gold = 100
 			trigger_event = { id = bm_blood_artifact.0001 }
 		}
 		else_if = {
