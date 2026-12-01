@@ -416,19 +416,11 @@ seek_power.003 = {
                 limit = { exists = scope:escort_knight }
                 scope:escort_knight = {
                     save_scope_as = duel_opponent
-                    set_variable = {
-                        name = bm_is_seek_power_duel_target
-                        value = yes
-                    }
                 }
             }
             else = {
                 scope:recipient = {
                     save_scope_as = duel_opponent
-                    set_variable = {
-                        name = bm_is_seek_power_duel_target
-                        value = yes
-                    }
                 }
             }
             set_variable = {
@@ -1380,7 +1372,7 @@ seek_power.006 = {
             bm_duel_victory_lifeforce_effect = {
                 OPPONENT = scope:duel_opponent
             }
-            bm_add_blood_mage_xp_effect = { TRACK = fury XP = 2 }
+            bm_add_blood_mage_xp_effect = { TRACK = fury XP = 3 }
         }
     }
 
@@ -1410,7 +1402,7 @@ seek_power.006 = {
                     left_icon = root
                     right_icon = scope:duel_opponent
                     add_courtier = scope:duel_opponent
-                    bm_add_blood_mage_xp_effect = { TRACK = fury XP = 2 }
+                    bm_add_blood_mage_xp_effect = { TRACK = fury XP = 3 }
                     add_character_modifier = { modifier = lifeforce_modifier_minor }
                 }
             }

@@ -8,6 +8,7 @@
 	is_shown = {
 		is_adult = yes
 		NOT = { is_blood_mage_any_tier_trigger = yes }
+		NOT = { bm_is_blood_golem_trigger = yes }
 		house ?= { has_house_modifier = bm_covenant_acolyte_modifier }
 	}
 

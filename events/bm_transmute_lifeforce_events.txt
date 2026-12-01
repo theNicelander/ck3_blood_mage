@@ -60,22 +60,7 @@ bm_transmute_lifeforce.0001 = {
 		}
 	}
 
-	# 3. Burn Lifeforce for Piety
-	option = {
-		name = bm_transmute_lifeforce.0001.burn
-		trigger = {
-			is_blood_mage_any_tier_trigger = yes
-		}
-		show_as_unavailable = {
-			always = yes
-		}
-		trigger_event = { id = bm_transmute_lifeforce.0005 }
-		ai_chance = {
-			base = 0
-		}
-	}
-
-	# 4. Back
+	# 3. Back
 	option = {
 		name = bm_transmute_lifeforce.cancel
 		trigger = {
@@ -550,11 +535,10 @@ bm_transmute_lifeforce.0005 = {
 
 	# Back
 	option = {
-		name = bm_transmute_lifeforce.back
+		name = bm_transmute_lifeforce.cancel
 		trigger = {
 			always = yes
 		}
-		trigger_event = { id = bm_transmute_lifeforce.0001 }
 		ai_chance = {
 			base = 0
 		}

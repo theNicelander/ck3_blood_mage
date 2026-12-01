@@ -69,6 +69,18 @@ bm_blood_golem_yearly_decay = {
             trait = bm_blood_golem
             value = -2
         }
+        if = {
+            limit = {
+                NOT = { has_game_rule = bm_physical_alteration_off }
+                NOT = { has_character_flag = bald_head }
+            }
+            add_character_flag = bald_head
+        }
+        save_scope_as = bm_golem_self
+        every_character_trait = {
+            limit = { has_trait_category = commander }
+            scope:bm_golem_self = { remove_trait = prev }
+        }
     }
 }
 

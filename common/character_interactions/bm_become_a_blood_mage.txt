@@ -29,6 +29,7 @@
         }
         scope:actor = {
             NOT = { is_blood_mage_any_tier_trigger = yes }
+            NOT = { bm_is_blood_golem_trigger = yes }
         }
     }
 
@@ -83,6 +84,7 @@ bm_get_blood_magic_from_prisoner_interaction = {
     is_shown = {
         scope:actor = {
             NOT = { is_blood_mage_any_tier_trigger = yes }
+            NOT = { bm_is_blood_golem_trigger = yes }
         }
         scope:recipient = {
             is_imprisoned_by = scope:actor

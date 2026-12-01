@@ -178,6 +178,15 @@ blood_golem_template = {
 			trait = bm_blood_golem
 			value = 100
 		}
+		if = {
+			limit = { NOT = { has_game_rule = bm_physical_alteration_off } }
+			add_character_flag = bald_head
+		}
+		save_scope_as = bm_golem_self
+		every_character_trait = {
+			limit = { has_trait_category = commander }
+			scope:bm_golem_self = { remove_trait = prev }
+		}
 	}
 }
 

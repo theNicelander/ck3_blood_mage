@@ -1,0 +1,19 @@
+﻿# Detect Commander+ 1.21 once at game start so bm_compat_memory_triggers.txt
+# never evaluates missing Commander+ traits at runtime when the mod is absent.
+on_game_start = {
+	on_actions = {
+		bm_compat_detect_commander_plus
+	}
+}
+
+bm_compat_detect_commander_plus = {
+	effect = {
+		if = {
+			limit = { exists = trait:mapper }
+			set_global_variable = {
+				name = bm_commander_plus_loaded
+				value = yes
+			}
+		}
+	}
+}
