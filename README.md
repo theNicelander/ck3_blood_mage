@@ -1,32 +1,34 @@
 # Overview
 
-Blood Mages drain **Lifeforce** from others to extend their own lifespan and cast powerful spells. This power can be used to heal, enhance abilities, absorb traits, and more, at the cost of their own health.
+Blood Mages drain **Lifeforce** from others to extend their own lifespan and cast powerful spells. Lifeforce can be used to heal, enhance stats, absorb traits, and more, at the cost of your own health.
 
-### Therefore, this mod is for you if:
+### This mod is for you if:
 
 - You love playing a **single character**
 - You want your character to **live a long time**, without being completely immortal
-- You want your character to gain and level up **positive traits** (intelligent, beautiful, commander traits, etc) in a way that feels part of the game
+- You want your character to gain and level up **genetic traits** (intelligent, beautiful, hale, etc) and **lifestyle traits** (hunter, poet, berserker, etc) in a way that feels part of the game
 - You want the AI to have the same abilities as you do (with game rules to tune how much it uses them)
-- You like mods that don't overwrite any base game files, so are **maximum compatible** with other mod
-- You like mods, even overhaul mods like AGOT / EK2 / PoD / LOTR
+- You like mods that don't overwrite base game files, so are **maximum compatible** with other mod
+- You like overhaul mods like AGOT / EK2 / LOTR (some traits from these can be drained as well)
 
 COMPATIBILITY: Max Piety devotion level is now 8 globally (same as Mandala), only thing that overwrites vanilla
 
 # Blood Mage Tiers and Specialisation
 
-You progress through three tiers of power: **Blood Acolyte**, **Blood Mage**, and **Blood Archmage**.
+Blood Mages progress through three tiers: **Blood Acolyte**, **Blood Mage**, and **Blood Archmage**.
 
 Each tier has six tracks, gaining experience as you use related abilities, for example:
 
 - **Ancient**: Live a long time
-- **Wisdom**: Casting blood magic on yourself
-- **Fortune**: Casting blood magic on your dynasty or make others Blood Mages
-- **Radiance**: Positive Blood magic
-- **Cunning**: Hostlie Blood magic
-- **Fury**: Fight in battles & duels
+- **Radiance** (diplomacy): Healing/blessing magic
+- **Fortune** (stewardship): Improve others
+- **Wisdom** (learning): Improve yourself
+- **Cunning** (intrigue): Drain others
+- **Fury** (martial): Fight in battles & duels
 
-Maxing all tracks, and going from Accolyte to Archmage, may take over 100 years, tens of thousands of piety, so stats reflect that. All Blood Mages can also lead armies regardless of gender rules, and the max Level of Devotion is raised to 8.
+Maxing all tracks, and going from Accolyte to Archmage, may take over 100 years, tens of thousands of piety, so stats reflect that.
+
+A fully maxed Archmage, has max Devotion level 8 (like mandala)
 
 # Lifeforce System
 
@@ -36,35 +38,37 @@ Using magic uses up Lifeforce, and grants a temporary negative **Lifeforce** mod
 
 This means **Blood Mages are NOT immortal**. They can still be assassinated, killed in combat or by illness.
 
-Managing **Lifeforce** therefore requires careful balance between health and longevity versus short term power gains.
+Managing **Lifeforce** requires balance between health and longevity VS short term power gains.
 
 ### Lifeforce comes in three levels
 
-All three provide increased lifespan, disease resistance and health:
+All provide increased lifespan, disease resistance and health:
 
 - **Minor Lifeforce**: Smaller bonuses, used for less potent magic
 - **Major Lifeforce**: Significant bonuses, required for powerful rituals
 - **Superior Lifeforce**: Top-tier bonuses, needed for Blood Golems, apex rituals and tempering Blood Artifacts
 
-You can condense or split Lifeforce between tiers, burn it for emergency piety, or transmute Major Lifeforce into six **Specialized Lifeforce** reservoirs (**Radiant**, **Furious**, **Fortunate**, **Cunning**, **Wise**, and **Ancient Blood**) for tailored passive bonuses and monthly lifestyle XP.
+You can condense or split Lifeforce between tiers, burn it for emergency piety
+
+You can also transmute Major Lifeforce into six **Specialized Lifeforces** (Radiant, Furious, Fortunate, Cunning, Wise, and Ancient Blood).
 
 # Blood Magic Abilities
 
 Blood Mages can use Lifeforce through a dedicated **Blood Magic** Situation panel, decisions, and character interactions:
 
-- Cast permanent tiered **Blood Blessings** on yourself, kin, knights, councillors or your liege, plus short-term **Channel Blood Focus** buffs
+- Cast permanent tiered **Blood Blessings** on yourself, kin, knights, councillors or your liege
 - Empower your house permanently with six 3-tier **House Covenants** and a **Covenant of Initiation**
 - Improve education traits up to 5 stars, or embrace a second education
 - Inscribe 3-tier **Blood Runes** on yourself and others to passively generate **Lifeforce**, unlocking five Icelandic **Galdrastafir** staves (**Vegvísir**, **Ægishjálmur**, **Feingur**, **Nábrókarstafur**, **Hulinhjálmur**) with unique capstone effects
 - Heal wounds, illnesses, deadly plagues, stress vices, and old-age traits, or restore Lifedrained characters
-- Go on **Blood Hunts** (wilderness encounters for both martial and non-martial builds), hold a **Blood Sparring Ring**, or challenge strong prisoners to a **Blood Pit Duel**
-- Recruit Piety-maintained **Blood Berserkers** and **Blood-Bound Behemoths** regiments
-- Forge Masterwork **Blood Artifacts**, then travel to Iceland or Tsushima to duel **Egill Skallagrímsson** and temper them into Illustrious relics
-- Create **Blood Golems**, enhance their traits at the cost of piety, and refuel them with Lifeforce
-- Drain GOOD congenital traits from prisoners (beauty, intelligence, physique, giant, fecund, strong, shrewd), **Drain Blood Memory** (commander and lifestyle traits), or manifest and bestow positive traits onto your spouse and kin
-- Remove your own BAD congenital traits, cast blood curses, reshape personalities, adopt lowborn courtiers into your dynasty, or buy captives from **Captive Brokers**
-- Drain special traits and memories from major overhaul mods (see Compatibility below)
+- EVENTS: Go on **Blood Hunts** (wilderness encounters for both martial and non-martial builds), hold a **Blood Sparring Ring**, challenge strong prisoners to a **Blood Pit Duel**, or buy captives from **Captive Brokers**
+- MAA: Recruit Piety-maintained **Blood Berserkers** and **Blood-Bound Behemoths**
+- Create **Blood Artifacts** ->travel to Iceland or Tsushima to duel **Egill Skallagrímsson** and improve them
+- Create **Blood Golems**, enhance their traits at the cost of piety, and feed them Lifeforce
+- Drain GOOD congenital traits from prisoners (beauty, intelligence, physique, giant, fecund, strong, shrewd), **Drain Blood Memory** (commander and lifestyle traits), or manifest them, or remove BAD congenital traits
+- On others, cast blood curses, reshape personality traits, adopt lowborn courtiers into your dynasty or give positive traits onto your spouse and kin
 - Build **Blood Temple Districts** (with 6 specialized sub-buildings) in duchy capitals, and **Blood Shrines** in adventurer camps, estates, yurts, manors, and merchant companies
+- Drain special traits and memories from major overhaul mods (see Compatibility below)
 
 # Blood Faiths: Blóðtrú, Ketsudō and Xuédào
 
@@ -95,11 +99,11 @@ There are various ways to gain the Blood Mage trait:
 
 # Compatibility
 
-The mod doesn't overwrite any base game files, so it should be compatible with most other mods. It's save game compatible, so can be added anytime.
+The mod doesn't overwrite any base game files (exception global max piety level 8), so it should be compatible with most other mods. It's save game compatible, so can be added anytime.
 
-Tested on **CK3 1.21** with **A Game of Thrones (AGOT)**, **LotR: Realms in Exile**, **Elder Kings 2 (EK2)**, **Princes of Darkness (PoD)**, and **Commander+**.
+Tested on **CK3 1.21**. Also tested with **A Game of Thrones (AGOT)**, **LotR: Realms in Exile**, **Elder Kings 2 (EK2)**
 
-### Overhaul traits and memories you can drain
+###
 
 - **AGOT**: Dragon Dreams, Greensight, Dragonblood, etc
 - **LotR: Realms in Exile**: Blood of Númenor, Skinchanger, Sorcerer, Light of the Two Trees, etc
