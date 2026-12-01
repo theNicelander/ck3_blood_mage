@@ -105,10 +105,11 @@ Tested on **CK3 1.21**. Also tested with **A Game of Thrones (AGOT)**, **LotR: R
 
 ###
 
-- **AGOT**: Dragon Dreams, Greensight, Dragonblood, etc
-- **LotR: Realms in Exile**: Blood of Númenor, Skinchanger, Sorcerer, Light of the Two Trees, etc
-- **Elder Kings 2 (EK2)**: Arcana, Lifespan, Dragonborn, Vampirism, Lycanthropy, Lichdom, etc
-- **Commander+**: custom commander traits
+- **[AGOT](https://steamcommunity.com/sharedfiles/filedetails/?id=2962333032)**: Dragon Dreams, Greensight, Dragonblood, etc
+- **[LotR: Realms in Exile](https://steamcommunity.com/sharedfiles/filedetails/?id=2291024373)**: Blood of Númenor, Skinchanger, Sorcerer, Light of the Two Trees, etc
+- **[Elder Kings 2 (EK2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2887120253)**: Arcana, Lifespan, Dragonborn, Vampirism, Lycanthropy, Lichdom, etc
+- **[Commander+](https://steamcommunity.com/sharedfiles/filedetails/?id=3716251917)**: custom commander traits
+- **[Inheritable Traits++](https://steamcommunity.com/sharedfiles/filedetails/?id=3714256909)**: up to tier 5 positive inheritable traits
 
 # Miscellaneous
 
