@@ -2,24 +2,28 @@
 
 Blood Mages drain **Lifeforce** from others to extend their own lifespan and cast powerful spells. Lifeforce can be used to heal, enhance stats, absorb traits, and more, at the cost of your own health.
 
+Managing **Lifeforce** requires balance between health and longevity VS long term power.
+
+Blood Mages **could live forever, but are NOT immortal**. They can still be assassinated, killed in combat or by illness, or by mismanaging lifeforce.
+
 ### This mod is for you if:
 
 - You love playing a **single character**
 - You want your character to **live a long time**, without being completely immortal
-- You want your character to gain and level up **genetic traits** (intelligent, beautiful, hale, etc) and **lifestyle traits** (hunter, poet, berserker, etc) in a way that feels part of the game
-- You want the AI to have the same abilities as you do (with game rules to tune how much it uses them)
-- You like mods that don't overwrite base game files, so are **maximum compatible** with other mod
+- You want your character to gain and level up **genetic traits** (intelligent, beautiful, hale, etc) and **lifestyle traits** (commander traits & poet, berserker, etc) in a way that feels part of the game
+- You want the AI to have the same abilities as you do (game rules to tune how much it uses them)
+- You like mods that avoid overwriting base game files, so are **maximum compatible** with other mod
 - You like overhaul mods like AGOT / EK2 / LOTR (some traits from these can be drained as well)
 
-COMPATIBILITY: Max Piety devotion level is now 8 globally (same as Mandala), only thing that overwrites vanilla
+COMPATIBILITY: Only vanilla file overwritten, is that Max Piety devotion level is now 8 for all governments (not just Mandala). Character still needs traits that increase max devotion level above the standard 5.
 
 # Blood Mage Tiers and Specialisation
 
 Blood Mages progress through three tiers: **Blood Acolyte**, **Blood Mage**, and **Blood Archmage**.
 
-Each tier has six tracks, gaining experience as you use related abilities, for example:
+Each tier has six tracks, gaining skills and experience as you use related abilities:
 
-- **Ancient**: Live a long time
+- **Ancient**: Live a long time (1xp / year) +
 - **Radiance** (diplomacy): Healing/blessing magic
 - **Fortune** (stewardship): Improve others
 - **Wisdom** (learning): Improve yourself
@@ -35,10 +39,6 @@ A fully maxed Archmage, has max Devotion level 8 (like mandala)
 **Lifeforce** is the fundamental resource for Blood Mages, primarily gained through draining other characters such as prisoners or courtiers, or by winning battles and duels. Other ways do exist, but you'll have to discover those.
 
 Using magic uses up Lifeforce, and grants a temporary negative **Lifeforce** modifier.
-
-This means **Blood Mages are NOT immortal**. They can still be assassinated, killed in combat or by illness.
-
-Managing **Lifeforce** requires balance between health and longevity VS short term power gains.
 
 ### Lifeforce comes in three levels
 
@@ -80,9 +80,12 @@ Blood Mages can adopt their own regional blood faith based on culture: **Blóðt
 
 Enabled by default, with game rules to set it to player-only, disable it completely, or start Iceland/Tsushima already converted. Automatically disabled for LOTR/EK2/AGOT, works in PoD.
 
-# Icelander Culture & Game Rules
+# Icelander Culture
 
 - **Icelander Culture**: Playable North Germanic culture (enabled in Iceland on game start by default, toggleable via game rule) with equal martial custom, Icelandic saga names, and two custom traditions: **Alþingi Commonwealth** (Scandinavian Elective, Hólmganga, prosperity) and **Verbúðir** (early coastal/tribal Port Districts, river sailing, cheaper embarkation)
+
+# Game Rules
+
 - **Game Rules**: Configure Blood Mage prevalence, supernatural white eyes/hair (Off / Gradual / On), Blóðtrú availability, starting Blood Mages in Iceland/Tsushima, AGOT lore flavour, and separate AI toggles for Trait Drain, Memory Drain, and Granting Blood Magic
 
 # Getting Started
@@ -101,9 +104,7 @@ There are various ways to gain the Blood Mage trait:
 
 The mod doesn't overwrite any base game files (exception global max piety level 8), so it should be compatible with most other mods. It's save game compatible, so can be added anytime.
 
-Tested on **CK3 1.21**. Also tested with **A Game of Thrones (AGOT)**, **LotR: Realms in Exile**, **Elder Kings 2 (EK2)**
-
-###
+Tested on **CK3 1.21**. Has in-built compatibility with these mods:
 
 - **[AGOT](https://steamcommunity.com/sharedfiles/filedetails/?id=2962333032)**: Dragon Dreams, Greensight, Dragonblood, etc
 - **[LotR: Realms in Exile](https://steamcommunity.com/sharedfiles/filedetails/?id=2291024373)**: Blood of Númenor, Skinchanger, Sorcerer, Light of the Two Trees, etc
