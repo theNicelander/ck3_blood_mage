@@ -134,10 +134,12 @@ Annual pulse (3-year cooldown) for player Blood Mages:
 ## Visuals & Game Rules
 
 - Eyes progress from red to crimson, pale and white; hair bleaches to white.
-- Rules: Appearance (Off / Gradual / On), Blood Mage Prevalence, Blóðtrú Availability, Historical Starting Counties, Initiation Faith Requirements, Lore Integration (vanilla vs AGOT), and AI action toggles for Trait Drain, Memory Drain, and Grant Blood Mage (Yes / Landed Rulers Only / No).
+- Rules: Appearance (Off / Gradual / On), Blood Mage Prevalence (applies at game start, character creation, and birth), Blood Mage Spawning: Landed Only (Off / On), Player Starts as Blood Acolyte (Off / On), Blóðtrú Availability, Historical Starting Counties, Initiation Faith Requirements, Lore Integration (vanilla vs AGOT), and AI action toggles for Trait Drain, Memory Drain, and Grant Blood Mage (Yes / Landed Rulers Only / No).
 - Fully modular (`bm_` prefix), no vanilla overwrites; compatible with total conversions.
 
 ## Bugfixes
+
+- Fixed Blood Mage prevalence not spawning AI Blood Acolytes at game start, on character creation, or at birth (including inheritance) under default and low prevalence rules.
 
 - Fixed Blood Mirror ascension duel tooltips, deferred tier elevation/defeat effects to the conclusion button, and scaled the reflection's stats to match the player (+5/+10 Prowess).
 - Fixed Empower Dynasty House Covenants failing to grant house modifiers due to outdated modifier IDs.
@@ -156,6 +158,7 @@ Annual pulse (3-year cooldown) for player Blood Mages:
 
 ## Version history
 
+- v1.21.19: Spawn Blood Acolytes at game start/creation/birth per prevalence, add Landed Only and Player Start Acolyte rules, sync README.
 - v1.21.17: Standardize English UI labels (decisions, interactions, event choices, game/AI rules, toasts) to concise mechanical verbs (`Grant`, `Drain`, `Heal`, `Convert to`, `Back`).
 - v1.21.16: Polish Blood Golems (+10 base / +20 top Prowess across 5 steps at `10/30/50/70/90` XP, baldness via `bald_head`, strip commander traits, block becoming Blood Mages, concise `"Grant X"` shaping options, reusable **Enhance Blood Golem** interaction with **Replenish Golem** XP infusion, and missing `trait_track_bm_blood_golem` loc), move **Forge Blood Artifact** (5-yr CD, Learning challenge, Minor Lifeforce refund on fail) into Major Blood Magic and **Temper Blood Artifact** (Iceland/Tsushima travel plan, any Iceland county counts) into Superior Blood Magic, add **Drain Memory** prisoner notification and `winter_soldier` commander trait support, add missing Blood Mage decisions to the Situation panel, rebalance lethal duel Fury XP to `+3/+1` (non-lethal `+1/0`), and fix `error.log` warnings.
 - v1.21.15: Add AI game rules for Trait Drain, Memory Drain, and Grant Blood Mage (Yes / Landed Rulers Only / No); AI blesses itself first, favours skilled councillors, never grants Lifeforce, prefers Trait > Memory > Life drain on prisoners, and uses self buffs less often.
