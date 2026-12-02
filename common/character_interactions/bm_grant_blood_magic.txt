@@ -25,6 +25,7 @@
         scope:actor = { is_blood_mage_any_tier_trigger = yes }
         scope:recipient = {
             NOT = { is_blood_mage_any_tier_trigger = yes }
+            NOT = { bm_is_blood_golem_trigger = yes }
             bm_is_valid_positive_magic_target_trigger = { ACTOR = scope:actor }
         }
     }

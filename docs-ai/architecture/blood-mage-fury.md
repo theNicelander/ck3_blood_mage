@@ -36,8 +36,8 @@ Martial XP gains are consolidated into single, balanced increments:
    - Victory-only with a **60-day cooldown** (`bm_battle_fury_xp_cooldown`) and a **0 XP skirmish floor** (`< 500` total combatants). Battle defeats yield 0 XP.
    - Base `+1` Fury XP for participating knights, `+1` extra for commanders, and `+1` extra when total combatants exceed `10,000` (Commander: `+2` for `500-10,000`, `+3` for `> 10,000`; Knight: `+1` for `500-10,000`, `+2` for `> 10,000`).
 2. **Duels & Single Combat (`common/on_action/bm_duel_on_actions.txt`, `events/bm_prisoner_blood_duel_events.txt`, `events/bm_seek_power_events.txt`, `events/bm_ritual_spar_events.txt`):**
-   - Standard duels (Fatal Single Combat kill, Prisoner Blood Pit Duel, Blood Hunt single combat): `+2` Fury XP on victory, `+1` Fury XP on defeat.
-   - Blood Sparring Ring (`bm_ritual_spar_events.0002`): `+1` Fury XP on victory, `0` on defeat.
+   - Lethal duels (Fatal Single Combat kill via `on_death`, Prisoner Blood Pit Duel, Blood Hunt single combat): `+3` Fury XP on victory, `+1` Fury XP on defeat.
+   - Non-lethal practice duels (Blood Sparring Ring `bm_ritual_spar_events.0002`): `+1` Fury XP on victory, `0` on defeat. (Vanilla non-lethal SCE duels fire no completion `on_action`.)
 3. **Tournaments (`common/on_action/bm_duel_on_actions.txt`):**
    - Completing tournament contest: +2 Fury XP.
 4. **Targeted Blessings (`common/character_interactions/bm_blood_blessing.txt`):**

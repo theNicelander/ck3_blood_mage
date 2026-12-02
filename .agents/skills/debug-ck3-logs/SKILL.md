@@ -61,3 +61,6 @@ Living list: on new error, add 1 row (`signature → cause → fix`).
 | `Cannot find harelip/lisp/blademaster_1/hunter_1` | Vanilla names: `lisping` (no `harelip`), tracked traits `lifestyle_blademaster`/`lifestyle_hunter`. |
 | `free_small_botch` / `NPdxMesh::CMeshType::AddMeshToEntity` (`exception.txt`) | Corrupt/outdated 3D `.mesh`/`.asset` mod on new CK3 patch → check last `pdxassetutil.cpp` lines in `error.log` + `meta.yml` mod list (not Blood Mages; BM ships no 3D meshes). |
 | `Unknown trait`/`Unknown trigger` in `bm_compat_*` | Expected parse-time warnings when running without the matching overhaul/mod (`bm_compat_{agot,lotr,ek2}_*` and `bm_compat_memory_*` for AGOT/LotR/EK2/Commander+) → benign; runtime-guarded or evaluates cleanly to `false`. |
+| `'ai_frequency' or 'ai_frequency_by_tier' scripted, but no 'ai_targets', won't be used` | Player-only interaction sets `ai_frequency = 0` without `ai_targets` → omit `ai_frequency` and keep `ai_will_do = { base = 0 }`. |
+| `add_gold effect [ Trying to add add_gold with negative value ... ]` | `add_gold` rejects negative values → use `remove_short_term_gold = N`. |
+| `Effect Localization (database): 'add_artifact_modifier': missing exact perspective 'global_past'` | `add_artifact_modifier` inside `send_interface_toast` (past tense) → wrap in `hidden_effect` + `custom_tooltip`. |

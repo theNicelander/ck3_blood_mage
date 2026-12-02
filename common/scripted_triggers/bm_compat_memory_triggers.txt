@@ -5,7 +5,10 @@ bm_compat_agot_can_drain_memory_trigger = {
 	bm_is_agot_loaded_trigger = yes
 	OR = {
 		bm_can_drain_memory_single_track_trigger = { TRAIT = lifestyle_mariner }
-		bm_can_drain_memory_no_track_trigger = { TRAIT = fire_obsessed }
+		bm_can_drain_memory_single_track_trigger = { TRAIT = lifestyle_nw_builder }
+		bm_can_drain_memory_single_track_trigger = { TRAIT = lifestyle_nw_ranger }
+		bm_can_drain_memory_single_track_trigger = { TRAIT = lifestyle_nw_steward }
+		bm_can_drain_memory_no_track_trigger = { TRAIT = knight }
 	}
 }
 
@@ -16,14 +19,21 @@ bm_compat_lotr_can_drain_memory_trigger = {
 		bm_can_drain_memory_multi_track_trigger = { TRAIT = lifestyle_archivist TRACK_A = historian TRACK_B = propagandist }
 		bm_can_drain_memory_multi_track_trigger = { TRAIT = lifestyle_miner TRACK_A = hewer TRACK_B = prospector }
 		bm_can_drain_memory_quad_track_trigger = { TRAIT = lifestyle_artifact_crafting TRACK_A = weapon_smith TRACK_B = armour_smith TRACK_C = jewel_smith TRACK_D = enchanting_smith }
-		bm_can_drain_memory_no_track_trigger = { TRAIT = artificer }
-		bm_can_drain_memory_no_track_trigger = { TRAIT = enchanter }
-		bm_can_drain_memory_no_track_trigger = { TRAIT = excavator }
+		bm_can_drain_memory_single_track_trigger = { TRAIT = lifestyle_trans_haradric_merchant }
 		bm_can_drain_memory_single_track_trigger = { TRAIT = cavern_commander }
 		bm_can_drain_memory_single_track_trigger = { TRAIT = cavalry_leader }
-		bm_can_drain_memory_no_track_trigger = { TRAIT = banner_orc }
-		bm_can_drain_memory_no_track_trigger = { TRAIT = whip_master }
-		bm_can_drain_memory_no_track_trigger = { TRAIT = explosive_engineer }
+		bm_can_drain_memory_no_track_trigger = { TRAIT = mundburgian }
+	}
+}
+
+bm_compat_ek2_can_drain_tourney_magic_xp_trigger = {
+	bm_is_ek2_loaded_trigger = yes
+	scope:recipient = { has_trait = tourney_participant }
+	has_trait = tourney_participant
+	has_trait_xp = {
+		trait = tourney_participant
+		track = magic
+		value < 100
 	}
 }
 
@@ -31,12 +41,16 @@ bm_compat_ek2_can_drain_memory_trigger = {
 	bm_is_ek2_loaded_trigger = yes
 	OR = {
 		bm_can_drain_memory_no_track_trigger = { TRAIT = battlemage }
-		bm_can_drain_memory_no_track_trigger = { TRAIT = plunderer }
-		bm_can_drain_memory_no_track_trigger = { TRAIT = crimeboss }
+		bm_can_drain_memory_single_track_trigger = { TRAIT = magickal_education }
+		bm_can_drain_memory_no_track_trigger = { TRAIT = pirate }
+		bm_can_drain_memory_no_track_trigger = { TRAIT = mananaut }
+		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = lifestyle_herbalist }
+		bm_compat_ek2_can_drain_tourney_magic_xp_trigger = yes
 	}
 }
 
 bm_compat_commander_plus_can_drain_memory_trigger = {
+	bm_is_commander_plus_loaded_trigger = yes
 	OR = {
 		bm_can_drain_memory_single_track_trigger = { TRAIT = mapper }
 		bm_can_drain_memory_single_track_trigger = { TRAIT = observant_pathfinder }
@@ -79,16 +93,6 @@ bm_compat_can_drain_memory_from_target_trigger = {
 	}
 }
 
-bm_compat_has_multiple_memory_buckets_trigger = {
-	calc_true_if = {
-		amount >= 2
-		bm_compat_agot_can_drain_memory_trigger = yes
-		bm_compat_lotr_can_drain_memory_trigger = yes
-		bm_compat_ek2_can_drain_memory_trigger = yes
-		bm_compat_commander_plus_can_drain_memory_trigger = yes
-	}
-}
-
 bm_compat_has_xp_drainable_memory_trait_trigger = {
 	OR = {
 		# AGOT & LotR tracked traits
@@ -100,44 +104,66 @@ bm_compat_has_xp_drainable_memory_trait_trigger = {
 			bm_can_drain_memory_single_track_xp_trigger = { TRAIT = lifestyle_mariner }
 		}
 		AND = {
+			bm_is_agot_loaded_trigger = yes
+			OR = {
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = lifestyle_nw_builder }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = lifestyle_nw_ranger }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = lifestyle_nw_steward }
+			}
+		}
+		AND = {
 			bm_is_lotr_loaded_trigger = yes
 			OR = {
 				bm_can_drain_memory_multi_track_xp_trigger = { TRAIT = lifestyle_archivist TRACK_A = historian TRACK_B = propagandist }
 				bm_can_drain_memory_multi_track_xp_trigger = { TRAIT = lifestyle_miner TRACK_A = hewer TRACK_B = prospector }
 				bm_can_drain_memory_quad_track_xp_trigger = { TRAIT = lifestyle_artifact_crafting TRACK_A = weapon_smith TRACK_B = armour_smith TRACK_C = jewel_smith TRACK_D = enchanting_smith }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = lifestyle_trans_haradric_merchant }
 				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = cavern_commander }
 				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = cavalry_leader }
 			}
 		}
+		AND = {
+			bm_is_ek2_loaded_trigger = yes
+			OR = {
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = magickal_education }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = lifestyle_herbalist }
+				bm_compat_ek2_can_drain_tourney_magic_xp_trigger = yes
+			}
+		}
 		# Commander+ 1.21
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = mapper }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = observant_pathfinder }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = respected_leader }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = sea_raider }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = seasoned_rover }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = resolute_localist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = relentless_pursuer }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = infiltration_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = battlefield_medic }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = dauntless_leader }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = crafty_commander }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = cautious_planner }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = bannerlord }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = focus_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = master_ambusher }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = navigator }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = zealot }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = patriot }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = military_savior }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = combined_arms }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = levies_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = skirmishers_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = archers_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = heavy_cav_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = light_cav_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = heavy_infantry_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = archer_cav_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = pikemen_specialist }
-		bm_can_drain_memory_single_track_xp_trigger = { TRAIT = knights_specialist }
+		AND = {
+			bm_is_commander_plus_loaded_trigger = yes
+			OR = {
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = mapper }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = observant_pathfinder }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = respected_leader }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = sea_raider }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = seasoned_rover }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = resolute_localist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = relentless_pursuer }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = infiltration_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = battlefield_medic }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = dauntless_leader }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = crafty_commander }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = cautious_planner }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = bannerlord }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = focus_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = master_ambusher }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = navigator }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = zealot }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = patriot }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = military_savior }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = combined_arms }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = levies_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = skirmishers_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = archers_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = heavy_cav_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = light_cav_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = heavy_infantry_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = archer_cav_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = pikemen_specialist }
+				bm_can_drain_memory_single_track_xp_trigger = { TRAIT = knights_specialist }
+			}
+		}
 	}
 }

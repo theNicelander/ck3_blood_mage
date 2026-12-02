@@ -22,15 +22,15 @@ description: >-
 ## Recipe: Add a New Overhaul Module (`<mod>`, e.g. `pod`)
 
 1. **Detect**: Find an unconditional `set_global_variable` in `<mod>/common/on_action/*game_start*.txt`. Add `bm_is_<mod>_loaded_trigger` in `common/scripted_triggers/bm_triggers.txt` and include it in `is_playing_overhaul_mod`.
-2. **Audit traits**: Scan `<mod>/common/traits/*.txt` for `genetic = yes`, `good = yes`, `group =`, `level =`, and `opposites = { ... }`. Always block opposite transformations (e.g. EK2 vampire/lycan/lich) and immortals on lifespan drains.
+2. **Audit traits**: Scan `<mod>/common/traits/*.txt` for `genetic = yes`, `good = yes`, `group =`, `level =`, and `opposites = { ... }`. Always block mutual `opposites` (e.g. EK2 Hist blessings `ghost_scale`/`amber_blessed`/`sun_blessed`) and immortals/cross-lifespan stacking. For Blood Memory, check `common/lifestyle_perks/` to exclude lifestyle perk-tree capstones (matching vanilla), and diff vanilla traits to catch overhaul-added tracks (e.g. EK2 `lifestyle_herbalist` and `tourney_participant` `magic` track).
 3. **Create isolated module**:
    - `common/scripted_triggers/bm_compat_<mod>_triggers.txt`: per-trait triggers + `bm_compat_<mod>_can_drain_traits_from_target_trigger` (all gated by `bm_is_<mod>_loaded_trigger = yes`).
    - `events/bm_compat_<mod>_trait_drain_events.txt`: `bm_compat_<mod>_trait_drain.0001` (reuse parameterized helpers in `bm_drain_trait_effects.txt`: `bm_trait_drain_execute_single_effect`, `bm_trait_drain_execute_single_dual_xp_effect`, or `bm_trait_drain_duel_fail_effects` for custom tiered curves - macro expansion keeps external trait IDs isolated at `bm_compat_*` call sites; use `bm_ai_trait_drain_safety_modifier` / `bm_ai_trait_drain_decline_modifier`, and guard `"Back"` return to `bm_trait_drain.001` with `is_ai = no` to prevent AI loops).
    - `localization/english/event_localization/bm_compat_<mod>_l_english.yml`.
-4. **Wire router (2 lines)**:
+4. **Wire router**:
    - Add `bm_compat_<mod>_can_drain_traits_from_target_trigger = yes` to `bm_compat_can_drain_traits_from_target_trigger` (`common/scripted_triggers/bm_trait_triggers.txt`) - automatically enables both `bm_blood_drain_interaction` and `bm_action_can_trait_drain_prisoner`.
-   - Add `else_if` branch in `bm_compat_open_trait_drain_event_effect` (`common/scripted_effects/bm_drain_trait_effects.txt`).
-   - **Blood Memory Drain (lifestyles/commanders/fame)**: Add triggers to `common/scripted_triggers/bm_compat_memory_triggers.txt` (including `bm_compat_has_xp_drainable_memory_trait_trigger` for tracked traits; use `quad_track` helpers for 4-track traits), a picker event in `events/bm_compat_memory_drain_events.txt`, and an `else_if` branch in `bm_compat_open_memory_drain_event_effect` (`common/scripted_effects/bm_memory_drain_effects.txt`).
+   - Add `else_if` branch in `bm_compat_open_trait_drain_event_effect` (`common/scripted_effects/bm_drain_trait_effects.txt`) for direct entry, plus a direct per-mod option (`Drain <Mod> Traits`) in `events/bm_trait_drain_events.txt` (`bm_trait_drain.001`).
+   - **Blood Memory Drain (lifestyles/commanders/fame)**: Add triggers to `common/scripted_triggers/bm_compat_memory_triggers.txt` (including `bm_compat_has_xp_drainable_memory_trait_trigger` for tracked traits; use `quad_track` helpers for 4-track traits) and `bm_has_multiple_memory_drain_categories_trigger` (`bm_memory_drain_triggers.txt`), a picker event in `events/bm_compat_memory_drain_events.txt`, a direct per-mod option (`Drain <Mod> Memory`) in `events/bm_memory_drain_events.txt` (`bm_memory_drain.0001`), and an `else_if` branch in `bm_compat_open_memory_drain_event_effect` (`common/scripted_effects/bm_memory_drain_effects.txt`).
 5. **Docs & validate**: Add benign parse warning signatures to `.agents/skills/debug-ck3-logs/SKILL.md`, update `docs-ai/architecture/blood-mage-interactions.md`, run `python3 scripts/check_repo.py --fix`.
 
 ## CK3 Cross-Mod Gotchas
