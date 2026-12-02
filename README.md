@@ -4,14 +4,13 @@ Blood Mages drain **Lifeforce** from others to extend their own lifespan and cas
 
 Managing **Lifeforce** requires balance between health and longevity VS long term power.
 
-Blood Mages **could live forever, but are NOT immortal**. They can still be assassinated, killed in combat or by illness, or by mismanaging lifeforce.
+Blood Mages that can manage their lifeforce well, **could live forever**. BUT THEY ARE NOT IMMORTAL. They can still be assassinated, killed in combat or by illness, or by mismanaging lifeforce.
 
 ### This mod is for you if:
 
 - You love playing a **single character**
 - You want your character to **live a long time**, without being completely immortal
-- You want your character to gain and level up **genetic traits** (intelligent, beautiful, hale, etc) and **lifestyle traits** (commander traits & poet, berserker, etc) in a way that feels part of the game
-- You want the AI to have the same abilities as you do (game rules to tune how much it uses them)
+- You want your character to get and level up **genetic traits** (intelligent, beautiful, hale, etc) and even **lifestyle traits** (commander traits & poet, berserker, etc) in a way that feels part of the game
 - You like mods that avoid overwriting base game files, so are **maximum compatible** with other mod
 - You like overhaul mods like AGOT / EK2 / LOTR (some traits from these can be drained as well)
 
