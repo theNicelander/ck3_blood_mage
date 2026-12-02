@@ -12,8 +12,8 @@
  bm_buy_captives_haggle_refused_toast:0 "Broker Withdrew Captive"
 
  bm_buy_captives.0002.t:0 "The Captive Broker"
- bm_buy_captives.0002.desc:0 "A hooded broker leads the available stock into a quiet cellar, lanterns catching the gleam of iron shackles. No names asked, no questions answered. Inspect any captive to pay their price or press for a better deal, take the lot, or walk away."
- bm_buy_captives.0002.desc_empty:0 "The cellar stands empty, the last shackles cleared from the floor. The broker folds their ledger and waits for you to take your leave."
+ bm_buy_captives.0002.desc:0 "A hooded broker leads the stock into a quiet cellar, lanterns catching the gleam of iron shackles. No names asked, no questions answered. I can look over each captive, haggle, buy the lot, or walk out."
+ bm_buy_captives.0002.desc_empty:0 "The cellar stands empty, the last shackles cleared from the floor. The broker folds the ledger and waits for me to leave."
  bm_buy_captives.0002.a:0 "Inspect [captive_1.GetFirstNameNoTooltip]"
  bm_buy_captives.0002.b:0 "Inspect [captive_2.GetFirstNameNoTooltip]"
  bm_buy_captives.0002.c:0 "Inspect [captive_3.GetFirstNameNoTooltip]"
@@ -21,7 +21,7 @@
  bm_buy_captives.0002.e:0 "Back"
 
  bm_buy_captives.0003.t:0 "Negotiating for [selected_captive.GetFirstNameNoTooltip]"
- bm_buy_captives.0003.desc:0 "The broker steps aside so you can size up [selected_captive.GetTitledFirstName]. The asking price is [selected_captive.MakeScope.ScriptValue('bm_captive_price_value')|0]@gold_icon!. Pay it or haggle."
+ bm_buy_captives.0003.desc:0 "The broker steps aside so I can size up [selected_captive.GetTitledFirstName]. The asking price is [selected_captive.MakeScope.ScriptValue('bm_captive_price_value')|0]@gold_icon!. Pay it, or see if I can talk the price down."
  bm_buy_captives.0003.a:0 "Buy ([selected_captive.MakeScope.ScriptValue('bm_captive_price_value')|0]@gold_icon!)"
  bm_buy_captives.0003.b:0 "Haggle"
  bm_buy_captives.0003.c:0 "Back"

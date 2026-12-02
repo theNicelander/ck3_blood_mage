@@ -37,7 +37,15 @@ Rules live in `localization/AGENTS.md`. Follow this checklist before committing 
 - Game & AI rules: short parallel settings (`Yes` / `Landed Only` / `No`, `None` / `Iceland` / `Tsushima` / `Both`); omit redundant `(Default)`/`(Vanilla)` tags; AI rule names and descriptions must match exact interaction names.
 - Never repeat costs, stats, or native triggers in button labels or hover tooltips.
 
-## 4. Audit Commands
+## 4. Event Flavour Voice (Northern Lords `fp1` Style)
+
+For narrative event `_desc` (the only place flavour belongs; buttons/titles stay pure mechanical labels):
+- **First-person ruler POV (`I/my`)**: ruler thinks in their own voice (`I spread...`, `My courtier...`). Never royal `we` or D&D-narrator `You descend...` (reserve `you/your` for tooltips).
+- **Blunt, physical, unsentimental**: treat blood rites as craft and ruler's business (chalk, clay, iron grates, parchment, bowls, sweat), like vanilla `fp1` blot/holmgang events. Use natural contractions and sparing `#EMP ...#!`.
+- **Tight length**: repeatable menus = 2-3 sentences (~25-45w) ending in a direct question; one-shot rituals/duels = 2-3 short paragraphs (~45-80w).
+- **Ban AI slop**: no `not merely X, but Y`, `neither X nor Y, only...`, `air grows thick`, `tendrils`, `beacon`, `conduit`, `mortal vessel`, `essence`, modernisms (`biology`, `superhuman`, `neural pathways`), or smart quotes `“”`.
+
+## 5. Audit Commands
 
 ```bash
 # Check forbidden terms across English loc
@@ -45,6 +53,9 @@ rg -ni "\b(vitality|crimson|sanguine|ailment|affliction|eradicate|dispel|cleanse
 
 # Check synonym drift in options/buttons
 rg -ni "(empower|imbue|infuse|bestow|instill|impart|soothe|rejuvenate|exsanguination)" localization/english/
+
+# Check AI-slop tells, modernisms, lowercase lifeforce, and smart quotes
+rg -ni "(not merely|air grows thick|tendrils|superhuman|biology|neural pathways|mortal vessel|\blifeforce\b|[“”’])" localization/english/
 
 # Full repo validation (BOM, trailing newline, quotes, em-dashes)
 python3 scripts/check_repo.py
