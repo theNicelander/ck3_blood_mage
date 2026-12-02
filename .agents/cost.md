@@ -5,11 +5,11 @@
 | --- | ---: |
 | **Always-On (every turn)** | **1,611** |
 | ↳ Core (`AGENTS.md`) | 1,611 |
-| **On-Demand** | **15,725** |
+| **On-Demand** | **15,839** |
 | ↳ Localized (`**/AGENTS.md`) | 6,139 |
 | ↳ Rules (`model_decision`) | 0 |
-| ↳ Skills (`.agents/skills/`) | 9,586 |
-| **Total** | **17,336** |
+| ↳ Skills (`.agents/skills/`) | 9,700 |
+| **Total** | **17,450** |
 
 ## Details per file
 
@@ -18,8 +18,8 @@
 | `.agents/skills/debug-ck3-logs/SKILL.md` | On-Demand | Skills | 1,796 |
 | `AGENTS.md` | Always-On | Core | 1,611 |
 | `.agents/skills/add-overhaul-compat/SKILL.md` | On-Demand | Skills | 1,527 |
+| `.agents/skills/review-localization/SKILL.md` | On-Demand | Skills | 1,331 |
 | `docs-ai/architecture/AGENTS.md` | On-Demand | Localized | 1,309 |
-| `.agents/skills/review-localization/SKILL.md` | On-Demand | Skills | 1,217 |
 | `localization/AGENTS.md` | On-Demand | Localized | 996 |
 | `.agents/skills/single-combat/SKILL.md` | On-Demand | Skills | 953 |
 | `.agents/skills/nice-learn/SKILL.md` | On-Demand | Skills | 928 |

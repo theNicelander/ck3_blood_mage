@@ -47,15 +47,20 @@ For narrative event `_desc` (the only place flavour belongs; buttons/titles stay
 
 ## 5. Audit Commands
 
+Extract event desc keys from `events/**/*.txt` (`desc = <key>`) rather than grepping `\.desc` alone in loc (`.victor_desc`, `.loser_desc`, `.desc_retry`, `.desc_escort` get missed otherwise). Use `grep -rniE` (not `rg`, which is unavailable in the sandbox).
+
 ```bash
 # Check forbidden terms across English loc
-rg -ni "\b(vitality|crimson|scarlet|sanguine|vermilion|carmine|ichor|lifeblood|hemomanc\w*|ailment|affliction|eradicate|dispel|cleanse|purge|mend|cure)\b" localization/english/
+grep -rniE "\b(vitality|crimson|scarlet|sanguine|vermilion|carmine|ichor|lifeblood|hemomanc[a-z]*|ailment|affliction|eradicate|dispel|cleanse|purge|mend|cure)\b" localization/english/
 
 # Check synonym drift in options/buttons
-rg -ni "(empower|imbue|infuse|bestow|instill|impart|soothe|rejuvenate|exsanguination)" localization/english/
+grep -rniE "(empower|imbue|infuse|bestow|instill|impart|soothe|rejuvenate|exsanguination)" localization/english/
 
-# Check AI-slop tells, modernisms, lowercase lifeforce, and smart quotes
-rg -ni "(not merely|air grows thick|tendrils|superhuman|biology|neural pathways|mortal vessel|\blifeforce\b|[“”’])" localization/english/
+# Check AI-slop tells, modernisms, and smart quotes (case-insensitive; use | not [] for UTF-8 on BSD grep)
+grep -rniE "(not merely|air grows thick|tendrils|superhuman|biology|neural pathways|mortal vessel|“|”|’)" localization/english/
+
+# Check lowercase lifeforce (case-sensitive; never combine with -i)
+grep -rnE "\blifeforce\b" localization/english/
 
 # Full repo validation (BOM, trailing newline, quotes, em-dashes)
 python3 scripts/check_repo.py
