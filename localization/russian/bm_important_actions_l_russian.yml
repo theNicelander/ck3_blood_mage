@@ -46,6 +46,17 @@
  bm_action_can_trait_drain_prisoner_unimportant: "@warning_icon! #X Сейчас вы не можете поглотить свойство, воздействуя на [recipient.GetHerHim]#!"
  bm_action_can_trait_drain_prisoner_combined_unimportant: "@warning_icon! #X Сейчас вы не можете поглотить свойство ни у кого из них#!"
 
+ bm_action_can_memory_drain_prisoner: "@bm_ancient_discipline_icon! Вы можете поглотить память пленника"
+ bm_action_can_memory_drain_prisoner_label: "@bm_ancient_discipline_icon! Вы можете поглотить память персонажа [recipient.GetShortUINameNoTooltip]"
+ bm_action_can_memory_drain_prisoner_desc: "[recipient.GetShortUIName] находится в вашей темнице. Вы можете поглотить одно из свойств образа жизни, командира или славы этого персонажа либо опыт такого свойства."
+ bm_action_can_memory_drain_prisoner_click: "#I Щёлкните, чтобы поглотить память персонажа [recipient.GetShortUINameNoTooltip]#!"
+ bm_action_can_memory_drain_prisoner_combined_label: "[actor.Custom2('RelationToMeShort', recipient)], [recipient.GetShortUINameNoTooltip]"
+ bm_action_can_memory_drain_prisoner_combined_group_label: "@bm_ancient_discipline_icon! Вы можете поглотить память пленника"
+ bm_action_can_memory_drain_prisoner_combined_group_name: "$bm_action_can_memory_drain_prisoner$"
+ bm_action_can_memory_drain_prisoner_combined_group_description: "У нескольких пленников в вашей темнице есть свойства образа жизни, командира или славы, которые можно поглотить вместе с опытом или поглотить только опыт."
+ bm_action_can_memory_drain_prisoner_unimportant: "@warning_icon! #X Сейчас воздействовать на [recipient.GetHerHim] для поглощения памяти невозможно#!"
+ bm_action_can_memory_drain_prisoner_combined_unimportant: "@warning_icon! #X Вы пока не можете поглотить память ни одного из этих пленников#!"
+
  bm_action_can_ascend_tier: "@bm_ancient_discipline_icon! Можно повысить ранг магии крови"
  bm_action_can_ascend_tier_label: "@bm_ancient_discipline_icon! Можно повысить ранг магии крови"
  bm_action_can_ascend_tier_desc: "Вы отвечаете требованиям для встречи со своим отражением в кровавом зеркале и перехода на следующий ранг магии крови."

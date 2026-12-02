@@ -3,20 +3,15 @@
   bm_blood_drain_shield_toast: "@bm_ancient_discipline_icon! Защита жизненной силы снята"
   bm_blood_drain_mage_harvest_toast: "@bm_ancient_discipline_icon! Сущность мага крови поглощена"
 
-  # Decisions
-  bm_forge_blood_artifact_decision: "Выковать артефакт крови"
-  bm_forge_blood_artifact_decision_desc: "Свяжите большую жизненную силу со сталью, золотом или костью, чтобы создать личный артефакт крови, настроенный на одно из шести направлений. Только маги крови могут раскрыть всю его мощь."
-  bm_forge_blood_artifact_decision_tooltip: "Выковать превосходный артефакт крови для любой ячейки снаряжения"
-  bm_forge_blood_artifact_decision_confirm: "Выковать артефакт"
-  bm_forge_blood_artifact_decision_effect_tt: "Выберите ячейку снаряжения и направление магии крови, чтобы выковать превосходный артефакт крови (расходует 1 большую жизненную силу, перерыв  -  3 года)"
+  # Grimoire Options
+  bm_major_forge_blood_artifact: "Выковать артефакт крови"
+  bm_major_forge_blood_artifact_desc: "Пройти испытание учёности, чтобы выковать мастерский артефакт крови (250 благочестия, 100 золота, 1 порция большой жизненной силы, 5 лет восстановления). При неудаче возвращается 1 порция малой жизненной силы."
+  bm_major_forge_blood_artifact_tooltip: "Пройти испытание учёности, чтобы выковать мастерский артефакт крови."
+  bm_superior_temper_blood_artifact: "Закалить артефакт крови"
+  bm_superior_temper_blood_artifact_desc: "Отправиться в Исландию или на Цусиму, бросить вызов Эгилю Скаллагримссону и закалить артефакт крови до великолепного качества (250 благочестия, 1 порция высшей жизненной силы, 5 лет восстановления)."
+  bm_superior_temper_blood_artifact_tooltip: "Отправиться в Исландию или на Цусиму, чтобы бросить вызов Эгилю и закалить артефакт крови до великолепного качества."
 
-  bm_temper_blood_artifact_decision: "Закалить артефакт крови"
-  bm_temper_blood_artifact_decision_desc: "Возьмите незакалённый артефакт крови и высшую жизненную силу в Рейкьявик или Цусиму, чтобы встретиться с Эгилем Скаллагримссоном. Победа превратит вашу реликвию в прославленный артефакт."
-  bm_temper_blood_artifact_decision_tooltip: "Сразиться с Эгилем Скаллагримссоном, чтобы улучшить выкованный артефакт крови до прославленного"
-  bm_temper_blood_artifact_decision_confirm: "Вызвать Эгиля"
-  bm_temper_blood_artifact_decision_effect_tt: "Выберите незакалённый артефакт крови и вызовите Эгиля на поединок доблести или учёности (расходует 1 высшую жизненную силу, перерыв  -  5 лет)"
-
-  NOT_bm_forge_artifact_cooldown_tt: "Артефакт крови не выковывался в последние 3 года"
+  NOT_bm_forge_artifact_cooldown_tt: "Вы не ковали артефакт крови последние 5 лет"
   NOT_bm_temper_artifact_cooldown_tt: "Эгиль не вызывался на испытание закалки артефакта крови в последние 5 лет"
 
   # Events
@@ -38,6 +33,14 @@
   bm_blood_artifact.0002.wisdom: "Мудрость (учёность и благочестие)"
   bm_blood_artifact.0002.ancient: "Древность (здоровье, долголетие и плодовитость)"
 
+  bm_blood_artifact.0009.title: "Закалка артефакта крови: выбор места"
+  bm_blood_artifact.0009.desc: "Эгиль Скаллагримссон ждёт у окровавленных источников Рейкьявика или в островном святилище Цусимы. Выберите, куда отправиться на испытание закалки."
+  bm_blood_artifact.0009.reykjavik: "Отправиться в Рейкьявик"
+  bm_blood_artifact.0009.tsushima: "Отправиться на Цусиму"
+
+  bm_blood_artifact_forge_success_tt: "Вы связываете большую жизненную силу и куёте мастерский артефакт крови"
+  bm_blood_artifact_forge_fail_tt: "Тигель трескается, и ковка срывается"
+
   bm_blood_artifact.0010.title: "Закалка артефакта крови: выбор реликвии"
   bm_blood_artifact.0010.desc: "Эгиль Скаллагримссон замечает высшую жизненную силу, пылающую в ваших венах, и сплёвывает на дымящуюся землю. «Покажи мне, маг, что хочешь закалить. Покажи, чем готов рискнуть»."
   bm_blood_artifact.0010.opt1: "Закалить [bm_art_opt_1.GetName]"
@@ -52,7 +55,9 @@
   bm_blood_artifact.0011.learning_loss: "Руны Эгиля нарушают вашу концентрацию"
 
   bm_blood_artifact_forged_toast: "@bm_ancient_discipline_icon! Артефакт крови выкован"
-  bm_blood_artifact_tempered_toast: "@bm_ancient_discipline_icon! Артефакт крови закалён до прославленного"
+  bm_blood_artifact_forge_failed_toast: "@bm_ancient_discipline_icon! Ковка артефакта крови сорвалась"
+  bm_blood_artifact_tempered_toast: "@bm_ancient_discipline_icon! Артефакт крови закалён до великолепного качества"
+  bm_blood_artifact_tempered_tt: "[bm_temper_target.GetName] получает великолепное качество и эффект «Закалка Эгиля»."
   bm_blood_artifact_temper_failed_toast: "@bm_ancient_discipline_icon! Испытание Эгиля провалено"
 
   # Modifiers

@@ -1,4 +1,4 @@
-# russian-localization: Add complete Russian localization for v1.21.18
+# russian-localization: Add complete Russian localization for main (0d6bffa)
 
 ## Motivation
 
@@ -8,7 +8,7 @@
 
 ### Key changes
 
-- Cover all 2,896 English localization keys with consistent Russian terminology.
+- Cover all 2,925 English localization keys with consistent Russian terminology.
 - Align Russian UI wording with concise upstream localization and translate the new AI behavior game rules.
 - Update tooltips and remove obsolete keys.
 - Preserve Russian CK3 grammatical forms for Blodtru and match English key and section order.
