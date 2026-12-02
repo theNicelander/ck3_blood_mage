@@ -18,4 +18,4 @@
   - Faith/culture conversion: `Convert to <Faith/Culture>`
   - Education: `Upgrade <Skill>`, `Gain <Skill>`, `Master <Skill>`
   - Cancel/close/retreat: `"Back"` (and `"Finish"` / `"Continue"` where closing a multi-step/result event)
-- **Core terms**: always `Lifeforce` (capitalized; never `vitality` or `life essence`), `Lifedrain` (one word; never `Life drain`), `blood` (never `crimson` or `sanguine`). Use skill `review-localization` when adding or auditing loc.
+- **Core terms**: always `Lifeforce` (capitalized; never `vitality` or `life essence`), `Lifedrain` (one word; never `Life drain`), always `blood` (mod trademark; never `crimson`, `scarlet`, `sanguine`, `vermilion`, `carmine`, `ichor`, `lifeblood`, or `hemomancy`). Use skill `review-localization` when adding or auditing loc.

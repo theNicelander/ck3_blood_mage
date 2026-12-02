@@ -32,7 +32,7 @@ Rules live in `localization/AGENTS.md`. Follow this checklist before committing 
 
 - Always `Lifeforce` (capitalized; never `vitality`, `life essence`, or lowercase `lifeforce` in UI).
 - Always `Lifedrain` (one word; never `Life drain`).
-- Always `blood` (never `crimson` or `sanguine`).
+- Always `blood` (mod trademark; never `crimson`, `scarlet`, `sanguine`, `vermilion`, `carmine`, `ichor`, `lifeblood`, or `hemomancy`).
 - Use exact vanilla trait names (`Wounded`, `Severely Injured`, `Brutally Mauled`, `Infirm`, `Gout Ridden`, `Pneumonic`, `Raider`) and categories (`health traits`, `coping traits`, `old-age traits`; never `ailments` or `afflictions`).
 - Game & AI rules: short parallel settings (`Yes` / `Landed Only` / `No`, `None` / `Iceland` / `Tsushima` / `Both`); omit redundant `(Default)`/`(Vanilla)` tags; AI rule names and descriptions must match exact interaction names.
 - Never repeat costs, stats, or native triggers in button labels or hover tooltips.
@@ -49,7 +49,7 @@ For narrative event `_desc` (the only place flavour belongs; buttons/titles stay
 
 ```bash
 # Check forbidden terms across English loc
-rg -ni "\b(vitality|crimson|sanguine|ailment|affliction|eradicate|dispel|cleanse|purge|mend|cure)\b" localization/english/
+rg -ni "\b(vitality|crimson|scarlet|sanguine|vermilion|carmine|ichor|lifeblood|hemomanc\w*|ailment|affliction|eradicate|dispel|cleanse|purge|mend|cure)\b" localization/english/
 
 # Check synonym drift in options/buttons
 rg -ni "(empower|imbue|infuse|bestow|instill|impart|soothe|rejuvenate|exsanguination)" localization/english/
