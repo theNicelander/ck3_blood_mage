@@ -101,9 +101,20 @@ bm_compat_lotr_trait_drain.0001 = {
 					EXECUTIONER = root
 				}
 			}
-			50 = {
+			35 = {
+				desc = bm_trait_drain.001.fail
 				modifier = { add = recipient_trait_drain_modifier_per_trait }
 				bm_trait_drain_duel_fail_effects = yes
+			}
+			15 = {
+				desc = bm_trait_drain.001.crit_fail
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+					min = -10
+					max = 15
+				}
+				bm_trait_drain_duel_crit_fail_effects = yes
 			}
 		}
 		ai_chance = {
@@ -229,9 +240,20 @@ bm_compat_lotr_trait_drain.0001 = {
 					EXECUTIONER = root
 				}
 			}
-			50 = {
+			35 = {
+				desc = bm_trait_drain.001.fail
 				modifier = { add = recipient_trait_drain_modifier_per_trait }
 				bm_trait_drain_duel_fail_effects = yes
+			}
+			15 = {
+				desc = bm_trait_drain.001.crit_fail
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -1
+					min = -10
+					max = 15
+				}
+				bm_trait_drain_duel_crit_fail_effects = yes
 			}
 		}
 		ai_chance = {

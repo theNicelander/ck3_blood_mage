@@ -32,6 +32,7 @@ blood_magic_used_focus = {
 }
 blood_magic_used_mojo = {
     remove_character_modifier = lifeforce_modifier_ancient
+    temporary_negative_lifeforce_effect_major = yes
 }
 
 cunning_magic_cast_effect_major = {
@@ -69,6 +70,7 @@ radiance_magic_cast_effect_major_minor = {
 }
 radiance_magic_cast_effect_major = {
     remove_character_modifier = lifeforce_modifier_major
+    temporary_negative_lifeforce_effect_major = yes
     add_shared_bm_bk_xp = {
         TRACK = radiance
         XP = 4
@@ -76,6 +78,7 @@ radiance_magic_cast_effect_major = {
 }
 radiance_magic_cast_effect_minor = {
     remove_character_modifier = lifeforce_modifier_minor
+    temporary_negative_lifeforce_effect_minor = yes
     add_shared_bm_bk_xp = {
         TRACK = radiance
         XP = 2

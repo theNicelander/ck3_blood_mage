@@ -14,8 +14,10 @@
 
   bm_reshape_personality.duel.success: "Reshape [recipient.GetShortUINamePossessive] personality"
   bm_reshape_personality.duel.failure: "[recipient.GetShortUIName] resists your mental communion"
+  bm_reshape_personality.duel.crit_failure: "[recipient.GetShortUIName] violently repels your influence"
   bm_reshape_personality.duel.culture_success: "Convert [recipient.GetShortUINamePossessive] culture"
   bm_reshape_personality.duel.culture_failure: "[recipient.GetShortUIName] resists your mental communion"
+  bm_reshape_personality.duel.culture_crit_failure: "[recipient.GetShortUIName] violently repels your influence"
 
   bm_reshape_personality.0001.title: "Influence Personality: Remove Trait"
   bm_reshape_personality.0001.desc: "Through sacred mastery of the blood magic and the surrender of our vital Lifeforce, we reach deep into the pulsing spirit of [recipient.GetUIName].\n\nTheir heart rate quickens and their veins burn with cold fire as our consciousness mingles with theirs. To carve a new path into their character, an existing facet of their nature must first be challenged and washed away.\n\nWhich inclination of [recipient.GetFirstName] shall we attempt to replace?"
@@ -44,6 +46,12 @@
   bm_reshape_personality.toast.failure.title: "Communion Resisted"
   bm_reshape_personality.toast.failure.desc: "[recipient.GetFirstName]'s intellect resisted your will. [recipient.GetHerHis|U] personality remains unchanged."
 
+  bm_reshape_personality.toast.crit_failure.title: "@bm_ancient_discipline_icon! Personality Influence Critically Failed"
+  bm_reshape_personality.toast.crit_failure.desc: "[recipient.GetFirstName] violently repelled your influence, leaving you strained and [recipient.GetHerHim] deeply hostile."
+
   bm_reshape_personality.toast.culture_failure.title: "Communion Resisted"
   bm_reshape_personality.toast.culture_failure.desc: "[recipient.GetFirstName]'s cultural identity resisted your will. [recipient.GetHerHis|U] culture remains unchanged."
+
+  bm_reshape_personality.toast.culture_crit_failure.title: "@bm_ancient_discipline_icon! Culture Influence Critically Failed"
+  bm_reshape_personality.toast.culture_crit_failure.desc: "[recipient.GetFirstName] violently repelled your cultural influence, leaving you strained and [recipient.GetHerHim] deeply hostile."
 
