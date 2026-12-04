@@ -20,6 +20,10 @@ Living technical specification for forged Blood Artifacts and Egill Skallagrimss
   - **Victory:** Upgrades artifact rarity to **Illustrious** (`set_artifact_rarity = illustrious`, `set_max_durability = 150`), adds `bm_artifact_tempered_<disc>_modifier`, sets `var:bm_artifact_tempered = yes` (max 1 temper per artifact), and grants `+5` `fury` (Prowess) or `+5` `wisdom` (Learning) XP.
   - **Defeat:** Wounds caster (`increase_wounds_no_death_effect`), `+25` Stress, Superior Lifeforce remains consumed.
 
+- **Modifier Balance (~1.3x-1.5x vanilla):**
+  - **Slot Bases (shared across rarities):** Weapon (`+4` Prowess, `+6%` Knight Eff, `+2` Advantage), Regalia (`+0.35` Piety, `+5%` Prestige Mult, `+5%` Legitimacy), Armor (`+3` Prowess, `+0.15` Health, `+8` Epidemic Resistance, `+0.15` Negate Health Penalty), Crown (`+1` Dip/Lrn, `-10%` Short Reign, `+5` Vassal Limit), Trinket (`+0.2` Piety, `-4%` Stress Gain, `+4` Travel Safety).
+  - **Disciplines (Common / Masterwork / Famed / Tempered stacks with Famed):** Common & Masterwork grant flat `+1`/`+2` attribute (`+1`/`+3` lifestyle XP/mo); **Famed (Tier 3) onward** shifts to `+1 <stat>/Piety Level` (Ancient: `+3%` Stress Loss/Piety Level, `+2%` Renown) + `+5` XP/mo (Ancient `+4`); **Tempered (Illustrious)** adds `+1` flat attribute + discipline capstones (`personal_scheme_phase_duration_add -10`, `knight_effectiveness_mult +8%` & `knight_limit +1`, `build_speed -8%`, `hostile_scheme_phase_duration_add -10` & `secrecy +10`, `cultural_head_fascination_mult +8%`, or Ancient `+5` life expectancy & `+3%` Renown for `+5%` total).
+
 ## Where the details live
 
 | Piece | File |
