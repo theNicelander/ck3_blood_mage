@@ -10,6 +10,7 @@
 - **Important actions**: never put `($NUM$)` or `(NUM)` in `_combined_group_label` (engine appends count; `$NUM$` renders raw).
 - **No hover-text bloat**: keep option hover text (`current_description`, decision/event tooltips) to a concise 1-liner; never repeat stats, costs, multi-tier tables, or native triggers (`piety_level`, `has_trait`, `has_character_modifier`, `gold`, etc.) that CK3 already renders in the effect/cost panel.
 - **Short mechanical UI labels**: buttons, event choices, decision/interaction names, confirm buttons, game/AI rules, and toasts must be short, direct, and flavour-free (flavour belongs only in narrative `_desc`). Match AI rule names/descs to exact interaction names (`AI: Drain Traits`, `AI: Drain Memory`, `AI: Grant Blood Magic`).
+- **Event `_desc` prose (Northern Lords `fp1` style)**: first-person ruler POV (`I/my`, never royal `we`; keep `you/your` for tooltips only). Blunt, earthy, unsentimental medieval prose with concrete physical details (knives, chalk, clay, iron, bowls), natural contractions, and sparing `#EMP ...#!`. Keep repeatable menus to 2-3 sentences (~25-45w) ending in a clean question; one-shot rituals to 2-3 short paragraphs (~45-80w). Never use LLM clichés (`not merely X, but Y`, `air grows thick`, `tendrils`, `beacon`, `conduit`, `essence`, `mortal vessel`), modernisms (`biology`, `superhuman`, `neural pathways`), or smart quotes `“”`. Ref: vanilla `localization/english/dlc/fp1/`.
 - **Standard UI verbs** (one verb per mechanic; never invent synonyms like `Empower`, `Imbue`, `Infuse`, `Bestow`, `Instill`, `Impart`, `Siphon`, `Claim`, `Devour`, `Purge`, `Cleanse`, `Cure`, `Soothe`, `Rejuvenate`, `Ease`, `Mend`):
   - Give trait/resource: `Grant <Trait/Resource>` (e.g. `Grant Athletic`, `Grant Blood Magic`)
   - Steal trait/memory/Lifeforce: `Drain <Trait/Resource>` (e.g. `Drain Intellect`, `Drain Blademaster`)
@@ -17,4 +18,4 @@
   - Faith/culture conversion: `Convert to <Faith/Culture>`
   - Education: `Upgrade <Skill>`, `Gain <Skill>`, `Master <Skill>`
   - Cancel/close/retreat: `"Back"` (and `"Finish"` / `"Continue"` where closing a multi-step/result event)
-- **Core terms**: always `Lifeforce` (capitalized; never `vitality` or `life essence`), `Lifedrain` (one word; never `Life drain`), `blood` (never `crimson` or `sanguine`). Use skill `review-localization` when adding or auditing loc.
+- **Core terms**: always `Lifeforce` (capitalized; never `vitality` or `life essence`), `Lifedrain` (one word; never `Life drain`), always `blood` (mod trademark; never `crimson`, `scarlet`, `sanguine`, `vermilion`, `carmine`, `ichor`, `lifeblood`, or `hemomancy`). Use skill `review-localization` when adding or auditing loc.

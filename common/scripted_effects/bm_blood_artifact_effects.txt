@@ -76,21 +76,36 @@ bm_forge_blood_artifact_effect = {
 				}
 			}
 		}
-		50 = {
+		35 = {
 			desc = bm_blood_artifact_forge_fail_tt
 			compare_modifier = {
 				value = scope:duel_value
-				multiplier = -1.333
-				min = -40
-				max = 40
+				multiplier = -1.0
+				min = -30
+				max = 30
 			}
 			send_interface_toast = {
 				type = bm_event_toast_effect_bad
 				title = bm_blood_artifact_forge_failed_toast
 				left_icon = root
 				add_character_modifier = { modifier = lifeforce_modifier_minor }
-				temporary_negative_lifeforce_effect_minor = yes
-				add_stress = 20
+				add_stress = 15
+			}
+		}
+		15 = {
+			desc = bm_blood_artifact_forge_crit_fail_tt
+			compare_modifier = {
+				value = scope:duel_value
+				multiplier = -0.333
+				min = -10
+				max = 10
+			}
+			send_interface_toast = {
+				type = bm_event_toast_effect_bad
+				title = bm_blood_artifact_forge_crit_failed_toast
+				left_icon = root
+				increase_wounds_no_death_effect = { REASON = magic }
+				add_stress = 35
 			}
 		}
 	}

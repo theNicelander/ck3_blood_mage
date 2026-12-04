@@ -191,3 +191,33 @@ bm_ai_allowed_grant_blood_mage_trigger = {
 		}
 	}
 }
+
+bm_is_eligible_for_prevalence_spawn_trigger = {
+	is_ai = yes
+	NOT = { is_blood_mage_any_tier_trigger = yes }
+	NOT = { bm_is_blood_golem_trigger = yes }
+	NOT = { has_game_rule = bm_prevalence_player_only }
+	trigger_if = {
+		limit = { has_game_rule = bm_prevalence_landed_only_on }
+		is_landed = yes
+	}
+}
+
+bm_is_eligible_for_created_prevalence_spawn_trigger = {
+	is_ai = yes
+	NOT = { is_blood_mage_any_tier_trigger = yes }
+	NOT = { bm_is_blood_golem_trigger = yes }
+	NOT = { has_game_rule = bm_prevalence_player_only }
+	NOT = { scope:creation_reason ?= flag:ruler_designer }
+	trigger_if = {
+		limit = { has_game_rule = bm_prevalence_landed_only_on }
+		OR = {
+			is_landed = yes
+			scope:creation_reason ?= flag:succession
+			scope:creation_reason ?= flag:grant_titles
+			scope:creation_reason ?= flag:great_holy_war
+			scope:creation_reason ?= flag:migration
+			scope:creation_reason ?= flag:save_file_fix
+		}
+	}
+}

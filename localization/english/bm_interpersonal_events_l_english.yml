@@ -5,13 +5,13 @@
  bm_golem_aegis_modifier: "Golem's Aegis"
  bm_golem_aegis_modifier_desc: "A blood golem stands as a tireless guardian, deflecting hostile blades and foiling schemes."
  bm_siphoned_golem_modifier: "Siphoned Golem Core"
- bm_siphoned_golem_modifier_desc: "Excess ichor was drawn from the golem's core to empower its master, temporarily diminishing its physical force."
+ bm_siphoned_golem_modifier_desc: "Excess blood was drawn from the golem's frame to feed its master, leaving its grip weaker for now."
  bm_reinforced_golem_modifier: "Reinforced Golem Bindings"
  bm_reinforced_golem_modifier_desc: "Fresh blood runes mend fractures in the construct's frame, sharpening its force and stability."
 
  # Event 1: A Drop on the Lips
  bm_interpersonal_events.0001.t: "A Drop on the Lips"
- bm_interpersonal_events.0001.desc: "In the quiet of our private chambers, [partner.GetFirstName] draws near, eyes lingering upon the faint blood-red luminescence beneath my skin. There is no horror in [partner.GetHerHis] gaze, only longing and devotion. [partner.GetSheHe|U] tilts [partner.GetHerHis] head back, baring [partner.GetHerHis] throat and whispering that [partner.GetSheHe] wishes to share the power that flows in my veins."
+ bm_interpersonal_events.0001.desc: "In the quiet of my chambers, [partner.GetFirstName] steps close, fingers brushing the faint heat beneath my skin. There's no fear in [partner.GetHerHis] eyes, only hunger. [partner.GetSheHe|U] tilts [partner.GetHerHis] head back, bares [partner.GetHerHis] throat, and asks for a taste of what runs in my blood."
  bm_interpersonal_events.0001.a: "Grant Lifeforce"
  bm_interpersonal_events.0001.a.toast: "@bm_ancient_discipline_icon! Lifeforce Granted to [partner.GetFirstName]"
  bm_interpersonal_events.0001.b: "Drain Lifeforce"
@@ -21,7 +21,7 @@
 
  # Event 2: The Fever of Awakening
  bm_interpersonal_events.0002.t: "The Fever of Awakening"
- bm_interpersonal_events.0002.desc: "[child.GetFirstName] lies shivering in bed, skin burning with unnatural heat. The attendants whisper of sickness, but I recognize the signs instantly: the blood within [child.GetHerHim] is churning, attempting to awaken the occult pathways of our power. Left untended, the surge could tear through [child.GetHerHis] frail youthful constitution."
+ bm_interpersonal_events.0002.desc: "[child.GetFirstName] lies shivering under the furs, skin burning hot. The servants mutter about fever, but I know this heat well enough: the blood in [child.GetHerHim] is waking up early, and left alone it could burn right through a child's frame."
  bm_interpersonal_events.0002.a: "Guide with Minor Lifeforce"
  bm_interpersonal_events.0002.a.toast: "@bm_ancient_discipline_icon! Guided [child.GetFirstName]'s Blood"
  bm_interpersonal_events.0002.b: "Grant Blood Magic Early"
@@ -31,7 +31,7 @@
 
  # Event 3: The Red Banquet After Battle
  bm_interpersonal_events.0003.t: "The Red Banquet After Battle"
- bm_interpersonal_events.0003.desc: "The clash of steel has ceased, leaving the battlefield strewn with the dead and dying. As the smoke drifts away, [knight.GetFirstName] approaches me amidst the fallen. Steam rises from the pools of fresh gore underfoot. The battle was fierce, and the ambient Lifeforce hanging over the slaughter is thick enough to taste."
+ bm_interpersonal_events.0003.desc: "The fighting is over, and the field is slick with the dead and dying. Through the drifting smoke, [knight.GetFirstName] picks [knight.GetHerHis] way toward me over the mud. There is enough fresh blood spilled here to feed a dozen rites."
  bm_interpersonal_events.0003.a: "Share Lifeforce"
  bm_interpersonal_events.0003.a.toast: "@bm_ancient_discipline_icon! Shared Battlefield Lifeforce"
  bm_interpersonal_events.0003.b: "Claim All Lifeforce"
@@ -41,7 +41,7 @@
 
  # Event 4: Echoes in the Clay
  bm_interpersonal_events.0004.t: "Echoes in the Clay"
- bm_interpersonal_events.0004.desc: "The blood golem stands motionless in the corner of my sanctum, its blood frame resting in uncanny silence. Yet as I approach, the runic veins along its arms pulse with a strange, reverberating rhythm. The enchanted matter is settling, reacting to the ambient blood magic of the court."
+ bm_interpersonal_events.0004.desc: "My blood golem stands still in the corner of my chamber, clay crusted and silent. As I step closer, the marks along its arms throb in time with my own pulse, settling into the court's blood rites."
  bm_interpersonal_events.0004.a: "Guard [ward_target.GetFirstName]"
  bm_interpersonal_events.0004.a.toast: "@bm_ancient_discipline_icon! Bound Golem to [ward_target.GetFirstName]"
  bm_interpersonal_events.0004.b: "Train Golem"
@@ -64,7 +64,7 @@
 
  # Event 6: The Red Thirst
  bm_interpersonal_events.0006.t: "The Red Thirst"
- bm_interpersonal_events.0006.desc: "My hands tremble against the cold stone balustrade as an aching hunger claws behind my eyes. Repeated blood rites have hollowed my vessels, and every pulse echoing down the hall from [prey.GetFirstName] smells sharper than wine."
+ bm_interpersonal_events.0006.desc: "My hands shake on the cold stone rail as a dry ache claws behind my eyes. Too many rites have left me scraped hollow, and [prey.GetFirstName] walking down the hall smells sharper than spiced wine."
  bm_interpersonal_events.0006.a: "Endure Thirst"
  bm_interpersonal_events.0006.a.toast: "@bm_ancient_discipline_icon! Endured Red Thirst"
  bm_interpersonal_events.0006.b: "Drain [prey.GetFirstNameNoTooltip]"
@@ -77,7 +77,7 @@
 
  # Event 7: Weight of Eighty-Five Winters (Age 85+ Milestone)
  bm_interpersonal_events.0007.t: "Eighty-Five Winters in the Blood"
- bm_interpersonal_events.0007.desc: "Eighty-five winters have passed without breaking your stride. Decades of practiced rites and quiet mastery now settle into deliberate focus, ready to deepen whichever Blood Magic discipline you choose."
+ bm_interpersonal_events.0007.desc: "Eighty-five winters, and I'm still on my feet. Decades of blood work have left me with a clear head and steady hands.\n\nWhich discipline shall I deepen?"
  bm_interpersonal_events.0007.a: "Ancient (+5 XP)"
  bm_interpersonal_events.0007.b: "Wisdom (+5 XP)"
  bm_interpersonal_events.0007.c: "Fortune (+5 XP)"
@@ -88,7 +88,7 @@
 
  # Event 8: A Challenger in Blood
  bm_interpersonal_events.0008.t: "A Challenger in Blood"
- bm_interpersonal_events.0008.desc: "Word reaches your hall of a wandering mage in blood-stained travel cloak waiting outside the gate. [challenger.GetUIName] lifts a hand etched with glowing sigils, demanding to test whether your mastery of blood magic matches your reputation."
+ bm_interpersonal_events.0008.desc: "Word reaches my hall of a travel-stained mage waiting outside the gate. [challenger.GetUIName] holds up a scarred, rune-marked hand and calls me out, eager to see if my reputation is worth anything."
  bm_interpersonal_events.0008.a: "Duel [challenger.GetFirstNameNoTooltip]"
  bm_interpersonal_events.0008.a.win: "You break [challenger.GetFirstNameNoTooltip]'s guard and reap their essence"
  bm_interpersonal_events.0008.a.win.toast: "@bm_ancient_discipline_icon! Bested [challenger.GetFirstNameNoTooltip]"
@@ -103,7 +103,7 @@
 
  # Event 9: Fractured Clay
  bm_interpersonal_events.0009.t: "Fractured Clay"
- bm_interpersonal_events.0009.desc: "Hairline cracks spiderweb across [golem.GetFirstName]'s shoulders as dark ichor seeps between the inscribed glyphs. Without fresh binding, the construct's strength will begin to unravel."
+ bm_interpersonal_events.0009.desc: "Hairline cracks spiderweb across [golem.GetFirstNamePossessive] shoulders as dark blood seeps between the carved marks. Without fresh binding, the thing will start coming apart."
  bm_interpersonal_events.0009.a: "Repair with Minor Lifeforce"
  bm_interpersonal_events.0009.a.toast: "@bm_ancient_discipline_icon! Repaired [golem.GetFirstName]"
  bm_interpersonal_events.0009.b: "Repair by Willpower"
@@ -116,7 +116,7 @@
 
  # Event 10: The Eager Acolyte
  bm_interpersonal_events.0010.t: "The Eager Acolyte"
- bm_interpersonal_events.0010.desc: "[acolyte.GetFirstName] waits beside your study table with ink-stained fingers and restless ambition. Having tasted the first mysteries of Blood Magic, [acolyte.GetSheHe] begs for direct instruction to speed [acolyte.GetHerHis] growth."
+ bm_interpersonal_events.0010.desc: "[acolyte.GetFirstName] hovers beside my study table with ink-stained fingers and too much ambition. Having had a first taste of Blood Magic, [acolyte.GetSheHe] wants direct instruction to hurry [acolyte.GetHerHis] studies along."
  bm_interpersonal_events.0010.a: "Train Fury"
  bm_interpersonal_events.0010.a.toast: "@bm_ancient_discipline_icon! Trained [acolyte.GetFirstName] in Fury"
  bm_interpersonal_events.0010.b: "Train Wisdom"
@@ -126,7 +126,7 @@
 
  # Event 11: A Century in Blood (Age 100+ Milestone)
  bm_interpersonal_events.0011.t: "A Century in Blood"
- bm_interpersonal_events.0011.desc: "A full century has passed beneath your reign while mortal contemporaries turned to dust. Standing beyond ordinary age, you gather a century of hard-won blood lore and pour it into one chosen discipline."
+ bm_interpersonal_events.0011.desc: "A full century has come and gone while everyone born beside me turned to dust. I've outlived the lot of them, and I have a hundred years of blood lore to show for it.\n\nWhich discipline gets the fruit of it?"
  bm_interpersonal_events.0011.a: "Ancient (+10 XP)"
  bm_interpersonal_events.0011.b: "Wisdom (+10 XP)"
  bm_interpersonal_events.0011.c: "Fortune (+10 XP)"

@@ -1,19 +1,57 @@
 ﻿on_game_start_after_lobby = {
 	on_actions = {
 		bm_initialize_blood_mage_prevalence
-		bm_initialize_blood_mage_stories
+		bm_initialize_player_starting_acolyte
 		bm_initialize_starting_counties_and_holders
+		bm_initialize_blood_mage_stories
 	}
 }
 
 bm_initialize_blood_mage_prevalence = {
 	effect = {
+		set_global_variable = bm_game_start_prevalence_initialized
 		every_living_character = {
 			limit = {
 				is_ai = yes
 				is_blood_mage_any_tier_trigger = yes
 			}
 			bm_apply_blood_mage_prevalence_retention_effect = yes
+		}
+		if = {
+			limit = {
+				NOT = { has_game_rule = bm_prevalence_player_only }
+			}
+			if = {
+				limit = { has_game_rule = bm_prevalence_landed_only_on }
+				every_ruler = {
+					limit = {
+						bm_is_eligible_for_prevalence_spawn_trigger = yes
+					}
+					bm_roll_spontaneous_blood_mage_effect = yes
+				}
+			}
+			else = {
+				every_living_character = {
+					limit = {
+						bm_is_eligible_for_prevalence_spawn_trigger = yes
+					}
+					bm_roll_spontaneous_blood_mage_effect = yes
+				}
+			}
+		}
+	}
+}
+
+bm_initialize_player_starting_acolyte = {
+	trigger = {
+		has_game_rule = bm_player_start_acolyte_on
+	}
+	effect = {
+		every_player = {
+			limit = {
+				NOT = { is_blood_mage_any_tier_trigger = yes }
+			}
+			bm_become_blood_acolyte_effect = yes
 		}
 	}
 }
