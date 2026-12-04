@@ -259,6 +259,7 @@
 				is_blood_mage_any_tier_trigger = yes
 				any_character_artifact = {
 					has_variable = bm_is_forged_blood_artifact
+					rarity = famed
 					NOT = { has_variable = bm_artifact_tempered }
 				}
 			}
@@ -665,6 +666,34 @@ bm_cast_blood_magic_major_decision = {
 			}
 		}
 
+		# Upgrade Blood Artifact (Common -> Masterwork -> Famed)
+		item = {
+			value = bm_major_upgrade_blood_artifact
+			current_description = bm_major_upgrade_blood_artifact_desc
+			localization = bm_major_upgrade_blood_artifact
+			icon = "gfx/interface/icons/bm_blood_magic_icon.dds"
+			is_shown = {
+				is_blood_mage_any_tier_trigger = yes
+				any_character_artifact = {
+					has_variable = bm_is_forged_blood_artifact
+					OR = {
+						rarity = common
+						rarity = masterwork
+					}
+				}
+			}
+			is_valid = {
+				piety_level >= 1
+				piety >= 250
+				has_character_modifier = lifeforce_modifier_major
+				is_imprisoned = no
+				is_incapable = no
+			}
+			ai_chance = {
+				value = 0
+			}
+		}
+
 		# Burn Lifeforce
 		item = {
 			value = bm_major_burn_lifeforce
@@ -795,6 +824,11 @@ bm_cast_blood_magic_major_decision = {
 			add_piety = -250
 			remove_short_term_gold = 100
 			trigger_event = { id = bm_blood_artifact.0001 }
+		}
+		else_if = {
+			limit = { scope:bm_major_upgrade_blood_artifact = yes }
+			debug_log = "BloodMageDecision: bm_cast_blood_magic_major_decision (upgrade_blood_artifact)"
+			trigger_event = { id = bm_blood_artifact.0005 }
 		}
 		else_if = {
 			limit = { scope:bm_major_burn_lifeforce = yes }
