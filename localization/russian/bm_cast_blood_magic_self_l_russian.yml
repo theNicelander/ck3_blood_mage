@@ -42,12 +42,12 @@
     bm_improve_education_decision_tooltip: "Попытаться повысить уровень вашего основного свойства образования"
     bm_improve_education_decision_confirm: "Улучшить образование"
     bm_improve_education_cooldown: "Недавно улучшалось образование"
-    bm_improve_education_cooldown_desc: "Вы недавно улучшили образование или достигли мастерства с помощью магии крови. Нервным путям нужно время, чтобы стабилизироваться."
+    bm_improve_education_cooldown_desc: "Вы недавно улучшили образование или достигли мастерства с помощью магии крови. Прежде чем повторить обряд, дайте голове проясниться."
     bm_improve_education_cooldown_tt: "За последние 2 года попыток улучшить образование или достичь мастерства не было"
     NOT_bm_improve_education_cooldown_tt: "За последние 2 года попыток улучшить образование или достичь мастерства не было"
 
     bm_education_enhancement.001.title: "Улучшить образование"
-    bm_education_enhancement.001.desc: "Багровая сущность течёт по подготовленным каналам, каждый из которых украшен рунами знания и силы. Начиная ритуал, вы должны решить, какую сторону своего образования усилить магией крови. Ритуал будет трудным: с ростом уровня образования сложность дальнейшего усиления значительно возрастает."
+    bm_education_enhancement.001.desc: "Я кладу записи рядом с чашей для крови и вскрываю вену, чтобы отточить то, что уже знаю. Уроки для новичков даются легко. Настоящее мастерство требует усилий.\n\nКакую область знаний углубить?"
     bm_education_enhancement.001.diplomacy: "Улучшить дипломатию"
     bm_education_enhancement.001.martial: "Улучшить военное дело"
     bm_education_enhancement.001.stewardship: "Улучшить управление"
@@ -56,6 +56,8 @@
     bm_education_enhancement.001.back: "Назад"
     bm_education_enhancement.success: "@bm_ancient_discipline_icon! Образование улучшено"
     bm_education_enhancement.failure: "@bm_ancient_discipline_icon! Не удалось улучшить образование"
+    bm_education_enhancement.crit_failure: "@bm_ancient_discipline_icon! Критическая неудача при улучшении образования"
+    bm_education_master.crit_failure: "@bm_ancient_discipline_icon! Критическая неудача при достижении мастерства"
 
     # New Education
     bm_new_education_decision: "Новое образование"
@@ -63,13 +65,13 @@
     bm_new_education_decision_tooltip: "Открыть второе направление образования с помощью магии крови"
     bm_new_education_decision_confirm: "Получить образование"
     bm_new_education_cooldown: "Недавно получено новое образование"
-    bm_new_education_cooldown_desc: "Вы недавно создали новые нервные пути для дополнительного направления образования. Разуму нужно время, чтобы стабилизироваться."
+    bm_new_education_cooldown_desc: "Вы недавно освоили новую область знаний с помощью магии крови. Перед следующим обрядом нужно восстановить силы."
     bm_new_education_cooldown_tt: "За последние 2 года новое направление образования не открыто"
     NOT_bm_new_education_cooldown_tt: "За последние 2 года новое направление образования не открыто"
 
     new_education_decision: "Новое образование"
     bm_education_new.001.title: "Новое образование"
-    bm_education_new.001.desc: "Вы раскрываете древние книги, подготавливая место для ритуала. В отличие от усиления имеющихся знаний, эта работа требует разрушения преград разума и создания совершенно новых основ понимания. Багровые руны на ваших висках пульсируют в ожидании: они станут проводниками знаний прямо в сознание. Какую незнакомую дисциплину вы заставите свой разум освоить сегодня?"
+    bm_education_new.001.desc: "На столе лежат чистый пергамент и заимствованные трактаты. Отточить привычное ремесло легко. Втиснуть незнакомую науку в голову с помощью крови куда труднее.\n\nЗа какую науку взяться?"
     bm_education_new.001.diplomacy: "Освоить дипломатию"
     bm_education_new.001.martial: "Освоить военное дело"
     bm_education_new.001.stewardship: "Освоить управление"
@@ -118,7 +120,7 @@
     bm_transmute_lifeforce.back: "Назад"
 
     bm_transmute_lifeforce.0001.t: "Преобразование жизненной силы"
-    bm_transmute_lifeforce.0001.desc: "Вы готовитесь перераспределить жизненную силу. Большую жизненную силу можно преобразовать в особые запасы или извлечь обратно."
+    bm_transmute_lifeforce.0001.desc: "Запасы жизненной силы готовы к обряду. Я могу преобразовать большую жизненную силу в особые запасы или вернуть её из них."
     bm_transmute_lifeforce.0001.major: "Преобразовать большую жизненную силу"
     bm_transmute_lifeforce.0001.reverse: "Вернуть жизненную силу из запасов"
 
@@ -215,7 +217,7 @@
     bm_cast_blood_magic_minor.001.condense: "$bm_minor_condense$"
     bm_cast_blood_magic_minor.001.condense.tt: "$bm_minor_condense_tooltip$"
     bm_condense_lifeforce_toast: "@bm_ancient_discipline_icon! Жизненная сила сгущена"
-    bm_condense_lifeforce_toast_desc: "Вы сосредоточили жизненную сущность, потратив благочестие на преобразование запаса: [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] превратилась в [GetModifier('lifeforce_modifier_major').GetNameWithTooltip]."
+    bm_condense_lifeforce_toast_desc: "Вы потратили благочестие и сгустили запасы крови, превратив [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] в [GetModifier('lifeforce_modifier_major').GetNameWithTooltip]."
     bm_cast_blood_magic_minor.001.blood_rune_minor: "$bm_minor_blood_rune$"
     bm_cast_blood_magic_minor.001.cancel: "Назад"
 
@@ -232,7 +234,7 @@
     bm_condense_major_lifeforce_cooldown_tt: "Большая жизненная сила не сгущалась последние 6 месяцев"
     NOT_bm_condense_major_lifeforce_cooldown_tt: "Большая жизненная сила не сгущалась последние 6 месяцев"
     bm_condense_superior_lifeforce_toast: "@bm_ancient_discipline_icon! Жизненная сила сгущена"
-    bm_condense_superior_lifeforce_toast_desc: "Вы потратили благочестие и преобразовали запас: [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] превратилась в [GetModifier('lifeforce_modifier_superior').GetNameWithTooltip]."
+    bm_condense_superior_lifeforce_toast_desc: "Вы потратили благочестие и сгустили запасы крови, превратив [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] в [GetModifier('lifeforce_modifier_superior').GetNameWithTooltip]."
     bm_major_split: "Разделить жизненную силу"
     bm_major_split_desc: "Разделить большую жизненную силу на две порции малой."
     bm_major_split_tooltip: "Разделить большую жизненную силу на две малые."
@@ -357,7 +359,7 @@
     # Education Mastery
     bm_master_education_decision_desc: "Попытаться повысить образование с 4 до 5 звёзд."
     bm_education_master.001.title: "Освоить образование"
-    bm_education_master.001.desc: "Вы довели своё направление до предела человеческого понимания. Наполнив разум высшей жизненной силой, вы можете обрести мастерство в 5 звёзд."
+    bm_education_master.001.desc: "Обычной учёбой я уже у предела. С высшей жизненной силой я доведу одну область знаний до мастерства в 5 звёзд.\n\nКакую выбрать?"
     bm_education_master.001.diplomacy: "Освоить дипломатию"
     bm_education_master.001.martial: "Освоить военное дело"
     bm_education_master.001.stewardship: "Освоить управление"

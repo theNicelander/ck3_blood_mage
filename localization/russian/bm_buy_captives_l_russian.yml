@@ -12,8 +12,8 @@
  bm_buy_captives_haggle_refused_toast:0 "Посредник отозвал предложение"
 
  bm_buy_captives.0002.t:0 "Торговец пленниками"
- bm_buy_captives.0002.desc:0 "Посредник в капюшоне приводит пленников в тихий подвал, где при свете фонарей поблёскивают железные кандалы. Здесь не спрашивают имён и не отвечают на вопросы. Осмотрите любого пленника, чтобы заплатить назначенную цену или поторговаться, купите всех сразу либо уйдите."
- bm_buy_captives.0002.desc_empty:0 "Подвал опустел, последние кандалы убраны с пола. Посредник закрывает книгу учёта и ждёт, когда вы уйдёте."
+ bm_buy_captives.0002.desc:0 "Посредник в капюшоне заводит пленников в тихий подвал. В свете фонарей блестят железные кандалы. Здесь обходятся без имён и вопросов. Я могу осмотреть каждого, поторговаться, купить всех или уйти."
+ bm_buy_captives.0002.desc_empty:0 "Подвал пуст, последние кандалы убрали с пола. Посредник закрывает книгу и ждёт, когда я уйду."
  bm_buy_captives.0002.a:0 "Осмотреть: [captive_1.GetFirstNameNoTooltip]"
  bm_buy_captives.0002.b:0 "Осмотреть: [captive_2.GetFirstNameNoTooltip]"
  bm_buy_captives.0002.c:0 "Осмотреть: [captive_3.GetFirstNameNoTooltip]"
@@ -21,7 +21,7 @@
  bm_buy_captives.0002.e:0 "Назад"
 
  bm_buy_captives.0003.t:0 "Торг за пленника: [selected_captive.GetFirstNameNoTooltip]"
- bm_buy_captives.0003.desc:0 "Посредник отступает в сторону, позволяя вам осмотреть персонажа [selected_captive.GetTitledFirstName]. Назначенная цена  -  [selected_captive.MakeScope.ScriptValue('bm_captive_price_value')|0]@gold_icon!. Заплатите или поторгуйтесь."
+ bm_buy_captives.0003.desc:0 "Посредник отступает, давая мне осмотреть пленника. Передо мной [selected_captive.GetTitledFirstName]. Цена: [selected_captive.MakeScope.ScriptValue('bm_captive_price_value')|0]@gold_icon!. Заплатить или поторговаться?"
  bm_buy_captives.0003.a:0 "Купить ([selected_captive.MakeScope.ScriptValue('bm_captive_price_value')|0]@gold_icon!)"
  bm_buy_captives.0003.b:0 "Поторговаться"
  bm_buy_captives.0003.c:0 "Назад"

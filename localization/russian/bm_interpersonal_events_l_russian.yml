@@ -5,13 +5,13 @@
  bm_golem_aegis_modifier: "Эгида голема"
  bm_golem_aegis_modifier_desc: "Голем крови служит неутомимым стражем, отражая враждебные клинки и срывая происки."
  bm_siphoned_golem_modifier: "Истощённое ядро голема"
- bm_siphoned_golem_modifier_desc: "Из ядра голема извлечён избыток ихора для усиления хозяина, что временно снизило физическую силу создания."
+ bm_siphoned_golem_modifier_desc: "Из тела голема вытянули кровь, чтобы подпитать его хозяина. Хватка голема временно ослабла."
  bm_reinforced_golem_modifier: "Укреплённые узы голема"
  bm_reinforced_golem_modifier_desc: "Свежие руны крови восстанавливают трещины в теле создания, укрепляя его силу и устойчивость."
 
  # Event 1: A Drop on the Lips
  bm_interpersonal_events.0001.t: "Капля на губах"
- bm_interpersonal_events.0001.desc: "В тишине наших личных покоев [partner.GetFirstName] приближается, разглядывая слабое кроваво-красное сияние под моей кожей. В [partner.GetHerHis] взгляде нет ужаса  -  лишь желание и преданность. [partner.GetSheHe|U] откидывает [partner.GetHerHis] голову назад, обнажая [partner.GetHerHis] горло, и шепчет, что [partner.GetSheHe] желает разделить силу, текущую в моих венах."
+ bm_interpersonal_events.0001.desc: "В тишине моих покоев [partner.GetFirstName] подходит ближе и касается горячей кожи. В [partner.GetHerHis] глазах голод. [partner.GetSheHe|U] откидывает [partner.GetHerHis] голову, обнажает [partner.GetHerHis] горло и просит дать вкусить моей крови."
  bm_interpersonal_events.0001.a: "Даровать жизненную силу"
  bm_interpersonal_events.0001.a.toast: "@bm_ancient_discipline_icon! Жизненная сила дарована персонажу [partner.GetFirstName]"
  bm_interpersonal_events.0001.b: "Вытянуть жизненную силу"
@@ -21,7 +21,7 @@
 
  # Event 2: The Fever of Awakening
  bm_interpersonal_events.0002.t: "Лихорадка пробуждения"
- bm_interpersonal_events.0002.desc: "[child.GetFirstName] дрожит в постели, кожа пылает неестественным жаром. Слуги шепчутся о болезни, но я сразу узнаю признаки: кровь внутри [child.GetHerHim] бурлит, пытаясь пробудить оккультные пути нашей силы. Без помощи этот всплеск может разорвать [child.GetHerHis] хрупкое юное тело."
+ bm_interpersonal_events.0002.desc: "[child.GetFirstName] дрожит под мехами, кожа горит. Слуги шепчутся о лихорадке. Я знаю этот жар: кровь внутри [child.GetHerHim] пробуждается слишком рано. Если ничего не сделать, она может сжечь детское тело."
  bm_interpersonal_events.0002.a: "Наставить с помощью малой жизненной силы"
  bm_interpersonal_events.0002.a.toast: "@bm_ancient_discipline_icon! Кровь персонажа [child.GetFirstName] направлена"
  bm_interpersonal_events.0002.b: "Даровать магию крови досрочно"
@@ -31,7 +31,7 @@
 
  # Event 3: The Red Banquet After Battle
  bm_interpersonal_events.0003.t: "Красный пир после битвы"
- bm_interpersonal_events.0003.desc: "Звон стали стих, оставив поле боя усеянным мёртвыми и умирающими. Пока дым рассеивается, среди павших ко мне подходит [knight.GetFirstName]. Из луж свежей крови под ногами поднимается пар. Битва была яростной, и жизненная сила, нависшая над бойней, так густа, что её почти можно попробовать на вкус."
+ bm_interpersonal_events.0003.desc: "Бой окончен. Поле скользкое от крови, повсюду мёртвые и умирающие. Сквозь дым [knight.GetFirstName] пробирается ко мне, выбирая [knight.GetHerHis] путь по грязи. Свежей крови хватит на дюжину обрядов."
  bm_interpersonal_events.0003.a: "Поделиться жизненной силой"
  bm_interpersonal_events.0003.a.toast: "@bm_ancient_discipline_icon! Жизненная сила с поля боя разделена"
  bm_interpersonal_events.0003.b: "Забрать всю жизненную силу"
@@ -41,7 +41,7 @@
 
  # Event 4: Echoes in the Clay
  bm_interpersonal_events.0004.t: "Отголоски в глине"
- bm_interpersonal_events.0004.desc: "Голем крови неподвижно стоит в углу моего святилища; его тело, сотканное из крови, покоится в жуткой тишине. Но стоит приблизиться, как рунические вены на руках пульсируют странным гулким ритмом. Зачарованная материя оседает, отзываясь на магию крови, пронизывающую двор."
+ bm_interpersonal_events.0004.desc: "Мой голем крови стоит в углу покоев. Глина на нём засохла. Когда я подхожу ближе, знаки на его руках начинают пульсировать в такт моему сердцу. Голем привыкает к обрядам моего двора."
  bm_interpersonal_events.0004.a: "Защитить персонажа [ward_target.GetFirstName]"
  bm_interpersonal_events.0004.a.toast: "@bm_ancient_discipline_icon! Голем привязан к персонажу [ward_target.GetFirstName]"
  bm_interpersonal_events.0004.b: "Обучить голема"
@@ -64,7 +64,7 @@
 
  # Event 6: The Red Thirst
  bm_interpersonal_events.0006.t: "Красная жажда"
- bm_interpersonal_events.0006.desc: "Мои руки дрожат на холодных каменных перилах, а мучительный голод терзает меня изнутри. Многократные обряды крови опустошили мои сосуды, и каждый удар сердца персонажа [prey.GetFirstName], отзывающийся в коридоре, манит сильнее вина."
+ bm_interpersonal_events.0006.desc: "Мои руки дрожат на холодных каменных перилах, за глазами ноет. Обряды высосали из меня все силы. По коридору идёт [prey.GetFirstName], и запах крови перебивает даже пряное вино."
  bm_interpersonal_events.0006.a: "Перенести жажду"
  bm_interpersonal_events.0006.a.toast: "@bm_ancient_discipline_icon! Красная жажда перенесена"
  bm_interpersonal_events.0006.b: "Истощить персонажа [prey.GetFirstNameNoTooltip]"
@@ -77,7 +77,7 @@
 
  # Event 7: Weight of Eighty-Five Winters (Age 85+ Milestone)
  bm_interpersonal_events.0007.t: "Восемьдесят пять зим в крови"
- bm_interpersonal_events.0007.desc: "Восемьдесят пять зим прошли, не замедлив вашего шага. Десятилетия обрядов и спокойного совершенствования позволяют сосредоточиться и углубить выбранное направление магии крови."
+ bm_interpersonal_events.0007.desc: "Восемьдесят пять зим, а я ещё на ногах. За десятилетия обрядов голова осталась ясной, а рука твёрдой.\n\nКакое направление углубить?"
  bm_interpersonal_events.0007.a: "Древность (+5 опыта)"
  bm_interpersonal_events.0007.b: "Мудрость (+5 опыта)"
  bm_interpersonal_events.0007.c: "Удача (+5 опыта)"
@@ -88,7 +88,7 @@
 
  # Event 8: A Challenger in Blood
  bm_interpersonal_events.0008.t: "Вызов крови"
- bm_interpersonal_events.0008.desc: "До вашего зала доходит весть о странствующем маге в испачканном кровью дорожном плаще у ворот. [challenger.GetUIName] поднимает руку, покрытую светящимися знаками, требуя проверить, соответствует ли ваша магия крови вашей репутации."
+ bm_interpersonal_events.0008.desc: "Из ворот докладывают, что с дороги явился маг. [challenger.GetUIName] поднимает руку в шрамах и рунах и бросает мне вызов. Хочет узнать, чего стоит моя слава."
  bm_interpersonal_events.0008.a: "Сразиться с персонажем [challenger.GetFirstNameNoTooltip]"
  bm_interpersonal_events.0008.a.win: "Вы пробиваете защиту персонажа [challenger.GetFirstNameNoTooltip] и поглощаете его сущность"
  bm_interpersonal_events.0008.a.win.toast: "@bm_ancient_discipline_icon! Победа над персонажем [challenger.GetFirstNameNoTooltip]"
@@ -103,7 +103,7 @@
 
  # Event 9: Fractured Clay
  bm_interpersonal_events.0009.t: "Расколотая глина"
- bm_interpersonal_events.0009.desc: "Тонкие трещины расползаются по плечам голема [golem.GetFirstName], а между начертанными знаками сочится тёмная сукровица. Без обновления уз сила создания начнёт угасать."
+ bm_interpersonal_events.0009.desc: "Плечи голема [golem.GetFirstNamePossessive] покрываются мелкими трещинами, между вырезанными знаками сочится тёмная кровь. Если не укрепить голема новым обрядом, он начнёт разваливаться."
  bm_interpersonal_events.0009.a: "Восстановить малой жизненной силой"
  bm_interpersonal_events.0009.a.toast: "@bm_ancient_discipline_icon! Голем [golem.GetFirstName] восстановлен"
  bm_interpersonal_events.0009.b: "Восстановить силой воли"
@@ -116,7 +116,7 @@
 
  # Event 10: The Eager Acolyte
  bm_interpersonal_events.0010.t: "Ревностный послушник"
- bm_interpersonal_events.0010.desc: "[acolyte.GetFirstName] ждёт у вашего письменного стола с испачканными чернилами пальцами и неутолимой жаждой знаний. Вкусив первых тайн магии крови, [acolyte.GetSheHe] просит личного наставления, чтобы ускорить [acolyte.GetHerHis] развитие."
+ bm_interpersonal_events.0010.desc: "[acolyte.GetFirstName] топчется у моего стола. Пальцы в чернилах, честолюбия хоть отбавляй. Почувствовав силу магии крови, [acolyte.GetSheHe] просит меня лично ускорить [acolyte.GetHerHis] обучение."
  bm_interpersonal_events.0010.a: "Обучить ярости"
  bm_interpersonal_events.0010.a.toast: "@bm_ancient_discipline_icon! Персонаж [acolyte.GetFirstName] обучен ярости"
  bm_interpersonal_events.0010.b: "Обучить мудрости"
@@ -126,7 +126,7 @@
 
  # Event 11: A Century in Blood (Age 100+ Milestone)
  bm_interpersonal_events.0011.t: "Столетие в крови"
- bm_interpersonal_events.0011.desc: "Целый век миновал под вашим правлением, пока смертные современники обращались в прах. Преодолев обычный предел возраста, вы собираете знания крови, добытые за столетие, и направляете их в выбранное направление."
+ bm_interpersonal_events.0011.desc: "Прошёл целый век. Все, кто родился вместе со мной, давно стали прахом. У меня за плечами сотня лет изучения крови.\n\nКакое направление развить за счёт этих знаний?"
  bm_interpersonal_events.0011.a: "Древность (+10 опыта)"
  bm_interpersonal_events.0011.b: "Мудрость (+10 опыта)"
  bm_interpersonal_events.0011.c: "Удача (+10 опыта)"

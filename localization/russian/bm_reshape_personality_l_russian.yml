@@ -14,11 +14,13 @@
 
   bm_reshape_personality.duel.success: "Изменить личность персонажа [recipient.GetShortUINamePossessive]"
   bm_reshape_personality.duel.failure: "[recipient.GetShortUIName] сопротивляется ментальному единению"
+  bm_reshape_personality.duel.crit_failure: "[recipient.GetShortUIName] яростно сопротивляется вашему влиянию"
   bm_reshape_personality.duel.culture_success: "Изменить культуру персонажа [recipient.GetShortUINamePossessive]"
   bm_reshape_personality.duel.culture_failure: "[recipient.GetShortUIName] сопротивляется ментальному единению"
+  bm_reshape_personality.duel.culture_crit_failure: "[recipient.GetShortUIName] яростно сопротивляется вашему влиянию"
 
   bm_reshape_personality.0001.title: "Влияние на личность: удалить свойство"
-  bm_reshape_personality.0001.desc: "Прибегнув к магии крови и пожертвовав жизненной силой, мы проникаем в пульсирующий дух персонажа [recipient.GetUIName].\n\nСердце бьётся чаще, вены пылают холодным огнём, пока наше сознание смешивается с чужим. Чтобы проложить новый путь в этом характере, сначала нужно подвергнуть испытанию и смыть одну из граней его природы.\n\nКакую склонность персонажа [recipient.GetFirstName] мы попытаемся заменить?"
+  bm_reshape_personality.0001.desc: "[recipient.GetUIName] сидит напротив. Верёвки крепко держат тело на стуле. Под действием обряда дыхание мельчает, глаза расширяются. Чтобы новая привычка закрепилась в [recipient.GetHerHis] голове, придётся сначала вырвать старую.\n\nКакое свойство убрать?"
   bm_reshape_personality.0001.option_1: "Удалить [recipient_ptrait_1.GetNameNoTooltip( recipient )]"
   bm_reshape_personality.0001.option_2: "Удалить [recipient_ptrait_2.GetNameNoTooltip( recipient )]"
   bm_reshape_personality.0001.option_3: "Удалить [recipient_ptrait_3.GetNameNoTooltip( recipient )]"
@@ -28,7 +30,7 @@
   bm_reshape_personality.0001.cancel: "Назад"
 
   bm_reshape_personality.0002.title: "Влияние на личность: даровать свойство"
-  bm_reshape_personality.0002.desc: "Внутренняя сущность персонажа [recipient.GetFirstName] открыта нашей воле. Теперь предстоит битва разумов: нужно противопоставить нашу учёность и тайные знания чужой ментальной стойкости, чтобы изгнать [recipient.GetHerHis] свойство [trait_to_remove.GetNameNoTooltip( recipient )] и запечатлеть нашу натуру.\n\nКакую грань нашего духа мы внедрим в [recipient.GetHerHis] разум?"
+  bm_reshape_personality.0002.desc: "Теперь мне ясно, откуда у персонажа [recipient.GetFirstNamePossessive] свойство «[trait_to_remove.GetNameNoTooltip( recipient )]». Осталось испытать, хватит ли моей учёности, чтобы сломить [recipient.GetHerHis] сопротивление.\n\nКакое из моих свойств поставить на его место?"
   bm_reshape_personality.0002.option_1: "Даровать [actor_ptrait_1.GetNameNoTooltip( ROOT.Char )]"
   bm_reshape_personality.0002.option_2: "Даровать [actor_ptrait_2.GetNameNoTooltip( ROOT.Char )]"
   bm_reshape_personality.0002.option_3: "Даровать [actor_ptrait_3.GetNameNoTooltip( ROOT.Char )]"
@@ -44,5 +46,11 @@
   bm_reshape_personality.toast.failure.title: "Единение отражено"
   bm_reshape_personality.toast.failure.desc: "Интеллект персонажа [recipient.GetFirstName] противостоит вашей воле. [recipient.GetHerHis|U] личность остаётся прежней."
 
+  bm_reshape_personality.toast.crit_failure.title: "@bm_ancient_discipline_icon! Критическая неудача при изменении личности"
+  bm_reshape_personality.toast.crit_failure.desc: "[recipient.GetFirstName] яростно сопротивляется вашему влиянию. Вы истощены, и [recipient.GetHerHim] теперь трудно считать вашим другом."
+
   bm_reshape_personality.toast.culture_failure.title: "Единение отражено"
   bm_reshape_personality.toast.culture_failure.desc: "Культурная идентичность персонажа [recipient.GetFirstName] противостоит вашей воле. [recipient.GetHerHis|U] культура остаётся прежней."
+
+  bm_reshape_personality.toast.culture_crit_failure.title: "@bm_ancient_discipline_icon! Критическая неудача при смене культуры"
+  bm_reshape_personality.toast.culture_crit_failure.desc: "[recipient.GetFirstName] яростно сопротивляется вашей попытке сменить культуру. Вы истощены, и [recipient.GetHerHim] теперь трудно считать вашим другом."

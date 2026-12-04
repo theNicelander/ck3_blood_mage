@@ -1,4 +1,4 @@
-# russian-localization: Add complete Russian localization for main (0d6bffa)
+# russian-localization: Add complete Russian localization for Blood Mages v1.21.19
 
 ## Motivation
 
@@ -8,11 +8,11 @@
 
 ### Key changes
 
-- Cover all 2,925 English localization keys with consistent Russian terminology.
-- Align Russian UI wording with concise upstream localization and translate the new AI behavior game rules.
-- Update tooltips and remove obsolete keys.
-- Preserve Russian CK3 grammatical forms for Blodtru and match English key and section order.
+- Cover all 2,947 English localization keys with consistent Russian terminology.
+- Translate the revised rules for adept spawning, blood shrine descriptions, and Blood Magic tooltips.
+- Update event narration and preserve gender agreement for player characters.
+- Preserve Russian CK3 grammatical forms for Blóðtrú and match English key and section order.
 
 ### Other changes
 
-- Static repository and localization checks pass; in-game validation remains pending.
+- Static localization checks pass. The upstream Steam Workshop description sync check fails. In-game validation remains pending.
