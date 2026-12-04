@@ -3,102 +3,190 @@
 # --- Slot Base Modifiers ---
 bm_artifact_slot_weapon_modifier = {
 	prowess = 4
-	knight_effectiveness_mult = 0.10
+	knight_effectiveness_mult = 0.06
+	advantage = 2
 }
 
 bm_artifact_slot_regalia_modifier = {
-	monthly_piety = 0.5
-	monthly_prestige_gain_mult = 0.10
+	monthly_piety = 0.35
+	monthly_prestige_gain_mult = 0.05
+	legitimacy_gain_mult = 0.05
 }
 
 bm_artifact_slot_armor_modifier = {
 	prowess = 3
-	health = 0.25
-	epidemic_resistance = 5
+	health = 0.15
+	epidemic_resistance = 8
+	negate_health_penalty_add = 0.15
 }
 
 bm_artifact_slot_crown_modifier = {
 	diplomacy = 1
 	learning = 1
-	legitimacy_gain_mult = 0.05
+	short_reign_duration_mult = -0.10
+	vassal_limit = 5
 }
 
 bm_artifact_slot_trinket_modifier = {
-	monthly_piety = 0.25
-	monthly_lifestyle_xp_gain_mult = 0.05
+	monthly_piety = 0.2
+	stress_gain_mult = -0.04
+	character_travel_safety = 4
 }
 
-# --- Discipline Base Modifiers (Masterwork Forge) ---
+# --- Discipline Tier 1 Modifiers (Common Forge) ---
+bm_artifact_disc_radiance_common_modifier = {
+	diplomacy = 1
+	general_opinion = 2
+	monthly_diplomacy_lifestyle_xp_gain_add = 1
+}
+
+bm_artifact_disc_fury_common_modifier = {
+	martial = 1
+	prowess = 1
+	monthly_martial_lifestyle_xp_gain_add = 1
+}
+
+bm_artifact_disc_fortune_common_modifier = {
+	stewardship = 1
+	domain_tax_mult = 0.02
+	monthly_stewardship_lifestyle_xp_gain_add = 1
+}
+
+bm_artifact_disc_cunning_common_modifier = {
+	intrigue = 1
+	owned_hostile_scheme_success_chance_add = 4
+	monthly_intrigue_lifestyle_xp_gain_add = 1
+}
+
+bm_artifact_disc_wisdom_common_modifier = {
+	learning = 1
+	monthly_piety_gain_mult = 0.04
+	monthly_learning_lifestyle_xp_gain_add = 1
+}
+
+bm_artifact_disc_ancient_common_modifier = {
+	health = 0.10
+	fertility = 0.05
+	monthly_lifestyle_xp_gain_add = 1
+}
+
+# --- Discipline Tier 2 Modifiers (Masterwork Forge / Upgrade) ---
 bm_artifact_disc_radiance_modifier = {
 	diplomacy = 2
-	general_opinion = 5
-	monthly_diplomacy_lifestyle_xp_gain_add = 5
+	general_opinion = 4
+	monthly_diplomacy_lifestyle_xp_gain_add = 3
 }
 
 bm_artifact_disc_fury_modifier = {
 	martial = 2
-	prowess = 3
-	monthly_martial_lifestyle_xp_gain_add = 5
+	prowess = 2
+	monthly_martial_lifestyle_xp_gain_add = 3
 }
 
 bm_artifact_disc_fortune_modifier = {
 	stewardship = 2
-	domain_tax_mult = 0.05
-	monthly_stewardship_lifestyle_xp_gain_add = 5
+	domain_tax_mult = 0.04
+	monthly_stewardship_lifestyle_xp_gain_add = 3
 }
 
 bm_artifact_disc_cunning_modifier = {
 	intrigue = 2
-	owned_hostile_scheme_success_chance_add = 10
-	monthly_intrigue_lifestyle_xp_gain_add = 5
+	owned_hostile_scheme_success_chance_add = 7
+	monthly_intrigue_lifestyle_xp_gain_add = 3
 }
 
 bm_artifact_disc_wisdom_modifier = {
 	learning = 2
-	monthly_piety_gain_mult = 0.10
-	monthly_learning_lifestyle_xp_gain_add = 5
+	monthly_piety_gain_mult = 0.08
+	monthly_learning_lifestyle_xp_gain_add = 3
 }
 
 bm_artifact_disc_ancient_modifier = {
-	health = 0.3
-	life_expectancy = 5
-	fertility = 0.10
-	monthly_lifestyle_xp_gain_add = 5
+	health = 0.20
+	fertility = 0.08
+	monthly_lifestyle_xp_gain_add = 2
 }
 
-# --- Egill Tempered Discipline Modifiers (Illustrious Upgrade) ---
-bm_artifact_tempered_radiance_modifier = {
-	diplomacy = 3
+# --- Discipline Tier 3 Modifiers (Famed Forge / Upgrade) ---
+bm_artifact_disc_radiance_famed_modifier = {
 	diplomacy_per_piety_level = 1
-	legitimacy_gain_mult = 0.10
+	general_opinion = 6
+	monthly_diplomacy_lifestyle_xp_gain_add = 5
+	legitimacy_gain_mult = 0.05
+}
+
+bm_artifact_disc_fury_famed_modifier = {
+	martial_per_piety_level = 1
+	prowess = 3
+	monthly_martial_lifestyle_xp_gain_add = 5
+	men_at_arms_maintenance = -0.04
+}
+
+bm_artifact_disc_fortune_famed_modifier = {
+	stewardship_per_piety_level = 1
+	domain_tax_mult = 0.05
+	monthly_stewardship_lifestyle_xp_gain_add = 5
+	build_gold_cost = -0.03
+}
+
+bm_artifact_disc_cunning_famed_modifier = {
+	intrigue_per_piety_level = 1
+	owned_hostile_scheme_success_chance_add = 10
+	monthly_intrigue_lifestyle_xp_gain_add = 5
+	dread_baseline_add = 5
+}
+
+bm_artifact_disc_wisdom_famed_modifier = {
+	learning_per_piety_level = 1
+	monthly_piety_gain_mult = 0.12
+	monthly_learning_lifestyle_xp_gain_add = 5
+	stress_gain_mult = -0.05
+}
+
+bm_artifact_disc_ancient_famed_modifier = {
+	health = 0.25
+	fertility = 0.12
+	monthly_lifestyle_xp_gain_add = 4
+	stress_loss_per_piety_level = 0.03
+	monthly_dynasty_prestige_mult = 0.02
+}
+
+# --- Egill Tempered Discipline Modifiers (Illustrious Upgrade, stacks with Famed) ---
+bm_artifact_tempered_radiance_modifier = {
+	diplomacy = 1
+	legitimacy_gain_mult = 0.05
+	personal_scheme_phase_duration_add = -10
 }
 
 bm_artifact_tempered_fury_modifier = {
-	martial = 3
-	prowess = 6
-	knight_effectiveness_mult = 0.15
+	martial = 1
+	prowess = 3
+	knight_effectiveness_mult = 0.08
+	knight_limit = 1
 }
 
 bm_artifact_tempered_fortune_modifier = {
-	stewardship = 3
-	domain_tax_mult = 0.10
-	build_gold_cost = -0.10
+	stewardship = 1
+	domain_tax_mult = 0.04
+	build_gold_cost = -0.03
+	build_speed = -0.08
 }
 
 bm_artifact_tempered_cunning_modifier = {
-	intrigue = 3
-	owned_scheme_secrecy_add = 15
-	dread_baseline_add = 15
+	intrigue = 1
+	owned_scheme_secrecy_add = 10
+	hostile_scheme_phase_duration_add = -10
+	dread_baseline_add = 5
 }
 
 bm_artifact_tempered_wisdom_modifier = {
-	learning = 3
-	monthly_piety_gain_mult = 0.15
-	stress_gain_mult = -0.15
+	learning = 1
+	cultural_head_fascination_mult = 0.08
+	stress_gain_mult = -0.07
 }
 
 bm_artifact_tempered_ancient_modifier = {
-	health = 0.5
-	life_expectancy = 15
-	monthly_dynasty_prestige_mult = 0.15
+	health = 0.15
+	life_expectancy = 5
+	monthly_dynasty_prestige_mult = 0.03
 }
