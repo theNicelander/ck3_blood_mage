@@ -102,7 +102,7 @@ bm_reshape_personality.0001 = {
 		show_as_unavailable = {
 			always = yes
 		}
-		remove_character_modifier = lifeforce_modifier_major
+		blood_magic_used_major = yes
 		duel = {
 			skill = learning
 			target = scope:recipient
@@ -128,17 +128,30 @@ bm_reshape_personality.0001 = {
 					}
 				}
 			}
-			50 = {
+			35 = {
 				desc = bm_reshape_personality.duel.culture_failure
 				compare_modifier = {
 					value = scope:duel_value
-					multiplier = -2.25
-					min = -45
-					max = 45
+					multiplier = -1.65
+					min = -33
+					max = 33
 				}
 				bm_reshape_personality_failure_effect = {
 					TITLE = bm_reshape_personality.toast.culture_failure.title
 					DESC = bm_reshape_personality.toast.culture_failure.desc
+				}
+			}
+			15 = {
+				desc = bm_reshape_personality.duel.culture_crit_failure
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -0.6
+					min = -12
+					max = 12
+				}
+				bm_reshape_personality_crit_failure_effect = {
+					TITLE = bm_reshape_personality.toast.culture_crit_failure.title
+					DESC = bm_reshape_personality.toast.culture_crit_failure.desc
 				}
 			}
 		}
@@ -226,7 +239,7 @@ bm_reshape_personality.0002 = {
 		name = bm_reshape_personality.0002.option_1
 		trigger = { exists = scope:actor_ptrait_1 }
 		scope:actor_ptrait_1 = { save_scope_as = trait_to_add }
-		remove_character_modifier = lifeforce_modifier_major
+		blood_magic_used_major = yes
 		duel = {
 			skill = learning
 			target = scope:recipient
@@ -259,17 +272,30 @@ bm_reshape_personality.0002 = {
 					}
 				}
 			}
-			50 = {
+			35 = {
 				desc = bm_reshape_personality.duel.failure
 				compare_modifier = {
 					value = scope:duel_value
-					multiplier = -2.25
-					min = -45
-					max = 45
+					multiplier = -1.65
+					min = -33
+					max = 33
 				}
 				bm_reshape_personality_failure_effect = {
 					TITLE = bm_reshape_personality.toast.failure.title
 					DESC = bm_reshape_personality.toast.failure.desc
+				}
+			}
+			15 = {
+				desc = bm_reshape_personality.duel.crit_failure
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -0.6
+					min = -12
+					max = 12
+				}
+				bm_reshape_personality_crit_failure_effect = {
+					TITLE = bm_reshape_personality.toast.crit_failure.title
+					DESC = bm_reshape_personality.toast.crit_failure.desc
 				}
 			}
 		}
@@ -280,7 +306,7 @@ bm_reshape_personality.0002 = {
 		name = bm_reshape_personality.0002.option_2
 		trigger = { exists = scope:actor_ptrait_2 }
 		scope:actor_ptrait_2 = { save_scope_as = trait_to_add }
-		remove_character_modifier = lifeforce_modifier_major
+		blood_magic_used_major = yes
 		duel = {
 			skill = learning
 			target = scope:recipient
@@ -313,17 +339,30 @@ bm_reshape_personality.0002 = {
 					}
 				}
 			}
-			50 = {
+			35 = {
 				desc = bm_reshape_personality.duel.failure
 				compare_modifier = {
 					value = scope:duel_value
-					multiplier = -2.25
-					min = -45
-					max = 45
+					multiplier = -1.65
+					min = -33
+					max = 33
 				}
 				bm_reshape_personality_failure_effect = {
 					TITLE = bm_reshape_personality.toast.failure.title
 					DESC = bm_reshape_personality.toast.failure.desc
+				}
+			}
+			15 = {
+				desc = bm_reshape_personality.duel.crit_failure
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -0.6
+					min = -12
+					max = 12
+				}
+				bm_reshape_personality_crit_failure_effect = {
+					TITLE = bm_reshape_personality.toast.crit_failure.title
+					DESC = bm_reshape_personality.toast.crit_failure.desc
 				}
 			}
 		}
@@ -334,7 +373,7 @@ bm_reshape_personality.0002 = {
 		name = bm_reshape_personality.0002.option_3
 		trigger = { exists = scope:actor_ptrait_3 }
 		scope:actor_ptrait_3 = { save_scope_as = trait_to_add }
-		remove_character_modifier = lifeforce_modifier_major
+		blood_magic_used_major = yes
 		duel = {
 			skill = learning
 			target = scope:recipient
@@ -367,17 +406,30 @@ bm_reshape_personality.0002 = {
 					}
 				}
 			}
-			50 = {
+			35 = {
 				desc = bm_reshape_personality.duel.failure
 				compare_modifier = {
 					value = scope:duel_value
-					multiplier = -2.25
-					min = -45
-					max = 45
+					multiplier = -1.65
+					min = -33
+					max = 33
 				}
 				bm_reshape_personality_failure_effect = {
 					TITLE = bm_reshape_personality.toast.failure.title
 					DESC = bm_reshape_personality.toast.failure.desc
+				}
+			}
+			15 = {
+				desc = bm_reshape_personality.duel.crit_failure
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -0.6
+					min = -12
+					max = 12
+				}
+				bm_reshape_personality_crit_failure_effect = {
+					TITLE = bm_reshape_personality.toast.crit_failure.title
+					DESC = bm_reshape_personality.toast.crit_failure.desc
 				}
 			}
 		}
@@ -388,7 +440,7 @@ bm_reshape_personality.0002 = {
 		name = bm_reshape_personality.0002.option_4
 		trigger = { exists = scope:actor_ptrait_4 }
 		scope:actor_ptrait_4 = { save_scope_as = trait_to_add }
-		remove_character_modifier = lifeforce_modifier_major
+		blood_magic_used_major = yes
 		duel = {
 			skill = learning
 			target = scope:recipient
@@ -421,17 +473,30 @@ bm_reshape_personality.0002 = {
 					}
 				}
 			}
-			50 = {
+			35 = {
 				desc = bm_reshape_personality.duel.failure
 				compare_modifier = {
 					value = scope:duel_value
-					multiplier = -2.25
-					min = -45
-					max = 45
+					multiplier = -1.65
+					min = -33
+					max = 33
 				}
 				bm_reshape_personality_failure_effect = {
 					TITLE = bm_reshape_personality.toast.failure.title
 					DESC = bm_reshape_personality.toast.failure.desc
+				}
+			}
+			15 = {
+				desc = bm_reshape_personality.duel.crit_failure
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -0.6
+					min = -12
+					max = 12
+				}
+				bm_reshape_personality_crit_failure_effect = {
+					TITLE = bm_reshape_personality.toast.crit_failure.title
+					DESC = bm_reshape_personality.toast.crit_failure.desc
 				}
 			}
 		}

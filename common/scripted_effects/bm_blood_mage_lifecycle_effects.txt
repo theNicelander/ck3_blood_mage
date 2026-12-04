@@ -149,3 +149,73 @@ bm_apply_blood_mage_prevalence_retention_effect = {
 		}
 	}
 }
+
+bm_roll_spontaneous_blood_mage_effect = {
+	if = {
+		limit = { has_game_rule = bm_prevalence_everyone }
+		bm_become_blood_acolyte_effect = yes
+	}
+	else_if = {
+		limit = { has_game_rule = bm_prevalence_one_in_10 }
+		random = {
+			chance = 10
+			bm_become_blood_acolyte_effect = yes
+		}
+	}
+	else_if = {
+		limit = { has_game_rule = bm_prevalence_one_in_100 }
+		random = {
+			chance = 1
+			bm_become_blood_acolyte_effect = yes
+		}
+	}
+	else_if = {
+		limit = { has_game_rule = bm_prevalence_default }
+		random_list = {
+			1 = {
+				bm_become_blood_acolyte_effect = yes
+			}
+			499 = { }
+		}
+	}
+	else_if = {
+		limit = { has_game_rule = bm_prevalence_one_in_1000 }
+		random_list = {
+			1 = {
+				bm_become_blood_acolyte_effect = yes
+			}
+			999 = { }
+		}
+	}
+	else_if = {
+		limit = { has_game_rule = bm_prevalence_one_in_10000 }
+		random_list = {
+			1 = {
+				bm_become_blood_acolyte_effect = yes
+			}
+			9999 = { }
+		}
+	}
+}
+
+bm_grant_inherited_blood_mage_at_birth_effect = {
+	if = {
+		limit = {
+			OR = {
+				scope:mother ?= { has_trait = lifestyle_bm_archmage }
+				scope:real_father ?= { has_trait = lifestyle_bm_archmage }
+			}
+		}
+		random_list = {
+			15 = {
+				bm_become_blood_mage_tier_2_effect = yes
+			}
+			85 = {
+				bm_become_blood_acolyte_effect = yes
+			}
+		}
+	}
+	else = {
+		bm_become_blood_acolyte_effect = yes
+	}
+}

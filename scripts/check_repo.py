@@ -178,6 +178,35 @@ def check_yaml_syntax(text: str) -> list[str]:
     return issues
 
 
+ENGLISH_LOC_FORBIDDEN_RE = re.compile(
+    r"\b(?:crimson|scarlet|sanguine|vermilion|carmine|ichor|lifeblood|vitae|hemomanc[a-z]*|"
+    r"vitality|vital essence|life-essence|life essence|"
+    r"not merely|air grows thick|tendrils|superhuman|biology|neural pathways|mortal vessel)\b|"
+    r"[“”’]",
+    re.IGNORECASE,
+)
+
+
+def check_yaml_forbidden_terms(text: str) -> list[str]:
+    """
+    Check English localization values for banned blood/vitality synonyms,
+    AI-slop phrases, modernisms, and smart quotes (see localization/AGENTS.md).
+    Only inspects the quoted value so key IDs are never flagged.
+    """
+    issues = []
+    for line_num, line in enumerate(text.splitlines(), start=1):
+        m = re.match(r'^\s*[a-zA-Z0-9_.:]+:\d*\s*"(.*)"', line)
+        if not m:
+            continue
+        val = m.group(1)
+        hits = sorted({h.group(0) for h in ENGLISH_LOC_FORBIDDEN_RE.finditer(val)})
+        if hits:
+            issues.append(
+                f"Line {line_num}: Forbidden English loc term/char ({', '.join(hits)}); see localization/AGENTS.md"
+            )
+    return issues
+
+
 def check_macro_parameters(text: str) -> list[tuple[int, str]]:
     """
     Check that script/gui files do not contain unmatched '$' characters outside comments.
@@ -277,6 +306,9 @@ def check_file(path: Path, auto_fix: bool = False) -> list[str]:
         yaml_syntax_issues = check_yaml_syntax(text)
         for issue in yaml_syntax_issues:
             errors.append(issue)
+        if "english" in path.parts:
+            for issue in check_yaml_forbidden_terms(text):
+                errors.append(issue)
 
     return errors
 

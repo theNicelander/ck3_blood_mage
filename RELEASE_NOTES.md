@@ -21,6 +21,7 @@ Net player-facing changes since v1.15 (2025 baseline), grouped by feature area. 
 ## Lifeforce
 
 - Three tiers: **Minor** (health, disease resistance), **Major** (lifespan, body rituals), **Superior** (Blood Golems, capstone runes).
+- **Consistent Casting Exhaustion & Critical Failure Backlash**: Every active Lifeforce-spending spell now applies exactly 1 matching temporary negative Lifeforce exhaustion modifier on cast (with internal fuel/progression utilities like Condense/Split, Transmute, Blood Distillation, and Re-Attunement exempt). Double exhaustion stacks on failed duels are removed; standard failures incur no extra magical backlash, while Critical Failures apply distinct non-Lifeforce backlash (wounds, stress, opinion, or devotion loss).
 - **Bidirectional Condensation & Splitting**: Transmute between Lifeforce tiers in Cast Blood Magic decisions: condense Minor to Major (50 Piety, 6-mo cooldown), condense Major to Superior (100 Piety, 6-mo cooldown), split Superior into 2 Major (100 Piety, 6-mo cooldown), and split Major into 2 Minor (50 Piety, 6-mo cooldown).
 - **Specialized Lifeforce Reservoirs (Radiant, Furious, Fortunate, Cunning, Wise, Ancient Blood)**: Dedicated permanent, stackable Lifeforce reservoirs transmutable from Minor/Major reserves (replacing the separate Blood Power trait). Each stack grants `+3` native monthly Lifestyle XP (`monthly_*_lifestyle_xp_gain_add`) and wide, small bonuses without core attribute inflation: **Radiant Blood** (reign duration, legitimacy/prestige mults, Fame impact, personal scheme speed/success/cap, vassal opinion), **Furious Blood** (+1 Prowess, army/raid speed, damage, siege speed, counter eff, knight prowess scaling, piety/knight), **Fortunate Blood** (domain tax, building/district cost & speed, prosperity growth, MaA upkeep), **Cunning Blood** (hostile scheme speed/secrecy/success/caps, enemy scheme cap & discovery, dread), **Wise Blood** (piety mult, Devotion impact, XP mult, stress, language speed, knight learning scaling), and **Ancient Blood** (fertility, fertile years, positive inheritance/strengthen, inbreeding, renown mult, dynasty/attraction opinion). Convert Minor (25 Piety) or Major (50 Piety -> 3 stacks) to specialized reservoirs, reclaim to Minor (25 Piety), bestow Ancient Blood upon spouses and kin, or burn Ancient Blood during childbirth to quicken newborn awakening.
 - **Manifest Lifeforce**: four Piety tiers (250–1,500), no cooldown.
@@ -134,10 +135,12 @@ Annual pulse (3-year cooldown) for player Blood Mages:
 ## Visuals & Game Rules
 
 - Eyes progress from red to crimson, pale and white; hair bleaches to white.
-- Rules: Appearance (Off / Gradual / On), Blood Mage Prevalence, Blóðtrú Availability, Historical Starting Counties, Initiation Faith Requirements, Lore Integration (vanilla vs AGOT), and AI action toggles for Trait Drain, Memory Drain, and Grant Blood Mage (Yes / Landed Rulers Only / No).
+- Rules: Appearance (Off / Gradual / On), Blood Mage Prevalence (applies at game start, character creation, and birth), Blood Mage Spawning: Landed Only (Off / On), Player Starts as Blood Acolyte (Off / On), Blóðtrú Availability, Historical Starting Counties, Initiation Faith Requirements, Lore Integration (vanilla vs AGOT), and AI action toggles for Trait Drain, Memory Drain, and Grant Blood Mage (Yes / Landed Rulers Only / No).
 - Fully modular (`bm_` prefix), no vanilla overwrites; compatible with total conversions.
 
 ## Bugfixes
+
+- Fixed Blood Mage prevalence not spawning AI Blood Acolytes at game start, on character creation, or at birth (including inheritance) under default and low prevalence rules.
 
 - Fixed Blood Mirror ascension duel tooltips, deferred tier elevation/defeat effects to the conclusion button, and scaled the reflection's stats to match the player (+5/+10 Prowess).
 - Fixed Empower Dynasty House Covenants failing to grant house modifiers due to outdated modifier IDs.
@@ -156,6 +159,7 @@ Annual pulse (3-year cooldown) for player Blood Mages:
 
 ## Version history
 
+- v1.21.19: Spawn Blood Acolytes at game start/creation/birth per prevalence, add Landed Only and Player Start Acolyte rules, sync README.
 - v1.21.17: Standardize English UI labels (decisions, interactions, event choices, game/AI rules, toasts) to concise mechanical verbs (`Grant`, `Drain`, `Heal`, `Convert to`, `Back`).
 - v1.21.16: Polish Blood Golems (+10 base / +20 top Prowess across 5 steps at `10/30/50/70/90` XP, baldness via `bald_head`, strip commander traits, block becoming Blood Mages, concise `"Grant X"` shaping options, reusable **Enhance Blood Golem** interaction with **Replenish Golem** XP infusion, and missing `trait_track_bm_blood_golem` loc), move **Forge Blood Artifact** (5-yr CD, Learning challenge, Minor Lifeforce refund on fail) into Major Blood Magic and **Temper Blood Artifact** (Iceland/Tsushima travel plan, any Iceland county counts) into Superior Blood Magic, add **Drain Memory** prisoner notification and `winter_soldier` commander trait support, add missing Blood Mage decisions to the Situation panel, rebalance lethal duel Fury XP to `+3/+1` (non-lethal `+1/0`), and fix `error.log` warnings.
 - v1.21.15: Add AI game rules for Trait Drain, Memory Drain, and Grant Blood Mage (Yes / Landed Rulers Only / No); AI blesses itself first, favours skilled councillors, never grants Lifeforce, prefers Trait > Memory > Life drain on prisoners, and uses self buffs less often.

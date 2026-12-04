@@ -2,7 +2,7 @@
 
 bm_memory_drain_commit_cost_and_cooldown_effect = {
 	add_piety = $PIETY_COST$
-	remove_character_modifier = lifeforce_modifier_major
+	blood_magic_used_major = yes
 	add_stress = bm_memory_drain_stress_cost
 	add_character_flag = {
 		flag = bm_memory_drain_cooldown
@@ -29,7 +29,6 @@ bm_memory_drain_apply_victim_toll_effect = {
 }
 
 bm_memory_drain_fail_effect = {
-	temporary_negative_lifeforce_effect_major = yes
 	scope:recipient = {
 		add_character_flag = {
 			flag = bm_memory_drain_victim_cooldown
@@ -55,6 +54,30 @@ bm_memory_drain_fail_toast_effect = {
 		left_icon = root
 		right_icon = scope:recipient
 		bm_memory_drain_fail_effect = yes
+	}
+}
+
+bm_memory_drain_crit_fail_toast_effect = {
+	send_interface_toast = {
+		type = bm_event_toast_effect_bad
+		title = bm_memory_drain.crit_fail
+		left_icon = root
+		right_icon = scope:recipient
+		bm_memory_drain_fail_effect = yes
+		increase_wounds_no_death_effect = { REASON = magic }
+		add_stress = 35
+		if = {
+			limit = {
+				NOT = { bm_has_superior_stave_trigger = { STAVE = hulinhjalmur } }
+			}
+			scope:recipient = {
+				add_opinion = {
+					target = root
+					modifier = lifedrained_me
+					opinion = -35
+				}
+			}
+		}
 	}
 }
 
@@ -84,9 +107,19 @@ bm_memory_drain_execute_no_track_effect = {
 			}
 			bm_memory_drain_apply_victim_toll_effect = yes
 		}
-		50 = {
+		35 = {
 			desc = bm_memory_drain.fail
 			bm_memory_drain_fail_toast_effect = yes
+		}
+		15 = {
+			desc = bm_memory_drain.crit_fail
+			compare_modifier = {
+				value = scope:duel_value
+				multiplier = -1
+				min = -10
+				max = 15
+			}
+			bm_memory_drain_crit_fail_toast_effect = yes
 		}
 	}
 }
@@ -126,9 +159,19 @@ bm_memory_drain_execute_single_track_effect = {
 			}
 			bm_memory_drain_apply_victim_toll_effect = yes
 		}
-		50 = {
+		35 = {
 			desc = bm_memory_drain.fail
 			bm_memory_drain_fail_toast_effect = yes
+		}
+		15 = {
+			desc = bm_memory_drain.crit_fail
+			compare_modifier = {
+				value = scope:duel_value
+				multiplier = -1
+				min = -10
+				max = 15
+			}
+			bm_memory_drain_crit_fail_toast_effect = yes
 		}
 	}
 }
@@ -200,9 +243,19 @@ bm_memory_drain_execute_multi_track_effect = {
 			}
 			bm_memory_drain_apply_victim_toll_effect = yes
 		}
-		50 = {
+		35 = {
 			desc = bm_memory_drain.fail
 			bm_memory_drain_fail_toast_effect = yes
+		}
+		15 = {
+			desc = bm_memory_drain.crit_fail
+			compare_modifier = {
+				value = scope:duel_value
+				multiplier = -1
+				min = -10
+				max = 15
+			}
+			bm_memory_drain_crit_fail_toast_effect = yes
 		}
 	}
 }
@@ -251,9 +304,19 @@ bm_memory_drain_execute_quad_track_effect = {
 			}
 			bm_memory_drain_apply_victim_toll_effect = yes
 		}
-		50 = {
+		35 = {
 			desc = bm_memory_drain.fail
 			bm_memory_drain_fail_toast_effect = yes
+		}
+		15 = {
+			desc = bm_memory_drain.crit_fail
+			compare_modifier = {
+				value = scope:duel_value
+				multiplier = -1
+				min = -10
+				max = 15
+			}
+			bm_memory_drain_crit_fail_toast_effect = yes
 		}
 	}
 }
@@ -288,9 +351,19 @@ bm_memory_drain_execute_named_track_xp_effect = {
 			}
 			bm_memory_drain_apply_victim_toll_effect = yes
 		}
-		50 = {
+		35 = {
 			desc = bm_memory_drain.fail
 			bm_memory_drain_fail_toast_effect = yes
+		}
+		15 = {
+			desc = bm_memory_drain.crit_fail
+			compare_modifier = {
+				value = scope:duel_value
+				multiplier = -1
+				min = -10
+				max = 15
+			}
+			bm_memory_drain_crit_fail_toast_effect = yes
 		}
 	}
 }

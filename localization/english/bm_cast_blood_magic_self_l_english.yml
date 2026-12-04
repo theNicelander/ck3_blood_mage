@@ -42,12 +42,12 @@
     bm_improve_education_decision_tooltip: "Attempt to elevate your primary education trait to a higher tier"
     bm_improve_education_decision_confirm: "Upgrade Education"
     bm_improve_education_cooldown: "Recently Upgraded Education"
-    bm_improve_education_cooldown_desc: "You have recently enhanced or mastered an education trait through blood magic and must allow your neural pathways to stabilize."
+    bm_improve_education_cooldown_desc: "You have recently upgraded or mastered an education trait through blood magic and must let your head clear before trying again."
     bm_improve_education_cooldown_tt: "Has not attempted to enhance or master education in the last 2 years"
     NOT_bm_improve_education_cooldown_tt: "Has not attempted to enhance or master education in the last 2 years"
 
     bm_education_enhancement.001.title: "Upgrade Education"
-    bm_education_enhancement.001.desc: "The blood essence flows through special channels you've prepared, each inscribed with runes of knowledge and power. As you begin the ritual, you must decide which aspect of your education to enhance through blood magic. The ritual will be challenging - as your education level increases, the difficulty of further enhancement grows significantly."
+    bm_education_enhancement.001.desc: "I lay my notes beside the blood bowl and open a vein to sharpen what I already know. A novice's lessons yield easily enough; true mastery fights back.\n\nWhich study shall I push further?"
     bm_education_enhancement.001.diplomacy: "Upgrade Diplomacy"
     bm_education_enhancement.001.martial: "Upgrade Martial"
     bm_education_enhancement.001.stewardship: "Upgrade Stewardship"
@@ -56,6 +56,8 @@
     bm_education_enhancement.001.back: "Back"
     bm_education_enhancement.success: "@bm_ancient_discipline_icon! Education Upgraded"
     bm_education_enhancement.failure: "@bm_ancient_discipline_icon! Education Upgrade Failed"
+    bm_education_enhancement.crit_failure: "@bm_ancient_discipline_icon! Education Upgrade Critically Failed"
+    bm_education_master.crit_failure: "@bm_ancient_discipline_icon! Education Mastery Critically Failed"
 
     # New Education
     bm_new_education_decision: "New Education"
@@ -63,13 +65,13 @@
     bm_new_education_decision_tooltip: "Unlock a second education discipline using blood magic"
     bm_new_education_decision_confirm: "Gain Education"
     bm_new_education_cooldown: "Recently Gained New Education"
-    bm_new_education_cooldown_desc: "You have recently forged new neural pathways for an additional education discipline and must allow your mind to stabilize."
+    bm_new_education_cooldown_desc: "You have recently forced a new education discipline into your mind through blood magic and must recover before trying again."
     bm_new_education_cooldown_tt: "Has not unlocked a new education discipline in the last 2 years"
     NOT_bm_new_education_cooldown_tt: "Has not unlocked a new education discipline in the last 2 years"
 
     new_education_decision: "New Education"
     bm_education_new.001.title: "New Education"
-    bm_education_new.001.desc: "Ancient tomes open before you as you prepare the ritual space. Unlike your previous work enhancing existing knowledge, this endeavor requires breaking down mental barriers and creating entirely new structures of understanding. The blood runes you've painted on your temples pulse with anticipation; they will serve as conduits for knowledge to flood directly into your consciousness. Which unfamiliar discipline will you force your mind to embrace today?"
+    bm_education_new.001.desc: "Fresh parchment and borrowed treatises crowd my table. Sharpening an old craft is one thing; forcing an unfamiliar discipline into my skull by blood is another matter entirely.\n\nWhich study shall I take up?"
     bm_education_new.001.diplomacy: "Gain Diplomacy"
     bm_education_new.001.martial: "Gain Martial"
     bm_education_new.001.stewardship: "Gain Stewardship"
@@ -118,7 +120,7 @@
     bm_transmute_lifeforce.back: "Back"
 
     bm_transmute_lifeforce.0001.t: "Transmute Lifeforce"
-    bm_transmute_lifeforce.0001.desc: "You prepare to reshape your reserves of Lifeforce, transmuting Major Lifeforce into specialized reservoirs or reclaiming stored potency."
+    bm_transmute_lifeforce.0001.desc: "My reserves of Lifeforce sit ready to be worked. I can split Major Lifeforce into specialized reservoirs, or dissolve stored stacks back into raw reserves."
     bm_transmute_lifeforce.0001.major: "Transmute Major Lifeforce"
     bm_transmute_lifeforce.0001.reverse: "Reclaim Stored Lifeforce"
 
@@ -215,7 +217,7 @@
     bm_cast_blood_magic_minor.001.condense: "$bm_minor_condense$"
     bm_cast_blood_magic_minor.001.condense.tt: "$bm_minor_condense_tooltip$"
     bm_condense_lifeforce_toast: "@bm_ancient_discipline_icon! Lifeforce Condensed"
-    bm_condense_lifeforce_toast_desc: "You concentrated your vital essence, spending Piety to transmute [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] into [GetModifier('lifeforce_modifier_major').GetNameWithTooltip]."
+    bm_condense_lifeforce_toast_desc: "You condensed your blood reserves, spending Piety to transmute [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] into [GetModifier('lifeforce_modifier_major').GetNameWithTooltip]."
     bm_cast_blood_magic_minor.001.blood_rune_minor: "$bm_minor_blood_rune$"
     bm_cast_blood_magic_minor.001.cancel: "Back"
 
@@ -232,7 +234,7 @@
     bm_condense_major_lifeforce_cooldown_tt: "Has not condensed Major Lifeforce in the last 6 months"
     NOT_bm_condense_major_lifeforce_cooldown_tt: "Has not condensed Major Lifeforce in the last 6 months"
     bm_condense_superior_lifeforce_toast: "@bm_ancient_discipline_icon! Lifeforce Condensed"
-    bm_condense_superior_lifeforce_toast_desc: "You concentrated your vital essence, spending Piety to transmute [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] into [GetModifier('lifeforce_modifier_superior').GetNameWithTooltip]."
+    bm_condense_superior_lifeforce_toast_desc: "You condensed your blood reserves, spending Piety to transmute [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] into [GetModifier('lifeforce_modifier_superior').GetNameWithTooltip]."
     bm_major_split: "Split Lifeforce"
     bm_major_split_desc: "Dissolve a Major Lifeforce into two Minor Lifeforces."
     bm_major_split_tooltip: "Dissolve Major Lifeforce into two Minor Lifeforces."
@@ -357,7 +359,7 @@
     # Education Mastery
     bm_master_education_decision_desc: "Attempt to elevate your 4-star education into 5-star mastery."
     bm_education_master.001.title: "Master Education"
-    bm_education_master.001.desc: "You have pushed your discipline to the very brink of human understanding. By flooding your mind with Superior Lifeforce, you can crystallize your knowledge into 5-star mastery."
+    bm_education_master.001.desc: "I have pushed my craft as far as ordinary study will carry it. With Superior Lifeforce, I can drive one discipline all the way to 5-star mastery.\n\nWhich shall I finish?"
     bm_education_master.001.diplomacy: "Master Diplomacy"
     bm_education_master.001.martial: "Master Martial"
     bm_education_master.001.stewardship: "Master Stewardship"

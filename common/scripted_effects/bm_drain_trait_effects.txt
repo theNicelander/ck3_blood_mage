@@ -43,12 +43,8 @@ bm_drain_leveled_trait_effect = {
     }
 }
 
-drain_trait_failed_effects = {
-    temporary_negative_lifeforce_effect_major = yes
-}
-
 bm_trait_drain_commit_cost_and_cooldown_effect = {
-    remove_character_modifier = lifeforce_modifier_major
+    blood_magic_used_major = yes
     add_character_flag = {
         flag = bm_trait_drain_cooldown
         days = 60
@@ -64,10 +60,22 @@ bm_trait_drain_commit_cost_and_cooldown_effect = {
 bm_trait_drain_duel_fail_effects = {
     scope:recipient = { temporary_negative_recently_trait_drained = yes }
     send_interface_toast = {
+        type = bm_event_toast_effect_bad
         title = bm_trait_drain.001.fail
-        drain_trait_failed_effects = yes
         left_icon = root
         right_icon = scope:recipient
+    }
+}
+
+bm_trait_drain_duel_crit_fail_effects = {
+    scope:recipient = { temporary_negative_recently_trait_drained = yes }
+    send_interface_toast = {
+        type = bm_event_toast_effect_bad
+        title = bm_trait_drain.001.crit_fail
+        left_icon = root
+        right_icon = scope:recipient
+        increase_wounds_no_death_effect = { REASON = magic }
+        add_stress = 35
     }
 }
 
@@ -98,9 +106,20 @@ bm_trait_drain_execute_vanilla_leveled_effect = {
                 EXECUTIONER = root
             }
         }
-        50 = {
+        35 = {
+            desc = bm_trait_drain.001.fail
             modifier = { add = recipient_trait_drain_modifier_per_trait }
             bm_trait_drain_duel_fail_effects = yes
+        }
+        15 = {
+            desc = bm_trait_drain.001.crit_fail
+            compare_modifier = {
+                value = scope:duel_value
+                multiplier = -1
+                min = -10
+                max = 15
+            }
+            bm_trait_drain_duel_crit_fail_effects = yes
         }
     }
 }
@@ -137,9 +156,20 @@ bm_trait_drain_execute_single_effect = {
                 EXECUTIONER = root
             }
         }
-        50 = {
+        35 = {
+            desc = bm_trait_drain.001.fail
             modifier = { add = recipient_trait_drain_modifier_per_trait }
             bm_trait_drain_duel_fail_effects = yes
+        }
+        15 = {
+            desc = bm_trait_drain.001.crit_fail
+            compare_modifier = {
+                value = scope:duel_value
+                multiplier = -1
+                min = -10
+                max = 15
+            }
+            bm_trait_drain_duel_crit_fail_effects = yes
         }
     }
 }
@@ -180,9 +210,20 @@ bm_trait_drain_execute_single_dual_xp_effect = {
                 EXECUTIONER = root
             }
         }
-        50 = {
+        35 = {
+            desc = bm_trait_drain.001.fail
             modifier = { add = recipient_trait_drain_modifier_per_trait }
             bm_trait_drain_duel_fail_effects = yes
+        }
+        15 = {
+            desc = bm_trait_drain.001.crit_fail
+            compare_modifier = {
+                value = scope:duel_value
+                multiplier = -1
+                min = -10
+                max = 15
+            }
+            bm_trait_drain_duel_crit_fail_effects = yes
         }
     }
 }
@@ -222,9 +263,20 @@ bm_trait_drain_execute_single_purge_effect = {
                 EXECUTIONER = root
             }
         }
-        50 = {
+        35 = {
+            desc = bm_trait_drain.001.fail
             modifier = { add = recipient_trait_drain_modifier_per_trait }
             bm_trait_drain_duel_fail_effects = yes
+        }
+        15 = {
+            desc = bm_trait_drain.001.crit_fail
+            compare_modifier = {
+                value = scope:duel_value
+                multiplier = -1
+                min = -10
+                max = 15
+            }
+            bm_trait_drain_duel_crit_fail_effects = yes
         }
     }
 }
@@ -292,9 +344,20 @@ bm_trait_drain_execute_tier4_effect = {
                 EXECUTIONER = root
             }
         }
-        50 = {
+        35 = {
+            desc = bm_trait_drain.001.fail
             modifier = { add = recipient_trait_drain_modifier_per_trait }
             bm_trait_drain_duel_fail_effects = yes
+        }
+        15 = {
+            desc = bm_trait_drain.001.crit_fail
+            compare_modifier = {
+                value = scope:duel_value
+                multiplier = -1
+                min = -10
+                max = 15
+            }
+            bm_trait_drain_duel_crit_fail_effects = yes
         }
     }
 }
@@ -358,9 +421,20 @@ bm_trait_drain_execute_tier3_hist_effect = {
                 EXECUTIONER = root
             }
         }
-        50 = {
+        35 = {
+            desc = bm_trait_drain.001.fail
             modifier = { add = recipient_trait_drain_modifier_per_trait }
             bm_trait_drain_duel_fail_effects = yes
+        }
+        15 = {
+            desc = bm_trait_drain.001.crit_fail
+            compare_modifier = {
+                value = scope:duel_value
+                multiplier = -1
+                min = -10
+                max = 15
+            }
+            bm_trait_drain_duel_crit_fail_effects = yes
         }
     }
 }
