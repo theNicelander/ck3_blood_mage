@@ -4,7 +4,7 @@ Living technical specification for the Duchy Capital Blood Temple district (`bm_
 
 ## Summary
 
-4-tier Duchy Capital district (`type = duchy_capital`) designed as a playing-tall powerhouse, housing the primary Blood Temple (`2-5` sub-building slots), 6 specialized 4-tier Blood Mage sub-buildings, and 6 curated tall vanilla sub-buildings (exact 50/50 split). Constructible by duchy holders who satisfy `is_blood_mage_any_tier_trigger = yes` (Acolyte, Mage, Archmage) or `faith = { religion = religion:blodtru_religion }`. Tiers I-II are open to all governments; Tiers III-IV require a non-tribal government (`building_requirement_tribal = no`) and feudalized holding (`holding_is_feudalized = yes`).
+4-tier Duchy Capital district (`type = duchy_capital`) designed as a playing-tall powerhouse, housing the primary Blood Temple (`2-5` sub-building slots), 6 specialized 4-tier Blood Mage sub-buildings, and 8 curated tall vanilla sub-buildings. Constructible by duchy holders who satisfy `is_blood_mage_any_tier_trigger = yes` (Acolyte, Mage, Archmage) or `faith = { religion = religion:blodtru_religion }`. Tiers I-II are open to all governments; Tiers III-IV require a non-tribal government (`building_requirement_tribal = no`) and feudalized holding (`holding_is_feudalized = yes`).
 
 ## Spec
 
@@ -32,7 +32,7 @@ All 6 lines share identical construction costs (`expensive_building_tier_3_cost`
 
 ### Shared Vanilla Sub-Buildings
 
-`bm_blood_temple_district` exposes 6 curated, `district_level_requirement`-safe vanilla tall sub-building lines: `royal_forest_01`, `military_academy_01`, `reckoning_school_01`, `colonization_office_01`, `courts_of_commons_01`, `exchequer_01`.
+`bm_blood_temple_district` exposes 8 curated, `district_level_requirement`-safe vanilla tall sub-building lines: `royal_forest_01`, `military_academy_01`, `pilgrimage_office_01`, `colonization_office_01`, `courts_of_commons_01`, `exchequer_01`, `survey_office_01`, `almonry_general_01`.
 
 ## Where
 
