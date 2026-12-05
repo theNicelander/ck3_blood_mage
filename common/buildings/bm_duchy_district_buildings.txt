@@ -1,7 +1,7 @@
 ﻿##########
 # Blood Temple District Sub-Buildings (CK3 1.21)
 # 6 specialized Blood Mage sub-building lines (4 tiers each),
-# buildable inside bm_blood_temple_district (max 4 slots at T4).
+# buildable inside bm_blood_temple_district (max 5 slots at T4).
 ##########
 
 #######################
@@ -557,11 +557,11 @@ bm_blood_academy_04 = {
 	}
 }
 
-###############################
-### HALL OF BLOOD ANCESTORS ###
-###############################
+#####################
+### BLOOD BASTION ###
+#####################
 
-bm_blood_ancestors_hall_01 = {
+bm_blood_bastion_01 = {
 	construction_time = 365
 
 	can_construct_showing_failures_only = {
@@ -583,21 +583,22 @@ bm_blood_ancestors_hall_01 = {
 
 	cost_gold = expensive_building_tier_3_cost
 
-	character_modifier = {
-		monthly_dynasty_prestige = 0.25
-		monthly_dynasty_prestige_mult = 0.05
-		legitimacy_gain_mult = 0.05
-		monthly_legitimacy_add = 0.05
+	duchy_capital_county_modifier = {
+		additional_fort_level = 1
+		defender_holding_advantage = 3
+		garrison_size = 0.15
+		supply_limit_mult = 0.15
+		monthly_control_change_at_war_add = 0.15
 	}
 
-	next_building = bm_blood_ancestors_hall_02
+	next_building = bm_blood_bastion_02
 
-	type_icon = "regular_buildings/funerary_complexes.dds"
+	type_icon = "duchy_buildings/march.dds"
 
 	flag = duchy_building
 
 	ai_value = {
-		base = 75
+		base = 80
 		modifier = {
 			factor = 2
 			scope:holder.capital_province = this
@@ -605,7 +606,7 @@ bm_blood_ancestors_hall_01 = {
 	}
 }
 
-bm_blood_ancestors_hall_02 = {
+bm_blood_bastion_02 = {
 	construction_time = 545
 	district_level_requirement = 2
 
@@ -628,21 +629,22 @@ bm_blood_ancestors_hall_02 = {
 
 	cost_gold = expensive_building_tier_4_cost
 
-	character_modifier = {
-		monthly_dynasty_prestige = 0.50
-		monthly_dynasty_prestige_mult = 0.10
-		legitimacy_gain_mult = 0.10
-		monthly_legitimacy_add = 0.10
+	duchy_capital_county_modifier = {
+		additional_fort_level = 2
+		defender_holding_advantage = 6
+		garrison_size = 0.30
+		supply_limit_mult = 0.30
+		monthly_control_change_at_war_add = 0.30
 	}
 
-	next_building = bm_blood_ancestors_hall_03
+	next_building = bm_blood_bastion_03
 
-	type_icon = "regular_buildings/funerary_complexes.dds"
+	type_icon = "duchy_buildings/march.dds"
 
 	flag = duchy_building
 
 	ai_value = {
-		base = 75
+		base = 80
 		modifier = {
 			factor = 2
 			scope:holder.capital_province = this
@@ -650,7 +652,7 @@ bm_blood_ancestors_hall_02 = {
 	}
 }
 
-bm_blood_ancestors_hall_03 = {
+bm_blood_bastion_03 = {
 	construction_time = 730
 	district_level_requirement = 3
 
@@ -673,21 +675,22 @@ bm_blood_ancestors_hall_03 = {
 
 	cost_gold = expensive_building_tier_4_cost
 
-	character_modifier = {
-		monthly_dynasty_prestige = 0.75
-		monthly_dynasty_prestige_mult = 0.15
-		legitimacy_gain_mult = 0.15
-		monthly_legitimacy_add = 0.15
+	duchy_capital_county_modifier = {
+		additional_fort_level = 3
+		defender_holding_advantage = 9
+		garrison_size = 0.45
+		supply_limit_mult = 0.45
+		monthly_control_change_at_war_add = 0.45
 	}
 
-	next_building = bm_blood_ancestors_hall_04
+	next_building = bm_blood_bastion_04
 
-	type_icon = "regular_buildings/funerary_complexes.dds"
+	type_icon = "duchy_buildings/march.dds"
 
 	flag = duchy_building
 
 	ai_value = {
-		base = 75
+		base = 80
 		modifier = {
 			factor = 2
 			scope:holder.capital_province = this
@@ -695,7 +698,7 @@ bm_blood_ancestors_hall_03 = {
 	}
 }
 
-bm_blood_ancestors_hall_04 = {
+bm_blood_bastion_04 = {
 	construction_time = 910
 	district_level_requirement = 4
 
@@ -718,19 +721,20 @@ bm_blood_ancestors_hall_04 = {
 
 	cost_gold = expensive_building_tier_5_cost
 
-	character_modifier = {
-		monthly_dynasty_prestige = 1.0
-		monthly_dynasty_prestige_mult = 0.20
-		legitimacy_gain_mult = 0.20
-		monthly_legitimacy_add = 0.20
+	duchy_capital_county_modifier = {
+		additional_fort_level = 4
+		defender_holding_advantage = 12
+		garrison_size = 0.60
+		supply_limit_mult = 0.60
+		monthly_control_change_at_war_add = 0.60
 	}
 
-	type_icon = "regular_buildings/funerary_complexes.dds"
+	type_icon = "duchy_buildings/march.dds"
 
 	flag = duchy_building
 
 	ai_value = {
-		base = 75
+		base = 80
 		modifier = {
 			factor = 2
 			scope:holder.capital_province = this
@@ -765,10 +769,12 @@ bm_blood_basin_01 = {
 	cost_gold = expensive_building_tier_3_cost
 
 	duchy_capital_county_modifier = {
-		prosperity_growth = 0.15
-		prosperity_growth_factor = 0.05
-		control_baseline_add = 3
-		monthly_control_change_when_below_baseline_add = 0.15
+		prosperity_growth = 0.20
+		prosperity_growth_factor = 0.08
+		control_baseline_add = 5
+		monthly_control_change_when_below_baseline_add = 0.20
+		province_size_baseline_add = 15
+		monthly_province_size_change_when_below_baseline_add = 0.10
 	}
 
 	next_building = bm_blood_basin_02
@@ -778,7 +784,7 @@ bm_blood_basin_01 = {
 	flag = duchy_building
 
 	ai_value = {
-		base = 80
+		base = 90
 		modifier = {
 			factor = 2
 			scope:holder.capital_province = this
@@ -810,10 +816,12 @@ bm_blood_basin_02 = {
 	cost_gold = expensive_building_tier_4_cost
 
 	duchy_capital_county_modifier = {
-		prosperity_growth = 0.30
-		prosperity_growth_factor = 0.10
-		control_baseline_add = 6
-		monthly_control_change_when_below_baseline_add = 0.30
+		prosperity_growth = 0.40
+		prosperity_growth_factor = 0.15
+		control_baseline_add = 10
+		monthly_control_change_when_below_baseline_add = 0.40
+		province_size_baseline_add = 30
+		monthly_province_size_change_when_below_baseline_add = 0.20
 	}
 
 	next_building = bm_blood_basin_03
@@ -823,7 +831,7 @@ bm_blood_basin_02 = {
 	flag = duchy_building
 
 	ai_value = {
-		base = 80
+		base = 90
 		modifier = {
 			factor = 2
 			scope:holder.capital_province = this
@@ -855,10 +863,12 @@ bm_blood_basin_03 = {
 	cost_gold = expensive_building_tier_4_cost
 
 	duchy_capital_county_modifier = {
-		prosperity_growth = 0.50
-		prosperity_growth_factor = 0.15
-		control_baseline_add = 10
-		monthly_control_change_when_below_baseline_add = 0.50
+		prosperity_growth = 0.65
+		prosperity_growth_factor = 0.22
+		control_baseline_add = 15
+		monthly_control_change_when_below_baseline_add = 0.65
+		province_size_baseline_add = 50
+		monthly_province_size_change_when_below_baseline_add = 0.35
 	}
 
 	next_building = bm_blood_basin_04
@@ -868,7 +878,7 @@ bm_blood_basin_03 = {
 	flag = duchy_building
 
 	ai_value = {
-		base = 80
+		base = 90
 		modifier = {
 			factor = 2
 			scope:holder.capital_province = this
@@ -900,10 +910,12 @@ bm_blood_basin_04 = {
 	cost_gold = expensive_building_tier_5_cost
 
 	duchy_capital_county_modifier = {
-		prosperity_growth = 0.75
-		prosperity_growth_factor = 0.25
-		control_baseline_add = 15
-		monthly_control_change_when_below_baseline_add = 0.75
+		prosperity_growth = 1.00
+		prosperity_growth_factor = 0.30
+		control_baseline_add = 20
+		monthly_control_change_when_below_baseline_add = 1.00
+		province_size_baseline_add = 75
+		monthly_province_size_change_when_below_baseline_add = 0.50
 	}
 
 	type_icon = "duchy_buildings/megalith.dds"
@@ -911,7 +923,7 @@ bm_blood_basin_04 = {
 	flag = duchy_building
 
 	ai_value = {
-		base = 80
+		base = 90
 		modifier = {
 			factor = 2
 			scope:holder.capital_province = this
@@ -920,10 +932,10 @@ bm_blood_basin_04 = {
 }
 
 #####################
-### RITUAL VAULTS ###
+### BLOOD FOUNDRY ###
 #####################
 
-bm_ritual_vaults_01 = {
+bm_blood_foundry_01 = {
 	construction_time = 365
 
 	can_construct_showing_failures_only = {
@@ -945,21 +957,22 @@ bm_ritual_vaults_01 = {
 
 	cost_gold = expensive_building_tier_3_cost
 
-	character_modifier = {
-		monthly_piety = 0.5
-		monthly_piety_gain_mult = 0.05
-		monthly_piety_gain_per_knight_add = 0.04
-		dread_baseline_add = 5
+	duchy_capital_county_modifier = {
+		build_gold_cost = -0.05
+		build_speed = -0.05
+		district_build_gold_cost = -0.05
+		district_build_speed = -0.05
+		all_tax_mult = 0.05
 	}
 
-	next_building = bm_ritual_vaults_02
+	next_building = bm_blood_foundry_02
 
-	type_icon = "regular_buildings/execution_site.dds"
+	type_icon = "old_buildings/quarries.dds"
 
 	flag = duchy_building
 
 	ai_value = {
-		base = 75
+		base = 85
 		modifier = {
 			factor = 2
 			scope:holder.capital_province = this
@@ -967,7 +980,7 @@ bm_ritual_vaults_01 = {
 	}
 }
 
-bm_ritual_vaults_02 = {
+bm_blood_foundry_02 = {
 	construction_time = 545
 	district_level_requirement = 2
 
@@ -990,21 +1003,22 @@ bm_ritual_vaults_02 = {
 
 	cost_gold = expensive_building_tier_4_cost
 
-	character_modifier = {
-		monthly_piety = 1.0
-		monthly_piety_gain_mult = 0.10
-		monthly_piety_gain_per_knight_add = 0.08
-		dread_baseline_add = 10
+	duchy_capital_county_modifier = {
+		build_gold_cost = -0.10
+		build_speed = -0.10
+		district_build_gold_cost = -0.10
+		district_build_speed = -0.10
+		all_tax_mult = 0.10
 	}
 
-	next_building = bm_ritual_vaults_03
+	next_building = bm_blood_foundry_03
 
-	type_icon = "regular_buildings/execution_site.dds"
+	type_icon = "old_buildings/quarries.dds"
 
 	flag = duchy_building
 
 	ai_value = {
-		base = 75
+		base = 85
 		modifier = {
 			factor = 2
 			scope:holder.capital_province = this
@@ -1012,7 +1026,7 @@ bm_ritual_vaults_02 = {
 	}
 }
 
-bm_ritual_vaults_03 = {
+bm_blood_foundry_03 = {
 	construction_time = 730
 	district_level_requirement = 3
 
@@ -1035,21 +1049,22 @@ bm_ritual_vaults_03 = {
 
 	cost_gold = expensive_building_tier_4_cost
 
-	character_modifier = {
-		monthly_piety = 1.5
-		monthly_piety_gain_mult = 0.15
-		monthly_piety_gain_per_knight_add = 0.12
-		dread_baseline_add = 15
+	duchy_capital_county_modifier = {
+		build_gold_cost = -0.15
+		build_speed = -0.15
+		district_build_gold_cost = -0.15
+		district_build_speed = -0.15
+		all_tax_mult = 0.18
 	}
 
-	next_building = bm_ritual_vaults_04
+	next_building = bm_blood_foundry_04
 
-	type_icon = "regular_buildings/execution_site.dds"
+	type_icon = "old_buildings/quarries.dds"
 
 	flag = duchy_building
 
 	ai_value = {
-		base = 75
+		base = 85
 		modifier = {
 			factor = 2
 			scope:holder.capital_province = this
@@ -1057,7 +1072,7 @@ bm_ritual_vaults_03 = {
 	}
 }
 
-bm_ritual_vaults_04 = {
+bm_blood_foundry_04 = {
 	construction_time = 910
 	district_level_requirement = 4
 
@@ -1080,19 +1095,20 @@ bm_ritual_vaults_04 = {
 
 	cost_gold = expensive_building_tier_5_cost
 
-	character_modifier = {
-		monthly_piety = 2.0
-		monthly_piety_gain_mult = 0.25
-		monthly_piety_gain_per_knight_add = 0.18
-		dread_baseline_add = 20
+	duchy_capital_county_modifier = {
+		build_gold_cost = -0.20
+		build_speed = -0.20
+		district_build_gold_cost = -0.20
+		district_build_speed = -0.20
+		all_tax_mult = 0.25
 	}
 
-	type_icon = "regular_buildings/execution_site.dds"
+	type_icon = "old_buildings/quarries.dds"
 
 	flag = duchy_building
 
 	ai_value = {
-		base = 75
+		base = 85
 		modifier = {
 			factor = 2
 			scope:holder.capital_province = this
