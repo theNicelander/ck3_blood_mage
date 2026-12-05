@@ -117,6 +117,90 @@ bm_blood_artifact.0002 = {
 	}
 }
 
+# Step 2a: Select Forged Blood Artifact to Upgrade (Common -> Masterwork -> Famed)
+bm_blood_artifact.0005 = {
+	type = character_event
+	title = bm_blood_artifact.0005.title
+	desc = bm_blood_artifact.0005.desc
+	theme = witchcraft
+	override_icon = {
+		reference = "gfx/interface/icons/bm_blood_magic_icon.dds"
+	}
+
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+
+	immediate = {
+		hidden_effect = {
+			every_character_artifact = {
+				limit = {
+					has_variable = bm_is_forged_blood_artifact
+					OR = {
+						rarity = common
+						rarity = masterwork
+					}
+				}
+				if = {
+					limit = { NOT = { exists = scope:bm_upg_opt_1 } }
+					save_scope_as = bm_upg_opt_1
+				}
+				else_if = {
+					limit = { NOT = { exists = scope:bm_upg_opt_2 } }
+					save_scope_as = bm_upg_opt_2
+				}
+				else_if = {
+					limit = { NOT = { exists = scope:bm_upg_opt_3 } }
+					save_scope_as = bm_upg_opt_3
+				}
+				else_if = {
+					limit = { NOT = { exists = scope:bm_upg_opt_4 } }
+					save_scope_as = bm_upg_opt_4
+				}
+				else_if = {
+					limit = { NOT = { exists = scope:bm_upg_opt_5 } }
+					save_scope_as = bm_upg_opt_5
+				}
+			}
+		}
+	}
+
+	option = {
+		name = bm_blood_artifact.0005.opt1
+		trigger = { exists = scope:bm_upg_opt_1 }
+		bm_upgrade_blood_artifact_effect = { ARTIFACT = scope:bm_upg_opt_1 }
+	}
+
+	option = {
+		name = bm_blood_artifact.0005.opt2
+		trigger = { exists = scope:bm_upg_opt_2 }
+		bm_upgrade_blood_artifact_effect = { ARTIFACT = scope:bm_upg_opt_2 }
+	}
+
+	option = {
+		name = bm_blood_artifact.0005.opt3
+		trigger = { exists = scope:bm_upg_opt_3 }
+		bm_upgrade_blood_artifact_effect = { ARTIFACT = scope:bm_upg_opt_3 }
+	}
+
+	option = {
+		name = bm_blood_artifact.0005.opt4
+		trigger = { exists = scope:bm_upg_opt_4 }
+		bm_upgrade_blood_artifact_effect = { ARTIFACT = scope:bm_upg_opt_4 }
+	}
+
+	option = {
+		name = bm_blood_artifact.0005.opt5
+		trigger = { exists = scope:bm_upg_opt_5 }
+		bm_upgrade_blood_artifact_effect = { ARTIFACT = scope:bm_upg_opt_5 }
+	}
+
+	option = {
+		name = bm_blood_artifact.back
+	}
+}
+
 # Step 2b: Choose Travel Destination for Egill's Tempering Trial
 bm_blood_artifact.0009 = {
 	type = character_event
@@ -186,6 +270,7 @@ bm_blood_artifact.0010 = {
 			every_character_artifact = {
 				limit = {
 					has_variable = bm_is_forged_blood_artifact
+					rarity = famed
 					NOT = { has_variable = bm_artifact_tempered }
 				}
 				if = {
