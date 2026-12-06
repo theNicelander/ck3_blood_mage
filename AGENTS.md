@@ -27,6 +27,7 @@ Pure script, loc, gfx; no build. Vanilla ref: `/Users/clarabotet/Petur/ck3-full`
 
 - Use em-dashes (`U+2014`) in any tracked file (`scripts/check_em_dashes.py` blocks commits; use commas, colons, semicolons, parentheses, or ` - `).
 - Edit `descriptor.mod` (`name`, `remote_file_id`, `version`), `.env`, `*.vdf`, or add `replace_path`.
+- Edit sibling versioned mod folders (`ck3_blood_mage_119`, `ck3_blood_mage_121`, etc.) directly: always edit only the base git repo (`ck3_blood_mage`); versioned folders are auto-synced via pre-commit.
 - Delete third-party compat code (AGOT, Blood of Numenor) unasked, or reference other-mod keys unguarded (`has_global_variable = AGOT_is_loaded` or doctrine params).
 - Commit/push to `main` (always run `git branch --show-current` right before committing/pushing; if on `main` or detached `HEAD`, fetch and branch off `origin/main`: `git fetch origin main && git checkout -b v1.21.<N+1> origin/main`).
 - Blanket stage (`git add .`, `-A`, `commit -a`): parallel agents share tree.
