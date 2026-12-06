@@ -1,58 +1,43 @@
-Current version of the mod is 1.21.20 compatible with game versions 1.19, 1.20 and 1.21 
+Compatible with CK3 **1.19 - 1.21** (maybe earlier, haven't tested).
 
-A key principle of the mod is maximum compatibility. One basegame concept overwritten, so is compatible with all mods. 
+Compatible with all mods + has built-in support for **AGOT**, **EK2**, **LOTR**, and a couple of others (suggestions welcome!).
 
-# Overview
+# Blood Mage
 
-Blood Mages drain **Lifeforce** from others. Lifeforce is used to extend life and cast blood magic to heal, bless, absorb traits, and more.
+Blood Mages drain **Lifeforce** from others. Lifeforce is used to extend lifespan and cast blood magic. Magic can heal, bless, **absorb traits** (select genetic/commander/lifestyle traits), and more.
 
-Blood Mages that manage lifeforce well **can live forever**, BUT THEY ARE NOT IMMORTAL. They can still be assassinated, killed in combat or by illness, or by running out of lifeforce.
+Blood Mages that manage lifeforce well **could live forever** but in practise are NOT IMMORTAL. They can still be assassinated, killed in combat or by illness, or by running out of lifeforce.
 
-### This mod is for you if:
+## Trait
 
-- You love playing a **single character** for **a long time**, without being completely immortal
-- You want to get and level up **genetic traits** and  **lifestyle traits** in a way that feels part of the game (intelligent, beautiful, poet, berserker etc) 
-- You like mods that avoid overwriting base game files, so are **maximum compatible** with other mod
-- You like overhaul mods like AGOT / EK2 / LOTR (some traits can be drained)
+Blood Mages trait has 3 tiers: **Acolyte**, **Mage**, and **Archmage**.
 
-COMPATIBILITY: Only vanilla file overwritten, is that Max Piety devotion level is now 8 for all governments (not just Mandala). Character still needs traits that increase max devotion level above the standard 5.
+Each tier has six tracks. Gain experience using related abilities, for example:
 
-# Blood Mage Tiers and Specialisation
-
-Blood Mages progress through three tiers: **Blood Acolyte**, **Blood Mage**, and **Blood Archmage**.
-
-Each tier has six tracks, gaining skills and experience as you use related abilities:
-
-- **Ancient**: Live a long time (1xp / year) +
+- **Ancient**: Live a long time (1xp / year)
 - **Radiance** (diplomacy): Healing/blessing magic
-- **Fortune** (stewardship): Improve others
+- **Fortune** (stewardship): Improve Bloodline & Covenants
 - **Wisdom** (learning): Improve yourself
-- **Cunning** (intrigue): Drain others
+- **Cunning** (intrigue): Drain & curse others
 - **Fury** (martial): Fight in battles & duels
 
-Maxing all tracks, and going from Accolyte to Archmage, may take over 100 years, tens of thousands of piety, so stats reflect that.
+Maxing all tracks, and going from Accolyte to Archmage, may take over century, tens of thousands of piety, so stats reflect that.
 
-A fully maxed Archmage, has max Devotion level 8 (like mandala)
+# Lifeforce
 
-# Lifeforce System
+**Lifeforce** is the core resource for Blood Mages, mainly gained through draining other characters (prisoners/courtiers), or by winning battles and duels, as an example.
 
-**Lifeforce** is the fundamental resource for Blood Mages, primarily gained through draining other characters such as prisoners or courtiers, or by winning battles and duels. Other ways do exist, but you'll have to discover those.
+**Lifeforce** comes in 3 levels that provide increased lifespan, disease resistance and health:
 
-Using magic uses up Lifeforce, and grants a temporary negative **Lifeforce** modifier.
+- **Minor Lifeforce**: Needed for simple magic
+- **Major Lifeforce**: Required for most magic
+- **Superior Lifeforce**: Hard to get and used for very powerful magic.
 
-### Lifeforce comes in three levels
+You can condense or split **Lifeforce** between tiers, burn it for piety or transmute into **Specialized Lifeforces** (Radiant, Furious, Fortunate, Cunning, Wise, and Ancient Blood).
 
-All provide increased lifespan, disease resistance and health:
+Casting Blood Magic costs **Piety** and **Lifeforce**, and temporarily decreases lifespan/health.
 
-- **Minor Lifeforce**: Smaller bonuses, used for less potent magic
-- **Major Lifeforce**: Significant bonuses, required for powerful rituals
-- **Superior Lifeforce**: Top-tier bonuses, needed for Blood Golems, apex rituals and tempering Blood Artifacts
-
-You can condense or split Lifeforce between tiers, burn it for emergency piety
-
-You can also transmute Major Lifeforce into six **Specialized Lifeforces** (Radiant, Furious, Fortunate, Cunning, Wise, and Ancient Blood).
-
-# Blood Magic Abilities
+# Blood Magic
 
 Blood Mages can use Lifeforce through a dedicated **Blood Magic** Situation panel, decisions, and character interactions:
 
