@@ -47,7 +47,7 @@ NAME_119 = "[1.19] Blood Mages [Nicelander]"
 NAME_121 = "[1.21] Blood Mages [Nicelander]"
 
 BASE_TAGS = [
-    "Alternate History",
+    "Alternative History",
     "Character Interactions",
     "Character Focuses",
     "Decisions",
