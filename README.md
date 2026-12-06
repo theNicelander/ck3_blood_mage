@@ -61,7 +61,7 @@ Blood Mages can adopt a regional blood faith based on culture: **Blóðtrú** (E
 
 # Icelander Culture
 
-Playable North Germanic culture in Iceland (on by default, toggleable via game rule) with equal martial custom, Icelandic saga names, and two custom traditions: **Alþingi Commonwealth** and **Verbúðir**.
+Playable Icelandic culture (on by default, toggleable via game rule) with equal martial custom, modern Icelandic names, and two custom traditions: **Alþingi Commonwealth** and **Verbúðir**.
 
 # Game Rules
 
@@ -69,7 +69,7 @@ Includes game rules to tune prevalence, visuals, faiths, starting Blood Mages, a
 
 # Getting Started
 
-There are several ways to gain the Blood Mage trait:
+There are many ways to gain the Blood Mage trait:
 
 - Select **Blood Acolyte**, **Blood Mage**, or **Blood Archmage** at character creation
 - Travel to **Reykjavik** or **Tsushima** and duel **[Egill Skallagrímsson](https://en.wikipedia.org/wiki/Egill_Skallagr%C3%ADmsson)**
@@ -83,7 +83,7 @@ There are several ways to gain the Blood Mage trait:
 
 The mod doesn't overwrite any base game files (exception global max piety level 8), so it should be compatible with most other mods. It's save game compatible, so can be added anytime.
 
-Tested on **CK3 1.21**. Has in-built compatibility with these mods:
+Tested on **CK3 1.21 / 1.19**. Has in-built compatibility with these mods:
 
 - **[AGOT](https://steamcommunity.com/sharedfiles/filedetails/?id=2962333032)**: Dragon Dreams, Greensight, Dragonblood, etc
 - **[LotR: Realms in Exile](https://steamcommunity.com/sharedfiles/filedetails/?id=2291024373)**: Blood of Númenor, Skinchanger, Sorcerer, Light of the Two Trees, etc
