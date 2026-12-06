@@ -391,7 +391,7 @@ def build_readme_for_edition(repo_readme: str, edition: str) -> str:
         tested = "Tested on **CK3 1.19**."
     elif edition == "121":
         banner = (
-            f"This is the **CK3 1.21** edition (includes Blood Faiths and Blood Temple Districts). "
+            f"This is the **CK3 1.21** edition. "
             f"[Click here for the CK3 1.19 edition]({URL_119})."
         )
         tested = "Tested on **CK3 1.21**."
