@@ -1,4 +1,4 @@
-Compatible with CK3 **1.19 - 1.21** (maybe earlier, haven't tested).
+Available in two editions: **CK3 1.19** ([Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3470491478)) and **CK3 1.21** ([Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=PLACEHOLDER_121_ID)).
 
 Compatible with all mods + has built-in support for **AGOT**, **EK2**, **LOTR**, and a couple of others (suggestions welcome!).
 
