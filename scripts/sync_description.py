@@ -165,7 +165,8 @@ def main() -> int:
     if desc_path.is_file() and desc_path.read_text(encoding="utf-8") == expected:
         return 0
 
-    desc_path.write_text(expected, encoding="utf-8", newline="\n")
+    with desc_path.open("w", encoding="utf-8", newline="\n") as f:
+        f.write(expected)
     print(f"Updated {desc_path.relative_to(repo_root)} from {readme_path.relative_to(repo_root)}.")
     return 0
 
