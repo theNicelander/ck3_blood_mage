@@ -17,7 +17,7 @@ Accessed through the **Blood Magic** Situation panel, decisions, and character i
   - **Blood Pit Duel**: Challenge strong prisoners to single combat
   - **Captive Brokers**: Buy captives for draining or duelling
 - **Men-at-Arms**: Recruit piety-maintained **Blood Berserkers** and **Blood-Bound Behemoths**
-- **Blood Artifacts**: Forge Blood Artifacts, then travel to Iceland or Tsushima to duel **Egill Skallagrímsson** and improve them
+- **Blood Artifacts**: Forge Blood Artifacts, then travel to Iceland or Tsushima to duel **[Egill Skallagrímsson](https://en.wikipedia.org/wiki/Egill_Skallagr%C3%ADmsson)** and improve them
 - **Blood Golems**: Create Blood Golems, enhance their traits at the cost of piety, and feed them Lifeforce
 - **Trait & Memory Draining**: Drain good congenital traits from prisoners (beauty, intelligence, physique, giant, fecund, strong, shrewd), **Drain Blood Memory** (commander and lifestyle traits), manifest them, or remove bad congenital traits. Also supports draining special traits and memories from supported overhaul mods (see [Compatibility](README.md#compatibility))
 - **Curses & Character Interactions**: Cast blood curses on enemies, reshape personality traits, adopt lowborn courtiers into your dynasty, or grant positive traits to your spouse and kin

@@ -47,7 +47,7 @@ Cast Blood Magic through the **Blood Magic** Situation panel, decisions, and cha
 - **Blood Runes**: Inscribe 3-tier runes for passive Lifeforce, unlocking five Icelandic **Galdrastafir** staves
 - **Healing**: Cure wounds, illnesses, plagues, stress vices, old-age traits, and Lifedrain
 - **Men-at-Arms**: Recruit piety-maintained **Blood Berserkers** and **Blood-Bound Behemoths**
-- **Blood Artifacts**: Forge Blood Artifacts and travel to Iceland or Tsushima to duel **Egill Skallagrímsson** to improve them
+- **Blood Artifacts**: Forge Blood Artifacts and travel to Iceland or Tsushima to duel **[Egill Skallagrímsson](https://en.wikipedia.org/wiki/Egill_Skallagr%C3%ADmsson)** to improve them
 - **Blood Golems**: Create Blood Golems, enhance their traits with piety, and feed them Lifeforce
 - **Trait & Memory Draining**: Drain or manifest good congenital traits (beauty, intelligence, physique, giant, fecund, strong, shrewd), commander/lifestyle traits (**Drain Blood Memory**), or remove bad congenital traits
 - **Buildings**: Build **Blood Temple Districts** and **Blood Shrines**
@@ -72,7 +72,7 @@ Includes game rules to tune prevalence, visuals, faiths, starting Blood Mages, a
 There are several ways to gain the Blood Mage trait:
 
 - Select **Blood Acolyte**, **Blood Mage**, or **Blood Archmage** at character creation
-- Travel to **Reykjavik** or **Tsushima** and duel **Egill Skallagrímsson**
+- Travel to **Reykjavik** or **Tsushima** and duel **[Egill Skallagrímsson](https://en.wikipedia.org/wiki/Egill_Skallagr%C3%ADmsson)**
 - Ask a Blood Mage friend, lover, soulmate, or liege to grant you the power
 - Convert from Witch to Blood Mage (player only)
 - Join a Blood Faith (or a witchcraft-accepting faith via game rule) and complete the initiation ritual, or awaken via your house's **Covenant of Initiation**
