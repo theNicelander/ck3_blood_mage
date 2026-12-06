@@ -19,7 +19,7 @@ description: >-
 - Build both editions + `.mod` + cross-linked `README.md` / `description.txt`:
   `python3 scripts/build_editions.py` (or `--only 119` / `--only 121`)
 - Validate 1.19 output against `scripts/vanilla_119_definitions.json`:
-  `python3 scripts/check_119_compat.py`
+  `python3 scripts/check_119_compat.py` (or `--build-tmp` for hermetic temp-dir verification; runs automatically in pre-commit hook `check-ck3-119-compat`).
 
 ## Declarative `compat_119` Rules
 

@@ -4,10 +4,13 @@
 from __future__ import annotations
 
 import argparse
+import contextlib
+import io
 import json
 from pathlib import Path
 import re
 import sys
+import tempfile
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
@@ -141,20 +144,7 @@ def check_all_modifiers_exist_in_119(mod_dir: Path) -> list[str]:
     return errors
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description="Validate generated CK3 1.19 edition.")
-    parser.add_argument(
-        "target",
-        type=Path,
-        nargs="?",
-        default=None,
-        help="Path to ck3_blood_mage_119 folder (default: ../ck3_blood_mage_119).",
-    )
-    args = parser.parse_args()
-
-    repo_root = Path(__file__).resolve().parent.parent
-    mod_dir = args.target if args.target else (repo_root.parent / "ck3_blood_mage_119")
-
+def run_checks(mod_dir: Path, repo_root: Path) -> int:
     if not mod_dir.is_dir():
         print(f"ERROR: Target 1.19 mod directory not found: {mod_dir}", file=sys.stderr)
         return 1
@@ -174,6 +164,55 @@ def main() -> int:
 
     print(f"OK: {mod_dir} passed all CK3 1.19 compatibility checks.")
     return 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Validate generated CK3 1.19 edition.")
+    parser.add_argument(
+        "target",
+        type=Path,
+        nargs="?",
+        default=None,
+        help="Path to ck3_blood_mage_119 folder (default: ../ck3_blood_mage_119).",
+    )
+    parser.add_argument(
+        "--build-tmp",
+        action="store_true",
+        help="Build the 1.19 edition into a temporary directory and validate it (hermetic, for pre-commit).",
+    )
+    args = parser.parse_args()
+
+    repo_root = Path(__file__).resolve().parent.parent
+
+    if args.build_tmp:
+        from build_editions import (
+            FOLDER_119,
+            NAME_119,
+            TAGS_119,
+            WORKSHOP_ID_119,
+            write_edition,
+        )
+
+        with tempfile.TemporaryDirectory(prefix="bm_119_check_") as tmp:
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                dest_dir = write_edition(
+                    repo_root,
+                    Path(tmp),
+                    edition="119",
+                    folder_name=FOLDER_119,
+                    mod_name=NAME_119,
+                    version="1.19.*",
+                    tags=TAGS_119,
+                    remote_file_id=WORKSHOP_ID_119,
+                )
+            rc = run_checks(dest_dir, repo_root)
+            if rc != 0 and buf.getvalue().strip():
+                print(buf.getvalue().rstrip(), file=sys.stderr)
+            return rc
+
+    mod_dir = args.target if args.target else (repo_root.parent / "ck3_blood_mage_119")
+    return run_checks(mod_dir, repo_root)
 
 
 if __name__ == "__main__":
