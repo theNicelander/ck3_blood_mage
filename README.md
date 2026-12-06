@@ -41,22 +41,22 @@ Casting Blood Magic costs **Piety** and **Lifeforce**, and temporarily decreases
 
 Cast Blood Magic through the **Blood Magic** Situation panel, decisions, and character interactions (see [FEATURES.md](https://github.com/theNicelander/ck3_blood_mage/blob/main/FEATURES.md) for the full list of abilities, events, and rules):
 
-- **Blood Blessings**: Cast permanent tiered buffs on yourself, kin, knights, councillors, or your liege
-- **House Covenants**: Empower your house permanently with six 3-tier covenants and a **Covenant of Initiation**
-- **Education**: Upgrade education traits up to 5 stars, or embrace a second education
-- **Blood Runes**: Inscribe 3-tier runes for passive Lifeforce, unlocking five Icelandic **Galdrastafir** staves
-- **Healing**: Cure wounds, illnesses, plagues, stress vices, old-age traits, and Lifedrain
-- **Men-at-Arms**: Recruit piety-maintained **Blood Berserkers** and **Blood-Bound Behemoths**
-- **Blood Artifacts**: Forge Blood Artifacts and travel to Iceland or Tsushima to duel **[Egill Skallagrímsson](https://en.wikipedia.org/wiki/Egill_Skallagr%C3%ADmsson)** to improve them
-- **Blood Golems**: Create Blood Golems, enhance their traits with piety, and feed them Lifeforce
-- **Trait & Memory Draining**: Drain or manifest good congenital traits (beauty, intelligence, physique, giant, fecund, strong, shrewd), commander/lifestyle traits (**Drain Blood Memory**), or remove bad congenital traits
-- **Buildings**: Build **Blood Temple Districts** and **Blood Shrines**
+- **Trait Draining**: Drain/manifest good congenital traits (beauty, intelligence, physique, giant, fecund, strong, shrewd), commander/lifestyle traits, or remove bad congenital traits
+- **Blood Blessings**: Cast buffs on yourself, family, knights, councillors, or liege
+- **House Covenants**: Improve dynasty with blood covenants
+- **Education**: Upgrade/get new education traits
+- **Blood Runes**: Inscribe runes + Icelandic **Galdrastafir**
+- **Healing**: Cure wounds, illnesses, plagues, stress vices, old-age traits
+- **Men-at-Arms**: Recruit MAA regiments (piety to maintain)
+- **Blood Artifacts**: Create Artifacts & Travel to Iceland/ Tsushima to duel **[Egill Skallagrímsson](https://en.wikipedia.org/wiki/Egill_Skallagr%C3%ADmsson)** to improve them
+- **Blood Golems**: Create Blood Golems, powerful knights
+- **Buildings**: Both landed + unlanded
 
 # Blood Faiths
 
-Blood Mages can adopt a regional blood faith based on culture: **Blóðtrú** (Europe), **Ketsudō** (Japan/Korea/Steppe), or **Xuédào** (China/Tibet/SE Asia).
+Blood Mages can adopt a regional blood faith based on culture: **Blóðtrú** (Europe), **Ketsudō** (Japan), or **Xuédào** (China).
 
-- **Holy Sites**: 58 sites for Blóðtrú, 27 for Ketsudō, and 32 for Xuédào, each granting small bonuses to balance the high count
+- **Holy Sites**: ~60 sites for Blóðtrú, ~30 for Ketsudō/Xuédào, with small bonuses each to balance how many there are
 - **Availability**: Enabled by default with game rules for player-only, off, or pre-converted Iceland/Tsushima starts. Auto-disabled in LOTR, EK2, and AGOT (works in PoD)
 
 # Icelander Culture
