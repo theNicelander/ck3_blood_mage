@@ -5,6 +5,10 @@ Generates both editions side-by-side next to the git repo in the CK3 mod dir:
   - ck3_blood_mage_119/ + ck3_blood_mage_119.mod  ("[1.19] Blood Mages [Nicelander]", remote_file_id=3470491478)
   - ck3_blood_mage_121/ + ck3_blood_mage_121.mod  ("[1.21] Blood Mages [Nicelander]", placeholder remote_file_id)
 
+All 1.19 modifier renames/removals are driven declaratively from the `compat_119`
+field in scripts/modifiers_{character,county,domicile}_allowlist.json, and non-modifier
+symbol mappings / stripped paths / file overrides from scripts/compat_119_symbols.json.
+
 Usage:
   python3 scripts/build_editions.py
   python3 scripts/build_editions.py --only 119
@@ -14,12 +18,12 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import json
 from pathlib import Path
 import re
 import shutil
 import sys
 
-# Ensure scripts/ is importable for sync_description.
 SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
@@ -58,30 +62,12 @@ TAGS_121 = BASE_TAGS + ["Religion", "1.21 'Florin'"]
 RUNTIME_DIRS = ["common", "events", "gfx", "gui", "history", "localization"]
 RUNTIME_ROOT_FILES = ["thumbnail.png", "LICENSE"]
 
-# Files and directories removed entirely from the 1.19 edition.
-STRIP_PATHS_119 = [
-    "common/districts",
-    "common/buildings/bm_duchy_buildings.txt",
-    "common/buildings/bm_duchy_district_buildings.txt",
-    "common/religion",
-    "common/decisions/religion",
-    "common/scripted_effects/bm_reformation_repair_effects.txt",
-    "common/scripted_triggers/bm_reformation_repair_triggers.txt",
-    "events/bm_faith_conversion_events.txt",
-    "events/bm_reformation_repair_events.txt",
-    "common/culture",
-    "history/cultures/bm_icelandic.txt",
-    "common/on_action/bm_icelandic_culture.txt",
-    "gui/shared/bm_texticons_religion.gui",
+ALLOWLIST_NAMES = [
+    "scripts/modifiers_character_allowlist.json",
+    "scripts/modifiers_county_allowlist.json",
+    "scripts/modifiers_domicile_allowlist.json",
 ]
-
-# Files containing 1.20's `lifestyle_scholar` trait (renamed from `scholar`).
-LIFESTYLE_SCHOLAR_FILES = [
-    "common/decisions/become_mage/bm_become_blood_mage_decision.txt",
-    "common/script_values/bm_manifest_traits_values.txt",
-    "common/scripted_character_templates/bm_character_templates.txt",
-    "events/bm_trait_drain_events.txt",
-]
+SYMBOLS_CONFIG_REL = "scripts/compat_119_symbols.json"
 
 
 def read_text_preserve_bom(path: Path) -> tuple[str, bool]:
@@ -96,6 +82,29 @@ def write_text_preserve_bom(path: Path, text: str, has_bom: bool) -> None:
         text += "\n"
     data = (b"\xef\xbb\xbf" if has_bom else b"") + text.encode("utf-8")
     path.write_bytes(data)
+
+
+def load_compat_119_modifier_mappings(repo_root: Path) -> tuple[dict[str, str], set[str]]:
+    """Load all compat_119 modifier renames and removals from the allowlist JSONs."""
+    renames: dict[str, str] = {}
+    strips: set[str] = set()
+    for rel in ALLOWLIST_NAMES:
+        data = json.loads((repo_root / rel).read_text(encoding="utf-8"))
+        for mod_key, entry in data.get("modifiers", {}).items():
+            if "compat_119" not in entry:
+                continue
+            target = entry["compat_119"]
+            if target is None:
+                strips.add(mod_key)
+            elif isinstance(target, str) and target:
+                renames[mod_key] = target
+            else:
+                raise RuntimeError(f"Invalid compat_119 value for {mod_key} in {rel}: {target!r}")
+    return renames, strips
+
+
+def load_compat_119_symbols(repo_root: Path) -> dict:
+    return json.loads((repo_root / SYMBOLS_CONFIG_REL).read_text(encoding="utf-8"))
 
 
 def copy_runtime_tree(repo_root: Path, dest_dir: Path) -> None:
@@ -137,17 +146,6 @@ def remove_lines_matching(path: Path, pattern: str, expected_min: int = 1) -> in
     return removed
 
 
-def replace_regex(path: Path, pattern: str, repl: str, expected_min: int = 1) -> int:
-    text, has_bom = read_text_preserve_bom(path)
-    new_text, count = re.subn(pattern, repl, text)
-    if count < expected_min:
-        raise RuntimeError(
-            f"Expected at least {expected_min} replacement(s) for {pattern!r} in {path}, found {count}"
-        )
-    write_text_preserve_bom(path, new_text, has_bom)
-    return count
-
-
 def remove_named_top_level_blocks(path: Path, block_names: set[str]) -> int:
     """Remove top-level `name = { ... }` blocks by balanced brace counting."""
     text, has_bom = read_text_preserve_bom(path)
@@ -166,7 +164,6 @@ def remove_named_top_level_blocks(path: Path, block_names: set[str]) -> int:
                 i += 1
                 if depth <= 0:
                     break
-            # Eat a single trailing blank line after a removed block.
             if i < len(lines) and lines[i].strip() == "":
                 i += 1
             removed += 1
@@ -181,90 +178,140 @@ def remove_named_top_level_blocks(path: Path, block_names: set[str]) -> int:
     return removed
 
 
-def transform_119(dest_dir: Path) -> None:
-    """Apply all deterministic CK3 1.19 compatibility transforms."""
-    # 1. Remove 1.20/1.21-only subsystems.
-    for rel in STRIP_PATHS_119:
+def apply_declarative_mappings(
+    dest_dir: Path,
+    modifier_renames: dict[str, str],
+    modifier_strips: set[str],
+    trait_renames: dict[str, str],
+    domicile_mappings: dict[str, str | None],
+) -> tuple[int, int]:
+    """Scan all .txt files in dest_dir and apply declarative 1.19 renames/removals."""
+    strip_line_re = (
+        re.compile(r"^\s*(?:" + "|".join(re.escape(m) for m in sorted(modifier_strips)) + r")\s*=")
+        if modifier_strips
+        else None
+    )
+
+    all_token_renames = {**modifier_renames, **trait_renames}
+    token_re = (
+        re.compile(r"\b(" + "|".join(re.escape(k) for k in sorted(all_token_renames, key=len, reverse=True)) + r")\b")
+        if all_token_renames
+        else None
+    )
+
+    total_stripped = 0
+    total_renamed = 0
+
+    for root in ("common", "events", "history"):
+        root_dir = dest_dir / root
+        if not root_dir.is_dir():
+            continue
+        for p in sorted(root_dir.rglob("*.txt")):
+            text, has_bom = read_text_preserve_bom(p)
+            lines = text.splitlines(keepends=True)
+            out_lines: list[str] = []
+            changed = False
+
+            for line in lines:
+                # Split code and inline comment so comments are never mutated.
+                if "#" in line:
+                    idx = line.index("#")
+                    code, comment = line[:idx], line[idx:]
+                else:
+                    code, comment = line, ""
+
+                if strip_line_re and strip_line_re.search(code):
+                    total_stripped += 1
+                    changed = True
+                    continue
+
+                if token_re:
+                    new_code, n = token_re.subn(lambda m: all_token_renames[m.group(1)], code)
+                    if n:
+                        code = new_code
+                        total_renamed += n
+                        changed = True
+
+                out_lines.append(code + comment)
+
+            if changed:
+                write_text_preserve_bom(p, "".join(out_lines), has_bom)
+
+    # Apply domicile type mappings across common/domiciles/.
+    dom_dir = dest_dir / "common/domiciles"
+    if dom_dir.is_dir() and domicile_mappings:
+        for p in sorted(dom_dir.rglob("*.txt")):
+            text, has_bom = read_text_preserve_bom(p)
+            new_text = text
+            for old_dom, new_dom in domicile_mappings.items():
+                if new_dom is None:
+                    new_text = re.sub(rf"\s*\b{re.escape(old_dom)}\b", "", new_text)
+                else:
+                    new_text = re.sub(rf"\b{re.escape(old_dom)}\b", new_dom, new_text)
+            if new_text != text:
+                write_text_preserve_bom(p, new_text, has_bom)
+
+    return total_renamed, total_stripped
+
+
+def apply_overrides(repo_root: Path, dest_dir: Path, override_dir_rel: str | None) -> int:
+    """Copy version-specific override files (e.g. pre-1.21 duchy buildings) into dest_dir."""
+    if not override_dir_rel:
+        return 0
+    override_root = repo_root / override_dir_rel
+    if not override_root.is_dir():
+        return 0
+    copied = 0
+    for src in sorted(override_root.rglob("*")):
+        if not src.is_file() or src.name == ".DS_Store":
+            continue
+        rel = src.relative_to(override_root)
+        dst = dest_dir / rel
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(src, dst)
+        copied += 1
+    return copied
+
+
+def transform_119(repo_root: Path, dest_dir: Path) -> None:
+    """Apply declarative + structural CK3 1.19 compatibility transforms."""
+    modifier_renames, modifier_strips = load_compat_119_modifier_mappings(repo_root)
+    symbols = load_compat_119_symbols(repo_root)
+
+    # 1. Remove 1.20/1.21-only subsystems listed in compat_119_symbols.json.
+    for rel in symbols.get("strip_paths", []):
         target = dest_dir / rel
         if target.is_dir():
             shutil.rmtree(target)
         elif target.is_file():
             target.unlink()
 
-    # Prune now-empty parent dirs (e.g. history/cultures, common/buildings if empty).
-    for maybe_empty in ["history/cultures", "history", "common/buildings"]:
+    # Prune now-empty parent dirs.
+    for maybe_empty in ("history/cultures", "history", "common/buildings"):
         p = dest_dir / maybe_empty
         if p.is_dir() and not any(p.iterdir()):
             p.rmdir()
 
-    # 2. Core trait: strip 1.20-only personal_tenet_slot_add (keep character_max_piety_level_add).
+    # 2. Overlay 1.19-specific files (pre-1.21 Blood Temple duchy buildings + loc).
+    copied = apply_overrides(repo_root, dest_dir, symbols.get("override_dir"))
+
+    # 3. Declaratively rename/strip modifiers, traits, and domicile types across all files.
+    renamed, stripped = apply_declarative_mappings(
+        dest_dir,
+        modifier_renames=modifier_renames,
+        modifier_strips=modifier_strips,
+        trait_renames=symbols.get("traits", {}),
+        domicile_mappings=symbols.get("domicile_types", {}),
+    )
+    print(f"  1.19 transforms: {renamed} symbol rename(s), {stripped} modifier line(s) stripped, {copied} override file(s)")
+
+    # 4. Structural religion decouplings (since custom faiths are removed in 1.19).
     remove_lines_matching(
-        dest_dir / "common/traits/bm_blood_mage_trait.txt",
-        r"^\s*personal_tenet_slot_add\s*=",
-        expected_min=6,
-    )
-
-    # 3. Lifeforce modifiers: strip 1.21 district modifiers, swap prosperity -> development.
-    lifeforce_path = dest_dir / "common/modifiers/bm_lifeforce.txt"
-    remove_lines_matching(
-        lifeforce_path,
-        r"^\s*district_build_(?:gold_cost|speed)\s*=",
-        expected_min=2,
-    )
-    replace_regex(
-        lifeforce_path,
-        r"\bprosperity_growth_factor\b",
-        "development_growth_factor",
-        expected_min=1,
-    )
-
-    # 4. Covenant modifiers: strip 1.20/1.21 modifiers, swap prosperity -> development.
-    covenant_path = dest_dir / "common/modifiers/bm_covenant_modifiers.txt"
-    remove_lines_matching(
-        covenant_path,
-        r"^\s*(?:personal_tenet_slot_add|district_build_gold_cost|max_trade_routes)\s*=",
-        expected_min=6,
-    )
-    replace_regex(
-        covenant_path,
-        r"\bprosperity_growth_factor\b",
-        "development_growth_factor",
-        expected_min=3,
-    )
-
-    # 5. General modifiers: swap 1.21 popular_opinion_add -> 1.19 county_opinion_add.
-    replace_regex(
-        dest_dir / "common/modifiers/bm_modifiers.txt",
-        r"\bpopular_opinion_add\b",
-        "county_opinion_add",
-        expected_min=1,
-    )
-
-    # 6. Trait rename: 1.20 `lifestyle_scholar` -> 1.19 `scholar`.
-    for rel in LIFESTYLE_SCHOLAR_FILES:
-        replace_regex(dest_dir / rel, r"\blifestyle_scholar\b", "scholar", expected_min=1)
-
-    # 7. Domicile Blood Shrine: strip 1.20/1.21 domicile types and blodtru_religion refs.
-    dom_path = dest_dir / "common/domiciles/buildings/bm_domicile_buildings.txt"
-    replace_regex(
-        dom_path,
-        r"\s*\becclesiastical_domicile\b",
-        "",
-        expected_min=5,
-    )
-    replace_regex(
-        dom_path,
-        r"\s*\bmerchant_company\b",
-        "",
-        expected_min=5,
-    )
-    remove_lines_matching(
-        dom_path,
+        dest_dir / "common/domiciles/buildings/bm_domicile_buildings.txt",
         r"religion:blodtru_religion",
         expected_min=10,
     )
 
-    # 8. Religion compatibility triggers: faith-agnostic 1.19 fallback.
     rel_trig_path = dest_dir / "common/scripted_triggers/bm_religion_compatibility_triggers.txt"
     _, has_bom = read_text_preserve_bom(rel_trig_path)
     rel_trig_119 = (
@@ -278,24 +325,24 @@ def transform_119(dest_dir: Path) -> None:
     )
     write_text_preserve_bom(rel_trig_path, rel_trig_119, has_bom)
 
-    # 9. Starting counties effect: drop Rule 1 (blood faiths), keep Rule 2 (starting mage holders).
     sc_path = dest_dir / "common/scripted_effects/bm_starting_counties_effects.txt"
     sc_text, sc_bom = read_text_preserve_bom(sc_path)
     marker = "\t# Rule 2: Blood Mage Starting County Holders"
     idx = sc_text.find(marker)
     if idx == -1:
         raise RuntimeError(f"Could not find Rule 2 marker in {sc_path}")
-    sc_new = "bm_initialize_starting_counties_and_holders_effect = {\n" + sc_text[idx:]
-    write_text_preserve_bom(sc_path, sc_new, sc_bom)
+    write_text_preserve_bom(
+        sc_path,
+        "bm_initialize_starting_counties_and_holders_effect = {\n" + sc_text[idx:],
+        sc_bom,
+    )
 
-    # 10. Story cycle: remove religion-only decisions from visualization list.
     remove_lines_matching(
         dest_dir / "common/story_cycles/bm_blood_mage_story.txt",
         r"^\s*(?:become_blood_cultist_decision|bm_repair_blodtru_reformation_decision)\s*$",
         expected_min=2,
     )
 
-    # 11. Debug interaction: remove convert_to_blodtru option and switch branch.
     dbg_path = dest_dir / "common/character_interactions/bm_debug_interactions.txt"
     dbg_text, dbg_bom = read_text_preserve_bom(dbg_path)
     dbg_text, c1 = re.subn(
@@ -312,7 +359,6 @@ def transform_119(dest_dir: Path) -> None:
         raise RuntimeError(f"Failed to strip convert_to_blodtru in {dbg_path} (c1={c1}, c2={c2})")
     write_text_preserve_bom(dbg_path, dbg_text, dbg_bom)
 
-    # 12. Game rules: remove religion/Icelandic-only rules on 1.19.
     remove_named_top_level_blocks(
         dest_dir / "common/game_rules/bm_game_rules.txt",
         {
@@ -386,7 +432,7 @@ def write_edition(
     copy_runtime_tree(repo_root, dest_dir)
 
     if edition == "119":
-        transform_119(dest_dir)
+        transform_119(repo_root, dest_dir)
 
     repo_readme = (repo_root / "README.md").read_text(encoding="utf-8")
     edition_readme = build_readme_for_edition(repo_readme, edition)

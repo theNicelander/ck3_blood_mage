@@ -41,6 +41,13 @@ ALLOWLIST_DESCRIPTIONS = {
     "domicile": "Allowlist of vanilla CK3 domicile-scoped modifiers permitted in ck3_blood_mage.",
 }
 VANILLA_DEFS_FALLBACK = SCRIPT_DIR / "vanilla_all_definitions.json"
+VANILLA_119_DEFS_FILE = SCRIPT_DIR / "vanilla_119_definitions.json"
+BUILTIN_119_MODIFIERS = {
+    "diplomacy",
+    "health",
+    "monthly_lifestyle_xp_gain_add",
+    "negate_health_penalty_add",
+}
 
 MODIFIER_BLOCK_SCOPES = {
     "character_modifier": "character",
@@ -175,16 +182,59 @@ def save_allowlist(scope: str, modifiers: dict[str, dict]) -> None:
         fp.write("\n")
 
 
+def load_vanilla_119_definitions() -> dict[str, str]:
+    """Load committed CK3 1.19.0.6 modifier definitions for compat_119 validation."""
+    if not VANILLA_119_DEFS_FILE.is_file():
+        return {}
+    try:
+        with open(VANILLA_119_DEFS_FILE, "r", encoding="utf-8") as fp:
+            loaded = json.load(fp)
+            if isinstance(loaded, dict):
+                loaded.update(ENGINE_CUSTOM_OVERWRITES)
+                return loaded
+    except (OSError, json.JSONDecodeError) as e:
+        print(f"[WARN] Failed to read 1.19 vanilla definitions: {e}", file=sys.stderr)
+    return {}
+
+
 def check_allowlist_integrity(
-    vanilla_defs: dict[str, str], allowlists: dict[str, dict[str, dict]]
+    vanilla_defs: dict[str, str],
+    allowlists: dict[str, dict[str, dict]],
+    vanilla_119_defs: dict[str, str] | None = None,
 ) -> list[str]:
-    """Ensure every modifier in all allowlists is confirmed to exist in vanilla."""
+    """Ensure every modifier in all allowlists is valid in 1.21 and has valid compat_119 metadata."""
     errors = []
+    defs119 = vanilla_119_defs or {}
     for scope, allowlist in allowlists.items():
-        for mod_key in allowlist:
+        for mod_key, entry in allowlist.items():
             if mod_key not in vanilla_defs:
                 errors.append(
                     f"[{scope}] Modifier '{mod_key}' in allowlist is not a valid vanilla 1.21 modifier definition."
+                )
+            if not defs119:
+                continue
+            in_119 = mod_key in defs119 or mod_key in BUILTIN_119_MODIFIERS
+            has_compat = "compat_119" in entry
+            if not in_119:
+                if not has_compat:
+                    errors.append(
+                        f"[{scope}] Modifier '{mod_key}' does not exist in CK3 1.19; "
+                        f"add '\"compat_119\": \"<1.19_name>\"' or '\"compat_119\": null' to {ALLOWLIST_FILES[scope].name}."
+                    )
+                else:
+                    target = entry["compat_119"]
+                    if target is not None:
+                        if not isinstance(target, str) or not target:
+                            errors.append(
+                                f"[{scope}] Modifier '{mod_key}' has invalid compat_119 value {target!r} (expected string or null)."
+                            )
+                        elif target not in defs119 and target not in BUILTIN_119_MODIFIERS:
+                            errors.append(
+                                f"[{scope}] Modifier '{mod_key}' maps compat_119 -> '{target}', which does not exist in CK3 1.19 definitions."
+                            )
+            elif has_compat:
+                errors.append(
+                    f"[{scope}] Modifier '{mod_key}' already exists in CK3 1.19; remove redundant 'compat_119' field."
                 )
     return errors
 
@@ -337,6 +387,8 @@ def handle_add_modifier(
     scope: str | None,
     vanilla_defs: dict[str, str],
     allowlists: dict[str, dict[str, dict]],
+    vanilla_119_defs: dict[str, str] | None = None,
+    compat_119_arg: str | None = None,
 ) -> int:
     """Validate existence in vanilla and add to the target scope allowlist."""
     mod_name = mod_name.strip()
@@ -368,10 +420,31 @@ def handle_add_modifier(
         return 1
 
     src_file = vanilla_defs[mod_name]
-    allowlist[mod_name] = {
+    entry: dict[str, object] = {
         "category": "Added",
         "vanilla_definition": src_file,
     }
+    defs119 = vanilla_119_defs or {}
+    in_119 = (not defs119) or (mod_name in defs119) or (mod_name in BUILTIN_119_MODIFIERS)
+    if not in_119:
+        if compat_119_arg is None:
+            print(
+                f"[ERROR] Modifier '{mod_name}' does not exist in CK3 1.19. "
+                f"Re-run with --compat-119 <1.19_modifier_name> or --compat-119 null.",
+                file=sys.stderr,
+            )
+            return 1
+        if compat_119_arg.lower() in {"null", "none"}:
+            entry["compat_119"] = None
+        else:
+            if compat_119_arg not in defs119 and compat_119_arg not in BUILTIN_119_MODIFIERS:
+                print(
+                    f"[ERROR] --compat-119 target '{compat_119_arg}' does not exist in CK3 1.19 definitions!",
+                    file=sys.stderr,
+                )
+                return 1
+            entry["compat_119"] = compat_119_arg
+    allowlist[mod_name] = entry
     save_allowlist(scope, allowlist)
     print(
         f"SUCCESS: Confirmed existence in vanilla '{src_file}' and added '{mod_name}' to {ALLOWLIST_FILES[scope].name}."
@@ -388,6 +461,12 @@ def main() -> int:
         choices=sorted(ALLOWLIST_FILES.keys()),
         help="Target modifier scope allowlist for --add (character, county, domicile)",
     )
+    parser.add_argument(
+        "--compat-119",
+        metavar="TARGET",
+        default=None,
+        help="CK3 1.19 replacement modifier name (or 'null' to strip in 1.19) when adding a 1.20/1.21-only modifier",
+    )
     parser.add_argument("--check-allowlist", action="store_true", help="Only verify that allowlist entries exist in vanilla")
     parser.add_argument("--vanilla-path", type=Path, default=DEFAULT_VANILLA_PATH, help="Path to vanilla CK3 game directory")
     parser.add_argument("files", nargs="*", type=Path, help="Specific files to check")
@@ -395,14 +474,22 @@ def main() -> int:
     args = parser.parse_args()
 
     vanilla_defs = load_vanilla_definitions(args.vanilla_path)
+    vanilla_119_defs = load_vanilla_119_definitions()
     allowlists = load_allowlists()
 
     # Handle adding a new modifier
     if args.add:
-        return handle_add_modifier(args.add, args.scope, vanilla_defs, allowlists)
+        return handle_add_modifier(
+            args.add,
+            args.scope,
+            vanilla_defs,
+            allowlists,
+            vanilla_119_defs=vanilla_119_defs,
+            compat_119_arg=args.compat_119,
+        )
 
     # Validate all allowlists first
-    allowlist_errors = check_allowlist_integrity(vanilla_defs, allowlists)
+    allowlist_errors = check_allowlist_integrity(vanilla_defs, allowlists, vanilla_119_defs)
     if allowlist_errors:
         print("=" * 70, file=sys.stderr)
         print("[ERROR] Allowlist integrity check failed!", file=sys.stderr)
