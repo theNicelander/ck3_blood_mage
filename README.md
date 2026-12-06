@@ -1,18 +1,19 @@
+Current version of the mod is 1.21.20 compatible with game versions 1.19, 1.20 and 1.21 
+
+A key principle of the mod is maximum compatibility. One basegame concept overwritten, so is compatible with all mods. 
+
 # Overview
 
-Blood Mages drain **Lifeforce** from others to extend their own lifespan and cast powerful spells. Lifeforce can be used to heal, enhance stats, absorb traits, and more, at the cost of your own health.
+Blood Mages drain **Lifeforce** from others. Lifeforce is used to extend life and cast blood magic to heal, bless, absorb traits, and more.
 
-Managing **Lifeforce** requires balance between health and longevity VS long term power.
-
-Blood Mages that can manage their lifeforce well, **could live forever**. BUT THEY ARE NOT IMMORTAL. They can still be assassinated, killed in combat or by illness, or by mismanaging lifeforce.
+Blood Mages that manage lifeforce well **can live forever**, BUT THEY ARE NOT IMMORTAL. They can still be assassinated, killed in combat or by illness, or by running out of lifeforce.
 
 ### This mod is for you if:
 
-- You love playing a **single character**
-- You want your character to **live a long time**, without being completely immortal
-- You want your character to get and level up **genetic traits** (intelligent, beautiful, hale, etc) and even **lifestyle traits** (commander traits & poet, berserker, etc) in a way that feels part of the game
+- You love playing a **single character** for **a long time**, without being completely immortal
+- You want to get and level up **genetic traits** and  **lifestyle traits** in a way that feels part of the game (intelligent, beautiful, poet, berserker etc) 
 - You like mods that avoid overwriting base game files, so are **maximum compatible** with other mod
-- You like overhaul mods like AGOT / EK2 / LOTR (some traits from these can be drained as well)
+- You like overhaul mods like AGOT / EK2 / LOTR (some traits can be drained)
 
 COMPATIBILITY: Only vanilla file overwritten, is that Max Piety devotion level is now 8 for all governments (not just Mandala). Character still needs traits that increase max devotion level above the standard 5.
 
