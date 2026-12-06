@@ -6,7 +6,7 @@ Compatible with all mods + has built-in support for **AGOT**, **EK2**, **LOTR**,
 
 Blood Mages drain **Lifeforce** from others. Lifeforce is used to extend lifespan and cast blood magic. Magic can heal, bless, **absorb traits** (select genetic/commander/lifestyle traits), and more.
 
-Blood Mages that manage lifeforce well **could live forever** but in practise are NOT IMMORTAL. They can still be assassinated, killed in combat or by illness, or by running out of lifeforce.
+Blood Mages that manage lifeforce well **could live forever** but in practice are NOT IMMORTAL. They can still be assassinated, killed in combat or by illness, or by running out of lifeforce.
 
 ## Trait
 
@@ -21,7 +21,7 @@ Each tier has six tracks. Gain experience using related abilities, for example:
 - **Cunning** (intrigue): Drain & curse others
 - **Fury** (martial): Fight in battles & duels
 
-Maxing all tracks, and going from Accolyte to Archmage, may take over century, tens of thousands of piety, so stats reflect that.
+Maxing all tracks, and going from Acolyte to Archmage, may take over a century, tens of thousands of piety, so stats reflect that.
 
 # Lifeforce
 
@@ -39,51 +39,45 @@ Casting Blood Magic costs **Piety** and **Lifeforce**, and temporarily decreases
 
 # Blood Magic
 
-Blood Mages can use Lifeforce through a dedicated **Blood Magic** Situation panel, decisions, and character interactions:
+Cast Blood Magic through the **Blood Magic** Situation panel, decisions, and character interactions (see [FEATURES.md](https://github.com/theNicelander/ck3_blood_mage/blob/main/FEATURES.md) for the full list of abilities, events, and rules):
 
-- Cast permanent tiered **Blood Blessings** on yourself, kin, knights, councillors or your liege
-- Empower your house permanently with six 3-tier **House Covenants** and a **Covenant of Initiation**
-- Improve education traits up to 5 stars, or embrace a second education
-- Inscribe 3-tier **Blood Runes** on yourself and others to passively generate **Lifeforce**, unlocking five Icelandic **Galdrastafir** staves (**Vegvísir**, **Ægishjálmur**, **Feingur**, **Nábrókarstafur**, **Hulinhjálmur**) with unique capstone effects
-- Heal wounds, illnesses, deadly plagues, stress vices, and old-age traits, or restore Lifedrained characters
-- EVENTS: Go on **Blood Hunts** (wilderness encounters for both martial and non-martial builds), hold a **Blood Sparring Ring**, challenge strong prisoners to a **Blood Pit Duel**, or buy captives from **Captive Brokers**
-- MAA: Recruit Piety-maintained **Blood Berserkers** and **Blood-Bound Behemoths**
-- Create **Blood Artifacts** ->travel to Iceland or Tsushima to duel **Egill Skallagrímsson** and improve them
-- Create **Blood Golems**, enhance their traits at the cost of piety, and feed them Lifeforce
-- Drain GOOD congenital traits from prisoners (beauty, intelligence, physique, giant, fecund, strong, shrewd), **Drain Blood Memory** (commander and lifestyle traits), or manifest them, or remove BAD congenital traits
-- On others, cast blood curses, reshape personality traits, adopt lowborn courtiers into your dynasty or give positive traits onto your spouse and kin
-- Build **Blood Temple Districts** (with 6 specialized sub-buildings) in duchy capitals, and **Blood Shrines** in adventurer camps, estates, yurts, manors, and merchant companies
-- Drain special traits and memories from major overhaul mods (see Compatibility below)
+- **Blood Blessings**: Cast permanent tiered buffs on yourself, kin, knights, councillors, or your liege
+- **House Covenants**: Empower your house permanently with six 3-tier covenants and a **Covenant of Initiation**
+- **Education**: Upgrade education traits up to 5 stars, or embrace a second education
+- **Blood Runes**: Inscribe 3-tier runes for passive Lifeforce, unlocking five Icelandic **Galdrastafir** staves
+- **Healing**: Cure wounds, illnesses, plagues, stress vices, old-age traits, and Lifedrain
+- **Men-at-Arms**: Recruit piety-maintained **Blood Berserkers** and **Blood-Bound Behemoths**
+- **Blood Artifacts**: Forge Blood Artifacts and travel to Iceland or Tsushima to duel **Egill Skallagrímsson** to improve them
+- **Blood Golems**: Create Blood Golems, enhance their traits with piety, and feed them Lifeforce
+- **Trait & Memory Draining**: Drain or manifest good congenital traits (beauty, intelligence, physique, giant, fecund, strong, shrewd), commander/lifestyle traits (**Drain Blood Memory**), or remove bad congenital traits
+- **Buildings**: Build **Blood Temple Districts** and **Blood Shrines**
 
-# Blood Faiths: Blóðtrú, Ketsudō and Xuédào
+# Blood Faiths
 
-Blood Mages can adopt their own regional blood faith based on culture: **Blóðtrú** (Europe), **Ketsudō** (Japan/Korea/Steppe), or **Xuédào** (China/Tibet/SE Asia).
+Blood Mages can adopt a regional blood faith based on culture: **Blóðtrú** (Europe), **Ketsudō** (Japan/Korea/Steppe), or **Xuédào** (China/Tibet/SE Asia).
 
-- **Organized by default**: No feudal/clan vassal penalties and Holy Wars enabled, with unreformed **Old** variants also available if you prefer tribal raiding or manual reformation
-- **Eminent Holy Sites**: 58 sites for Blóðtrú, 27 for Ketsudō, and 32 for Xuédào, each granting small faith-wide and county-holder bonuses to balance the high count
-- **Built-in tolerance**: Grants an opinion bonus with other faiths so Blood Cultists aren't immediately hated by their neighbours, alongside Ancestor Worship, Mendicant Preachers, and Literalism
-
-Enabled by default, with game rules to set it to player-only, disable it completely, or start Iceland/Tsushima already converted. Automatically disabled for LOTR/EK2/AGOT, works in PoD.
+- **Holy Sites**: 58 sites for Blóðtrú, 27 for Ketsudō, and 32 for Xuédào, each granting small bonuses to balance the high count
+- **Availability**: Enabled by default with game rules for player-only, off, or pre-converted Iceland/Tsushima starts. Auto-disabled in LOTR, EK2, and AGOT (works in PoD)
 
 # Icelander Culture
 
-- **Icelander Culture**: Playable North Germanic culture (enabled in Iceland on game start by default, toggleable via game rule) with equal martial custom, Icelandic saga names, and two custom traditions: **Alþingi Commonwealth** (Scandinavian Elective, Hólmganga, prosperity) and **Verbúðir** (early coastal/tribal Port Districts, river sailing, cheaper embarkation)
+Playable North Germanic culture in Iceland (on by default, toggleable via game rule) with equal martial custom, Icelandic saga names, and two custom traditions: **Alþingi Commonwealth** and **Verbúðir**.
 
 # Game Rules
 
-- **Game Rules**: Configure Blood Mage prevalence, supernatural white eyes/hair (Off / Gradual / On), Blóðtrú availability, starting Blood Mages in Iceland/Tsushima, AGOT lore flavour, and separate AI toggles for Trait Drain, Memory Drain, and Granting Blood Magic
+Includes game rules to tune prevalence, visuals, faiths, starting Blood Mages, and AI behaviour. See [FEATURES.md](https://github.com/theNicelander/ck3_blood_mage/blob/main/FEATURES.md#game-rules) for the full list.
 
 # Getting Started
 
-There are various ways to gain the Blood Mage trait:
+There are several ways to gain the Blood Mage trait:
 
-- Select Blood Acolyte, Blood Mage, or Blood Archmage at character creation
-- Travel to **Reykjavik** or **Tsushima** and challenge the hermit **Egill Skallagrímsson** to an initiation duel
-- Ask a Blood Mage friend, lover, soulmate or liege to grant you the power
-- Convert from being a witch to a Blood Mage (player only, so other witches can exist)
-- Join **Blóðtrú** (or a witchcraft-accepting faith via game rule) and complete the initiation ritual, or awaken via your house's **Covenant of Initiation**
-- Drain other Blood Mages you've imprisoned
-- Small chance characters are randomly born with it (configurable via game rule)
+- Select **Blood Acolyte**, **Blood Mage**, or **Blood Archmage** at character creation
+- Travel to **Reykjavik** or **Tsushima** and duel **Egill Skallagrímsson**
+- Ask a Blood Mage friend, lover, soulmate, or liege to grant you the power
+- Convert from Witch to Blood Mage (player only)
+- Join a Blood Faith (or a witchcraft-accepting faith via game rule) and complete the initiation ritual, or awaken via your house's **Covenant of Initiation**
+- Drain an imprisoned Blood Mage
+- Small chance to be born with it (configurable via game rule)
 
 # Compatibility
 
