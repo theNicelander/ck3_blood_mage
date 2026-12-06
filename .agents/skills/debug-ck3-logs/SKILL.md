@@ -20,6 +20,7 @@ cp ~/Documents/"Paradox Interactive"/"Crusader Kings III"/logs/debug.log "local-
 
 ## 2. Audit
 
+- **Playset & version first**: `grep "|Enabled" debug.log` (reveals whether `ck3_blood_mage` vs `ck3_blood_mage_119` and any overhaul like LotR/AGOT/EK2 ran) + check `rawVersion` in Steam `launcher/launcher-settings.json` before classifying syntax errors as 1.21 bugs.
 - `error.log`: grep mod prefixes (`bm_`, `blodtru`, mod filenames) + `tail -n 100`.
 - `debug.log`: grep `BloodMageInteraction:|BloodMageSelfCast:|BloodMageDecision:|BloodMageExecution:`.
 
@@ -64,3 +65,6 @@ Living list: on new error, add 1 row (`signature → cause → fix`).
 | `'ai_frequency' or 'ai_frequency_by_tier' scripted, but no 'ai_targets', won't be used` | Player-only interaction sets `ai_frequency = 0` without `ai_targets` → omit `ai_frequency` and keep `ai_will_do = { base = 0 }`. |
 | `add_gold effect [ Trying to add add_gold with negative value ... ]` | `add_gold` rejects negative values → use `remove_short_term_gold = N`. |
 | `Effect Localization (database): 'add_artifact_modifier': missing exact perspective 'global_past'` | `add_artifact_modifier` inside `send_interface_toast` (past tense) → wrap in `hidden_effect` + `custom_tooltip`. |
+| `every_de_jure_county effect [ Scoped object is not valid. Type: null ... ]` / `Failed to fetch a valid landed title` | Unguarded vanilla map title (`d_iceland`, `c_vestisland`, `c_tsushima`, `b_olafsvik`) on total conversions (LotR/AGOT/EK2) → guard with `exists = title:<id>` + non-vanilla-map fallback. |
+| `Duplicate localization key. Key '<name>' is defined in both '...bm_icelandic_l_english.yml' and ...` | Unprefixed custom name collides with overhaul (e.g. LotR) → prefix with `bm_` in both `bm_name_list_icelandic.txt` and `bm_icelandic_l_english.yml`. |
+| `Exclusive send options should at least be two` | Interaction has 1 `send_option` with default `send_options_exclusive = yes` → set `send_options_exclusive = no` or add a second `send_option`. |
