@@ -39,7 +39,7 @@ Casting Blood Magic costs **Piety** and **Lifeforce**, and temporarily decreases
 
 # Blood Magic
 
-Cast Blood Magic through the **Blood Magic** Situation panel, decisions, and character interactions (see [FEATURES.md](https://github.com/theNicelander/ck3_blood_mage/blob/main/FEATURES.md) for the full list of abilities, events, and rules):
+Cast Blood Magic through the **Blood Magic** Situation panel, decisions, and character interactions:
 
 - **Trait Draining**: Drain/manifest good congenital traits (beauty, intelligence, physique, giant, fecund, strong, shrewd), commander/lifestyle traits, or remove bad congenital traits
 - **Blood Blessings**: Cast buffs on yourself, family, knights, councillors, or liege
@@ -65,7 +65,7 @@ Playable Icelandic culture (on by default, toggleable via game rule) with equal 
 
 # Game Rules
 
-Includes game rules to tune prevalence, visuals, faiths, starting Blood Mages, and AI behaviour. See [FEATURES.md](https://github.com/theNicelander/ck3_blood_mage/blob/main/FEATURES.md#game-rules) for the full list.
+Includes game rules to tune prevalence, visuals, faiths, starting Blood Mages, and AI behaviour.
 
 # Getting Started
 
