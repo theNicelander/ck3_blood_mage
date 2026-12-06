@@ -5,11 +5,11 @@
 | --- | ---: |
 | **Always-On (every turn)** | **1,675** |
 | ↳ Core (`AGENTS.md`) | 1,675 |
-| **On-Demand** | **16,816** |
+| **On-Demand** | **16,877** |
 | ↳ Localized (`**/AGENTS.md`) | 6,348 |
 | ↳ Rules (`model_decision`) | 0 |
-| ↳ Skills (`.agents/skills/`) | 10,468 |
-| **Total** | **18,491** |
+| ↳ Skills (`.agents/skills/`) | 10,529 |
+| **Total** | **18,552** |
 
 ## Details per file
 
@@ -24,7 +24,7 @@
 | `.agents/skills/single-combat/SKILL.md` | On-Demand | Skills | 953 |
 | `.agents/skills/nice-learn/SKILL.md` | On-Demand | Skills | 928 |
 | `.agents/skills/manage-pr/SKILL.md` | On-Demand | Skills | 887 |
-| `.agents/skills/build-editions/SKILL.md` | On-Demand | Skills | 700 |
+| `.agents/skills/build-editions/SKILL.md` | On-Demand | Skills | 761 |
 | `common/character_interactions/AGENTS.md` | On-Demand | Localized | 673 |
 | `common/districts/AGENTS.md` | On-Demand | Localized | 655 |
 | `.agents/skills/add-icon-asset/SKILL.md` | On-Demand | Skills | 638 |

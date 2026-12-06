@@ -183,16 +183,25 @@ def apply_declarative_mappings(
     modifier_renames: dict[str, str],
     modifier_strips: set[str],
     trait_renames: dict[str, str],
+    innovation_renames: dict[str, str],
+    culture_param_mappings: dict[str, str | None],
     domicile_mappings: dict[str, str | None],
 ) -> tuple[int, int]:
     """Scan all .txt files in dest_dir and apply declarative 1.19 renames/removals."""
+    all_strips = set(modifier_strips)
+    all_token_renames = {**modifier_renames, **trait_renames, **innovation_renames}
+    for k, v in culture_param_mappings.items():
+        if v is None:
+            all_strips.add(k)
+        else:
+            all_token_renames[k] = v
+
     strip_line_re = (
-        re.compile(r"^\s*(?:" + "|".join(re.escape(m) for m in sorted(modifier_strips)) + r")\s*=")
-        if modifier_strips
+        re.compile(r"^\s*(?:" + "|".join(re.escape(m) for m in sorted(all_strips)) + r")\s*=")
+        if all_strips
         else None
     )
 
-    all_token_renames = {**modifier_renames, **trait_renames}
     token_re = (
         re.compile(r"\b(" + "|".join(re.escape(k) for k in sorted(all_token_renames, key=len, reverse=True)) + r")\b")
         if all_token_renames
@@ -295,12 +304,14 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
     # 2. Overlay 1.19-specific files (pre-1.21 Blood Temple duchy buildings + loc).
     copied = apply_overrides(repo_root, dest_dir, symbols.get("override_dir"))
 
-    # 3. Declaratively rename/strip modifiers, traits, and domicile types across all files.
+    # 3. Declaratively rename/strip modifiers, traits, innovations, culture params, and domicile types.
     renamed, stripped = apply_declarative_mappings(
         dest_dir,
         modifier_renames=modifier_renames,
         modifier_strips=modifier_strips,
         trait_renames=symbols.get("traits", {}),
+        innovation_renames=symbols.get("innovations", {}),
+        culture_param_mappings=symbols.get("culture_parameters", {}),
         domicile_mappings=symbols.get("domicile_types", {}),
     )
     print(f"  1.19 transforms: {renamed} symbol rename(s), {stripped} modifier line(s) stripped, {copied} override file(s)")
@@ -365,7 +376,6 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
             "bm_initiation_faith_requirement",
             "blodtru_religion",
             "bm_starting_counties_faith",
-            "bm_icelandic_culture",
         },
     )
 
@@ -375,13 +385,13 @@ def build_readme_for_edition(repo_readme: str, edition: str) -> str:
     lines = repo_readme.replace("\r\n", "\n").split("\n")
     if edition == "119":
         banner = (
-            f"This is the **CK3 1.19** edition (for CK3 1.19 and major overhauls like AGOT, LotR, EK2). "
+            f"This is the **CK3 1.19** edition, based on the CK3 1.21 version with religions and incompatible 1.20/1.21 modifiers removed (compatible with CK3 1.19 and major overhauls like AGOT, LotR, EK2). "
             f"[Click here for the CK3 1.21 edition]({URL_121})."
         )
         tested = "Tested on **CK3 1.19**."
     elif edition == "121":
         banner = (
-            f"This is the **CK3 1.21** edition (includes Blood Faiths, Blood Temple Districts, and Icelandic Culture). "
+            f"This is the **CK3 1.21** edition (includes Blood Faiths and Blood Temple Districts). "
             f"[Click here for the CK3 1.19 edition]({URL_119})."
         )
         tested = "Tested on **CK3 1.21**."

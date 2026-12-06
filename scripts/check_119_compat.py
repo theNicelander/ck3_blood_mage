@@ -33,8 +33,6 @@ FORBIDDEN_STRUCTURAL_SYMBOLS = [
     "xuedao_faith",
     "rf_blodtru",
     "religion:blodtru_religion",
-    "bm_icelandic",
-    "innovation_prosperity_01",
     "become_blood_cultist_decision",
     "bm_repair_blodtru_reformation_decision",
     "set_character_rite",
@@ -94,6 +92,8 @@ def check_declarative_rules(mod_dir: Path, repo_root: Path) -> list[str]:
     # Collect all forbidden 1.20/1.21 symbols from allowlists + compat_119_symbols.json.
     forbidden_syms: set[str] = set(FORBIDDEN_STRUCTURAL_SYMBOLS)
     forbidden_syms.update(symbols.get("traits", {}).keys())
+    forbidden_syms.update(symbols.get("innovations", {}).keys())
+    forbidden_syms.update(symbols.get("culture_parameters", {}).keys())
     forbidden_syms.update(symbols.get("domicile_types", {}).keys())
 
     for path in ALLOWLIST_FILES.values():
