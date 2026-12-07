@@ -5,11 +5,11 @@
 | --- | ---: |
 | **Always-On (every turn)** | **1,671** |
 | ↳ Core (`AGENTS.md`) | 1,671 |
-| **On-Demand** | **16,179** |
-| ↳ Localized (`**/AGENTS.md`) | 6,179 |
+| **On-Demand** | **16,575** |
+| ↳ Localized (`**/AGENTS.md`) | 6,575 |
 | ↳ Rules (`model_decision`) | 0 |
 | ↳ Skills (`.agents/skills/`) | 10,000 |
-| **Total** | **17,850** |
+| **Total** | **18,246** |
 
 ## Details per file
 
@@ -24,7 +24,7 @@
 | `.agents/skills/single-combat/SKILL.md` | On-Demand | Skills | 953 |
 | `.agents/skills/nice-learn/SKILL.md` | On-Demand | Skills | 928 |
 | `.agents/skills/manage-pr/SKILL.md` | On-Demand | Skills | 819 |
-| `common/character_interactions/AGENTS.md` | On-Demand | Localized | 673 |
+| `common/character_interactions/AGENTS.md` | On-Demand | Localized | 732 |
 | `.agents/skills/add-icon-asset/SKILL.md` | On-Demand | Skills | 638 |
 | `common/religion/AGENTS.md` | On-Demand | Localized | 558 |
 | `.agents/skills/nice-pr/SKILL.md` | On-Demand | Skills | 550 |
@@ -34,6 +34,7 @@
 | `.agents/skills/add-interaction-send-options/SKILL.md` | On-Demand | Skills | 376 |
 | `common/decisions/AGENTS.md` | On-Demand | Localized | 373 |
 | `common/AGENTS.md` | On-Demand | Localized | 354 |
+| `common/court_positions/AGENTS.md` | On-Demand | Localized | 337 |
 | `common/traits/AGENTS.md` | On-Demand | Localized | 281 |
 | `common/artifacts/AGENTS.md` | On-Demand | Localized | 278 |
 | `.agents/skills/caveman/SKILL.md` | On-Demand | Skills | 190 |
