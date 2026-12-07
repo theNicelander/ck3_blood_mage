@@ -5,11 +5,11 @@
 | --- | ---: |
 | **Always-On (every turn)** | **1,735** |
 | ↳ Core (`AGENTS.md`) | 1,735 |
-| **On-Demand** | **17,613** |
-| ↳ Localized (`**/AGENTS.md`) | 6,784 |
+| **On-Demand** | **17,681** |
+| ↳ Localized (`**/AGENTS.md`) | 6,852 |
 | ↳ Rules (`model_decision`) | 0 |
 | ↳ Skills (`.agents/skills/`) | 10,829 |
-| **Total** | **19,348** |
+| **Total** | **19,416** |
 
 ## Details per file
 
@@ -32,10 +32,10 @@
 | `.agents/skills/nice-pr/SKILL.md` | On-Demand | Skills | 550 |
 | `common/culture/AGENTS.md` | On-Demand | Localized | 440 |
 | `.agents/skills/add-decision-option-widget/SKILL.md` | On-Demand | Skills | 423 |
+| `common/court_positions/AGENTS.md` | On-Demand | Localized | 405 |
 | `.agents/skills/add-interaction-send-options/SKILL.md` | On-Demand | Skills | 376 |
 | `common/decisions/AGENTS.md` | On-Demand | Localized | 373 |
 | `common/AGENTS.md` | On-Demand | Localized | 354 |
-| `common/court_positions/AGENTS.md` | On-Demand | Localized | 337 |
 | `common/traits/AGENTS.md` | On-Demand | Localized | 281 |
 | `common/artifacts/AGENTS.md` | On-Demand | Localized | 278 |
 | `.agents/skills/caveman/SKILL.md` | On-Demand | Skills | 190 |
