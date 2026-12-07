@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Build sibling CK3 1.19 and 1.21 release mod folders and .mod descriptors.
+"""Build sibling CK3 1.19/1.20 (Overhaul) and 1.21 (Vanilla+) release mod folders and .mod descriptors.
 
 Generates both editions side-by-side next to the git repo in the CK3 mod dir:
-  - ck3_blood_mage_119/ + ck3_blood_mage_119.mod  ("[1.19] Blood Mages [Nicelander]", remote_file_id=3470491478)
-  - ck3_blood_mage_121/ + ck3_blood_mage_121.mod  ("[1.21] Blood Mages [Nicelander]", placeholder remote_file_id)
+  - ck3_blood_mage_119/ + ck3_blood_mage_119.mod  ("[1.19/1.20] Blood Mages [Nicelander]", supported_version="1.*", remote_file_id=3470491478)
+  - ck3_blood_mage_121/ + ck3_blood_mage_121.mod  ("[1.21] Blood Mages [Nicelander]", supported_version="1.21.*", placeholder remote_file_id)
 
 All 1.19 modifier renames/removals are driven declaratively from the `compat_119`
 field in scripts/modifiers_{character,county,domicile}_allowlist.json, and non-modifier
@@ -43,7 +43,7 @@ URL_121 = f"{WORKSHOP_URL_BASE}{WORKSHOP_ID_121}" if WORKSHOP_ID_121 else f"{WOR
 FOLDER_119 = "ck3_blood_mage_119"
 FOLDER_121 = "ck3_blood_mage_121"
 
-NAME_119 = "[1.19] Blood Mages [Nicelander]"
+NAME_119 = "[1.19/1.20] Blood Mages [Nicelander]"
 NAME_121 = "[1.21] Blood Mages [Nicelander]"
 
 BASE_TAGS = [
@@ -56,7 +56,7 @@ BASE_TAGS = [
     "Schemes",
 ]
 
-TAGS_119 = BASE_TAGS + ["1.19 'Scribe'"]
+TAGS_119 = BASE_TAGS + ["1.19 'Scribe'", "1.20"]
 TAGS_121 = BASE_TAGS + ["Religion", "1.21 'Florin'"]
 
 RUNTIME_DIRS = ["common", "events", "gfx", "gui", "history", "localization"]
@@ -376,7 +376,7 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
         raise RuntimeError(f"Failed to strip convert_to_blodtru in {dbg_path} (c1={c1}, c2={c2}, c3={c3})")
     write_text_preserve_bom(dbg_path, dbg_text, dbg_bom)
 
-    # 5. Strip 1.20/1.21-only tokens in shared script files.
+    # 5. Strip 1.20/1.21-only tokens and 1.19-vs-1.20 incompatible trait (scholar vs lifestyle_scholar).
     remove_lines_matching(
         dest_dir / "common/scripted_effects/bm_egill_effects.txt",
         r"^\s*rite\s*=",
@@ -387,6 +387,31 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
         r"^\s*icon\s*=",
         expected_min=1,
     )
+    remove_lines_matching(
+        dest_dir / "common/decisions/become_mage/bm_become_blood_mage_decision.txt",
+        r"^\s*has_trait\s*=\s*lifestyle_scholar\s*$",
+        expected_min=1,
+    )
+    remove_lines_matching(
+        dest_dir / "common/scripted_character_templates/bm_character_templates.txt",
+        r"^\s*lifestyle_scholar\s*=",
+        expected_min=1,
+    )
+    remove_lines_matching(
+        dest_dir / "events/bm_trait_drain_events.txt",
+        r"^\s*has_trait\s*=\s*lifestyle_scholar\s*$",
+        expected_min=1,
+    )
+    mtv_path = dest_dir / "common/script_values/bm_manifest_traits_values.txt"
+    mtv_text, mtv_bom = read_text_preserve_bom(mtv_path)
+    mtv_text, mtv_c = re.subn(
+        r"\n\tif = \{\r?\n\t\tlimit = \{ has_trait = lifestyle_scholar \}\r?\n\t\tadd = 15\r?\n\t\}\r?\n",
+        "\n",
+        mtv_text,
+    )
+    if mtv_c != 1:
+        raise RuntimeError(f"Failed to strip lifestyle_scholar block in {mtv_path} (matches={mtv_c})")
+    write_text_preserve_bom(mtv_path, mtv_text, mtv_bom)
 
     remove_named_top_level_blocks(
         dest_dir / "common/game_rules/bm_game_rules.txt",
@@ -394,6 +419,7 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
             "bm_initiation_faith_requirement",
             "blodtru_religion",
             "bm_starting_counties_faith",
+            "bm_icelandic_culture",
         },
     )
 
@@ -403,14 +429,14 @@ def build_readme_for_edition(repo_readme: str, edition: str) -> str:
     lines = repo_readme.replace("\r\n", "\n").split("\n")
     if edition == "119":
         banner = (
-            f"This is the **CK3 1.19** edition, based on the CK3 1.21 version with religions and incompatible 1.20/1.21 modifiers removed (compatible with CK3 1.19 and major overhauls like AGOT, LotR, EK2). "
-            f"[Click here for the CK3 1.21 edition]({URL_121})."
+            f"This is the **CK3 1.19 / 1.20** Overhaul edition, based on the CK3 1.21 version with custom religions, Icelandic culture, and 1.20/1.21-only modifiers removed (compatible with CK3 1.19 overhauls like AGOT and LotR: Realms in Exile, and CK3 1.20 overhauls like EK2). "
+            f"[Click here for the CK3 1.21 Vanilla+ edition]({URL_121})."
         )
-        tested = "Tested on **CK3 1.19**."
+        tested = "Tested on **CK3 1.19 / 1.20**."
     elif edition == "121":
         banner = (
-            f"This is the **CK3 1.21** edition. "
-            f"[Click here for the CK3 1.19 edition]({URL_119})."
+            f"This is the **CK3 1.21** Vanilla+ edition. "
+            f"[Click here for the CK3 1.19 / 1.20 Overhaul edition]({URL_119})."
         )
         tested = "Tested on **CK3 1.21**."
     else:
@@ -428,16 +454,18 @@ def format_descriptor(
     *,
     name: str,
     version: str,
+    supported_version: str | None = None,
     tags: list[str],
     remote_file_id: str,
     path: str | None = None,
 ) -> str:
+    sup_ver = supported_version if supported_version is not None else version
     lines = [f'version="{version}"', "tags={"]
     for tag in tags:
         lines.append(f'\t"{tag}"')
     lines.append("}")
     lines.append(f'name="{name}"')
-    lines.append(f'supported_version="{version}"')
+    lines.append(f'supported_version="{sup_ver}"')
     if path is not None:
         lines.append(f'path="{path}"')
     if remote_file_id:
@@ -453,6 +481,7 @@ def write_edition(
     folder_name: str,
     mod_name: str,
     version: str,
+    supported_version: str | None = None,
     tags: list[str],
     remote_file_id: str,
 ) -> Path:
@@ -469,9 +498,11 @@ def write_edition(
     with (dest_dir / "description.txt").open("w", encoding="utf-8", newline="\n") as f:
         f.write(markdown_to_steam_bbcode(edition_readme))
 
+    sup_ver = supported_version if supported_version is not None else version
     inner_desc = format_descriptor(
         name=mod_name,
         version=version,
+        supported_version=sup_ver,
         tags=tags,
         remote_file_id=remote_file_id,
     )
@@ -481,6 +512,7 @@ def write_edition(
     outer_desc = format_descriptor(
         name=mod_name,
         version=version,
+        supported_version=sup_ver,
         tags=tags,
         remote_file_id=remote_file_id,
         path=str(dest_dir),
@@ -492,12 +524,12 @@ def write_edition(
     print(f"Built {edition} edition:")
     print(f"  Folder: {dest_dir}")
     print(f"  Mod file: {outer_mod_file}")
-    print(f"  Name: {mod_name} | Version: {version} | Remote ID: {remote_file_id or '(placeholder)'}")
+    print(f"  Name: {mod_name} | Version: {version} (supported: {sup_ver}) | Remote ID: {remote_file_id or '(placeholder)'}")
     return dest_dir
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Build CK3 1.19 and 1.21 mod editions.")
+    parser = argparse.ArgumentParser(description="Build CK3 1.19/1.20 and 1.21 mod editions.")
     parser.add_argument(
         "--only",
         choices=["119", "121"],
@@ -521,7 +553,8 @@ def main() -> int:
             edition="119",
             folder_name=FOLDER_119,
             mod_name=NAME_119,
-            version="1.19.*",
+            version="1.19/1.20",
+            supported_version="1.*",
             tags=TAGS_119,
             remote_file_id=WORKSHOP_ID_119,
         )
@@ -534,6 +567,7 @@ def main() -> int:
             folder_name=FOLDER_121,
             mod_name=NAME_121,
             version="1.21.*",
+            supported_version="1.21.*",
             tags=TAGS_121,
             remote_file_id=WORKSHOP_ID_121,
         )

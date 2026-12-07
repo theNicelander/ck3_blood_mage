@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate a generated CK3 1.19 edition folder using declarative compat_119 configs."""
+"""Validate a generated CK3 1.19/1.20 Overhaul edition folder against both 1.19 and 1.20."""
 
 from __future__ import annotations
 
@@ -25,8 +25,9 @@ from check_modifiers import (
 )
 
 SYMBOLS_CONFIG_REL = "scripts/compat_119_symbols.json"
+VANILLA_120_DEFS_REL = "scripts/vanilla_120_definitions.json"
 
-# Structural religion/culture symbols that must not leak into the 1.19 build.
+# Structural religion/culture/version-divergent symbols that must not leak into the 1.19/1.20 build.
 FORBIDDEN_STRUCTURAL_SYMBOLS = [
     "blodtru_faith",
     "ketsudo_faith",
@@ -38,6 +39,10 @@ FORBIDDEN_STRUCTURAL_SYMBOLS = [
     "set_character_rite",
     "is_in_activity",
     "holding_is_feudalized",
+    "lifestyle_scholar",
+    "bm_icelandic",
+    "bm_icelandic_culture",
+    "bm_setup_icelandic_culture_on_start",
 ]
 
 
@@ -122,13 +127,23 @@ def check_declarative_rules(mod_dir: Path, repo_root: Path) -> list[str]:
                         f"Forbidden 1.20/1.21 symbol '{m.group(1)}' at {p.relative_to(mod_dir)}:{lineno}"
                     )
 
-    # Scoped 1.20/1.21-only syntax checks (token names that are valid in other folders).
+    # Scoped 1.19-vs-1.20/1.21-only syntax checks (token names that are valid in other folders).
     scoped_forbidden = [
         ("common/scripted_effects", re.compile(r"^\s*rite\s*="), "1.20/1.21 'rite =' parameter"),
         (
             "common/character_interaction_categories",
             re.compile(r"^\s*icon\s*="),
             "1.20/1.21 category 'icon =' field",
+        ),
+        (
+            "common",
+            re.compile(r"\b(?:has_trait|add_trait|remove_trait)\s*=\s*scholar\b|^\s*scholar\s*=\s*\{"),
+            "1.19-only 'scholar' trait (removed in 1.20)",
+        ),
+        (
+            "events",
+            re.compile(r"\b(?:has_trait|add_trait|remove_trait)\s*=\s*scholar\b"),
+            "1.19-only 'scholar' trait (removed in 1.20)",
         ),
     ]
     for rel_dir, pat, desc in scoped_forbidden:
@@ -143,12 +158,24 @@ def check_declarative_rules(mod_dir: Path, repo_root: Path) -> list[str]:
     return errors
 
 
-def check_all_modifiers_exist_in_119(mod_dir: Path) -> list[str]:
-    """Verify every modifier used in the 1.19 build exists in vanilla_119_definitions.json."""
+def load_vanilla_120_definitions(repo_root: Path) -> set[str]:
+    p = repo_root / VANILLA_120_DEFS_REL
+    if not p.is_file():
+        return set()
+    data = json.loads(p.read_text(encoding="utf-8"))
+    return set(data.keys()) if isinstance(data, dict) else set(data)
+
+
+def check_all_modifiers_exist_in_119_and_120(mod_dir: Path, repo_root: Path) -> list[str]:
+    """Verify every modifier used in the 1.19/1.20 build exists in BOTH 1.19 and 1.20."""
     errors: list[str] = []
     defs119 = load_vanilla_119_definitions()
     if not defs119:
         errors.append("scripts/vanilla_119_definitions.json is missing or empty.")
+        return errors
+    defs120 = load_vanilla_120_definitions(repo_root)
+    if not defs120:
+        errors.append("scripts/vanilla_120_definitions.json is missing or empty.")
         return errors
 
     static_scopes = get_static_modifier_scopes(mod_dir)
@@ -158,22 +185,28 @@ def check_all_modifiers_exist_in_119(mod_dir: Path) -> list[str]:
             continue
         for p in sorted(root_dir.rglob("*.txt")):
             for line_num, key, _val, stack, _scope in parse_file_modifiers(p, static_scopes):
-                if key not in defs119 and key not in BUILTIN_119_MODIFIERS:
+                if key in BUILTIN_119_MODIFIERS:
+                    continue
+                if key not in defs119:
                     errors.append(
                         f"Modifier '{key}' (not in CK3 1.19) at {p.relative_to(mod_dir)}:{line_num} ({stack})"
+                    )
+                if key not in defs120:
+                    errors.append(
+                        f"Modifier '{key}' (not in CK3 1.20) at {p.relative_to(mod_dir)}:{line_num} ({stack})"
                     )
     return errors
 
 
 def run_checks(mod_dir: Path, repo_root: Path) -> int:
     if not mod_dir.is_dir():
-        print(f"ERROR: Target 1.19 mod directory not found: {mod_dir}", file=sys.stderr)
+        print(f"ERROR: Target 1.19/1.20 mod directory not found: {mod_dir}", file=sys.stderr)
         return 1
 
     errors: list[str] = []
     errors.extend(check_declarative_rules(mod_dir, repo_root))
     errors.extend(check_braces_and_bom(mod_dir))
-    errors.extend(check_all_modifiers_exist_in_119(mod_dir))
+    errors.extend(check_all_modifiers_exist_in_119_and_120(mod_dir, repo_root))
 
     if errors:
         print(f"FAILED: {len(errors)} error(s) found in {mod_dir}:", file=sys.stderr)
@@ -183,7 +216,7 @@ def run_checks(mod_dir: Path, repo_root: Path) -> int:
             print(f"  ... and {len(errors) - 50} more.", file=sys.stderr)
         return 1
 
-    print(f"OK: {mod_dir} passed all CK3 1.19 compatibility checks.")
+    print(f"OK: {mod_dir} passed all CK3 1.19 + 1.20 compatibility checks.")
     return 0
 
 
@@ -223,7 +256,8 @@ def main() -> int:
                     edition="119",
                     folder_name=FOLDER_119,
                     mod_name=NAME_119,
-                    version="1.19.*",
+                    version="1.19/1.20",
+                    supported_version="1.*",
                     tags=TAGS_119,
                     remote_file_id=WORKSHOP_ID_119,
                 )
