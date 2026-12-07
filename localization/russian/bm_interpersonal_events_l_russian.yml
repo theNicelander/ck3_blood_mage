@@ -78,12 +78,11 @@
  # Event 7: Weight of Eighty-Five Winters (Age 85+ Milestone)
  bm_interpersonal_events.0007.t: "Восемьдесят пять зим в крови"
  bm_interpersonal_events.0007.desc: "Восемьдесят пять зим, а я ещё на ногах. За десятилетия обрядов голова осталась ясной, а рука твёрдой.\n\nКакое направление углубить?"
- bm_interpersonal_events.0007.a: "Древность (+5 опыта)"
- bm_interpersonal_events.0007.b: "Мудрость (+5 опыта)"
- bm_interpersonal_events.0007.c: "Удача (+5 опыта)"
- bm_interpersonal_events.0007.d: "Сияние (+5 опыта)"
- bm_interpersonal_events.0007.e: "Хитрость (+5 опыта)"
- bm_interpersonal_events.0007.f: "Ярость (+5 опыта)"
+ bm_interpersonal_events.0007.a: "Мудрость"
+ bm_interpersonal_events.0007.b: "Удача"
+ bm_interpersonal_events.0007.c: "Сияние"
+ bm_interpersonal_events.0007.d: "Хитрость"
+ bm_interpersonal_events.0007.e: "Ярость"
  bm_interpersonal_events.0007.toast: "@bm_ancient_discipline_icon! Достигнут возраст 85 лет"
 
  # Event 8: A Challenger in Blood
@@ -127,10 +126,59 @@
  # Event 11: A Century in Blood (Age 100+ Milestone)
  bm_interpersonal_events.0011.t: "Столетие в крови"
  bm_interpersonal_events.0011.desc: "Прошёл целый век. Все, кто родился вместе со мной, давно стали прахом. У меня за плечами сотня лет изучения крови.\n\nКакое направление развить за счёт этих знаний?"
- bm_interpersonal_events.0011.a: "Древность (+10 опыта)"
- bm_interpersonal_events.0011.b: "Мудрость (+10 опыта)"
- bm_interpersonal_events.0011.c: "Удача (+10 опыта)"
- bm_interpersonal_events.0011.d: "Сияние (+10 опыта)"
- bm_interpersonal_events.0011.e: "Хитрость (+10 опыта)"
- bm_interpersonal_events.0011.f: "Ярость (+10 опыта)"
+ bm_interpersonal_events.0011.a: "Мудрость"
+ bm_interpersonal_events.0011.b: "Удача"
+ bm_interpersonal_events.0011.c: "Сияние"
+ bm_interpersonal_events.0011.d: "Хитрость"
+ bm_interpersonal_events.0011.e: "Ярость"
  bm_interpersonal_events.0011.toast: "@bm_ancient_discipline_icon! Достигнут возраст 100 лет"
+
+ # Event 12: A Midnight Knock
+ bm_interpersonal_events.0012.t: "Полуночный стук"
+ bm_interpersonal_events.0012.desc: "За полночь меня будит громкий стук. Я беру сальную лампу и отодвигаю засов. На пороге [visitor.GetTitledFirstName]: одежда насквозь промокла, лицо бледное от лихорадки, к [visitor.GetHerHis] боку прижата окровавленная тряпка.\n\nСлышу, как [visitor.GetSheHe] хрипит: «Люди шепчутся, что ты вытаскиваешь из могилы тех, кого лекари уже похоронили. Назови цену. Только не дай мне умереть»."
+ bm_interpersonal_events.0012.a: "Исцелить малой жизненной силой"
+ bm_interpersonal_events.0012.a.toast: "@bm_ancient_discipline_icon! Полуночное исцеление кровью"
+ bm_interpersonal_events.0012.b: "Дать бинты и деньги"
+ bm_interpersonal_events.0012.c: "Отказать в помощи"
+
+ # Event 13: Whispers of Blood Sorcery
+ bm_interpersonal_events.0013.t: "Слухи о колдовстве крови"
+ bm_interpersonal_events.0013.desc: "[zealot.GetTitledFirstName] входит в мой зал. Губы поджаты, взгляд холоден. С порога [zealot.GetSheHe] бросает: «Железные чаши, порезы на ладонях и странные знаки за запертыми дверями. Полдержавы судачит, что ты занимаешься запретной магией крови. Отвечай прямо, пока духовенство не ответило за тебя»."
+ bm_interpersonal_events.0013.a: "Обосновать обряды натурфилософией"
+ bm_interpersonal_events.0013.a.success: "Ваши доводы убеждают персонажа [zealot.GetShortUIName]"
+ bm_interpersonal_events.0013.a.success_toast: "@bm_ancient_discipline_icon! Подозрения сняты"
+ bm_interpersonal_events.0013.a.fail: "Ваши доводы не убеждают персонажа [zealot.GetShortUIName]"
+ bm_interpersonal_events.0013.a.fail_toast: "@bm_ancient_discipline_icon! Подозрения остались"
+ bm_interpersonal_events.0013.b: "Исцелить прихожан"
+ bm_interpersonal_events.0013.b.toast: "@bm_ancient_discipline_icon! Прихожане исцелены"
+ bm_interpersonal_events.0013.c: "Воспользоваться их страхом"
+
+ # Event 14: Whispers of Ancient Blood
+ bm_interpersonal_events.0014.t: "Слухи о древней крови"
+ bm_interpersonal_events.0014.desc_battlefield: "На закате ко мне приходит разведчик со шрамами. Под ногтями у него ещё чернеет земля. Возле поселения [expedition_province.GetName] весенние дожди размыли старую братскую могилу. Земля там до сих пор тёплая и пахнет железом: под ней скопилась жизненная сила."
+ bm_interpersonal_events.0014.desc_cairn: "Пастух приносит мне обломок камня с руной с холмов возле поселения [expedition_province.GetName]. Там под вереском лежит старая каменная насыпь со знаками крови. Когда собираются грозовые тучи, от неё идёт тихий гул."
+ bm_interpersonal_events.0014.desc_hollow: "Странствующий монах вполголоса рассказывает мне о туманной низине возле поселения [expedition_province.GetName]. Никто не трогал старую чумную яму, и в ней до сих пор таится жизненная сила. Чтобы собрать её, нужна твёрдая рука."
+ bm_interpersonal_events.0014.desc_abbey: "Путник в саже приносит мне весть об обвалившемся погребе аббатства возле поселения [expedition_province.GetName]. Под камнями лежат запечатанные железные реликварии и ещё более древний пергамент в пятнах крови."
+ bm_interpersonal_events.0014.a: "Отправиться в [expedition_province.GetName]"
+ bm_interpersonal_events.0014.a_tt: "Вы отправитесь в [expedition_province.GetName], чтобы лично осмотреть место, а затем вернуться."
+ bm_interpersonal_events.0014.b: "Отправить персонажа [blood_seeker.GetShortUIName]"
+ bm_interpersonal_events.0014.b_tt: "Искатель крови отправится на 30 дней, чтобы безопасно собрать жизненную силу на месте."
+ bm_interpersonal_events.0014.c: "Проигнорировать слух"
+
+ # Event 15: At the Rumored Site
+ bm_interpersonal_events.0015.t: "На месте"
+ bm_interpersonal_events.0015.desc: "Уже смеркается, когда я добираюсь до места за пределами поселения [ROOT.Char.GetCurrentLocation.GetName]. В воздухе привкус сырого железа и старой золы. Жизненная сила совсем рядом, дикая и зыбкая. Одно неверное движение, и она уйдёт в землю или пустит мне кровь."
+ bm_interpersonal_events.0015.a: "Осторожно собрать жизненную силу"
+ bm_interpersonal_events.0015.a.success: "Вы собираете жизненную силу без потерь"
+ bm_interpersonal_events.0015.a.success_toast: "@bm_ancient_discipline_icon! Жизненная сила собрана"
+ bm_interpersonal_events.0015.a.partial: "Бо́льшая часть жизненной силы рассеивается, удаётся собрать лишь немного"
+ bm_interpersonal_events.0015.a.partial_toast: "@bm_ancient_discipline_icon! Жизненная сила собрана частично"
+ bm_interpersonal_events.0015.b: "Забрать силой"
+ bm_interpersonal_events.0015.b.success: "Вы захватываете место и забираете припрятанные монеты"
+ bm_interpersonal_events.0015.b.success_toast: "@bm_ancient_discipline_icon! Захвачена добыча"
+ bm_interpersonal_events.0015.b.fail: "Вы забираете добычу, но при отступлении получаете ранение"
+ bm_interpersonal_events.0015.b.fail_toast: "@bm_ancient_discipline_icon! Ранение при захвате"
+ bm_interpersonal_events.0015.c: "Назад"
+
+ # Event 16: Blood Seeker Return Toast
+ bm_interpersonal_events.0016.toast: "@bm_ancient_discipline_icon! Искатель крови вернулся"
