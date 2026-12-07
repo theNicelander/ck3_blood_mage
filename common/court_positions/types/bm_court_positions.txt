@@ -249,7 +249,9 @@
 		value = 50
 		if = {
 			limit = {
-				NOT = { is_blood_mage_any_tier_trigger = yes }
+				scope:liege = {
+					NOT = { is_blood_mage_any_tier_trigger = yes }
+				}
 			}
 			add = -1000
 		}
@@ -258,15 +260,19 @@
 	ai_candidate_score = {
 		value = 50
 		add = {
-			value = learning
+			value = scope:employee.learning
 			multiply = 2
 		}
 		if = {
-			limit = { is_blood_mage_any_tier_trigger = yes }
+			limit = {
+				scope:employee = { is_blood_mage_any_tier_trigger = yes }
+			}
 			add = 50
 		}
 		if = {
-			limit = { has_trait = bm_blood_golem }
+			limit = {
+				scope:employee = { has_trait = bm_blood_golem }
+			}
 			add = 30
 		}
 	}
