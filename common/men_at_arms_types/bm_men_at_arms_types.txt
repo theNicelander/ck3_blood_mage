@@ -1,6 +1,7 @@
 ﻿### Blood Magic Men-at-Arms Regiments ###
 
 @provisions_cost_infantry_moderate = 5
+@provisions_cost_cavalry_cheap = 7
 @cultural_maa_extra_ai_score = 60
 
 bm_blood_berserkers = {
@@ -54,6 +55,60 @@ bm_blood_berserkers = {
 		value = @cultural_maa_extra_ai_score
 	}
 	icon = varangian_veterans
+}
+
+bm_blood_riders = {
+	type = light_cavalry
+
+	damage = 26
+	toughness = 18
+	pursuit = 45
+	screen = 25
+
+	terrain_bonus = {
+		plains = { damage = 12 pursuit = 5 }
+		drylands = { damage = 12 pursuit = 5 }
+		steppe = { damage = 12 pursuit = 5 }
+		hills = { damage = 6 }
+		mountains = { damage = -10 pursuit = -15 }
+		desert_mountains = { damage = -12 pursuit = -20 }
+		wetlands = { damage = -15 toughness = -10 pursuit = -25 screen = -20 }
+	}
+
+	counters = {
+		archers = 1
+		skirmishers = 1
+		gunpowder = 1
+	}
+
+	should_show_when_unavailable = {
+		is_blood_mage_any_tier_trigger = yes
+	}
+
+	can_recruit = {
+		is_blood_mage_any_tier_trigger = yes
+		piety_level >= 3
+	}
+
+	buy_cost = {
+		piety = 300
+	}
+	low_maintenance_cost = {
+		piety = 0.50
+	}
+	high_maintenance_cost = {
+		piety = 1.50
+	}
+	provision_cost = @provisions_cost_cavalry_cheap
+
+	allowed_in_hired_troops = no
+
+	stack = 100
+	max_regiments = 1
+	ai_quality = {
+		value = @cultural_maa_extra_ai_score
+	}
+	icon = steppe_raiders
 }
 
 bm_blood_behemoths = {
