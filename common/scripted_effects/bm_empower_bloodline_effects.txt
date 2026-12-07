@@ -12,7 +12,7 @@ bm_upgrade_house_covenant_effect = {
 		send_interface_toast = {
 			type = bm_event_toast_effect_good
 			title = bm_empower_bloodline_tier_2_toast
-			left_icon = root
+			left_icon = this
 			house = {
 				remove_house_modifier = bm_covenant_$COVENANT$_minor_modifier
 				add_house_modifier = { modifier = bm_covenant_$COVENANT$_major_modifier }
@@ -32,7 +32,7 @@ bm_upgrade_house_covenant_effect = {
 		send_interface_toast = {
 			type = bm_event_toast_effect_good
 			title = bm_empower_bloodline_tier_3_toast
-			left_icon = root
+			left_icon = this
 			house = {
 				remove_house_modifier = bm_covenant_$COVENANT$_major_modifier
 				add_house_modifier = { modifier = bm_covenant_$COVENANT$_superior_modifier }
@@ -49,7 +49,7 @@ bm_upgrade_house_covenant_effect = {
 		send_interface_toast = {
 			type = bm_event_toast_effect_good
 			title = bm_empower_bloodline_tier_1_toast
-			left_icon = root
+			left_icon = this
 			house = {
 				add_house_modifier = { modifier = bm_covenant_$COVENANT$_minor_modifier }
 			}
@@ -67,7 +67,7 @@ bm_grant_acolyte_covenant_effect = {
 	send_interface_toast = {
 		type = bm_event_toast_effect_good
 		title = bm_empower_bloodline_acolyte_toast
-		left_icon = root
+		left_icon = this
 		house = {
 			add_house_modifier = { modifier = bm_covenant_acolyte_modifier }
 		}

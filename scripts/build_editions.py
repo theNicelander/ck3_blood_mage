@@ -366,9 +366,27 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
         "\n",
         dbg_text,
     )
-    if c1 != 1 or c2 != 1:
-        raise RuntimeError(f"Failed to strip convert_to_blodtru in {dbg_path} (c1={c1}, c2={c2})")
+    dbg_text, c3 = re.subn(
+        r"(\n\tsend_option = \{\n)",
+        r"\n\tsend_options_exclusive = no\1",
+        dbg_text,
+        count=1,
+    )
+    if c1 != 1 or c2 != 1 or c3 != 1:
+        raise RuntimeError(f"Failed to strip convert_to_blodtru in {dbg_path} (c1={c1}, c2={c2}, c3={c3})")
     write_text_preserve_bom(dbg_path, dbg_text, dbg_bom)
+
+    # 5. Strip 1.20/1.21-only tokens in shared script files.
+    remove_lines_matching(
+        dest_dir / "common/scripted_effects/bm_egill_effects.txt",
+        r"^\s*rite\s*=",
+        expected_min=1,
+    )
+    remove_lines_matching(
+        dest_dir / "common/character_interaction_categories/bm_character_interaction_categories.txt",
+        r"^\s*icon\s*=",
+        expected_min=1,
+    )
 
     remove_named_top_level_blocks(
         dest_dir / "common/game_rules/bm_game_rules.txt",

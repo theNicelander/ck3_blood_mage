@@ -11,7 +11,7 @@
     }
 
     is_valid_showing_failures_only = {
-        is_in_activity = no
+        NOT = { exists = involved_activity }
         is_travelling = no
         is_imprisoned = no
         is_incapable = no
@@ -29,7 +29,7 @@
 
     ai_potential = {
         is_blood_mage_any_tier_trigger = yes
-        is_in_activity = no
+        NOT = { exists = involved_activity }
         is_travelling = no
         is_imprisoned = no
         is_incapable = no

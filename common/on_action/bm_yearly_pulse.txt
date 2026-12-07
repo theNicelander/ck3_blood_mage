@@ -208,6 +208,47 @@ bm_yearly_interpersonal_pulse = {
                 }
                 trigger_event = bm_interpersonal_events.0010
             }
+            100 = {
+                trigger = {
+                    is_imprisoned = no
+                    is_incapable = no
+                    OR = {
+                        any_vassal = {
+                            is_alive = yes
+                            is_adult = yes
+                            is_imprisoned = no
+                            NOT = { this = root }
+                            NOT = { bm_is_blood_golem_trigger = yes }
+                        }
+                        any_courtier_or_guest = {
+                            is_alive = yes
+                            is_adult = yes
+                            is_imprisoned = no
+                            NOT = { this = root }
+                            NOT = { bm_is_blood_golem_trigger = yes }
+                        }
+                    }
+                }
+                trigger_event = bm_interpersonal_events.0012
+            }
+            100 = {
+                trigger = {
+                    NOT = { bm_is_blood_cult_faith_trigger = yes }
+                    is_imprisoned = no
+                    is_incapable = no
+                }
+                trigger_event = bm_interpersonal_events.0013
+            }
+            100 = {
+                trigger = {
+                    is_imprisoned = no
+                    is_incapable = no
+                    is_travelling = no
+                    is_at_war = no
+                    NOT = { has_character_flag = bm_expedition_active }
+                }
+                trigger_event = bm_interpersonal_events.0014
+            }
         }
     }
 }

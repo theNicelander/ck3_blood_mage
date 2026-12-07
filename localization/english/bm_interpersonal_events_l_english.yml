@@ -78,12 +78,11 @@
  # Event 7: Weight of Eighty-Five Winters (Age 85+ Milestone)
  bm_interpersonal_events.0007.t: "Eighty-Five Winters in the Blood"
  bm_interpersonal_events.0007.desc: "Eighty-five winters, and I'm still on my feet. Decades of blood work have left me with a clear head and steady hands.\n\nWhich discipline shall I deepen?"
- bm_interpersonal_events.0007.a: "Ancient (+5 XP)"
- bm_interpersonal_events.0007.b: "Wisdom (+5 XP)"
- bm_interpersonal_events.0007.c: "Fortune (+5 XP)"
- bm_interpersonal_events.0007.d: "Radiance (+5 XP)"
- bm_interpersonal_events.0007.e: "Cunning (+5 XP)"
- bm_interpersonal_events.0007.f: "Fury (+5 XP)"
+ bm_interpersonal_events.0007.a: "Wisdom"
+ bm_interpersonal_events.0007.b: "Fortune"
+ bm_interpersonal_events.0007.c: "Radiance"
+ bm_interpersonal_events.0007.d: "Cunning"
+ bm_interpersonal_events.0007.e: "Fury"
  bm_interpersonal_events.0007.toast: "@bm_ancient_discipline_icon! Age 85 Milestone"
 
  # Event 8: A Challenger in Blood
@@ -127,10 +126,59 @@
  # Event 11: A Century in Blood (Age 100+ Milestone)
  bm_interpersonal_events.0011.t: "A Century in Blood"
  bm_interpersonal_events.0011.desc: "A full century has come and gone while everyone born beside me turned to dust. I've outlived the lot of them, and I have a hundred years of blood lore to show for it.\n\nWhich discipline gets the fruit of it?"
- bm_interpersonal_events.0011.a: "Ancient (+10 XP)"
- bm_interpersonal_events.0011.b: "Wisdom (+10 XP)"
- bm_interpersonal_events.0011.c: "Fortune (+10 XP)"
- bm_interpersonal_events.0011.d: "Radiance (+10 XP)"
- bm_interpersonal_events.0011.e: "Cunning (+10 XP)"
- bm_interpersonal_events.0011.f: "Fury (+10 XP)"
+ bm_interpersonal_events.0011.a: "Wisdom"
+ bm_interpersonal_events.0011.b: "Fortune"
+ bm_interpersonal_events.0011.c: "Radiance"
+ bm_interpersonal_events.0011.d: "Cunning"
+ bm_interpersonal_events.0011.e: "Fury"
  bm_interpersonal_events.0011.toast: "@bm_ancient_discipline_icon! Age 100 Milestone"
+
+ # Event 12: A Midnight Knock
+ bm_interpersonal_events.0012.t: "A Midnight Knock"
+ bm_interpersonal_events.0012.desc: "Hard knocking wakes me past midnight. I unbar the door with a tallow lamp and find [visitor.GetTitledFirstName] soaked with rain, pale with fever, clutching a bloody rag to [visitor.GetHerHis] side.\n\n'Everyone whispers you mend what physicians bury,' [visitor.GetSheHe] rasps. 'Name your price. Just keep me breathing.'"
+ bm_interpersonal_events.0012.a: "Heal with Minor Lifeforce"
+ bm_interpersonal_events.0012.a.toast: "@bm_ancient_discipline_icon! Midnight Blood Healing"
+ bm_interpersonal_events.0012.b: "Offer Bandages and Coin"
+ bm_interpersonal_events.0012.c: "Turn Them Away"
+
+ # Event 13: Whispers of Blood Sorcery
+ bm_interpersonal_events.0013.t: "Whispers of Blood Sorcery"
+ bm_interpersonal_events.0013.desc: "[zealot.GetTitledFirstName] stalks into my hall with a pinched mouth and cold eyes. 'Iron bowls, cut palms, and strange marks behind bolted doors,' [zealot.GetSheHe] snaps. 'Half the realm mutters you dabble in forbidden blood magic. Answer plainly before the clergy does it for you.'"
+ bm_interpersonal_events.0013.a: "Argue Natural Philosophy"
+ bm_interpersonal_events.0013.a.success: "Your reasoning wins over [zealot.GetShortUIName]"
+ bm_interpersonal_events.0013.a.success_toast: "@bm_ancient_discipline_icon! Vindicated Scholar"
+ bm_interpersonal_events.0013.a.fail: "[zealot.GetShortUIName] leaves unconvinced"
+ bm_interpersonal_events.0013.a.fail_toast: "@bm_ancient_discipline_icon! Lingering Suspicion"
+ bm_interpersonal_events.0013.b: "Heal Their Parish"
+ bm_interpersonal_events.0013.b.toast: "@bm_ancient_discipline_icon! Parish Healed"
+ bm_interpersonal_events.0013.c: "Embrace Their Fear"
+
+ # Event 14: Whispers of Ancient Blood
+ bm_interpersonal_events.0014.t: "Whispers of Ancient Blood"
+ bm_interpersonal_events.0014.desc_battlefield: "A scarred scout finds me at dusk with dirt still under his nails. Outside [expedition_province.GetName], spring rain washed open an old mass grave where the soil still runs warm and iron-sharp with trapped Lifeforce."
+ bm_interpersonal_events.0014.desc_cairn: "A shepherd brings me a chipped rune-stone from the hills near [expedition_province.GetName]. Half-buried under heather sits an old cairn cut with blood staves, humming faintly whenever storm clouds gather."
+ bm_interpersonal_events.0014.desc_hollow: "A wandering monk speaks in low tones of a mist-choked hollow near [expedition_province.GetName] where an old plague pit lies untouched, thick with lingering Lifeforce waiting for a steady hand."
+ bm_interpersonal_events.0014.desc_abbey: "A soot-stained traveler brings word of a collapsed abbey cellar near [expedition_province.GetName]. Beneath the fallen stone sit sealed iron reliquaries and older blood-stained vellum."
+ bm_interpersonal_events.0014.a: "Ride to [expedition_province.GetName]"
+ bm_interpersonal_events.0014.a_tt: "Starts a round-trip journey to [expedition_province.GetName] to claim the site yourself."
+ bm_interpersonal_events.0014.b: "Send [blood_seeker.GetShortUIName]"
+ bm_interpersonal_events.0014.b_tt: "Dispatches your Blood Seeker for 30 days to harvest the site safely."
+ bm_interpersonal_events.0014.c: "Ignore the Rumor"
+
+ # Event 15: At the Rumored Site
+ bm_interpersonal_events.0015.t: "At the Rumored Site"
+ bm_interpersonal_events.0015.desc: "I reach the ground outside [ROOT.Char.GetCurrentLocation.GetName] as the light thins. The air tastes of wet iron and old ash. The Lifeforce is right here, raw and unsteady; careless hands will spill it or draw blood of their own."
+ bm_interpersonal_events.0015.a: "Draw with Precision"
+ bm_interpersonal_events.0015.a.success: "You draw the Lifeforce cleanly"
+ bm_interpersonal_events.0015.a.success_toast: "@bm_ancient_discipline_icon! Site Harvested"
+ bm_interpersonal_events.0015.a.partial: "Most of it slips away, leaving a small yield"
+ bm_interpersonal_events.0015.a.partial_toast: "@bm_ancient_discipline_icon! Partial Harvest"
+ bm_interpersonal_events.0015.b: "Seize by Force"
+ bm_interpersonal_events.0015.b.success: "You claim the site and plunder forgotten coin"
+ bm_interpersonal_events.0015.b.success_toast: "@bm_ancient_discipline_icon! Bold Seizure"
+ bm_interpersonal_events.0015.b.fail: "You take the prize but suffer a wound escaping"
+ bm_interpersonal_events.0015.b.fail_toast: "@bm_ancient_discipline_icon! Costly Seizure"
+ bm_interpersonal_events.0015.c: "Back"
+
+ # Event 16: Blood Seeker Return Toast
+ bm_interpersonal_events.0016.toast: "@bm_ancient_discipline_icon! Blood Seeker Returned"

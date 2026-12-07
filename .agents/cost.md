@@ -3,35 +3,36 @@
 
 | Scope | Tokens |
 | --- | ---: |
-| **Always-On (every turn)** | **1,675** |
-| ↳ Core (`AGENTS.md`) | 1,675 |
-| **On-Demand** | **16,877** |
-| ↳ Localized (`**/AGENTS.md`) | 6,348 |
+| **Always-On (every turn)** | **1,735** |
+| ↳ Core (`AGENTS.md`) | 1,735 |
+| **On-Demand** | **17,799** |
+| ↳ Localized (`**/AGENTS.md`) | 6,852 |
 | ↳ Rules (`model_decision`) | 0 |
-| ↳ Skills (`.agents/skills/`) | 10,529 |
-| **Total** | **18,552** |
+| ↳ Skills (`.agents/skills/`) | 10,947 |
+| **Total** | **19,534** |
 
 ## Details per file
 
 | File | Load | Category | Tokens |
 | --- | --- | --- | ---: |
-| `.agents/skills/debug-ck3-logs/SKILL.md` | On-Demand | Skills | 1,796 |
-| `AGENTS.md` | Always-On | Core | 1,675 |
+| `.agents/skills/debug-ck3-logs/SKILL.md` | On-Demand | Skills | 2,214 |
+| `AGENTS.md` | Always-On | Core | 1,735 |
 | `.agents/skills/add-overhaul-compat/SKILL.md` | On-Demand | Skills | 1,527 |
+| `docs-ai/architecture/AGENTS.md` | On-Demand | Localized | 1,349 |
 | `.agents/skills/review-localization/SKILL.md` | On-Demand | Skills | 1,331 |
-| `docs-ai/architecture/AGENTS.md` | On-Demand | Localized | 1,309 |
 | `localization/AGENTS.md` | On-Demand | Localized | 996 |
 | `.agents/skills/single-combat/SKILL.md` | On-Demand | Skills | 953 |
 | `.agents/skills/nice-learn/SKILL.md` | On-Demand | Skills | 928 |
 | `.agents/skills/manage-pr/SKILL.md` | On-Demand | Skills | 887 |
 | `.agents/skills/build-editions/SKILL.md` | On-Demand | Skills | 761 |
-| `common/character_interactions/AGENTS.md` | On-Demand | Localized | 673 |
+| `common/character_interactions/AGENTS.md` | On-Demand | Localized | 732 |
 | `common/districts/AGENTS.md` | On-Demand | Localized | 655 |
 | `.agents/skills/add-icon-asset/SKILL.md` | On-Demand | Skills | 638 |
 | `common/religion/AGENTS.md` | On-Demand | Localized | 558 |
 | `.agents/skills/nice-pr/SKILL.md` | On-Demand | Skills | 550 |
 | `common/culture/AGENTS.md` | On-Demand | Localized | 440 |
 | `.agents/skills/add-decision-option-widget/SKILL.md` | On-Demand | Skills | 423 |
+| `common/court_positions/AGENTS.md` | On-Demand | Localized | 405 |
 | `.agents/skills/add-interaction-send-options/SKILL.md` | On-Demand | Skills | 376 |
 | `common/decisions/AGENTS.md` | On-Demand | Localized | 373 |
 | `common/AGENTS.md` | On-Demand | Localized | 354 |
