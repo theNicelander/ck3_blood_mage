@@ -364,7 +364,15 @@
 			limit = { scope:bm_superior_temper_blood_artifact = yes }
 			debug_log = "BloodMageDecision: bm_cast_blood_magic_superior_decision (temper_blood_artifact)"
 			if = {
-				limit = { bm_is_at_blood_magic_initiation_site_trigger = yes }
+				limit = {
+					OR = {
+						bm_is_at_blood_magic_initiation_site_trigger = yes
+						AND = {
+							NOT = { exists = title:d_iceland }
+							NOT = { exists = title:c_tsushima }
+						}
+					}
+				}
 				trigger_event = { id = bm_blood_artifact.0010 }
 			}
 			else = {

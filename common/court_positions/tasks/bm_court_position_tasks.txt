@@ -1,0 +1,221 @@
+﻿bm_blood_seeker_harvest_lifeforce = {
+	court_position_types = { bm_blood_seeker_court_position }
+
+	cost = {
+		round = no
+		gold = 0.1
+	}
+
+	employee_modifier = {
+		monthly_prestige = 0.1
+	}
+
+	is_shown = {
+		is_blood_mage_any_tier_trigger = yes
+	}
+
+	is_valid_showing_failures_only = { }
+
+	on_start = {
+		custom_tooltip = bm_blood_seeker_harvest_lifeforce_start_tt
+	}
+
+	on_yearly = {
+		save_scope_as = bm_seeker
+		if = {
+			limit = {
+				"aptitude(bm_blood_seeker_court_position)" >= 4
+			}
+			scope:liege = {
+				send_interface_toast = {
+					type = bm_event_toast_effect_good
+					title = bm_blood_seeker_harvest_toast_title
+					left_icon = scope:bm_seeker
+					random_list = {
+						50 = {
+							add_character_modifier = { modifier = lifeforce_modifier_major }
+						}
+						50 = {
+							add_character_modifier = { modifier = lifeforce_modifier_minor }
+						}
+					}
+					bm_add_blood_mage_xp_effect = { TRACK = ancient XP = 2 }
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				"aptitude(bm_blood_seeker_court_position)" >= 3
+			}
+			scope:liege = {
+				send_interface_toast = {
+					type = bm_event_toast_effect_good
+					title = bm_blood_seeker_harvest_toast_title
+					left_icon = scope:bm_seeker
+					random_list = {
+						25 = {
+							add_character_modifier = { modifier = lifeforce_modifier_major }
+						}
+						75 = {
+							add_character_modifier = { modifier = lifeforce_modifier_minor }
+						}
+					}
+					bm_add_blood_mage_xp_effect = { TRACK = ancient XP = 2 }
+				}
+			}
+		}
+		else = {
+			scope:liege = {
+				send_interface_toast = {
+					type = bm_event_toast_effect_good
+					title = bm_blood_seeker_harvest_toast_title
+					left_icon = scope:bm_seeker
+					add_character_modifier = { modifier = lifeforce_modifier_minor }
+					bm_add_blood_mage_xp_effect = { TRACK = ancient XP = 1 }
+				}
+			}
+		}
+	}
+
+	on_end = { }
+
+	ai_will_do = {
+		value = 50
+	}
+}
+
+bm_blood_seeker_hunt_captives = {
+	court_position_types = { bm_blood_seeker_court_position }
+
+	cost = {
+		round = no
+		gold = 0.2
+	}
+
+	employee_modifier = {
+		monthly_prestige = 0.1
+	}
+
+	is_shown = {
+		is_blood_mage_any_tier_trigger = yes
+	}
+
+	is_valid_showing_failures_only = { }
+
+	on_start = {
+		custom_tooltip = bm_blood_seeker_hunt_captives_start_tt
+	}
+
+	on_yearly = {
+		save_scope_as = bm_seeker
+		random = {
+			chance = {
+				value = 50
+				add = {
+					value = "aptitude(bm_blood_seeker_court_position)"
+					multiply = 10
+				}
+			}
+			scope:liege = {
+				bm_spawn_broker_captive_effect = { SAVE_AS = bm_seeker_captive }
+				send_interface_toast = {
+					type = bm_event_toast_effect_good
+					title = bm_blood_seeker_captive_toast_title
+					left_icon = scope:bm_seeker
+					right_icon = scope:bm_seeker_captive
+					imprison = {
+						target = scope:bm_seeker_captive
+						type = dungeon
+					}
+					bm_add_blood_mage_xp_effect = { TRACK = cunning XP = 1 }
+				}
+			}
+		}
+	}
+
+	on_end = { }
+
+	ai_will_do = {
+		value = 30
+	}
+}
+
+bm_blood_seeker_seek_lore = {
+	court_position_types = { bm_blood_seeker_court_position }
+
+	cost = {
+		round = no
+		gold = 0.15
+	}
+
+	employee_modifier = {
+		monthly_prestige = 0.1
+	}
+
+	is_shown = {
+		is_blood_mage_any_tier_trigger = yes
+	}
+
+	is_valid_showing_failures_only = { }
+
+	on_start = {
+		custom_tooltip = bm_blood_seeker_seek_lore_start_tt
+	}
+
+	on_yearly = {
+		save_scope_as = bm_seeker
+		if = {
+			limit = {
+				"aptitude(bm_blood_seeker_court_position)" >= 4
+			}
+			scope:liege = {
+				send_interface_toast = {
+					type = bm_event_toast_effect_good
+					title = bm_blood_seeker_lore_toast_title
+					left_icon = scope:bm_seeker
+					add_piety = 100
+					bm_add_blood_mage_xp_effect = { TRACK = wisdom XP = 3 }
+					random = {
+						chance = 35
+						add_character_modifier = { modifier = lifeforce_modifier_minor }
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				"aptitude(bm_blood_seeker_court_position)" >= 3
+			}
+			scope:liege = {
+				send_interface_toast = {
+					type = bm_event_toast_effect_good
+					title = bm_blood_seeker_lore_toast_title
+					left_icon = scope:bm_seeker
+					add_piety = 75
+					bm_add_blood_mage_xp_effect = { TRACK = wisdom XP = 2 }
+					random = {
+						chance = 20
+						add_character_modifier = { modifier = lifeforce_modifier_minor }
+					}
+				}
+			}
+		}
+		else = {
+			scope:liege = {
+				send_interface_toast = {
+					type = bm_event_toast_effect_good
+					title = bm_blood_seeker_lore_toast_title
+					left_icon = scope:bm_seeker
+					add_piety = 50
+					bm_add_blood_mage_xp_effect = { TRACK = wisdom XP = 1 }
+				}
+			}
+		}
+	}
+
+	on_end = { }
+
+	ai_will_do = {
+		value = 25
+	}
+}

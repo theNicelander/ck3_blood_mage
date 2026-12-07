@@ -36,6 +36,8 @@ FORBIDDEN_STRUCTURAL_SYMBOLS = [
     "become_blood_cultist_decision",
     "bm_repair_blodtru_reformation_decision",
     "set_character_rite",
+    "is_in_activity",
+    "holding_is_feudalized",
 ]
 
 
@@ -119,6 +121,25 @@ def check_declarative_rules(mod_dir: Path, repo_root: Path) -> list[str]:
                     errors.append(
                         f"Forbidden 1.20/1.21 symbol '{m.group(1)}' at {p.relative_to(mod_dir)}:{lineno}"
                     )
+
+    # Scoped 1.20/1.21-only syntax checks (token names that are valid in other folders).
+    scoped_forbidden = [
+        ("common/scripted_effects", re.compile(r"^\s*rite\s*="), "1.20/1.21 'rite =' parameter"),
+        (
+            "common/character_interaction_categories",
+            re.compile(r"^\s*icon\s*="),
+            "1.20/1.21 category 'icon =' field",
+        ),
+    ]
+    for rel_dir, pat, desc in scoped_forbidden:
+        sub_dir = mod_dir / rel_dir
+        if not sub_dir.is_dir():
+            continue
+        for p in sorted(sub_dir.rglob("*.txt")):
+            text = p.read_text(encoding="utf-8-sig", errors="replace")
+            for lineno, line in enumerate(text.splitlines(), 1):
+                if pat.search(strip_comment(line)):
+                    errors.append(f"Forbidden {desc} at {p.relative_to(mod_dir)}:{lineno}")
     return errors
 
 

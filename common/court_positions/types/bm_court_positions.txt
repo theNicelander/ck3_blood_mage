@@ -1,0 +1,279 @@
+﻿bm_blood_seeker_court_position = {
+	sort_order = 345
+	max_available_positions = 1
+	skill = learning
+
+	court_position_asset = {
+		trigger = {
+			government_has_flag = government_is_landless_adventurer
+		}
+		animation = lantern
+		background = "gfx/interface/illustrations/event_scenes/ep2_hunt_poachers_camp.dds"
+	}
+
+	court_position_asset = {
+		trigger = {
+			government_has_flag = government_is_merchant
+		}
+		animation = reading
+		background = "gfx/interface/illustrations/event_scenes/study.dds"
+	}
+
+	court_position_asset = {
+		trigger = {
+			OR = {
+				government_has_flag = government_is_tribal
+				government_has_flag = government_is_nomadic
+			}
+		}
+		animation = lantern
+		background = "gfx/interface/illustrations/event_scenes/ep2_hunt_poachers_camp.dds"
+	}
+
+	court_position_asset = {
+		animation = lantern
+		background = "gfx/interface/illustrations/event_scenes/ep2_hunt_cave_entrance.dds"
+	}
+
+	opinion = {
+		value = regular_court_position_opinion
+	}
+
+	aptitude_level_breakpoints = { 20 40 60 80 }
+
+	aptitude = {
+		value = 10
+		add = {
+			value = learning
+			multiply = 1.5
+			max = 30
+			desc = court_position_skill_learning
+		}
+		add = {
+			value = intrigue
+			multiply = 1.0
+			max = 20
+			desc = court_position_skill_intrigue
+		}
+		add = {
+			value = prowess
+			multiply = 0.5
+			max = 15
+			desc = court_position_skill_prowess
+		}
+		if = {
+			limit = { has_trait = lifestyle_bm_archmage }
+			add = {
+				value = 35
+				desc = bm_court_position_archmage_trait
+			}
+		}
+		else_if = {
+			limit = { has_trait = lifestyle_blood_mage }
+			add = {
+				value = 25
+				desc = bm_court_position_blood_mage_trait
+			}
+		}
+		else_if = {
+			limit = { has_trait = lifestyle_bm_acolyte }
+			add = {
+				value = 15
+				desc = bm_court_position_acolyte_trait
+			}
+		}
+		if = {
+			limit = { has_trait = bm_blood_golem }
+			add = {
+				value = 15
+				desc = bm_court_position_golem_trait
+			}
+		}
+		if = {
+			limit = { has_trait = witch }
+			add = {
+				value = 15
+				desc = bm_court_position_witch_trait
+			}
+		}
+		if = {
+			limit = { has_trait = lifestyle_mystic }
+			if = {
+				limit = {
+					has_trait_xp = {
+						trait = lifestyle_mystic
+						value >= 100
+					}
+				}
+				add = {
+					value = 20
+					desc = court_position_mystic_3_trait
+				}
+			}
+			else_if = {
+				limit = {
+					has_trait_xp = {
+						trait = lifestyle_mystic
+						value >= 50
+					}
+				}
+				add = {
+					value = 15
+					desc = court_position_mystic_2_trait
+				}
+			}
+			else = {
+				add = {
+					value = 10
+					desc = court_position_mystic_1_trait
+				}
+			}
+		}
+		if = {
+			limit = { has_trait = lifestyle_herbalist }
+			add = {
+				value = 10
+				desc = court_position_herbalist_trait
+			}
+		}
+
+		add = court_position_aptitude_low_penalty_value
+		add = general_aptitude_bonus
+	}
+
+	is_shown = {
+		is_blood_mage_any_tier_trigger = yes
+	}
+
+	valid_position = {
+		is_blood_mage_any_tier_trigger = yes
+	}
+
+	is_shown_character = {
+		scope:employee = {
+			court_position_employee_shown_trigger = yes
+		}
+	}
+
+	valid_character = {
+		scope:employee = {
+			is_imprisoned = no
+			is_adult = yes
+			is_incapable = no
+		}
+	}
+
+	revoke_cost = {
+		prestige = {
+			value = minor_court_position_prestige_revoke_cost
+		}
+	}
+
+	salary = {
+		gold = {
+			value = 0
+			if = {
+				limit = {
+					scope:liege = {
+						has_treasury = no
+						NOT = { government_has_flag = government_is_landless_adventurer }
+					}
+				}
+				add = minor_court_position_salary
+			}
+		}
+		treasury = {
+			value = 0
+			if = {
+				limit = {
+					scope:liege = {
+						has_treasury = yes
+					}
+				}
+				add = minor_court_position_salary
+			}
+		}
+		round = no
+	}
+
+	received_salary = {
+		gold = {
+			value = minor_court_position_salary
+		}
+		round = no
+	}
+
+	scaling_employer_modifiers = {
+		terrible = {
+			monthly_piety = 0
+		}
+		poor = {
+			monthly_piety = 0.2
+		}
+		average = {
+			monthly_piety = 0.4
+		}
+		good = {
+			monthly_piety = 0.7
+			character_travel_safety = 5
+		}
+		excellent = {
+			monthly_piety = 1.0
+			character_travel_safety = 10
+		}
+	}
+
+	modifier = {
+		monthly_prestige = 0.25
+	}
+
+	on_court_position_received = {
+		basic_gained_court_position_effect = yes
+	}
+
+	on_court_position_revoked = {
+		basic_revoked_court_position_effect = yes
+	}
+
+	on_court_position_invalidated = {
+		basic_invalidated_court_position_effect = yes
+	}
+
+	on_court_position_vacated = {
+		court_position_vacated_event_effect = {
+			COURT_POSITION_TYPE = bm_blood_seeker_court_position
+		}
+	}
+
+	ai_position_score = {
+		value = 50
+		if = {
+			limit = {
+				scope:liege = {
+					NOT = { is_blood_mage_any_tier_trigger = yes }
+				}
+			}
+			add = -1000
+		}
+	}
+
+	ai_candidate_score = {
+		value = 50
+		add = {
+			value = scope:employee.learning
+			multiply = 2
+		}
+		if = {
+			limit = {
+				scope:employee = { is_blood_mage_any_tier_trigger = yes }
+			}
+			add = 50
+		}
+		if = {
+			limit = {
+				scope:employee = { has_trait = bm_blood_golem }
+			}
+			add = 30
+		}
+	}
+}

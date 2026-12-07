@@ -15,7 +15,7 @@
 	}
 
 	is_valid_showing_failures_only = {
-		is_in_activity = no
+		NOT = { exists = involved_activity }
 		is_travelling = no
 		is_imprisoned = no
 		is_incapable = no

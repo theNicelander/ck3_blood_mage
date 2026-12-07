@@ -103,7 +103,10 @@ bm_can_drain_memory_fame_trigger = {
 		bm_can_drain_memory_no_track_trigger = { TRAIT = viking }
 		bm_can_drain_memory_no_track_trigger = { TRAIT = shieldmaiden }
 		bm_can_drain_memory_no_track_trigger = { TRAIT = athletic }
-		bm_can_drain_memory_no_track_trigger = { TRAIT = varangian }
+		AND = {
+			NOT = { has_global_variable = AGOT_is_loaded }
+			bm_can_drain_memory_no_track_trigger = { TRAIT = varangian }
+		}
 	}
 }
 
