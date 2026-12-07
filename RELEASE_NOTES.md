@@ -57,7 +57,8 @@ Net player-facing changes since v1.15 (2025 baseline), grouped by feature area. 
 - *Seek Power* became **Go on a Blood Hunt**, open to Blood Mages; grayed out while travelling, in an activity, imprisoned or incapable.
 - Cooldown: 1 year (halved to 6 months with Superior Vegvísir).
 - Encounters scale with Prowess (Beast's Lair, Blood in the Embers, Edge of the Woods, Blood Rite, Stag's Last Stand, Blades on the Lonely Road, Cairn of Forgotten Carnage) plus non-martial encounters for Learning, Intrigue, Diplomacy, and Stewardship builds (Sunken Blood Shrine, Plague-Touched Hermit, Rival Coven's Cache).
-- Emergent interpersonal, overdrain backlash, rival mage, golem maintenance, and acolyte mentorship events pulse during play, alongside one-time Age 85 (+5 XP) and Age 100 (+10 XP) track mastery milestones.
+- **Blood Seeker Court Position**: Available to any Blood Mage (landed, Adventurer, or Merchant) with passive monthly Piety and Travel Safety plus 3 automated yearly tasks: **Harvest Ambient Lifeforce** (Minor/Major Lifeforce + Ancient XP), **Hunt Captives** (delivers captives into your dungeon + Cunning XP), and **Seek Lost Blood Lore** (Piety, Wisdom XP, and occasional Lifeforce).
+- Emergent interpersonal, overdrain backlash, rival mage, golem maintenance, acolyte mentorship, midnight healing visitor, clergy confrontation, and **Whispers of Ancient Blood** travel expedition events pulse during play, alongside one-time Age 85 (+5 XP) and Age 100 (+10 XP) track mastery milestones.
 - Roughly 60% success at skill 20, 70% at 25, 80% at 30, 95% at 40+; peaceful options exist for most encounters.
 - Road encounter can include a sworn escort champion to duel (Prowess 25+).
 
@@ -104,7 +105,7 @@ Net player-facing changes since v1.15 (2025 baseline), grouped by feature area. 
 - All mod interactions grouped in a "Blood Magic" context-menu section; outcomes shown in interface toasts.
 - Consolidated positive character interactions into unified modal window **Blood Blessing** (Empower Blood Mage, Grant Lifeforce, Bless Blood, Annoint Heir, Consecrate Union, Inscribe Blood Rune).
 - Consolidated hostile lifeforce extraction into unified modal window **Blood Drain** (Major Life drain, Minor Life drain, Drain Stored Lifeforce, Demand Blood Tithe).
-- **Blood Healing**: interaction is always clickable when an affliction is present to inspect requirements directly in the event; Deadly afflictions (leprosy, cancer, plague) now require Superior Lifeforce and 100 Piety (+3 Benediction XP).
+- **Blood Healing**: interaction is always clickable when an affliction is present to inspect requirements directly in the event and automatically highlights when you hold the Lifeforce and Piety to heal the target; Deadly afflictions (leprosy, cancer, plague) now require Superior Lifeforce and 100 Piety (+3 Benediction XP).
 - Current Situation healing alert (`bm_action_can_heal`) monitors councillors, immediate and close family, court positions, and companions; styled green (`Can Heal`) when the corresponding Lifeforce is held, and gray (`Needs Lifeforce`) under unimportant actions when Lifeforce is lacking. Alerts also notify when prisoners can be lifedrained or 20+ Prowess prisoners can be challenged to a Blood Pit Duel.
 - **Purge Stress Vices** burns away all 11 coping traits.
 - **Adopt into Dynasty**: Blood Mages (Devotion 3+, 250 Piety, Major Lifeforce) can bind a lowborn courtier and their living lowborn descendants into their house.

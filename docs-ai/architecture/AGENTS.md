@@ -15,6 +15,7 @@ Architecture specs for **Blood Mages** (CK3 1.21+). Living current state only. G
 | [`blood-mage-blood-runes.md`](blood-mage-blood-runes.md) | 5 Galdrastafir staves & capstones | `common/modifiers/bm_blood_runes_modifiers.txt` |
 | [`blood-mage-decisions.md`](blood-mage-decisions.md) | Decisions catalog, costs, requirements | `common/decisions/` |
 | [`blood-mage-interactions.md`](blood-mage-interactions.md) | Character interactions, healing, trait theft | `common/character_interactions/` |
+| [`blood-mage-court-positions.md`](blood-mage-court-positions.md) | Blood Seeker court position & 3 automated tasks | `common/court_positions/` |
 | [`blood-mage-duels-and-education.md`](blood-mage-duels-and-education.md) | Initiation duels, congenital traits, education | `events/bm_duel_events.txt` |
 | [`blood-mage-golems.md`](blood-mage-golems.md) | Blood Golems lifecycle, creation, house roster | `events/bm_blood_golem_events.txt` |
 | [`blood-mage-dynasty.md`](blood-mage-dynasty.md) | Dynasty house modifiers, bloodline mechanics | `common/dynasties/`, `common/dynasty_houses/` |
