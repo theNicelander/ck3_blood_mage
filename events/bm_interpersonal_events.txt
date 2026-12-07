@@ -1596,7 +1596,7 @@ bm_interpersonal_events.0013 = {
 
 	trigger = {
 		is_blood_mage_any_tier_trigger = yes
-		NOT = { religion = { is_in_family = rf_blodtru } }
+		NOT = { bm_is_blood_cult_faith_trigger = yes }
 		is_imprisoned = no
 		is_incapable = no
 	}

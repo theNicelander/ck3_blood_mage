@@ -113,7 +113,7 @@ bm_copy_character_mirror_traits_effect = {
 	if = { limit = { root = { has_trait = lifestyle_hunter } } add_trait = lifestyle_hunter }
 	if = { limit = { root = { has_trait = berserker } } add_trait = berserker }
 	if = { limit = { root = { has_trait = viking } } add_trait = viking }
-	if = { limit = { root = { has_trait = varangian } } add_trait = varangian }
+	if = { limit = { NOT = { has_global_variable = AGOT_is_loaded } root = { has_trait = varangian } } add_trait = varangian }
 
 	# Blood Mage tier trait
 	if = { limit = { root = { has_trait = lifestyle_bm_acolyte } } add_trait = lifestyle_bm_acolyte }

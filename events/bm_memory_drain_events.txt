@@ -393,8 +393,14 @@ bm_memory_drain.0004 = {
 
 	option = {
 		name = bm_memory_drain.trait.varangian
-		trigger = { bm_can_afford_memory_drain_no_track_trigger = { TRAIT = varangian } }
-		show_as_unavailable = { bm_can_drain_memory_no_track_trigger = { TRAIT = varangian } }
+		trigger = {
+			NOT = { has_global_variable = AGOT_is_loaded }
+			bm_can_afford_memory_drain_no_track_trigger = { TRAIT = varangian }
+		}
+		show_as_unavailable = {
+			NOT = { has_global_variable = AGOT_is_loaded }
+			bm_can_drain_memory_no_track_trigger = { TRAIT = varangian }
+		}
 		bm_memory_drain_execute_no_track_effect = { TRAIT = varangian }
 		ai_chance = { base = 100 }
 	}
