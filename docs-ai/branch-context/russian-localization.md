@@ -1,18 +1,19 @@
-# russian-localization: Add complete Russian localization for Blood Mages v1.21.20
+# russian-localization: Add complete Russian localization for Blood Mages v1.21.21
+
+PR: #111
 
 ## Motivation
 
-- Make the current Blood Mages release fully available in Russian.
+- Make Blood Mages v1.21.21 available in Russian for both CK3 editions.
 
 ## Changes
 
 ### Key changes
 
-- Cover all 2,977 English localization keys with consistent Russian terminology.
-- Translate the four artifact rarities, forging outcomes, artifact upgrades, and reforging event.
-- Update event narration and preserve gender agreement for player characters.
-- Preserve Russian CK3 grammatical forms for Blóðtrú and match English key and section order.
+- Cover all 2,977 English localization keys for CK3 1.21, including Blood Bastion, Blood Foundry, and the revised Blood Basin.
+- Cover all 2,919 English localization keys for CK3 1.19, including the edition-specific seven-tier Blood Temple.
+- Preserve Russian CK3 terminology, gender agreement, and the grammatical forms of Blóðtrú.
 
 ### Other changes
 
-- Static localization checks pass. The upstream Steam Workshop description sync check fails. In-game validation remains pending.
+- Built and audited both editions. Repository and CK3 1.19 compatibility checks passed. In-game validation is pending.
