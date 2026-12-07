@@ -4,7 +4,7 @@ Living technical specification for the **Blood Seeker** court position and its 3
 
 ## Summary
 
-- **Blood Seeker (`bm_blood_seeker_court_position`)**: Available to any Blood Mage (`is_blood_mage_any_tier_trigger = yes`), including landed rulers, Adventurers, and Merchants. Grants passive monthly Piety (`+0.1` to `+0.6`) and Travel Safety (`+5`/`+10` at Good/Excellent), and unlocks 3 automated yearly tasks plus an expedition-dispatch option in `bm_interpersonal_events.0014`.
+- **Blood Seeker (`bm_blood_seeker_court_position`)**: Available to any Blood Mage (`is_blood_mage_any_tier_trigger = yes`), including landed rulers, Adventurers, and Merchants. Grants passive monthly Piety (`+0.2` to `+1.0`) and Travel Safety (`+5`/`+10` at Good/Excellent), and unlocks 3 automated yearly tasks plus an expedition-dispatch option in `bm_interpersonal_events.0014`.
 
 ## Position Spec
 
@@ -14,7 +14,7 @@ Living technical specification for the **Blood Seeker** court position and its 3
 | Salary | `minor_court_position_salary` (`0.12` Gold/Treasury base, scales with realm size; `0` for landless Adventurers) |
 | Aptitude Breakpoints | `20 / 40 / 60 / 80` (Poor / Average / Good / Excellent) |
 | Aptitude Scaling | Base `10` + `1.5x` Learning (max `30`) + `1.0x` Intrigue (max `20`) + `0.5x` Prowess (max `15`) + Archmage `+35` / Blood Mage `+25` / Acolyte `+15` + Blood Golem `+15` + Witch `+15` + Mystic `+10/+15/+20` + Herbalist `+10` |
-| Scaling Employer Modifiers | Poor: `+0.1` Piety; Average: `+0.25` Piety; Good: `+0.4` Piety, `+5` Travel Safety; Excellent: `+0.6` Piety, `+10` Travel Safety |
+| Scaling Employer Modifiers | Poor: `+0.2` Piety; Average: `+0.4` Piety; Good: `+0.7` Piety, `+5` Travel Safety; Excellent: `+1.0` Piety, `+10` Travel Safety |
 
 ## Tasks Spec (`on_yearly`)
 
