@@ -1,6 +1,6 @@
 # AGENTS.md - Blood Mages (CK3 1.21+)
 
-Pure script, loc, gfx; no build. Vanilla ref: `/Users/clarabotet/Petur/ck3-full` (`common/` at root, no `game/` dir). CK3 fails silently; never invent syntax; verify in vanilla or `script_docs`.
+Pure script, loc, gfx; no build. Vanilla refs: `/Users/clarabotet/Petur/ck3-full` (1.21, `common/` at root; git has 1.15/1.20) and local Steam install (`.../Crusader Kings III/game`, 1.19.0.6). CK3 fails silently; never invent syntax; verify in vanilla or `script_docs`.
 
 ## Principles
 
@@ -20,8 +20,8 @@ Pure script, loc, gfx; no build. Vanilla ref: `/Users/clarabotet/Petur/ck3-full`
 - Prefix new files/IDs `bm_` (`bm_<feature>.txt`, `_effect`/`_trigger`, `has_game_rule = bm_<rule>_<setting>`). Mod is in development (no backwards compatibility needed; file names never affect saves, only modifier/script IDs do), but always ASK before renaming existing modifier or file names.
 - `.txt`/`.gui`/`.yml`: UTF-8 **with BOM**, trailing newline, balanced braces; preserve CRLF/indentation/comments.
 - Inspect: `python3 scripts/read_ck3.py {read|block|search}` (handles BOM).
-- Modifiers: allowlist-only (`scripts/modifiers_{character,county,domicile}_allowlist.json`); add verified vanilla via `python3 scripts/check_modifiers.py --add <mod> --scope <character|county|domicile>`.
-- Validate: `python3 scripts/check_repo.py`. Logs/errors: skill `debug-ck3-logs` (always snapshot `error.log`/`debug.log` first).
+- Modifiers: allowlist-only (`scripts/modifiers_{character,county,domicile}_allowlist.json`); add verified vanilla via `python3 scripts/check_modifiers.py --add <mod> --scope <character|county|domicile> [--compat-119 <1.19_name|null>]`.
+- Validate & editions: `python3 scripts/check_repo.py`; dual 1.19/1.21 release builds via skill `build-editions`. Logs/errors: skill `debug-ck3-logs` (always snapshot `error.log`/`debug.log` first).
 
 ## Never
 

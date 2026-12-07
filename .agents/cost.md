@@ -3,32 +3,33 @@
 
 | Scope | Tokens |
 | --- | ---: |
-| **Always-On (every turn)** | **1,671** |
-| ↳ Core (`AGENTS.md`) | 1,671 |
-| **On-Demand** | **16,575** |
-| ↳ Localized (`**/AGENTS.md`) | 6,575 |
+| **Always-On (every turn)** | **1,735** |
+| ↳ Core (`AGENTS.md`) | 1,735 |
+| **On-Demand** | **17,613** |
+| ↳ Localized (`**/AGENTS.md`) | 6,784 |
 | ↳ Rules (`model_decision`) | 0 |
-| ↳ Skills (`.agents/skills/`) | 10,000 |
-| **Total** | **18,246** |
+| ↳ Skills (`.agents/skills/`) | 10,829 |
+| **Total** | **19,348** |
 
 ## Details per file
 
 | File | Load | Category | Tokens |
 | --- | --- | --- | ---: |
 | `.agents/skills/debug-ck3-logs/SKILL.md` | On-Demand | Skills | 2,096 |
-| `AGENTS.md` | Always-On | Core | 1,671 |
+| `AGENTS.md` | Always-On | Core | 1,735 |
 | `.agents/skills/add-overhaul-compat/SKILL.md` | On-Demand | Skills | 1,527 |
 | `docs-ai/architecture/AGENTS.md` | On-Demand | Localized | 1,349 |
 | `.agents/skills/review-localization/SKILL.md` | On-Demand | Skills | 1,331 |
 | `localization/AGENTS.md` | On-Demand | Localized | 996 |
 | `.agents/skills/single-combat/SKILL.md` | On-Demand | Skills | 953 |
 | `.agents/skills/nice-learn/SKILL.md` | On-Demand | Skills | 928 |
-| `.agents/skills/manage-pr/SKILL.md` | On-Demand | Skills | 819 |
+| `.agents/skills/manage-pr/SKILL.md` | On-Demand | Skills | 887 |
+| `.agents/skills/build-editions/SKILL.md` | On-Demand | Skills | 761 |
 | `common/character_interactions/AGENTS.md` | On-Demand | Localized | 732 |
+| `common/districts/AGENTS.md` | On-Demand | Localized | 655 |
 | `.agents/skills/add-icon-asset/SKILL.md` | On-Demand | Skills | 638 |
 | `common/religion/AGENTS.md` | On-Demand | Localized | 558 |
 | `.agents/skills/nice-pr/SKILL.md` | On-Demand | Skills | 550 |
-| `common/districts/AGENTS.md` | On-Demand | Localized | 446 |
 | `common/culture/AGENTS.md` | On-Demand | Localized | 440 |
 | `.agents/skills/add-decision-option-widget/SKILL.md` | On-Demand | Skills | 423 |
 | `.agents/skills/add-interaction-send-options/SKILL.md` | On-Demand | Skills | 376 |
