@@ -95,16 +95,17 @@ bm_create_forged_blood_artifact_by_slot_effect = {
 
 bm_forge_blood_artifact_effect = {
 	# Expects flag:weapon/regalia/armor/crown/trinket saved in var:bm_forge_slot
-	# and $DISCIPLINE$ = radiance | fury | fortune | cunning | wisdom | ancient
-	# 100-weight Learning duel anchored at Learning 10 (scope:duel_value = learning - 10):
-	# Famed (Tier 3) is 0% at <=10 Learning, +1% per 2 Learning (+0.5/pt), capped at 50% (110+ Learning).
+	# $DISCIPLINE$ = radiance | fury | fortune | cunning | wisdom | ancient
+	# $SKILL$ = diplomacy | martial | stewardship | intrigue | learning
+	# 100-weight $SKILL$ duel anchored at 10 (scope:duel_value = $SKILL$ - 10):
+	# Famed (Tier 3) is 0% at <=10 skill, +1% per 2 skill (+0.5/pt), capped at 50% (110+ skill).
 	blood_magic_used_major = yes
 	add_character_flag = {
 		flag = bm_forge_artifact_cooldown
 		years = 5
 	}
 	duel = {
-		skill = learning
+		skill = $SKILL$
 		value = 10
 		0 = {
 			desc = bm_blood_artifact_forge_famed_tt

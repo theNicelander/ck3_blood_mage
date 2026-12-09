@@ -26,10 +26,10 @@ repos:
         files: '^(common|events)/.*\.txt$|scripts/(modifiers_.*_allowlist|vanilla_119_definitions)\.json$'
         pass_filenames: false
       - id: check-ck3-119-compat
-        name: Check CK3 1.19 build mapping and compatibility
+        name: Check CK3 1.19/1.20 build mapping and compatibility
         entry: python3 scripts/check_119_compat.py --build-tmp
         language: system
-        files: '^(common|events|gui|history|localization)/.*\.(txt|gui|yml)$|^scripts/(build_editions|check_119_compat|check_modifiers)\.py$|^scripts/(modifiers_.*_allowlist|compat_119_symbols|vanilla_119_definitions)\.json$|^scripts/compat_119_overrides/'
+        files: '^(common|events|gui|history|localization)/.*\.(txt|gui|yml)$|^scripts/(build_editions|check_119_compat|check_modifiers)\.py$|^scripts/(modifiers_.*_allowlist|compat_119_symbols|vanilla_119_definitions|vanilla_120_definitions)\.json$|^scripts/compat_119_overrides/'
         pass_filenames: false
       - id: calculate-tokens
         name: Calculate token cost for agent rules and skills (.agents/cost.md)

@@ -29,6 +29,7 @@ Architecture specs for **Blood Mages** (CK3 1.21+). Living current state only. G
 | [`blood-mage-events-overview.md`](blood-mage-events-overview.md) | Event mapping across all namespaces | `events/` |
 | [`blood-mage-shared-scripting.md`](blood-mage-shared-scripting.md) | Shared triggers, opinion modifiers, nicknames | `common/scripted_triggers/` |
 | [`blood-mage-character-modifiers.md`](blood-mage-character-modifiers.md) | Character modifiers, dynamic scaling & scope rules | `common/modifier_definition_formats/` |
+| [`blood-mage-version-compatibility.md`](blood-mage-version-compatibility.md) | CK3 1.19/1.20/1.21 diff matrix & dual-edition build | `scripts/build_editions.py`, `scripts/check_119_compat.py` |
 
 ## Writing rules
 
