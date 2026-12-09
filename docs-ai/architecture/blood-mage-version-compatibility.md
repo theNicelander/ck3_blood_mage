@@ -17,7 +17,7 @@ Verified against local Steam 1.19.0.6, `ck3-full` commit `86dd4280` (1.20), and 
 
 - **Only breaking rename affecting the mod**: `scholar` (1.19) -> `lifestyle_scholar` (1.20 & 1.21).
   - Neither name exists on both versions (`scholar` was removed in 1.20; `lifestyle_scholar` does not exist in 1.19).
-  - The 1.19/1.20 build strips all 4 `lifestyle_scholar` references (`bm_become_blood_mage_decision.txt`, `bm_manifest_traits_values.txt`, `bm_character_templates.txt`, `bm_trait_drain_events.txt`) so both 1.19 and 1.20 run with zero null-trait errors.
+  - The 1.19/1.20 build keeps `lifestyle_scholar` AND adds `scholar` alongside it in all 4 sites (`bm_become_blood_mage_decision.txt`, `bm_manifest_traits_values.txt`, `bm_character_templates.txt`, `bm_trait_drain_events.txt`), so both 1.19 and 1.20 work (with a harmless unknown-trait warning for whichever one is absent on that version). 1.21 stays pure `lifestyle_scholar` (zero warnings).
 - **1.20 additions stripped in the 1.19/1.20 build** (safe on both 1.19 and 1.20):
   - `personal_tenet_slot_add` modifier
   - `ecclesiastical_domicile` domicile type
@@ -60,6 +60,6 @@ Verified against local Steam 1.19.0.6, `ck3-full` commit `86dd4280` (1.20), and 
 
 ## Gotchas
 
-- Never rename `lifestyle_scholar -> scholar` in the 1.19/1.20 build: `scholar` is a null trait in CK3 1.20. `check_119_compat.py` forbids both `scholar` and `lifestyle_scholar` in the shared build.
+- Never replace `lifestyle_scholar` with only `scholar` in the 1.19/1.20 build: `scholar` was removed in CK3 1.20. Always emit both (`lifestyle_scholar` + `scholar`) in the shared build.
 - Every new 1.20/1.21-only modifier added to an allowlist MUST declare `compat_119` (`"<1.19_and_1.20_name>"` or `null`); `check_119_compat.py` verifies every output modifier exists in **both** `vanilla_119_definitions.json` and `vanilla_120_definitions.json`.
 - Overhaul map safety: always guard vanilla title lookups (`exists = title:d_iceland`, `exists = title:b_olafsvik`) with fallbacks so non-vanilla maps (AGOT, LotR, EK2) never hit null title scopes.

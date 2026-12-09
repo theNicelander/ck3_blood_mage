@@ -39,7 +39,6 @@ FORBIDDEN_STRUCTURAL_SYMBOLS = [
     "set_character_rite",
     "is_in_activity",
     "holding_is_feudalized",
-    "lifestyle_scholar",
     "bm_icelandic",
     "bm_icelandic_culture",
     "bm_setup_icelandic_culture_on_start",
@@ -134,16 +133,6 @@ def check_declarative_rules(mod_dir: Path, repo_root: Path) -> list[str]:
             "common/character_interaction_categories",
             re.compile(r"^\s*icon\s*="),
             "1.20/1.21 category 'icon =' field",
-        ),
-        (
-            "common",
-            re.compile(r"\b(?:has_trait|add_trait|remove_trait)\s*=\s*scholar\b|^\s*scholar\s*=\s*\{"),
-            "1.19-only 'scholar' trait (removed in 1.20)",
-        ),
-        (
-            "events",
-            re.compile(r"\b(?:has_trait|add_trait|remove_trait)\s*=\s*scholar\b"),
-            "1.19-only 'scholar' trait (removed in 1.20)",
         ),
     ]
     for rel_dir, pat, desc in scoped_forbidden:

@@ -376,7 +376,7 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
         raise RuntimeError(f"Failed to strip convert_to_blodtru in {dbg_path} (c1={c1}, c2={c2}, c3={c3})")
     write_text_preserve_bom(dbg_path, dbg_text, dbg_bom)
 
-    # 5. Strip 1.20/1.21-only tokens and 1.19-vs-1.20 incompatible trait (scholar vs lifestyle_scholar).
+    # 5. Strip 1.20/1.21-only tokens and duplicate scholar alongside lifestyle_scholar for 1.19 + 1.20 support.
     remove_lines_matching(
         dest_dir / "common/scripted_effects/bm_egill_effects.txt",
         r"^\s*rite\s*=",
@@ -387,31 +387,34 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
         r"^\s*icon\s*=",
         expected_min=1,
     )
-    remove_lines_matching(
-        dest_dir / "common/decisions/become_mage/bm_become_blood_mage_decision.txt",
-        r"^\s*has_trait\s*=\s*lifestyle_scholar\s*$",
-        expected_min=1,
-    )
-    remove_lines_matching(
-        dest_dir / "common/scripted_character_templates/bm_character_templates.txt",
-        r"^\s*lifestyle_scholar\s*=",
-        expected_min=1,
-    )
-    remove_lines_matching(
-        dest_dir / "events/bm_trait_drain_events.txt",
-        r"^\s*has_trait\s*=\s*lifestyle_scholar\s*$",
-        expected_min=1,
-    )
-    mtv_path = dest_dir / "common/script_values/bm_manifest_traits_values.txt"
-    mtv_text, mtv_bom = read_text_preserve_bom(mtv_path)
-    mtv_text, mtv_c = re.subn(
-        r"\n\tif = \{\r?\n\t\tlimit = \{ has_trait = lifestyle_scholar \}\r?\n\t\tadd = 15\r?\n\t\}\r?\n",
-        "\n",
-        mtv_text,
-    )
-    if mtv_c != 1:
-        raise RuntimeError(f"Failed to strip lifestyle_scholar block in {mtv_path} (matches={mtv_c})")
-    write_text_preserve_bom(mtv_path, mtv_text, mtv_bom)
+    for rel_path, pat, repl in [
+        (
+            "common/decisions/become_mage/bm_become_blood_mage_decision.txt",
+            r"^([ \t]*)has_trait\s*=\s*lifestyle_scholar(\r?)$",
+            r"\1has_trait = lifestyle_scholar\2\n\1has_trait = scholar\2",
+        ),
+        (
+            "common/scripted_character_templates/bm_character_templates.txt",
+            r"^([ \t]*)lifestyle_scholar\s*=\s*(\{[^\r\n]*\})(\r?)$",
+            r"\1lifestyle_scholar = \2\3\n\1scholar = \2\3",
+        ),
+        (
+            "events/bm_trait_drain_events.txt",
+            r"^([ \t]*)has_trait\s*=\s*lifestyle_scholar(\r?)$",
+            r"\1has_trait = lifestyle_scholar\2\n\1has_trait = scholar\2",
+        ),
+        (
+            "common/script_values/bm_manifest_traits_values.txt",
+            r"limit = \{ has_trait = lifestyle_scholar \}",
+            r"limit = { OR = { has_trait = lifestyle_scholar has_trait = scholar } }",
+        ),
+    ]:
+        p = dest_dir / rel_path
+        text, bom = read_text_preserve_bom(p)
+        new_text, count = re.subn(pat, repl, text, flags=re.MULTILINE)
+        if count != 1:
+            raise RuntimeError(f"Failed to add dual scholar/lifestyle_scholar in {p} (matches={count})")
+        write_text_preserve_bom(p, new_text, bom)
 
     remove_named_top_level_blocks(
         dest_dir / "common/game_rules/bm_game_rules.txt",

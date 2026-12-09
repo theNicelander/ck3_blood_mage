@@ -29,6 +29,6 @@ Full 1.19 vs 1.20 vs 1.21 diff matrix: `docs-ai/architecture/blood-mage-version-
 - **Modifiers** (`scripts/modifiers_{character,county,domicile}_allowlist.json`): every 1.20/1.21-only modifier MUST declare `"compat_119": "<1.19_and_1.20_name>"` (1:1 rename) or `"compat_119": null` (strip line). Pre-commit validates against both 1.19 and 1.20 definitions.
   - Add new modifier: `python3 scripts/check_modifiers.py --add <mod> --scope <character|county|domicile> --compat-119 <1.19_name|null>`
 - **Non-modifier symbols & overrides** (`scripts/compat_119_symbols.json` + `scripts/build_editions.py`):
-  - `lifestyle_scholar` is **stripped** (never renamed to `scholar`, which was removed in 1.20); both `scholar` and `lifestyle_scholar` are forbidden in the 1.19/1.20 build.
+  - `lifestyle_scholar` is duplicated with `scholar` in the 1.19/1.20 build so both 1.19 (`scholar`) and 1.20 (`lifestyle_scholar`) work (harmless unknown-trait warning on the absent one); 1.21 keeps only `lifestyle_scholar`.
   - `domicile_types` (`ecclesiastical_domicile`, `merchant_company` -> `null`), `strip_paths` (custom religions, Icelandic culture `common/culture` + `history/cultures` + `bm_icelandic_culture.txt`, 1.21 districts/sub-buildings).
   - `scripts/compat_119_overrides/`: pre-1.21 7-tier Blood Temple duchy building (`type = duchy_capital`, works on both 1.19 and 1.20) + matching `bm_buildings_l_english.yml`.
