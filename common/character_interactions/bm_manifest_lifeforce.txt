@@ -1,5 +1,5 @@
 ﻿bm_manifest_lifeforce_interaction = {
-	category = interaction_category_bm_blood_magic
+	category = interaction_category_friendly
 	icon = bm_manifest_lifeforce_interaction
 	auto_accept = yes
 	common_interaction = yes
@@ -18,12 +18,9 @@
 	}
 
 	is_valid_showing_failures_only = {
-		custom_description = {
-			text = bm_manifest_lifeforce_requirement_tt
-			scope:actor = {
-				piety_level >= 2
-				piety >= 100
-			}
+		scope:actor = {
+			piety_level >= 2
+			piety >= 100
 		}
 	}
 

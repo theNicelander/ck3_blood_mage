@@ -1,6 +1,6 @@
 ﻿bm_empower_bloodline_interaction = {
 	hidden = yes
-	category = interaction_category_bm_blood_magic
+	category = interaction_category_friendly
 	icon = bm_empower_bloodline_interaction
 	auto_accept = yes
 	desc = bm_empower_bloodline_interaction_desc
@@ -118,10 +118,13 @@
 			}
 			piety >= 150
 			piety_level >= 1
-			OR = {
-				has_character_modifier = lifeforce_modifier_minor
-				has_character_modifier = lifeforce_modifier_major
-				has_character_modifier = lifeforce_modifier_superior
+			custom_tooltip = {
+				text = bm_cast_blood_blessing_interaction_requirement
+				OR = {
+					has_character_modifier = lifeforce_modifier_minor
+					has_character_modifier = lifeforce_modifier_major
+					has_character_modifier = lifeforce_modifier_superior
+				}
 			}
 		}
 	}

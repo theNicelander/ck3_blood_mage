@@ -10,7 +10,8 @@
 | Event File | Namespace | Triggered By | Subsystem & Function |
 | --- | --- | --- | --- |
 | `events/bm_ascension_duel_events.txt` | `bm_ascension_duel` | Decision `bm_elevate_blood_mage_tier_decision` | Non-lethal Blood Mirror duel against self-reflection to ascend Blood Mage tier. |
-| `events/bm_bestow_traits_events.txt` | `bm_bestow_traits` | Interaction `bm_bestow_traits_interaction` | Bestows congenital/physical traits to spouse or dynasty kin. |
+| `events/bm_bestow_traits_events.txt` | `bm_bestow_traits` | Hub event `bm_blood_shaping.0001` (`bm_blood_shaping_interaction`) | Bestows congenital/physical traits to spouse or dynasty kin. |
+| `events/bm_blood_shaping_events.txt` | `bm_blood_shaping` | Interaction `bm_blood_shaping_interaction` | Zero-cost 3-option hub event routing to Influence Personality (`bm_reshape_personality.0001`) or Grant Traits (`bm_bestow_traits.0001`). |
 | `events/bm_blood_golem_events.txt` | `blood_golem` | Decision option `bm_superior_create_blood_golem` (`bm_cast_blood_magic_superior_decision`) | Golem crafting outcome (`.001`) and repeatable trait-shaping Learning duels (`.002`). |
 | `events/bm_buy_captives_events.txt` | `bm_buy_captives` | Decision `bm_buy_captives_decision` | Captive broker purchase and haggle events (`.0001`–`.0003`). |
 | `events/bm_channel_manifest_traits_events.txt` | `bm_channel_manifest_traits` | Decision options `bm_major_manifest_traits` / `bm_superior_manifest_traits` (`bm_cast_blood_magic.txt`) | Learning self-duel to manifest/upgrade congenital traits (Ranks 1–3 in `.001` vs. Apex Ranks 4–5 in `.002`). |
@@ -25,7 +26,7 @@
 | `events/bm_memory_drain_events.txt` | `bm_memory_drain` | Interaction `bm_blood_drain_interaction` (`drain_memory`) | Extracts lifestyle/commander/fame traits from prisoners. |
 | `events/bm_prisoner_blood_duel_events.txt` | `bm_prisoner_blood_duel` | Interaction `bm_blood_drain_interaction` (`drain_blood_duel`) | Blood Pit Single Combat resolution event. |
 | `events/bm_reformation_repair_events.txt` | `bm_reformation_repair` | Decision `bm_repair_blodtru_reformation_decision` | Clears bugged/corrupted temporal head title. |
-| `events/bm_reshape_personality_events.txt` | `bm_reshape_personality` | Interaction `bm_reshape_personality_interaction` | Learning duel to copy personality trait or culture. |
+| `events/bm_reshape_personality_events.txt` | `bm_reshape_personality` | Hub event `bm_blood_shaping.0001` (`bm_blood_shaping_interaction`) | Learning duel to copy personality trait or culture. |
 | `events/bm_ritual_spar_events.txt` | `bm_ritual_spar_events` | Decision `bm_ritual_spar_decision` | Blood Sparring Ring partner selection and SCE bout outcome. |
 | `events/bm_seek_power_events.txt` | `seek_power` | Decision `seek_power_decision` | Blood Hunt event chain (`.001` dispatcher, martial encounters `.002`–`.011`, non-martial encounters `.012` Sunken Blood Shrine, `.013` Plague-Touched Hermit, `.014` Rival Coven's Cache, Single Combat output `.006`, invalidation `.007`). |
 | `events/bm_trait_drain_events.txt` | `bm_trait_drain` | Interaction `bm_blood_drain_interaction` (`drain_traits`) | Siphons positive congenital traits from prisoners via duel. |

@@ -50,7 +50,7 @@ Guaranteed, no cost, 1 year cooldown: **+1 XP** (**+2 XP** with Superior **Hulin
 | --- | --- | --- | --- | --- | --- |
 | +2 / +4 / +6 | 50 / 150 / 250 Piety + Minor/Major/Superior | Cast Blood Blessing (Wisdom or Ancient) | interaction `bm_cast_blood_blessing_interaction` (`bm_apply_blessing_effect`) | Devotion 1/3/5 | 1 year (target) |
 | +2 / +3 / +5 / +7 | 100 / 250 / 500 / 1000 Piety | Manifest Lifeforce | interaction `bm_manifest_lifeforce_interaction` | Devotion >= 2 | 1 year |
-| +5 (win) / +1 (fail) | 250 Piety + Major | Influence Personality | interaction `bm_reshape_personality_interaction` | Devotion >= 3 | 5 yrs win / 1 yr fail |
+| +5 (win) / +1 (fail) | 250 Piety + Major | Influence Personality | interaction `bm_blood_shaping_interaction` -> `bm_reshape_personality.0001` | Devotion >= 3 | 3 yrs win / 1 yr fail |
 | +4 | 150+50N Piety + Major | Drain Blood Memory | interaction `bm_blood_drain_interaction` (`drain_memory`) | Target with eligible trait | None |
 | +4 | 250 Piety + Major | Purge Stress Vices (Self) | interaction `bm_heal_ailment` | Self has stress coping vice | None |
 | +3 (crit), +2 (win), +1 (defeat) | 150 Piety + Minor | Contest of the Red Art | interaction `bm_occult_mage_duel_interaction` | Target Blood Mage | 3 years |

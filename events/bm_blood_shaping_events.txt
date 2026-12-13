@@ -1,0 +1,160 @@
+﻿namespace = bm_blood_shaping
+
+bm_blood_shaping.0001 = {
+	type = character_event
+	title = bm_blood_shaping.0001.title
+	desc = bm_blood_shaping.0001.desc
+	theme = witchcraft
+	override_icon = {
+		reference = "gfx/interface/icons/bm_blood_magic_icon.dds"
+	}
+
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+	right_portrait = {
+		character = scope:recipient
+		animation = personality_content
+	}
+
+	# Influence Personality
+	option = {
+		name = bm_blood_shaping.0001.influence_personality
+		trigger = {
+			piety >= 250
+			piety_level >= 3
+			has_character_modifier = lifeforce_modifier_major
+			scope:recipient = {
+				opinion = {
+					target = root
+					value >= 0
+				}
+				custom_tooltip = {
+					text = bm_influence_personality_failure_cooldown_tt
+					NOT = { var:bm_influence_personality_failed_actor ?= root }
+				}
+			}
+			custom_tooltip = {
+				text = bm_reshape_personality_can_influence_tt
+				OR = {
+					NOT = { scope:recipient.culture = root.culture }
+					AND = {
+						scope:recipient = {
+							any_character_trait = {
+								has_trait_category = personality
+							}
+						}
+						root = {
+							any_character_trait = {
+								has_trait_category = personality
+								NOT = { scope:recipient = { has_trait = prev } }
+							}
+						}
+					}
+				}
+			}
+		}
+		show_as_unavailable = {
+			always = yes
+		}
+		trigger_event = bm_reshape_personality.0001
+		ai_chance = {
+			base = 10
+			modifier = {
+				add = 10
+				has_relation_friend = scope:recipient
+			}
+			modifier = {
+				add = 20
+				OR = {
+					has_relation_soulmate = scope:recipient
+					is_spouse_of = scope:recipient
+				}
+			}
+			modifier = {
+				factor = 0.2
+				root.learning < scope:recipient.learning
+			}
+			modifier = {
+				factor = 0
+				OR = {
+					has_relation_rival = scope:recipient
+					has_relation_nemesis = scope:recipient
+				}
+			}
+			modifier = {
+				factor = 0
+				opinion = {
+					target = scope:recipient
+					value < 40
+				}
+			}
+		}
+	}
+
+	# Grant Traits
+	option = {
+		name = bm_blood_shaping.0001.grant_traits
+		trigger = {
+			piety >= 250
+			has_character_modifier = lifeforce_modifier_major
+			custom_tooltip = {
+				text = bm_bestow_traits_must_be_kin_or_spouse_tt
+				scope:recipient = {
+					OR = {
+						dynasty ?= root.dynasty
+						is_spouse_of = root
+					}
+				}
+			}
+			custom_tooltip = {
+				text = bm_bestow_traits_can_bestow_tt
+				bm_actor_can_bestow_any_trait_to_recipient_trigger = yes
+			}
+		}
+		show_as_unavailable = {
+			always = yes
+		}
+		trigger_event = bm_bestow_traits.0001
+		ai_chance = {
+			base = 15
+			modifier = {
+				add = 20
+				scope:recipient = { is_primary_heir_of = root }
+			}
+			modifier = {
+				add = 10
+				scope:recipient = { is_child_of = root }
+			}
+			modifier = {
+				add = 15
+				is_spouse_of = scope:recipient
+			}
+			modifier = {
+				factor = 0
+				OR = {
+					has_relation_rival = scope:recipient
+					has_relation_nemesis = scope:recipient
+				}
+			}
+			modifier = {
+				factor = 0
+				opinion = {
+					target = scope:recipient
+					value < 20
+				}
+			}
+		}
+	}
+
+	# Back
+	option = {
+		name = bm_blood_shaping.0001.cancel
+		remove_interaction_cooldown_against = {
+			interaction = bm_blood_shaping_interaction
+			target = scope:recipient
+		}
+		ai_chance = { base = 0 }
+	}
+}
