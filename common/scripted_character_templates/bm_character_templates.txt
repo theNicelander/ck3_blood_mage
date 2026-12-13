@@ -80,7 +80,7 @@ traveller_character_template = {
 		immortal = { weight = { base = 5 } }
 	}
 	after_creation = {
-		give_nickname = nick_the_wanderer
+		give_nickname = bm_nick_the_wanderer
 		if = {
 			limit = { has_trait = immortal }
 			give_nickname = nick_the_immortal
