@@ -5,7 +5,12 @@
     desc = grant_blood_magic_interaction_desc
     interface_priority = 200
 
-    is_highlighted = { always = yes }
+    is_highlighted = {
+        scope:recipient = {
+            NOT = { is_blood_mage_any_tier_trigger = yes }
+            NOT = { bm_is_blood_golem_trigger = yes }
+        }
+    }
 
     cost = {
         piety = {
@@ -13,9 +18,28 @@
                 limit = { scope:mage_major_initiation = yes }
                 value = bm_initiation_major_piety_cost
             }
-            if = {
+            else_if = {
                 limit = { scope:mage_minor_initiation = yes }
                 value = bm_initiation_minor_piety_cost
+            }
+            else_if = {
+                limit = { scope:grant_lifeforce_minor = yes }
+                value = lifedrain_piety_cost_minor
+            }
+            else_if = {
+                limit = { scope:grant_lifeforce_major = yes }
+                value = lifedrain_piety_cost_major
+            }
+            else_if = {
+                limit = { scope:grant_lifeforce_superior = yes }
+                value = 100
+            }
+            else_if = {
+                limit = { scope:grant_lifeforce_ancient = yes }
+                value = lifedrain_piety_cost_major
+            }
+            else = {
+                value = 0
             }
         }
     }
@@ -24,24 +48,23 @@
         NOT = { scope:actor = scope:recipient }
         scope:actor = { is_blood_mage_any_tier_trigger = yes }
         scope:recipient = {
-            NOT = { is_blood_mage_any_tier_trigger = yes }
-            NOT = { bm_is_blood_golem_trigger = yes }
-            bm_is_valid_positive_magic_target_trigger = { ACTOR = scope:actor }
+            is_alive = yes
+            OR = {
+                bm_is_valid_positive_magic_target_trigger = { ACTOR = scope:actor }
+                bm_is_valid_blessing_recipient_trigger = { ACTOR = scope:actor }
+                is_imprisoned_by = scope:actor
+            }
         }
     }
     is_valid_showing_failures_only = {
-        custom_description = {
-            text = grant_blood_magic_interaction_requirement
+        custom_tooltip = {
+            text = bm_cast_blood_blessing_interaction_requirement
             scope:actor = {
                 OR = {
-                    AND = {
-                        has_character_modifier = lifeforce_modifier_minor
-                        piety >= bm_initiation_minor_piety_cost
-                    }
-                    AND = {
-                        has_character_modifier = lifeforce_modifier_major
-                        piety >= bm_initiation_major_piety_cost
-                    }
+                    has_character_modifier = lifeforce_modifier_minor
+                    has_character_modifier = lifeforce_modifier_major
+                    has_character_modifier = lifeforce_modifier_superior
+                    has_character_modifier = lifeforce_modifier_ancient
                 }
             }
         }
@@ -55,7 +78,11 @@
         current_description = grant_blood_magic_interaction.minor_desc
         can_invalidate_interaction = yes
         is_shown = {
-            always = yes
+            scope:recipient = {
+                NOT = { is_blood_mage_any_tier_trigger = yes }
+                NOT = { bm_is_blood_golem_trigger = yes }
+                bm_is_valid_positive_magic_target_trigger = { ACTOR = scope:actor }
+            }
         }
         is_valid = {
             scope:actor = {
@@ -64,6 +91,11 @@
             }
         }
         starts_enabled = {
+            scope:recipient = {
+                NOT = { is_blood_mage_any_tier_trigger = yes }
+                NOT = { bm_is_blood_golem_trigger = yes }
+                bm_is_valid_positive_magic_target_trigger = { ACTOR = scope:actor }
+            }
             scope:actor = {
                 has_character_modifier = lifeforce_modifier_minor
                 piety >= bm_initiation_minor_piety_cost
@@ -81,7 +113,11 @@
         current_description = grant_blood_magic_interaction.major_desc
         can_invalidate_interaction = yes
         is_shown = {
-            always = yes
+            scope:recipient = {
+                NOT = { is_blood_mage_any_tier_trigger = yes }
+                NOT = { bm_is_blood_golem_trigger = yes }
+                bm_is_valid_positive_magic_target_trigger = { ACTOR = scope:actor }
+            }
         }
         is_valid = {
             scope:actor = {
@@ -90,11 +126,114 @@
             }
         }
         starts_enabled = {
+            scope:recipient = {
+                NOT = { is_blood_mage_any_tier_trigger = yes }
+                NOT = { bm_is_blood_golem_trigger = yes }
+                bm_is_valid_positive_magic_target_trigger = { ACTOR = scope:actor }
+            }
             scope:actor = {
                 has_character_modifier = lifeforce_modifier_major
                 piety >= bm_initiation_major_piety_cost
             }
         }
+    }
+
+    # Grant Lifeforce (Minor / Major / Superior / Ancient)
+    send_option = {
+        flag = grant_lifeforce_minor
+        localization = bm_blood_blessing_option_grant_lifeforce_minor
+        current_description = bm_blood_blessing_option_grant_lifeforce_minor_desc
+        can_invalidate_interaction = yes
+        is_shown = {
+            always = yes
+        }
+        is_valid = {
+            scope:actor = { has_character_modifier = lifeforce_modifier_minor }
+        }
+        starts_enabled = {
+            scope:actor = { has_character_modifier = lifeforce_modifier_minor }
+            NOT = { scope:recipient = { has_character_modifier = lifedrained_modifier } }
+            OR = {
+                scope:recipient = { is_blood_mage_any_tier_trigger = yes }
+                scope:recipient = { bm_is_blood_golem_trigger = yes }
+                NOT = { scope:recipient = { bm_is_valid_positive_magic_target_trigger = { ACTOR = scope:actor } } }
+                scope:actor = {
+                    piety < bm_initiation_minor_piety_cost
+                    OR = {
+                        NOT = { has_character_modifier = lifeforce_modifier_major }
+                        piety < bm_initiation_major_piety_cost
+                    }
+                }
+            }
+        }
+    }
+
+    send_option = {
+        flag = grant_lifeforce_major
+        localization = bm_blood_blessing_option_grant_lifeforce_major
+        current_description = bm_blood_blessing_option_grant_lifeforce_major_desc
+        can_invalidate_interaction = yes
+        is_shown = {
+            always = yes
+        }
+        is_valid = {
+            scope:actor = { has_character_modifier = lifeforce_modifier_major }
+        }
+        starts_enabled = {
+            scope:actor = { has_character_modifier = lifeforce_modifier_major }
+            OR = {
+                scope:recipient = { has_character_modifier = lifedrained_modifier }
+                AND = {
+                    NOT = { scope:actor = { has_character_modifier = lifeforce_modifier_minor } }
+                    OR = {
+                        scope:recipient = { is_blood_mage_any_tier_trigger = yes }
+                        scope:recipient = { bm_is_blood_golem_trigger = yes }
+                    }
+                }
+            }
+        }
+    }
+
+    send_option = {
+        flag = grant_lifeforce_superior
+        localization = bm_blood_blessing_option_grant_lifeforce_superior
+        current_description = bm_blood_blessing_option_grant_lifeforce_superior_desc
+        can_invalidate_interaction = yes
+        is_shown = {
+            always = yes
+        }
+        is_valid = {
+            scope:actor = { has_character_modifier = lifeforce_modifier_superior }
+        }
+        starts_enabled = { always = no }
+    }
+
+    send_option = {
+        flag = grant_lifeforce_ancient
+        localization = bm_blood_blessing_option_grant_lifeforce_ancient
+        current_description = bm_blood_blessing_option_grant_lifeforce_ancient_desc
+        can_invalidate_interaction = yes
+        is_shown = {
+            scope:actor = { has_character_modifier = lifeforce_modifier_ancient }
+            scope:recipient = {
+                OR = {
+                    is_spouse_of = scope:actor
+                    is_consort_of = scope:actor
+                    has_relation_lover = scope:actor
+                    has_relation_soulmate = scope:actor
+                    is_child_of = scope:actor
+                    dynasty ?= scope:actor.dynasty
+                }
+                NOR = {
+                    has_character_modifier = lifedrained_modifier
+                    has_character_modifier = recently_lifedrained_modifier
+                }
+            }
+        }
+        is_valid = {
+            scope:actor = { has_character_modifier = lifeforce_modifier_ancient }
+        }
+        starts_enabled = { always = no }
     }
 
     on_accept = {
@@ -143,6 +282,111 @@
                             target = scope:actor
                             modifier = made_me_a_blood_mage
                             opinion = 30
+                        }
+                    }
+                }
+            }
+        }
+        else_if = {
+            limit = { scope:grant_lifeforce_minor = yes }
+            debug_log = "BloodMageInteraction: grant_blood_magic (grant_lifeforce_minor) | Actor: [actor.GetShortUINameNoTooltip] (ID:[actor.GetID], [Select_CString(actor.IsPlayer, 'Player', 'AI')]) -> Recipient: [recipient.GetShortUINameNoTooltip] (ID:[recipient.GetID], [Select_CString(recipient.IsPlayer, 'Player', 'AI')]) | Rel: [actor.Custom2('RelationToMeShort', recipient)] | Tag: [actor.Custom2('bm_debug_relation_tags', recipient)] | Opinion: [actor.GetOpinionOf( recipient )]"
+            scope:actor = {
+                send_interface_toast = {
+                    type = bm_event_toast_effect_good
+                    title = grant_lifeforce_interaction.toast
+                    left_icon = scope:actor
+                    right_icon = scope:recipient
+                    blood_magic_used_minor = yes
+                    add_xp_bm_dynamic = { TRACK = radiance XP = 2 }
+                    scope:recipient = {
+                        add_character_modifier = { modifier = lifeforce_modifier_minor }
+                        bm_refuel_blood_golem_effect = { XP = 20 }
+                        add_opinion = {
+                            target = scope:actor
+                            modifier = magic_opinion_positive
+                            opinion = 15
+                        }
+                    }
+                }
+            }
+        }
+        else_if = {
+            limit = { scope:grant_lifeforce_major = yes }
+            debug_log = "BloodMageInteraction: grant_blood_magic (grant_lifeforce_major) | Actor: [actor.GetShortUINameNoTooltip] (ID:[actor.GetID], [Select_CString(actor.IsPlayer, 'Player', 'AI')]) -> Recipient: [recipient.GetShortUINameNoTooltip] (ID:[recipient.GetID], [Select_CString(recipient.IsPlayer, 'Player', 'AI')]) | Rel: [actor.Custom2('RelationToMeShort', recipient)] | Tag: [actor.Custom2('bm_debug_relation_tags', recipient)] | Opinion: [actor.GetOpinionOf( recipient )]"
+            scope:actor = {
+                send_interface_toast = {
+                    type = bm_event_toast_effect_good
+                    title = grant_lifeforce_interaction.toast
+                    left_icon = scope:actor
+                    right_icon = scope:recipient
+                    blood_magic_used_major = yes
+                    add_xp_bm_dynamic = { TRACK = radiance XP = 4 }
+                    if = {
+                        limit = { scope:recipient = { has_character_modifier = lifedrained_modifier } }
+                        scope:recipient = {
+                            remove_character_modifier = lifedrained_modifier
+                            add_character_modifier = { modifier = lifeforce_modifier_minor }
+                            add_opinion = {
+                                target = scope:actor
+                                modifier = magic_opinion_positive
+                                opinion = 25
+                            }
+                        }
+                    }
+                    else = {
+                        scope:recipient = {
+                            add_character_modifier = { modifier = lifeforce_modifier_major }
+                            bm_refuel_blood_golem_effect = { XP = 50 }
+                            add_opinion = {
+                                target = scope:actor
+                                modifier = magic_opinion_positive
+                                opinion = 30
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        else_if = {
+            limit = { scope:grant_lifeforce_superior = yes }
+            debug_log = "BloodMageInteraction: grant_blood_magic (grant_lifeforce_superior) | Actor: [actor.GetShortUINameNoTooltip] (ID:[actor.GetID], [Select_CString(actor.IsPlayer, 'Player', 'AI')]) -> Recipient: [recipient.GetShortUINameNoTooltip] (ID:[recipient.GetID], [Select_CString(recipient.IsPlayer, 'Player', 'AI')]) | Rel: [actor.Custom2('RelationToMeShort', recipient)] | Tag: [actor.Custom2('bm_debug_relation_tags', recipient)] | Opinion: [actor.GetOpinionOf( recipient )]"
+            scope:actor = {
+                send_interface_toast = {
+                    type = bm_event_toast_effect_good
+                    title = grant_lifeforce_interaction.toast
+                    left_icon = scope:actor
+                    right_icon = scope:recipient
+                    blood_magic_used_superior = yes
+                    add_xp_bm_dynamic = { TRACK = radiance XP = 6 }
+                    scope:recipient = {
+                        add_character_modifier = { modifier = lifeforce_modifier_superior }
+                        bm_refuel_blood_golem_effect = { XP = 100 }
+                        add_opinion = {
+                            target = scope:actor
+                            modifier = magic_opinion_positive
+                            opinion = 45
+                        }
+                    }
+                }
+            }
+        }
+        else_if = {
+            limit = { scope:grant_lifeforce_ancient = yes }
+            debug_log = "BloodMageInteraction: grant_blood_magic (grant_lifeforce_ancient) | Actor: [actor.GetShortUINameNoTooltip] (ID:[actor.GetID], [Select_CString(actor.IsPlayer, 'Player', 'AI')]) -> Recipient: [recipient.GetShortUINameNoTooltip] (ID:[recipient.GetID], [Select_CString(recipient.IsPlayer, 'Player', 'AI')]) | Rel: [actor.Custom2('RelationToMeShort', recipient)] | Tag: [actor.Custom2('bm_debug_relation_tags', recipient)] | Opinion: [actor.GetOpinionOf( recipient )]"
+            scope:actor = {
+                send_interface_toast = {
+                    type = bm_event_toast_effect_good
+                    title = grant_lifeforce_interaction.toast
+                    left_icon = scope:actor
+                    right_icon = scope:recipient
+                    blood_magic_used_mojo = yes
+                    add_xp_bm_dynamic = { TRACK = fortune XP = 4 }
+                    scope:recipient = {
+                        add_character_modifier = { modifier = lifeforce_modifier_ancient }
+                        add_opinion = {
+                            target = scope:actor
+                            modifier = magic_opinion_positive
+                            opinion = 25
                         }
                     }
                 }

@@ -1,11 +1,11 @@
 ﻿l_english:
   # Give blood magic
   grant_blood_magic_interaction: "Grant Blood Magic"
-  grant_blood_magic_interaction_desc: "Grant [recipient.GetShortUIName] the [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)] [trait|E]"
-  grant_blood_magic_interaction.minor: "Minor Lifeforce"
-  grant_blood_magic_interaction.minor_desc: "Initiate [recipient.GetShortUINameNoTooltip] with [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] and 250 [piety|E]."
-  grant_blood_magic_interaction.major: "Major Lifeforce"
-  grant_blood_magic_interaction.major_desc: "Initiate [recipient.GetShortUINameNoTooltip] with [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] and 100 [piety|E]."
+  grant_blood_magic_interaction_desc: "Grant [recipient.GetShortUIName] the [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)] [trait|E] or transfer Lifeforce"
+  grant_blood_magic_interaction.minor: "Grant Blood Magic (Minor Lifeforce)"
+  grant_blood_magic_interaction.minor_desc: "Initiate [recipient.GetShortUIName] using [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]"
+  grant_blood_magic_interaction.major: "Grant Blood Magic (Major Lifeforce)"
+  grant_blood_magic_interaction.major_desc: "Initiate [recipient.GetShortUIName] using [GetModifier('lifeforce_modifier_major').GetNameWithTooltip]"
   grant_blood_magic_interaction_requirement: "Requires [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] and 100 [piety|E], or [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] and 250 [piety|E]"
   NOT_grant_blood_magic_interaction_requirement: "Requires [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] and 100 [piety|E], or [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] and 250 [piety|E]"
 
@@ -116,8 +116,8 @@
 
   # Cast Blood Blessing Interaction
   bm_cast_blood_blessing_interaction: "Blood Blessing"
-  bm_cast_blood_blessing_interaction_desc: "Grant [recipient.GetShortUIName] a permanent Blood Blessing, transfer Lifeforce, or inscribe a Blood Rune"
-  bm_cast_blood_blessing_interaction_tooltip: "Grant a permanent Blood Blessing, transfer Lifeforce, or inscribe a Blood Rune"
+  bm_cast_blood_blessing_interaction_desc: "Grant [recipient.GetShortUIName] a permanent Blood Blessing or inscribe a Blood Rune"
+  bm_cast_blood_blessing_interaction_tooltip: "Grant a permanent Blood Blessing or inscribe a Blood Rune"
   bm_cast_blood_blessing_interaction_requirement: "Requires any Lifeforce"
   NOT_bm_cast_blood_blessing_interaction_requirement: "Requires any Lifeforce"
   bm_cast_blood_blessing_option_radiance_desc: "Permanent Diplomacy and Diplomacy Lifestyle XP blessing."
@@ -164,8 +164,8 @@
   bm_blood_drain_stored_success_tt: "You siphon their stored Lifeforce"
   bm_blood_drain_stored_fail_tt: "[recipient.GetShortUINameNoTooltip] blocks your siphon"
   bm_blood_drain_stored_fail_toast: "@bm_ancient_discipline_icon! Siphon Failed"
-  bm_blood_drain_option_tithe: "Demand Blood Tithe"
-  bm_blood_drain_option_tithe_desc: "Demand Lifeforce from an adult house member as House Head, guaranteed with no duel."
+  bm_blood_drain_option_tithe: "Demand Blood Tithe #weak (House)#!"
+  bm_blood_drain_option_tithe_desc: "Available because [recipient.GetShortUIName] is in your [house|E] and you are [house_head|E]; guaranteed Lifeforce with no duel"
   bm_blood_drain_option_trait: "Drain Traits"
   bm_blood_drain_option_trait_desc: "Steal a positive congenital trait from a prisoner via a Learning duel."
   bm_trait_drain_caster_cooldown_tt: "You have not drained traits in the last 60 days"
