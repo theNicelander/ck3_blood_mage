@@ -695,7 +695,10 @@
 		is_valid = {
 			scope:recipient = {
 				is_adult = yes
-				is_imprisoned = no
+				OR = {
+					is_imprisoned = no
+					is_imprisoned_by = scope:actor
+				}
 			}
 			scope:actor = {
 				NOT = { has_character_flag = bm_blood_rune_other_cooldown }
