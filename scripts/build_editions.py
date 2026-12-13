@@ -282,71 +282,6 @@ def apply_overrides(repo_root: Path, dest_dir: Path, override_dir_rel: str | Non
     return copied
 
 
-HOSTILE_INTERACTIONS_119 = {
-    "bm_blood_drain_interaction",
-    "bm_occult_mage_duel_interaction",
-    "bm_get_blood_magic_from_prisoner_interaction",
-}
-
-
-def remap_interaction_categories_119(dest_dir: Path) -> int:
-    """Remap interaction_category_bm_blood_magic to vanilla categories for overhaul compatibility.
-
-    CK3's character_interaction_categories require contiguous 0..N-1 indices with no gaps.
-    Overhauls add custom categories (EK2: 0..16, PoD: 0..32), so any custom category index
-    collides and causes an immediate CTD on character right-click.
-    """
-    ci_dir = dest_dir / "common/character_interactions"
-    if not ci_dir.is_dir():
-        return 0
-
-    header_re = re.compile(r"^([a-zA-Z0-9_]+)\s*=\s*\{")
-    cat_re = re.compile(r"^([ \t]*category\s*=\s*)interaction_category_bm_blood_magic(\b.*)$")
-    total_remapped = 0
-
-    for p in sorted(ci_dir.glob("*.txt")):
-        text, has_bom = read_text_preserve_bom(p)
-        lines = text.splitlines(keepends=True)
-        out_lines: list[str] = []
-        current_interaction: str | None = None
-        depth = 0
-        changed = False
-
-        for line in lines:
-            code = line.split("#", 1)[0]
-            if depth == 0:
-                hm = header_re.match(code)
-                if hm:
-                    current_interaction = hm.group(1)
-
-            if depth == 1 and current_interaction is not None:
-                cm = cat_re.match(line)
-                if cm:
-                    target_cat = (
-                        "interaction_category_hostile"
-                        if current_interaction in HOSTILE_INTERACTIONS_119
-                        else "interaction_category_friendly"
-                    )
-                    eol = "\r\n" if line.endswith("\r\n") else "\n"
-                    tail = cm.group(2).rstrip("\r\n")
-                    line = f"{cm.group(1)}{target_cat}{tail}{eol}"
-                    total_remapped += 1
-                    changed = True
-
-            out_lines.append(line)
-            depth += code.count("{") - code.count("}")
-            if depth <= 0:
-                depth = 0
-                current_interaction = None
-
-        if changed:
-            write_text_preserve_bom(p, "".join(out_lines), has_bom)
-
-    if total_remapped < 15:
-        raise RuntimeError(f"Expected >= 15 interaction category remaps, got {total_remapped}")
-    return total_remapped
-
-
 def transform_119(repo_root: Path, dest_dir: Path) -> None:
     """Apply declarative + structural CK3 1.19 compatibility transforms."""
     modifier_renames, modifier_strips = load_compat_119_modifier_mappings(repo_root)
@@ -441,14 +376,12 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
         raise RuntimeError(f"Failed to strip convert_to_blodtru in {dbg_path} (c1={c1}, c2={c2}, c3={c3})")
     write_text_preserve_bom(dbg_path, dbg_text, dbg_bom)
 
-    # 5. Strip 1.20/1.21-only tokens, remap custom interaction category, and support both 1.19 scholar + 1.20 lifestyle_scholar.
+    # 5. Strip 1.20/1.21-only tokens and support both 1.19 scholar + 1.20 lifestyle_scholar.
     remove_lines_matching(
         dest_dir / "common/scripted_effects/bm_egill_effects.txt",
         r"^\s*rite\s*=",
         expected_min=1,
     )
-    remapped = remap_interaction_categories_119(dest_dir)
-    print(f"  1.19 interaction categories remapped: {remapped}")
     for rel_path, pat, repl in [
         (
             "common/decisions/become_mage/bm_become_blood_mage_decision.txt",

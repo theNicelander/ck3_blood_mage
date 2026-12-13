@@ -1,6 +1,6 @@
 # Blood Mage Character Interactions
 
-Living technical specification for character interactions in `common/character_interactions/`. Grouped under `interaction_category_bm_blood_magic` ("Blood Magic", `index = 16`). AI uses `ai_targets` and hard vetoes on close family/spouses/council.
+Living technical specification for character interactions in `common/character_interactions/`. Grouped at the top of vanilla `interaction_category_friendly` (Personal) and `interaction_category_hostile` (Hostile) via `common_interaction = yes` and `interface_priority = 150..999` (no custom `character_interaction_categories`, preventing overhaul index-collision CTDs). AI uses `ai_targets` and hard vetoes on close family/spouses/council.
 
 ### Interactions Master Table
 | Interaction ID | Target | Cost & Requirements | XP Gain | Mechanical Effect |
@@ -57,7 +57,6 @@ Living technical specification for character interactions in `common/character_i
 
 | Interaction Group | File |
 | --- | --- |
-| Interaction Category Definition | `common/character_interaction_categories/bm_character_interaction_categories.txt` |
 | Become a Blood Mage (request or prisoner) | `common/character_interactions/bm_become_a_blood_mage.txt` |
 | Consolidated Blood Drain (Prisoners, Courtiers, Tithe, Trait/Memory Drain, Blood Curse, Blood Pit Duel) | `common/character_interactions/bm_blood_drain.txt` |
 | Cure Ailment, Old Age & Stress Vices (`bm_heal_ailment`) | `common/character_interactions/bm_heal_ailment.txt` |
