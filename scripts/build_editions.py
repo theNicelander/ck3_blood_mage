@@ -422,8 +422,17 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
     )
 
 
+def remove_markdown_section(text: str, heading: str) -> str:
+    """Remove a top-level `# <heading>` section (up to the next `# ` heading or EOF)."""
+    pattern = re.compile(rf"(?m)^# {re.escape(heading)}\n.*?(?=^# |\Z)", flags=re.DOTALL)
+    new_text, count = pattern.subn("", text, count=1)
+    if count != 1:
+        raise RuntimeError(f"Expected to remove Markdown section '# {heading}' from README, found {count}")
+    return new_text
+
+
 def build_readme_for_edition(repo_readme: str, edition: str) -> str:
-    """Keep README identical except the top version banner and tested-on line."""
+    """Adapt README for the target edition (banner, tested-on line, and 1.19 stripped sections)."""
     lines = repo_readme.replace("\r\n", "\n").split("\n")
     if edition == "119":
         banner = (
@@ -443,6 +452,25 @@ def build_readme_for_edition(repo_readme: str, edition: str) -> str:
     lines[0] = banner
     text = "\n".join(lines)
     text = re.sub(r"Tested on \*\*CK3 [^*]+\*\*\.", tested, text)
+
+    if edition == "119":
+        text = remove_markdown_section(text, "Blood Faiths")
+        text = remove_markdown_section(text, "Icelander Culture")
+        text, c_rules = re.subn(
+            r"(Includes game rules to tune prevalence, visuals, )faiths, (starting Blood Mages)",
+            r"\1\2",
+            text,
+        )
+        text, c_init = re.subn(
+            r"Join a Blood Faith \(or a witchcraft-accepting faith via game rule\)",
+            "Join a witchcraft-accepting faith",
+            text,
+        )
+        if c_rules != 1 or c_init != 1:
+            raise RuntimeError(
+                f"Failed to strip inline Blood Faith references from 1.19 README (c_rules={c_rules}, c_init={c_init})"
+            )
+
     if not text.endswith("\n"):
         text += "\n"
     return text
