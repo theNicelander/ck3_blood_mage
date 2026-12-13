@@ -52,6 +52,16 @@
 		}
 	}
 
+	is_highlighted = {
+		scope:actor = {
+			OR = {
+				bm_can_drain_traits_from_target_trigger = yes
+				bm_can_drain_memory_from_target_trigger = yes
+			}
+		}
+	}
+	highlighted_reason = bm_blood_drain_highlighted_reason
+
 	is_valid_showing_failures_only = {
 		custom_description = {
 			text = bm_blood_drain_interaction_requirement
