@@ -7,7 +7,7 @@ Single source of truth for engine/script differences across **CK3 1.19 ("Scribe"
 | Edition | Folder | Workshop Name | `supported_version` | Target | Included Subsystems |
 | --- | --- | --- | --- | --- | --- |
 | **1.21 (Vanilla+)** | `ck3_blood_mage_121` | `[1.21] Blood Mages [Nicelander]` | `1.21.*` | CK3 1.21 vanilla+ | Full repo: custom religions (`blodtru`/`ketsudo`/`xuedao`), Icelandic culture (`bm_icelandic`), 1.21 Blood Temple districts & sub-buildings, trade/prosperity/settlement-size modifiers |
-| **1.19/1.20 (Overhaul)** | `ck3_blood_mage_119` | `[1.19/1.20] Blood Mages [Nicelander]` | `1.*.*` | CK3 1.19 overhauls (AGOT, LotR: Realms in Exile, PoD) & CK3 1.20 overhauls (EK2) | Core Blood Magic, Lifeforce, Blood Seeker, Golems, Galdrastafir, MaA, Domicile Shrines, and 7-tier `type = duchy_capital` Blood Temple override. Strips custom religions, Icelandic culture, 1.21 districts, trade, and 1.20/1.21-only tokens |
+| **1.19/1.20 (Overhaul)** | `ck3_blood_mage_119` | `[1.19/1.20] Blood Mages [Nicelander]` | `1.20.*` | CK3 1.19 overhauls (AGOT, LotR: Realms in Exile, PoD) & CK3 1.20 overhauls (EK2) | Core Blood Magic, Lifeforce, Blood Seeker, Golems, Galdrastafir, MaA. Strips custom religions, Icelandic culture, all landed + domicile buildings, 1.21 districts, trade, and 1.20/1.21-only tokens |
 
 ## CK3 1.19 vs 1.20 vs 1.21 Matrix
 
@@ -30,7 +30,7 @@ Verified against local Steam 1.19.0.6, `ck3-full` commit `86dd4280` (1.20), and 
 ### 1.20 -> 1.21 ("Florin" - Major engine/economy break)
 
 - **Districts replace duchy buildings**: `type = duchy_capital` removed; `common/districts/`, `building_slots_for_host_district`, `district_build_gold_cost`, `district_build_speed` added.
-  - 1.19/1.20 build strips `common/districts` + 1.21 duchy building files and overlays `scripts/compat_119_overrides/` (7-tier `bm_blood_temple_01..07` `duchy_capital` building + English loc).
+  - 1.19/1.20 build strips all buildings (`common/buildings`, `common/districts`, `common/domiciles`, plus domicile modifiers/on_actions/triggers/effects/loc).
 - **County/economy modifier renames** (handled declaratively via `compat_119` in `scripts/modifiers_{character,county,domicile}_allowlist.json`):
   - `prosperity_growth` -> `development_growth`
   - `prosperity_growth_factor` -> `development_growth_factor`
@@ -44,14 +44,12 @@ Verified against local Steam 1.19.0.6, `ck3-full` commit `86dd4280` (1.20), and 
   - Districts: `building_slots_for_host_district`, `district_build_gold_cost`, `district_build_speed`
   - Trade (11 modifiers): `max_trade_goods_on_route`, `max_trade_routes`, `monthly_income_from_trade_mult`, `trade_capacity_mult`, `trade_category_all_sell_price_mult`, `trade_category_meat_xp_gain_mult`, `trade_competitiveness_mult`, `trade_expertise_growth_mult`, `trade_good_fish_production_mult`, `trade_good_fish_sell_price_mult`, `trade_post_limit_add`, `trade_route_length_add`
 - **1.21-only domicile & culture/innovation tokens**:
-  - `merchant_company` stripped from `allowed_domicile_types`.
-  - `innovation_prosperity_01` and 1.21 port/fishermen culture parameters are eliminated automatically because `common/culture`, `history/cultures`, `common/on_action/bm_icelandic_culture.txt`, and game rule `bm_icelandic_culture` are stripped in the 1.19/1.20 Overhaul build.
+  - `common/domiciles/` (and `ecclesiastical_domicile`/`merchant_company`) and `common/culture/` (`innovation_prosperity_01` and 1.21 port/fishermen culture parameters) are eliminated automatically because buildings, domiciles, and Icelandic culture are stripped in the 1.19/1.20 Overhaul build.
 
 ## Where
 
 - Edition builder: `scripts/build_editions.py`
 - Non-modifier symbol/path config: `scripts/compat_119_symbols.json`
-- Pre-1.21 duchy building override: `scripts/compat_119_overrides/`
 - Declarative modifier mappings: `scripts/modifiers_{character,county,domicile}_allowlist.json` (`compat_119` field)
 - Dual 1.19 + 1.20 validator: `scripts/check_119_compat.py` (pre-commit hook `check-ck3-119-compat`)
 - Reference modifier definitions: `scripts/vanilla_119_definitions.json`, `scripts/vanilla_120_definitions.json`, `scripts/vanilla_all_definitions.json`
@@ -63,4 +61,4 @@ Verified against local Steam 1.19.0.6, `ck3-full` commit `86dd4280` (1.20), and 
 - Every new 1.20/1.21-only modifier added to an allowlist MUST declare `compat_119` (`"<1.19_and_1.20_name>"` or `null`); `check_119_compat.py` verifies every output modifier exists in **both** `vanilla_119_definitions.json` and `vanilla_120_definitions.json`.
 - Overhaul map safety: always guard vanilla title lookups (`exists = title:d_iceland`, `exists = title:b_olafsvik`) with fallbacks so non-vanilla maps (AGOT, LotR, EK2) never hit null title scopes.
 - Overhaul `character_interaction_categories` CTD: CK3 requires contiguous `0..N-1` indices with zero gaps (`DO NOT LEAVE GAPS IN "index" OR THE GAME WILL CRASH`). Vanilla/LotR/AGOT end at `15`, EK2 ends at `16`, PoD ends at `32`. Shipping any custom category in the base repo collides with overhauls (and any other mod adding a category) and causes an immediate CTD on character right-click; both editions use vanilla `interaction_category_friendly` / `interaction_category_hostile` with `common_interaction = yes` + `interface_priority = 150..999` so BM rites pin to the top.
-- Descriptor `supported_version`: CK3 expects 3-part format (`1.*.*`, not `1.*`, which logs `Invalid supported_version`).
+- Descriptor `supported_version`: CK3's `dlc_descriptor.cpp` only accepts `*` in the 3rd (patch) segment (`1.20.*`, `1.21.*`); both `1.*` and `1.*.*` log `Invalid supported_version`.

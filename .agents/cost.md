@@ -5,17 +5,17 @@
 | --- | ---: |
 | **Always-On (every turn)** | **1,735** |
 | ↳ Core (`AGENTS.md`) | 1,735 |
-| **On-Demand** | **18,217** |
+| **On-Demand** | **18,226** |
 | ↳ Localized (`**/AGENTS.md`) | 7,104 |
 | ↳ Rules (`model_decision`) | 0 |
-| ↳ Skills (`.agents/skills/`) | 11,113 |
-| **Total** | **19,952** |
+| ↳ Skills (`.agents/skills/`) | 11,122 |
+| **Total** | **19,961** |
 
 ## Details per file
 
 | File | Load | Category | Tokens |
 | --- | --- | --- | ---: |
-| `.agents/skills/debug-ck3-logs/SKILL.md` | On-Demand | Skills | 2,324 |
+| `.agents/skills/debug-ck3-logs/SKILL.md` | On-Demand | Skills | 2,379 |
 | `AGENTS.md` | Always-On | Core | 1,735 |
 | `.agents/skills/add-overhaul-compat/SKILL.md` | On-Demand | Skills | 1,527 |
 | `docs-ai/architecture/AGENTS.md` | On-Demand | Localized | 1,409 |
@@ -25,7 +25,7 @@
 | `.agents/skills/nice-learn/SKILL.md` | On-Demand | Skills | 928 |
 | `.agents/skills/manage-pr/SKILL.md` | On-Demand | Skills | 887 |
 | `common/character_interactions/AGENTS.md` | On-Demand | Localized | 834 |
-| `.agents/skills/build-editions/SKILL.md` | On-Demand | Skills | 817 |
+| `.agents/skills/build-editions/SKILL.md` | On-Demand | Skills | 771 |
 | `common/districts/AGENTS.md` | On-Demand | Localized | 655 |
 | `.agents/skills/add-icon-asset/SKILL.md` | On-Demand | Skills | 638 |
 | `common/religion/AGENTS.md` | On-Demand | Localized | 558 |
