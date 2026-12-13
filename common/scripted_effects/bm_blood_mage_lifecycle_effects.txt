@@ -219,3 +219,60 @@ bm_grant_inherited_blood_mage_at_birth_effect = {
 		bm_become_blood_acolyte_effect = yes
 	}
 }
+
+bm_spawn_starting_archmages_count_effect = {
+	every_ruler = {
+		limit = {
+			is_ai = yes
+			is_landed = yes
+			highest_held_title_tier >= tier_county
+			NOT = { has_trait = lifestyle_bm_archmage }
+			NOT = { bm_is_blood_golem_trigger = yes }
+		}
+		add_to_list = bm_starting_archmage_candidates
+	}
+	while = {
+		count = $COUNT$
+		limit = {
+			list_size:bm_starting_archmage_candidates > 0
+		}
+		random_in_list = {
+			list = bm_starting_archmage_candidates
+			remove_from_list = bm_starting_archmage_candidates
+			bm_become_blood_archmage_effect = yes
+		}
+	}
+}
+
+bm_initialize_starting_archmages_effect = {
+	if = {
+		limit = {
+			NOT = { has_game_rule = bm_prevalence_player_only }
+			NOT = { has_game_rule = bm_starting_archmages_0 }
+		}
+		if = {
+			limit = { has_game_rule = bm_starting_archmages_1 }
+			bm_spawn_starting_archmages_count_effect = { COUNT = 1 }
+		}
+		else_if = {
+			limit = { has_game_rule = bm_starting_archmages_5 }
+			bm_spawn_starting_archmages_count_effect = { COUNT = 5 }
+		}
+		else_if = {
+			limit = { has_game_rule = bm_starting_archmages_10 }
+			bm_spawn_starting_archmages_count_effect = { COUNT = 10 }
+		}
+		else_if = {
+			limit = { has_game_rule = bm_starting_archmages_25 }
+			bm_spawn_starting_archmages_count_effect = { COUNT = 25 }
+		}
+		else_if = {
+			limit = { has_game_rule = bm_starting_archmages_50 }
+			bm_spawn_starting_archmages_count_effect = { COUNT = 50 }
+		}
+		else_if = {
+			limit = { has_game_rule = bm_starting_archmages_100 }
+			bm_spawn_starting_archmages_count_effect = { COUNT = 100 }
+		}
+	}
+}
