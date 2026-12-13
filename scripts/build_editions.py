@@ -2,7 +2,7 @@
 """Build sibling CK3 1.19/1.20 (Overhaul) and 1.21 (Vanilla+) release mod folders and .mod descriptors.
 
 Generates both editions side-by-side next to the git repo in the CK3 mod dir:
-  - ck3_blood_mage_119/ + ck3_blood_mage_119.mod  ("[1.19/1.20] Blood Mages [Nicelander]", supported_version="1.20.*", remote_file_id=3470491478)
+  - ck3_blood_mage_119/ + ck3_blood_mage_119.mod  ("[1.19/1.20] Blood Mages [Nicelander]", supported_version="1.*", remote_file_id=3470491478)
   - ck3_blood_mage_121/ + ck3_blood_mage_121.mod  ("[1.21] Blood Mages [Nicelander]", supported_version="1.21.*", placeholder remote_file_id)
 
 All 1.19 modifier renames/removals are driven declaratively from the `compat_119`
@@ -606,7 +606,7 @@ def main() -> int:
             folder_name=FOLDER_119,
             mod_name=NAME_119,
             version="1.19/1.20",
-            supported_version="1.20.*",
+            supported_version="1.*",
             tags=TAGS_119,
             remote_file_id=WORKSHOP_ID_119,
         )

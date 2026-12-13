@@ -242,7 +242,7 @@ def main() -> int:
                     folder_name=FOLDER_119,
                     mod_name=NAME_119,
                     version="1.19/1.20",
-                    supported_version="1.20.*",
+                    supported_version="1.*",
                     tags=TAGS_119,
                     remote_file_id=WORKSHOP_ID_119,
                 )
