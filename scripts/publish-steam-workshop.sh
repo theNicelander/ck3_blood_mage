@@ -20,7 +20,7 @@ steam_guard_mode=""
 env_file="${STEAM_WORKSHOP_ENV_FILE:-${MOD_DIR}/.env}"
 assume_yes=false
 dry_run=false
-update_description=false
+update_description=true
 
 usage() {
   cat <<'EOF'
@@ -34,9 +34,10 @@ Usage:
 
 Options:
   --edition TARGET      Edition to publish: 119, 121, or both (required).
-  --notes TEXT          Optional release notes to attach to this Workshop update.
-  --notes-file PATH     Optional path to a UTF-8 text file with release notes.
-  --update-description  Also push each edition's generated description.txt BBCode.
+  --notes TEXT             Optional release notes to attach to this Workshop update.
+  --notes-file PATH        Optional path to a UTF-8 text file with release notes.
+  --no-update-description  Skip pushing each edition's generated description.txt BBCode.
+  --update-description     Push each edition's generated description.txt BBCode (default).
   --username USERNAME   Override the Steam account configured in the env file.
   --env-file PATH       Configuration file (default: .env).
   --yes                 Skip the final confirmation prompt.
@@ -292,6 +293,10 @@ while [[ $# -gt 0 ]]; do
       ;;
     --update-description)
       update_description=true
+      shift
+      ;;
+    --no-update-description)
+      update_description=false
       shift
       ;;
     --username)
