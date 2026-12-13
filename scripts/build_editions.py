@@ -426,28 +426,45 @@ def remove_markdown_section(text: str, heading: str) -> str:
 
 
 def build_readme_for_edition(repo_readme: str, edition: str) -> str:
-    """Adapt README for the target edition (banner, tested-on line, and 1.19 stripped sections)."""
+    """Adapt README for the target edition (banner, tagline, compatibility list, and 1.19 stripped sections)."""
     lines = repo_readme.replace("\r\n", "\n").split("\n")
     if edition == "119":
         banner = (
             f"This is the **CK3 1.19 / 1.20** Overhaul edition, based on the CK3 1.21 version with custom religions, Icelandic culture, buildings, and 1.20/1.21-only modifiers removed (compatible with CK3 1.19 overhauls like AGOT and LotR: Realms in Exile, and CK3 1.20 overhauls like EK2). "
             f"[Click here for the CK3 1.21 Vanilla+ edition]({URL_121})."
         )
+        tagline = (
+            "Compatible with all mods + has built-in support for **AGOT**, **EK2**, **LOTR**, "
+            "and a couple of others (suggestions welcome!)."
+        )
         tested = "Tested on **CK3 1.19 / 1.20**."
     elif edition == "121":
         banner = (
             f"This is the **CK3 1.21** Vanilla+ edition. "
-            f"[Click here for the CK3 1.19 / 1.20 Overhaul edition]({URL_119})."
+            f"[Click here for the CK3 1.19 / 1.20 Overhaul edition]({URL_119}) (for AGOT, LotR: Realms in Exile, and EK2)."
+        )
+        tagline = (
+            "Compatible with most Vanilla+ mods and **[Princes of Darkness (PoD)](https://steamcommunity.com/sharedfiles/filedetails/?id=2216659254)** "
+            "(suggestions welcome!)."
         )
         tested = "Tested on **CK3 1.21**."
     else:
         raise ValueError(f"Unknown edition: {edition}")
 
     lines[0] = banner
+    if len(lines) < 3 or not lines[2].startswith("Compatible with "):
+        raise RuntimeError(f"Expected compatibility tagline on line 3 of README.md, got: {lines[2] if len(lines) > 2 else '<missing>'!r}")
+    lines[2] = tagline
     text = "\n".join(lines)
     text = re.sub(r"Tested on \*\*CK3 [^*]+\*\*\.", tested, text)
 
     if edition == "119":
+        text, c_pod = re.subn(r"(?m)^- [^\n]*\*\(CK3 1\.21\)\*[^\n]*\n", "", text)
+        text, c_tag = re.subn(r" \*\(CK3 1\.19 / 1\.20\)\*", "", text)
+        if c_pod < 1 or c_tag < 3:
+            raise RuntimeError(
+                f"Failed to adapt 1.19 compatibility list in README (c_pod={c_pod}, c_tag={c_tag})"
+            )
         text, c_bldg = re.subn(r"(?m)^- \*\*Buildings\*\*:[^\n]*\n", "", text)
         text = remove_markdown_section(text, "Blood Faiths")
         text = remove_markdown_section(text, "Icelander Culture")
@@ -465,6 +482,20 @@ def build_readme_for_edition(repo_readme: str, edition: str) -> str:
             raise RuntimeError(
                 f"Failed to strip 1.19-excluded references from README (c_bldg={c_bldg}, c_rules={c_rules}, c_init={c_init})"
             )
+    elif edition == "121":
+        text, c_ovh = re.subn(r"(?m)^- [^\n]*\*\(CK3 1\.19 / 1\.20\)\*[^\n]*\n", "", text)
+        text, c_tag = re.subn(r" \*\(CK3 1\.21\)\*", "", text)
+        if c_ovh < 3 or c_tag < 1:
+            raise RuntimeError(
+                f"Failed to adapt 1.21 compatibility list in README (c_ovh={c_ovh}, c_tag={c_tag})"
+            )
+        overhaul_note = (
+            f"For **AGOT**, **LotR: Realms in Exile**, and **Elder Kings 2 (EK2)**, "
+            f"use the [CK3 1.19 / 1.20 Overhaul edition]({URL_119}).\n"
+        )
+        text, c_note = re.subn(r"(?m)(?=^# Miscellaneous\n)", overhaul_note + "\n", text, count=1)
+        if c_note != 1:
+            raise RuntimeError(f"Failed to insert 1.21 overhaul pointer before '# Miscellaneous' (c_note={c_note})")
 
     if not text.endswith("\n"):
         text += "\n"

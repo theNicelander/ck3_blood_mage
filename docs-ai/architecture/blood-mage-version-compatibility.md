@@ -6,8 +6,8 @@ Single source of truth for engine/script differences across **CK3 1.19 ("Scribe"
 
 | Edition | Folder | Workshop Name | `supported_version` | Target | Included Subsystems |
 | --- | --- | --- | --- | --- | --- |
-| **1.21 (Vanilla+)** | `ck3_blood_mage_121` | `[1.21] Blood Mages [Nicelander]` | `1.21.*` | CK3 1.21 vanilla+ | Full repo: custom religions (`blodtru`/`ketsudo`/`xuedao`), Icelandic culture (`bm_icelandic`), 1.21 Blood Temple districts & sub-buildings, trade/prosperity/settlement-size modifiers |
-| **1.19/1.20 (Overhaul)** | `ck3_blood_mage_119` | `[1.19/1.20] Blood Mages [Nicelander]` | `1.20.*` | CK3 1.19 overhauls (AGOT, LotR: Realms in Exile, PoD) & CK3 1.20 overhauls (EK2) | Core Blood Magic, Lifeforce, Blood Seeker, Golems, Galdrastafir, MaA. Strips custom religions, Icelandic culture, all landed + domicile buildings, 1.21 districts, trade, and 1.20/1.21-only tokens |
+| **1.21 (Vanilla+)** | `ck3_blood_mage_121` | `[1.21] Blood Mages [Nicelander]` | `1.21.*` | CK3 1.21 vanilla+ & PoD | Full repo: custom religions (`blodtru`/`ketsudo`/`xuedao`), Icelandic culture (`bm_icelandic`), 1.21 Blood Temple districts & sub-buildings, trade/prosperity/settlement-size modifiers |
+| **1.19/1.20 (Overhaul)** | `ck3_blood_mage_119` | `[1.19/1.20] Blood Mages [Nicelander]` | `1.20.*` | CK3 1.19 overhauls (AGOT, LotR: Realms in Exile) & CK3 1.20 overhauls (EK2) | Core Blood Magic, Lifeforce, Blood Seeker, Golems, Galdrastafir, MaA. Strips custom religions, Icelandic culture, all landed + domicile buildings, 1.21 districts, trade, and 1.20/1.21-only tokens |
 
 ## CK3 1.19 vs 1.20 vs 1.21 Matrix
 
