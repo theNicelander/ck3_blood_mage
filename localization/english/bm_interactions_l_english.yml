@@ -1,25 +1,25 @@
 ﻿l_english:
   # Give blood magic
   grant_blood_magic_interaction: "Grant Blood Magic"
-  grant_blood_magic_interaction_desc: "Grant the Blood Mage trait to [recipient.GetShortUINameNoTooltip]."
+  grant_blood_magic_interaction_desc: "Grant [recipient.GetShortUIName] the [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)] [trait|E]"
   grant_blood_magic_interaction.minor: "Minor Lifeforce"
   grant_blood_magic_interaction.minor_desc: "Initiate [recipient.GetShortUINameNoTooltip] with [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] and 250 [piety|E]."
   grant_blood_magic_interaction.major: "Major Lifeforce"
   grant_blood_magic_interaction.major_desc: "Initiate [recipient.GetShortUINameNoTooltip] with [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] and 100 [piety|E]."
-  grant_blood_magic_interaction_requirement: "You must possess either [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] and 100 [piety|E], or [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] and 250 [piety|E]"
-  NOT_grant_blood_magic_interaction_requirement: "You must possess either [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] and 100 [piety|E], or [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] and 250 [piety|E]"
+  grant_blood_magic_interaction_requirement: "Requires [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] and 100 [piety|E], or [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] and 250 [piety|E]"
+  NOT_grant_blood_magic_interaction_requirement: "Requires [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] and 100 [piety|E], or [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] and 250 [piety|E]"
 
   # Ask for blood magic
   ask_for_blood_magic_interaction: "Ask for Blood Magic"
-  ask_for_blood_magic_interaction_desc: "[recipient.GetShortUINameNoTooltip] is granted the power of blood magic"
-  ask_for_blood_magic_interaction_requirement: "Needs to be your friend, best friend, lover or soulmate"
-  NOT_ask_for_blood_magic_interaction_requirement: "Needs to be your friend, best friend, lover or soulmate"
+  ask_for_blood_magic_interaction_desc: "Ask [recipient.GetShortUIName] to grant you the [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)] [trait|E]"
+  ask_for_blood_magic_interaction_requirement: "[recipient.GetShortUIName] must be your [friend|E], [best_friend|E], [lover|E], or [soulmate|E]"
+  NOT_ask_for_blood_magic_interaction_requirement: "[recipient.GetShortUIName] must be your [friend|E], [best_friend|E], [lover|E], or [soulmate|E]"
 
   # Get blood magic from prisoner
   bm_get_blood_magic_from_prisoner_interaction: "Drain Blood Magic"
   bm_get_blood_magic_from_prisoner_interaction.success: "@bm_ancient_discipline_icon! Became Blood Mage"
   bm_get_blood_magic_from_prisoner_interaction.fail: "@bm_ancient_discipline_icon! Blood Magic Drain Failed"
-  bm_get_blood_magic_from_prisoner_interaction.desc: "Drain a Blood Mage prisoner to gain Blood Magic."
+  bm_get_blood_magic_from_prisoner_interaction.desc: "Drain [recipient.GetShortUIName] to gain the [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)] [trait|E]"
 
   # Grant Lifeforce
   grant_lifeforce_interaction: "Grant Lifeforce"
@@ -40,11 +40,11 @@
 
   # Cure illness
   bm_heal_ailment: "Blood Healing"
-  bm_heal_ailment_desc: "Perform a blood ritual to heal a specific health trait, old-age trait, or coping trait suffered by [recipient.GetShortUINameNoTooltip]."
+  bm_heal_ailment_desc: "Heal a health, old-age, or coping [trait|E] affecting [recipient.GetShortUIName]"
   bm_heal_ailment_tooltip: "Perform a blood magic healing ritual."
   bm_heal_ailment_resource_requirement_tt: "You must possess sufficient Lifeforce and Piety to heal at least one of [recipient.GetShortUINamePossessive] health traits."
   NOT_bm_heal_ailment_resource_requirement_tt: "You must possess sufficient Lifeforce and Piety to heal at least one of [recipient.GetShortUINamePossessive] health traits."
-  bm_heal_ailment_highlighted_reason: "You have the Lifeforce and Piety to heal [recipient.GetShortUINameNoTooltip]."
+  bm_heal_ailment_highlighted_reason: "You have the Lifeforce and [piety|E] to heal [recipient.GetShortUIName]"
 
 
   bm_duel_kill_fury_toast: "@bm_ancient_discipline_icon! Fury Duel Harvest"
@@ -88,7 +88,7 @@
   bm_birth_mojo_consumed_tt: "1 stack of Ancient Blood was consumed to quicken the newborn's bloodline, granting bonus Fortune experience and increasing their chance of awakening as a Blood Mage."
 
   # Tooltips
-  IN_COURT_OR_IMPRISONED: "Can only heal yourself, your family, your liege, your courtiers, or your knights"
+  IN_COURT_OR_IMPRISONED: "You can only heal yourself, your [family|E], your [liege|E], your [courtiers|E], or your [knights|E]"
 
   # Blood Curse
   bm_curse_blood.critical_success_title: "@bm_ancient_discipline_icon! Lifeforce Siphoned"
@@ -100,7 +100,7 @@
 
   # Manifest Lifeforce Interaction
   bm_manifest_lifeforce_interaction: "Manifest Lifeforce"
-  bm_manifest_lifeforce_interaction_desc: "Enter a deep meditative trance, converting spiritual power directly into tangible Lifeforce through a contest of Learning."
+  bm_manifest_lifeforce_interaction_desc: "Convert [piety|E] into Lifeforce through a [learning|E] challenge"
   bm_manifest_lifeforce_requirement_tt: "Requires Devotion Level 2 (Devoted Servant) and at least 100 Piety"
   NOT_bm_manifest_lifeforce_requirement_tt: "Requires Devotion Level 2 (Devoted Servant) and at least 100 Piety"
   bm_manifest_lifeforce_cooldown_tt: "Can only manifest Lifeforce once per year"
@@ -116,10 +116,10 @@
 
   # Cast Blood Blessing Interaction
   bm_cast_blood_blessing_interaction: "Blood Blessing"
-  bm_cast_blood_blessing_interaction_desc: "Channel Lifeforce and Piety into [recipient.GetShortUINameNoTooltip] to bestow a permanent Blood Blessing, transfer Lifeforce, or inscribe a Blood Rune."
-  bm_cast_blood_blessing_interaction_tooltip: "Bestow a permanent Blood Blessing, grant Lifeforce, or inscribe a Blood Rune."
-  bm_cast_blood_blessing_interaction_requirement: "You must possess Minor, Major, Superior, or Ancient Lifeforce."
-  NOT_bm_cast_blood_blessing_interaction_requirement: "You must possess Minor, Major, Superior, or Ancient Lifeforce."
+  bm_cast_blood_blessing_interaction_desc: "Grant [recipient.GetShortUIName] a permanent Blood Blessing, transfer Lifeforce, or inscribe a Blood Rune"
+  bm_cast_blood_blessing_interaction_tooltip: "Grant a permanent Blood Blessing, transfer Lifeforce, or inscribe a Blood Rune"
+  bm_cast_blood_blessing_interaction_requirement: "Requires any Lifeforce"
+  NOT_bm_cast_blood_blessing_interaction_requirement: "Requires any Lifeforce"
   bm_cast_blood_blessing_option_radiance_desc: "Permanent Diplomacy and Diplomacy Lifestyle XP blessing."
   bm_cast_blood_blessing_option_fortune_desc: "Permanent Stewardship, Trade, and Stewardship Lifestyle XP blessing."
   bm_cast_blood_blessing_option_fury_desc: "Permanent Martial and Martial Lifestyle XP blessing."
@@ -140,11 +140,11 @@
 
   # Unified Blood Drain Interaction
   bm_blood_drain_interaction: "Blood Drain"
-  bm_blood_drain_interaction_desc: "Extract Lifeforce from [recipient.GetShortUINameNoTooltip] through forbidden rites of blood."
-  bm_blood_drain_interaction_tooltip: "Harvest Lifeforce from prisoners, subjects, kin, or rival mages."
-  bm_blood_drain_interaction_requirement: "You must be capable of extracting Lifeforce from this character."
-  NOT_bm_blood_drain_interaction_requirement: "You cannot extract Lifeforce from this character."
-  bm_blood_drain_highlighted_reason: "[recipient.GetShortUINameNoTooltip] has positive traits or memories you can drain."
+  bm_blood_drain_interaction_desc: "Drain Lifeforce, [traits|E], or memories from [recipient.GetShortUIName], or afflict them with a Blood Curse"
+  bm_blood_drain_interaction_tooltip: "Drain Lifeforce, [traits|E], or memories from [recipient.GetShortUIName]"
+  bm_blood_drain_interaction_requirement: "You must be capable of draining Lifeforce from this character"
+  NOT_bm_blood_drain_interaction_requirement: "You cannot drain Lifeforce from this character"
+  bm_blood_drain_highlighted_reason: "[recipient.GetShortUIName] has positive [traits|E] or memories you can drain"
   bm_blood_drain_toast: "@bm_ancient_discipline_icon! Lifeforce Extracted"
   bm_blood_drain_secret_toast: "@bm_ancient_discipline_icon! Lifeforce Extracted in Secret"
   bm_blood_drain_option_major: "Major Lifedrain"

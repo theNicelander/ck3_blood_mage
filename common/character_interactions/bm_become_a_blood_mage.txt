@@ -2,7 +2,7 @@
     category = interaction_category_friendly
     auto_accept = yes
     common_interaction = yes
-    desc = grant_blood_magic_interaction_desc
+    desc = ask_for_blood_magic_interaction_desc
     interface_priority = 150
     is_highlighted = { always = yes }
 
@@ -10,8 +10,8 @@
 
     is_valid_showing_failures_only = {
         scope:actor = { piety_level >= 2 }
-        custom_description = {
-            text = "ask_for_blood_magic_interaction_requirement"
+        custom_tooltip = {
+            text = ask_for_blood_magic_interaction_requirement
             scope:recipient = {
                 OR = {
                     has_relation_lover = scope:actor

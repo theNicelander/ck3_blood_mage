@@ -2,7 +2,7 @@
 ############### MINOR ###############
     # Attune lifeforce
     bm_attune_lifeforce_interaction: "Lifeforce Attunement"
-    bm_attune_lifeforce_interaction_desc: "Attune your Blood Magic toward a chosen discipline to gain #P +1#! experience each year (#P +2#! with Superior Hulinhjálmur) and unlock its passive modifier."
+    bm_attune_lifeforce_interaction_desc: "Attune your Blood Magic to a discipline for passive bonuses and yearly discipline experience"
     bm_attune_lifeforce_toast: "@bm_ancient_discipline_icon! Lifeforce Attuned"
 
     bm_attune_ancient: "Ancient"
@@ -156,10 +156,10 @@
     bm_minor_channel_focus_desc: "Channel Minor Lifeforce into a 5-year discipline surge."
     bm_minor_channel_focus_tooltip: "Channel Minor Lifeforce into a 5-year focus modifier."
     bm_channel_focus_interaction: "$bm_minor_channel_focus$"
-    bm_channel_focus_interaction_desc: "Select a Blood Focus to empower your body and mind for 5 years."
+    bm_channel_focus_interaction_desc: "Channel a temporary Blood Focus for 5 years"
     bm_channel_focus_toast: "@bm_ancient_discipline_icon! Blood Focus Channeled"
-    bm_channel_focus_cooldown_tt: "Has not channeled a Blood Focus in the last 3 years"
-    NOT_bm_channel_focus_cooldown_tt: "Has not channeled a Blood Focus in the last 3 years"
+    bm_channel_focus_cooldown_tt: "You already channeled a Blood Focus within the last 3 years"
+    NOT_bm_channel_focus_cooldown_tt: "You already channeled a Blood Focus within the last 3 years"
 
     bm_channel_focus_radiance_opt: "Focus of Radiance"
     bm_channel_focus_radiance_opt_desc: "Applies [GetModifier('bm_channel_focus_radiance').GetNameWithTooltip]."
@@ -201,8 +201,8 @@
     bm_minor_attune: "Lifeforce Attunement"
     bm_minor_attune_desc: "Attune your Blood Magic to a discipline to gain +1 experience per year (+2 with Superior Hulinhjálmur) and a passive modifier."
     bm_minor_attune_tooltip: "Attune your Blood Magic to a discipline for passive yearly experience and modifiers."
-    bm_attune_lifeforce_cooldown_tt: "Has not attuned Lifeforce in the last 1 year"
-    NOT_bm_attune_lifeforce_cooldown_tt: "Has not attuned Lifeforce in the last 1 year"
+    bm_attune_lifeforce_cooldown_tt: "You already attuned Lifeforce within the last year"
+    NOT_bm_attune_lifeforce_cooldown_tt: "You already attuned Lifeforce within the last year"
     bm_minor_blood_blessing: "Blood Blessing"
     bm_minor_blood_blessing_desc: "Bestow or upgrade a permanent Blood Blessing on yourself."
     bm_minor_blood_blessing_tooltip: "Opens the Blood Blessing interaction to bestow or upgrade a permanent Blood Blessing on yourself."
