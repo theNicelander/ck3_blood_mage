@@ -430,14 +430,14 @@ def build_readme_for_edition(repo_readme: str, edition: str) -> str:
     lines = repo_readme.replace("\r\n", "\n").split("\n")
     if edition == "119":
         banner = (
-            f"This is the **CK3 1.19 / 1.20** Overhaul edition, based on the CK3 1.21 version with custom religions, Icelandic culture, buildings, and 1.20/1.21-only modifiers removed (compatible with CK3 1.19 overhauls like AGOT and LotR: Realms in Exile, and CK3 1.20 overhauls like EK2). "
-            f"[Click here for the CK3 1.21 Vanilla+ edition]({URL_121})."
+            f"This is the **CK3 1.19 / 1.20** version, with religions/buildings/icelandic culture removed for better compatibility with overhaul mods. "
+            f"[1.21 version here]({URL_121})."
         )
         tested = "Tested on **CK3 1.19 / 1.20**."
     elif edition == "121":
         banner = (
-            f"This is the **CK3 1.21** Vanilla+ edition. "
-            f"[Click here for the CK3 1.19 / 1.20 Overhaul edition]({URL_119})."
+            f"This is the **CK3 1.21** edition. "
+            f"[Click here for the CK3 1.19 / 1.20 edition, for backwards compatibility]({URL_119})."
         )
         tested = "Tested on **CK3 1.21**."
     else:
