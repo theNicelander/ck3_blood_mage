@@ -9,7 +9,7 @@ Mage tracks `fortune`, `cunning`, and `fury`. Shared tracks (`ancient`, `wisdom`
 | +2 / +4 / +6 | 50 / 150 / 250 Piety + Minor/Major/Superior | Cast Blood Blessing (Fortune) | interaction `bm_cast_blood_blessing_interaction` | Devotion 1/3/5 | 1 year (target) |
 | +4 | 50 Piety + Ancient LF | Grant Ancient Blood | interaction `bm_cast_blood_blessing_interaction` | Target non-self | None |
 | +3 | 50 Piety; Grants Minor/Major | Demand Blood Tithe | interaction `bm_blood_drain_interaction` (`drain_tithe`) | Adult house kin | 2 years |
-| +4 | 250 Piety + Major | Bestow Blood Traits | interaction `bm_bestow_traits_interaction` | Dynasty/spouse | 3 years |
+| +4 | 250 Piety + Major | Grant Traits | interaction `bm_blood_shaping_interaction` -> `bm_bestow_traits.0001` | Dynasty/spouse | 3 years |
 | +4 | 250 Piety + Major | Adopt into Dynasty | interaction `bm_adopt_lowborn_interaction` | Lowborn courtier | 1 year |
 | +3 / +4 (+4 if child/kin) | 100 Piety + Major | Grant Blood Magic (Major) | interaction `grant_blood_magic_interaction` | Target non-mage | None |
 | +2 | 250 Piety + Minor | Grant Blood Magic (Minor) | `grant_blood_magic_interaction` | Target non-mage | None |

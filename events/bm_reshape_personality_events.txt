@@ -102,6 +102,7 @@ bm_reshape_personality.0001 = {
 		show_as_unavailable = {
 			always = yes
 		}
+		add_piety = -250
 		blood_magic_used_major = yes
 		duel = {
 			skill = learning
@@ -166,11 +167,7 @@ bm_reshape_personality.0001 = {
 
 	option = {
 		name = bm_reshape_personality.0001.cancel
-		add_piety = 250
-		remove_interaction_cooldown_against = {
-			interaction = bm_reshape_personality_interaction
-			target = scope:recipient
-		}
+		trigger_event = bm_blood_shaping.0001
 		ai_chance = { base = 0 }
 	}
 }
@@ -239,6 +236,7 @@ bm_reshape_personality.0002 = {
 		name = bm_reshape_personality.0002.option_1
 		trigger = { exists = scope:actor_ptrait_1 }
 		scope:actor_ptrait_1 = { save_scope_as = trait_to_add }
+		add_piety = -250
 		blood_magic_used_major = yes
 		duel = {
 			skill = learning
@@ -306,6 +304,7 @@ bm_reshape_personality.0002 = {
 		name = bm_reshape_personality.0002.option_2
 		trigger = { exists = scope:actor_ptrait_2 }
 		scope:actor_ptrait_2 = { save_scope_as = trait_to_add }
+		add_piety = -250
 		blood_magic_used_major = yes
 		duel = {
 			skill = learning
@@ -373,6 +372,7 @@ bm_reshape_personality.0002 = {
 		name = bm_reshape_personality.0002.option_3
 		trigger = { exists = scope:actor_ptrait_3 }
 		scope:actor_ptrait_3 = { save_scope_as = trait_to_add }
+		add_piety = -250
 		blood_magic_used_major = yes
 		duel = {
 			skill = learning
@@ -440,6 +440,7 @@ bm_reshape_personality.0002 = {
 		name = bm_reshape_personality.0002.option_4
 		trigger = { exists = scope:actor_ptrait_4 }
 		scope:actor_ptrait_4 = { save_scope_as = trait_to_add }
+		add_piety = -250
 		blood_magic_used_major = yes
 		duel = {
 			skill = learning
@@ -505,11 +506,7 @@ bm_reshape_personality.0002 = {
 
 	option = {
 		name = bm_reshape_personality.0002.cancel
-		add_piety = 250
-		remove_interaction_cooldown_against = {
-			interaction = bm_reshape_personality_interaction
-			target = scope:recipient
-		}
+		trigger_event = bm_reshape_personality.0001
 		ai_chance = { base = 0 }
 	}
 }
