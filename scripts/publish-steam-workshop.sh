@@ -28,13 +28,14 @@ Build and publish one or both Blood Mages editions (1.19/1.20 Overhaul and/or
 1.21 Vanilla+) to Steam Workshop via scripts/build_editions.py and SteamCMD.
 
 Usage:
+  ./scripts/publish-steam-workshop.sh --edition <119|121|both> [options]
   ./scripts/publish-steam-workshop.sh --edition <119|121|both> --notes "Release notes" [options]
   ./scripts/publish-steam-workshop.sh --edition <119|121|both> --notes-file RELEASE_NOTES.md [options]
 
 Options:
   --edition TARGET      Edition to publish: 119, 121, or both (required).
-  --notes TEXT          Release notes to attach to this Workshop update.
-  --notes-file PATH     Read release notes from a UTF-8 text file.
+  --notes TEXT          Optional release notes to attach to this Workshop update.
+  --notes-file PATH     Optional path to a UTF-8 text file with release notes.
   --update-description  Also push each edition's generated description.txt BBCode.
   --username USERNAME   Override the Steam account configured in the env file.
   --env-file PATH       Configuration file (default: .env).
@@ -383,8 +384,6 @@ if [[ -n "${notes_file}" ]]; then
   notes="$(<"${notes_file}")"
 fi
 
-[[ -n "${notes}" ]] || fail "release notes are required; use --notes or --notes-file"
-
 command -v python3 >/dev/null 2>&1 \
   || fail "python3 is required to build and validate editions"
 
@@ -463,7 +462,9 @@ for ed in "${editions[@]}"; do
       escaped_description="$(vdf_escape "${description_text}")"
       printf '    "description" "%s"\n' "${escaped_description}"
     fi
-    printf '    "changenote" "%s"\n' "${escaped_notes}"
+    if [[ -n "${notes}" ]]; then
+      printf '    "changenote" "%s"\n' "${escaped_notes}"
+    fi
     printf '}\n'
   } >"${vdf_file}"
 
@@ -484,7 +485,11 @@ for i in "${!staged_editions[@]}"; do
   printf '    URL:       %s\n' "${staged_urls[$i]}"
   printf '    Files:     %s\n' "${staged_file_counts[$i]}"
 done
-printf '  Notes:\n%s\n' "${notes}"
+if [[ -n "${notes}" ]]; then
+  printf '  Notes:\n%s\n' "${notes}"
+else
+  printf '  Notes:       (none)\n'
+fi
 
 if ${dry_run}; then
   printf '\nDry run only; nothing was uploaded.\n'
