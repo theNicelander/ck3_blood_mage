@@ -83,7 +83,7 @@ There are many ways to gain the Blood Mage trait:
 
 The mod doesn't overwrite any base game files (exception global max piety level 8), so it should be compatible with most other mods. It's save game compatible, so can be added anytime.
 
-Tested on **CK3 1.21 / 1.19 / 1.20**. Has in-built compatibility with these mods:
+Has in-built compatibility with these mods:
 
 - **[AGOT](https://steamcommunity.com/sharedfiles/filedetails/?id=2962333032)**: Dragon Dreams, Greensight, Dragonblood, etc
 - **[LotR: Realms in Exile](https://steamcommunity.com/sharedfiles/filedetails/?id=2291024373)**: Blood of Númenor, Skinchanger, Sorcerer, Light of the Two Trees, etc

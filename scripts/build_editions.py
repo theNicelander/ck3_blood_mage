@@ -426,7 +426,7 @@ def remove_markdown_section(text: str, heading: str) -> str:
 
 
 def build_readme_for_edition(repo_readme: str, edition: str) -> str:
-    """Adapt README for the target edition (banner, tested-on line, and 1.19 stripped sections)."""
+    """Adapt README for the target edition (banner and 1.19 stripped sections)."""
     lines = repo_readme.replace("\r\n", "\n").split("\n")
     if edition == "119":
         banner = (
@@ -434,19 +434,16 @@ def build_readme_for_edition(repo_readme: str, edition: str) -> str:
             f"[1.21 version here]({URL_121}).\n\n"
             f"Difference: Religions/buildings/icelandic culture removed for better compatibility with overhaul mods."
         )
-        tested = "Tested on **CK3 1.19 / 1.20**."
     elif edition == "121":
         banner = (
             f"This is the **CK3 1.21** edition. "
             f"[1.19 / 1.20 version here, for backwards compatibility]({URL_119})."
         )
-        tested = "Tested on **CK3 1.21**."
     else:
         raise ValueError(f"Unknown edition: {edition}")
 
     lines[0] = banner
     text = "\n".join(lines)
-    text = re.sub(r"Tested on \*\*CK3 [^*]+\*\*\.", tested, text)
 
     if edition == "119":
         text, c_bldg = re.subn(r"(?m)^- \*\*Buildings\*\*:[^\n]*\n", "", text)
