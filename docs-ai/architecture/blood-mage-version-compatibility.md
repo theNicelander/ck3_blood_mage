@@ -7,7 +7,7 @@ Single source of truth for engine/script differences across **CK3 1.19 ("Scribe"
 | Edition | Folder | Workshop Name | `supported_version` | Target | Included Subsystems |
 | --- | --- | --- | --- | --- | --- |
 | **1.21 (Vanilla+)** | `ck3_blood_mage_121` | `[1.21] Blood Mages [Nicelander]` | `1.21.*` | CK3 1.21 vanilla+ | Full repo: custom religions (`blodtru`/`ketsudo`/`xuedao`), Icelandic culture (`bm_icelandic`), 1.21 Blood Temple districts & sub-buildings, trade/prosperity/settlement-size modifiers |
-| **1.19/1.20 (Overhaul)** | `ck3_blood_mage_119` | `[1.19/1.20] Blood Mages [Nicelander]` | `1.*` | CK3 1.19 overhauls (AGOT, LotR: Realms in Exile, PoD) & CK3 1.20 overhauls (EK2) | Core Blood Magic, Lifeforce, Blood Seeker, Golems, Galdrastafir, MaA, Domicile Shrines, and 7-tier `type = duchy_capital` Blood Temple override. Strips custom religions, Icelandic culture, 1.21 districts, trade, and 1.20/1.21-only tokens |
+| **1.19/1.20 (Overhaul)** | `ck3_blood_mage_119` | `[1.19/1.20] Blood Mages [Nicelander]` | `1.*.*` | CK3 1.19 overhauls (AGOT, LotR: Realms in Exile, PoD) & CK3 1.20 overhauls (EK2) | Core Blood Magic, Lifeforce, Blood Seeker, Golems, Galdrastafir, MaA, Domicile Shrines, and 7-tier `type = duchy_capital` Blood Temple override. Strips custom religions, Icelandic culture, custom interaction category, 1.21 districts, trade, and 1.20/1.21-only tokens |
 
 ## CK3 1.19 vs 1.20 vs 1.21 Matrix
 
@@ -22,7 +22,7 @@ Verified against local Steam 1.19.0.6, `ck3-full` commit `86dd4280` (1.20), and 
   - `personal_tenet_slot_add` modifier
   - `ecclesiastical_domicile` domicile type
   - `rite =` parameter in `create_character` (`bm_egill_effects.txt`), `set_character_rite`, and 1.20 religion/personal-tenet script
-  - `icon =` field in `common/character_interaction_categories/`
+  - `common/character_interaction_categories/` (stripped in 1.19/1.20 Overhaul build; interactions remapped to `interaction_category_friendly` / `interaction_category_hostile`)
 - **Identical across 1.19 and 1.20**:
   - All core county/character/domicile modifiers used by the mod (`development_growth`, `development_growth_factor`, `county_opinion_add`, `different_faith_county_opinion_mult`, `monthly_county_control_growth_add`, `tax_mult`)
   - Duchy buildings (`type = duchy_capital` in `common/buildings/`; no `common/districts/`)
@@ -63,3 +63,5 @@ Verified against local Steam 1.19.0.6, `ck3-full` commit `86dd4280` (1.20), and 
 - Never replace `lifestyle_scholar` with only `scholar` in the 1.19/1.20 build: `scholar` was removed in CK3 1.20. Always emit both (`lifestyle_scholar` + `scholar`) in the shared build.
 - Every new 1.20/1.21-only modifier added to an allowlist MUST declare `compat_119` (`"<1.19_and_1.20_name>"` or `null`); `check_119_compat.py` verifies every output modifier exists in **both** `vanilla_119_definitions.json` and `vanilla_120_definitions.json`.
 - Overhaul map safety: always guard vanilla title lookups (`exists = title:d_iceland`, `exists = title:b_olafsvik`) with fallbacks so non-vanilla maps (AGOT, LotR, EK2) never hit null title scopes.
+- Overhaul `character_interaction_categories` CTD: CK3 requires contiguous `0..N-1` indices with zero gaps (`DO NOT LEAVE GAPS IN "index" OR THE GAME WILL CRASH`). Vanilla/LotR/AGOT end at `15`, EK2 ends at `16`, PoD ends at `32`. Shipping `index = 16` in the 1.19/1.20 Overhaul build collides with EK2/PoD and causes an immediate CTD on character right-click; always strip `common/character_interaction_categories/` in the Overhaul build and remap interactions to vanilla categories (high `interface_priority` + `common_interaction = yes` pins them to the top).
+- Descriptor `supported_version`: CK3 expects 3-part format (`1.*.*`, not `1.*`, which logs `Invalid supported_version`).

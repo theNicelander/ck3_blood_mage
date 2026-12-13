@@ -42,6 +42,7 @@ FORBIDDEN_STRUCTURAL_SYMBOLS = [
     "bm_icelandic",
     "bm_icelandic_culture",
     "bm_setup_icelandic_culture_on_start",
+    "interaction_category_bm_blood_magic",
 ]
 
 
@@ -129,11 +130,6 @@ def check_declarative_rules(mod_dir: Path, repo_root: Path) -> list[str]:
     # Scoped 1.19-vs-1.20/1.21-only syntax checks (token names that are valid in other folders).
     scoped_forbidden = [
         ("common/scripted_effects", re.compile(r"^\s*rite\s*="), "1.20/1.21 'rite =' parameter"),
-        (
-            "common/character_interaction_categories",
-            re.compile(r"^\s*icon\s*="),
-            "1.20/1.21 category 'icon =' field",
-        ),
     ]
     for rel_dir, pat, desc in scoped_forbidden:
         sub_dir = mod_dir / rel_dir
@@ -246,7 +242,7 @@ def main() -> int:
                     folder_name=FOLDER_119,
                     mod_name=NAME_119,
                     version="1.19/1.20",
-                    supported_version="1.*",
+                    supported_version="1.*.*",
                     tags=TAGS_119,
                     remote_file_id=WORKSHOP_ID_119,
                 )

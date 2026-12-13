@@ -5,17 +5,17 @@
 | --- | ---: |
 | **Always-On (every turn)** | **1,735** |
 | ↳ Core (`AGENTS.md`) | 1,735 |
-| **On-Demand** | **17,915** |
+| **On-Demand** | **18,025** |
 | ↳ Localized (`**/AGENTS.md`) | 6,912 |
 | ↳ Rules (`model_decision`) | 0 |
-| ↳ Skills (`.agents/skills/`) | 11,003 |
-| **Total** | **19,650** |
+| ↳ Skills (`.agents/skills/`) | 11,113 |
+| **Total** | **19,760** |
 
 ## Details per file
 
 | File | Load | Category | Tokens |
 | --- | --- | --- | ---: |
-| `.agents/skills/debug-ck3-logs/SKILL.md` | On-Demand | Skills | 2,214 |
+| `.agents/skills/debug-ck3-logs/SKILL.md` | On-Demand | Skills | 2,324 |
 | `AGENTS.md` | Always-On | Core | 1,735 |
 | `.agents/skills/add-overhaul-compat/SKILL.md` | On-Demand | Skills | 1,527 |
 | `docs-ai/architecture/AGENTS.md` | On-Demand | Localized | 1,409 |
