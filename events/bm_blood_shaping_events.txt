@@ -26,6 +26,10 @@ bm_blood_shaping.0001 = {
 			piety_level >= 3
 			has_character_modifier = lifeforce_modifier_major
 			scope:recipient = {
+				opinion = {
+					target = root
+					value >= 0
+				}
 				custom_tooltip = {
 					text = bm_influence_personality_failure_cooldown_tt
 					NOT = { var:bm_influence_personality_failed_actor ?= root }
