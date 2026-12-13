@@ -1,6 +1,6 @@
 Available in two editions: **CK3 1.19 / 1.20 Overhaul** ([Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3470491478)) and **CK3 1.21 Vanilla+** ([Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=PLACEHOLDER_121_ID)).
 
-Compatible with most mods, with built-in support for **AGOT**, **EK2**, and **LOTR** (1.19 / 1.20 edition), **Princes of Darkness (PoD)** (1.21 edition), and several Vanilla+ mods (suggestions welcome!).
+Compatible with most mods + has built-in support for **AGOT**, **EK2**, **LOTR**, **Princes of Darkness (PoD)**, and a couple of others (suggestions welcome!).
 
 # Blood Mage
 
@@ -85,10 +85,10 @@ The mod doesn't overwrite any base game files (exception global max piety level 
 
 Tested on **CK3 1.21 / 1.19 / 1.20**. Has in-built compatibility with these mods:
 
-- **[Princes of Darkness (PoD)](https://steamcommunity.com/sharedfiles/filedetails/?id=2216659254)** *(CK3 1.21)*: compatible with Blood Faiths and full 1.21 feature set
-- **[AGOT](https://steamcommunity.com/sharedfiles/filedetails/?id=2962333032)** *(CK3 1.19 / 1.20)*: Dragon Dreams, Greensight, Dragonblood, etc
-- **[LotR: Realms in Exile](https://steamcommunity.com/sharedfiles/filedetails/?id=2291024373)** *(CK3 1.19 / 1.20)*: Blood of Númenor, Skinchanger, Sorcerer, Light of the Two Trees, etc
-- **[Elder Kings 2 (EK2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2887120253)** *(CK3 1.19 / 1.20)*: Arcana, Lifespan, Dragonborn, Vampirism, Lycanthropy, Lichdom, etc
+- **[AGOT](https://steamcommunity.com/sharedfiles/filedetails/?id=2962333032)**: Dragon Dreams, Greensight, Dragonblood, etc
+- **[LotR: Realms in Exile](https://steamcommunity.com/sharedfiles/filedetails/?id=2291024373)**: Blood of Númenor, Skinchanger, Sorcerer, Light of the Two Trees, etc
+- **[Elder Kings 2 (EK2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2887120253)**: Arcana, Lifespan, Dragonborn, Vampirism, Lycanthropy, Lichdom, etc
+- **[Princes of Darkness (PoD)](https://steamcommunity.com/sharedfiles/filedetails/?id=2216659254)**: compatible with Blood Mages
 - **[Commander+](https://steamcommunity.com/sharedfiles/filedetails/?id=3716251917)**: custom commander traits
 - **[Inheritable Traits++](https://steamcommunity.com/sharedfiles/filedetails/?id=3714256909)**: up to tier 5 positive inheritable traits
 
