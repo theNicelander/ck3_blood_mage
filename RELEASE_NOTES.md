@@ -158,7 +158,7 @@ Annual pulse (3-year cooldown) for player Blood Mages:
 
 ## Version history
 
-- v1.21.24: Add Starting Landed Archmages game rule (0/1/5/10/25/50/100 random landed AI rulers at game start).
+- v1.21.24: Add Starting Landed Archmages game rule (0/1/5/10/25/50/100 random Count/Duke AI rulers at game start).
 - v1.21.19: Spawn Blood Acolytes at game start/creation/birth per prevalence, add Landed Only and Player Start Acolyte rules, sync README.
 - v1.21.17: Standardize English UI labels (decisions, interactions, event choices, game/AI rules, toasts) to concise mechanical verbs (`Grant`, `Drain`, `Heal`, `Convert to`, `Back`).
 - v1.21.16: Polish Blood Golems (+10 base / +20 top Prowess across 5 steps at `10/30/50/70/90` XP, baldness via `bald_head`, strip commander traits, block becoming Blood Mages, concise `"Grant X"` shaping options, reusable **Enhance Blood Golem** interaction with **Replenish Golem** XP infusion, and missing `trait_track_bm_blood_golem` loc), move **Forge Blood Artifact** (5-yr CD, Learning challenge, Minor Lifeforce refund on fail) into Major Blood Magic and **Temper Blood Artifact** (Iceland/Tsushima travel plan, any Iceland county counts) into Superior Blood Magic, add **Drain Memory** prisoner notification and `winter_soldier` commander trait support, add missing Blood Mage decisions to the Situation panel, rebalance lethal duel Fury XP to `+3/+1` (non-lethal `+1/0`), and fix `error.log` warnings.

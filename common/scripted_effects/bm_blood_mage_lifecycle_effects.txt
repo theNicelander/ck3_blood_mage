@@ -226,6 +226,7 @@ bm_spawn_starting_archmages_count_effect = {
 			is_ai = yes
 			is_landed = yes
 			highest_held_title_tier >= tier_county
+			highest_held_title_tier <= tier_duchy
 			NOT = { has_trait = lifestyle_bm_archmage }
 			NOT = { bm_is_blood_golem_trigger = yes }
 		}
