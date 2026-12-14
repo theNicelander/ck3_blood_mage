@@ -1,0 +1,119 @@
+﻿bm_blood_shaping_interaction = {
+	category = interaction_category_friendly
+	icon = bm_blood_shaping_interaction
+	desc = bm_blood_shaping_interaction_desc
+	common_interaction = yes
+	interface_priority = 205
+
+	cooldown_against_recipient = { years = 3 }
+
+	is_shown = {
+		scope:actor = {
+			is_blood_mage_any_tier_trigger = yes
+		}
+		scope:recipient = {
+			is_alive = yes
+			NOT = { this = scope:actor }
+			bm_is_valid_positive_magic_target_trigger = { ACTOR = scope:actor }
+		}
+	}
+
+	on_accept = {
+		debug_log = "BloodMageInteraction: bm_blood_shaping | Actor: [actor.GetShortUINameNoTooltip] (ID:[actor.GetID], [Select_CString(actor.IsPlayer, 'Player', 'AI')]) -> Recipient: [recipient.GetShortUINameNoTooltip] (ID:[recipient.GetID], [Select_CString(recipient.IsPlayer, 'Player', 'AI')]) | Rel: [actor.Custom2('RelationToMeShort', recipient)] | Tag: [actor.Custom2('bm_debug_relation_tags', recipient)] | Opinion: [actor.GetOpinionOf( recipient )]"
+		scope:actor = {
+			trigger_event = bm_blood_shaping.0001
+		}
+	}
+
+	auto_accept = yes
+	ai_accept = { base = 100 }
+	ai_potential = {
+		has_character_modifier = lifeforce_modifier_major
+		piety >= 500
+	}
+	ai_targets = {
+		ai_recipients = spouses
+		ai_recipients = family
+		ai_recipients = children
+		ai_recipients = courtiers
+		ai_recipients = scripted_relations
+	}
+	ai_frequency = 24
+	ai_will_do = {
+		base = 10
+		modifier = {
+			add = 20
+			scope:recipient = { is_primary_heir_of = scope:actor }
+		}
+		modifier = {
+			add = 10
+			scope:recipient = { is_child_of = scope:actor }
+		}
+		modifier = {
+			add = 15
+			is_spouse_of = scope:recipient
+		}
+		modifier = {
+			add = 10
+			has_relation_friend = scope:recipient
+		}
+		modifier = {
+			add = 15
+			has_relation_soulmate = scope:recipient
+		}
+		modifier = {
+			factor = 0
+			OR = {
+				has_relation_rival = scope:recipient
+				has_relation_nemesis = scope:recipient
+			}
+		}
+		modifier = {
+			factor = 0
+			opinion = {
+				target = scope:recipient
+				value < 20
+			}
+		}
+		modifier = {
+			factor = 0
+			NOR = {
+				AND = {
+					scope:recipient = {
+						OR = {
+							dynasty ?= scope:actor.dynasty
+							is_spouse_of = scope:actor
+						}
+					}
+					bm_actor_can_bestow_any_trait_to_recipient_trigger = yes
+				}
+				AND = {
+					piety_level >= 3
+					opinion = {
+						target = scope:recipient
+						value >= 40
+					}
+					scope:recipient = {
+						NOT = { var:bm_influence_personality_failed_actor ?= scope:actor }
+					}
+					OR = {
+						NOT = { scope:recipient.culture = scope:actor.culture }
+						AND = {
+							scope:recipient = {
+								any_character_trait = {
+									has_trait_category = personality
+								}
+							}
+							scope:actor = {
+								any_character_trait = {
+									has_trait_category = personality
+									NOT = { scope:recipient = { has_trait = prev } }
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

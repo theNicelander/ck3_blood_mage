@@ -1,6 +1,6 @@
-Available in two editions: **CK3 1.19** ([Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3470491478)) and **CK3 1.21** ([Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=PLACEHOLDER_121_ID)).
+Available in two editions: **CK3 1.19 / 1.20 Overhaul** ([Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3470491478)) and **CK3 1.21 Vanilla+** ([Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=PLACEHOLDER_121_ID)).
 
-Compatible with all mods + has built-in support for **AGOT**, **EK2**, **LOTR**, and a couple of others (suggestions welcome!).
+Compatible with most mods, with built-in support for **AGOT**, **EK2**, and **LOTR** (1.19 / 1.20 edition), **Princes of Darkness (PoD)** (1.21 edition), and several Vanilla+ mods (suggestions welcome!).
 
 # Blood Mage
 
@@ -57,7 +57,7 @@ Cast Blood Magic through the **Blood Magic** Situation panel, decisions, and cha
 Blood Mages can adopt a regional blood faith based on culture: **Blóðtrú** (Europe), **Ketsudō** (Japan), or **Xuédào** (China).
 
 - **Holy Sites**: ~60 sites for Blóðtrú, ~30 for Ketsudō/Xuédào, with small bonuses each to balance how many there are
-- **Availability**: Enabled by default with game rules for player-only, off, or pre-converted Iceland/Tsushima starts. Auto-disabled in LOTR, EK2, and AGOT (works in PoD)
+- **Availability**: Enabled by default with game rules for player-only, off, or pre-converted Iceland/Tsushima starts (works in PoD)
 
 # Icelander Culture
 
@@ -83,11 +83,12 @@ There are many ways to gain the Blood Mage trait:
 
 The mod doesn't overwrite any base game files (exception global max piety level 8), so it should be compatible with most other mods. It's save game compatible, so can be added anytime.
 
-Tested on **CK3 1.21 / 1.19**. Has in-built compatibility with these mods:
+Tested on **CK3 1.21 / 1.19 / 1.20**. Has in-built compatibility with these mods:
 
-- **[AGOT](https://steamcommunity.com/sharedfiles/filedetails/?id=2962333032)**: Dragon Dreams, Greensight, Dragonblood, etc
-- **[LotR: Realms in Exile](https://steamcommunity.com/sharedfiles/filedetails/?id=2291024373)**: Blood of Númenor, Skinchanger, Sorcerer, Light of the Two Trees, etc
-- **[Elder Kings 2 (EK2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2887120253)**: Arcana, Lifespan, Dragonborn, Vampirism, Lycanthropy, Lichdom, etc
+- **[Princes of Darkness (PoD)](https://steamcommunity.com/sharedfiles/filedetails/?id=2216659254)** *(CK3 1.21)*: compatible with Blood Faiths and full 1.21 feature set
+- **[AGOT](https://steamcommunity.com/sharedfiles/filedetails/?id=2962333032)** *(CK3 1.19 / 1.20)*: Dragon Dreams, Greensight, Dragonblood, etc
+- **[LotR: Realms in Exile](https://steamcommunity.com/sharedfiles/filedetails/?id=2291024373)** *(CK3 1.19 / 1.20)*: Blood of Númenor, Skinchanger, Sorcerer, Light of the Two Trees, etc
+- **[Elder Kings 2 (EK2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2887120253)** *(CK3 1.19 / 1.20)*: Arcana, Lifespan, Dragonborn, Vampirism, Lycanthropy, Lichdom, etc
 - **[Commander+](https://steamcommunity.com/sharedfiles/filedetails/?id=3716251917)**: custom commander traits
 - **[Inheritable Traits++](https://steamcommunity.com/sharedfiles/filedetails/?id=3714256909)**: up to tier 5 positive inheritable traits
 

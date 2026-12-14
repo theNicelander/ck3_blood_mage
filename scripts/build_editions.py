@@ -2,7 +2,7 @@
 """Build sibling CK3 1.19/1.20 (Overhaul) and 1.21 (Vanilla+) release mod folders and .mod descriptors.
 
 Generates both editions side-by-side next to the git repo in the CK3 mod dir:
-  - ck3_blood_mage_119/ + ck3_blood_mage_119.mod  ("[1.19/1.20] Blood Mages [Nicelander]", supported_version="1.*", remote_file_id=3470491478)
+  - ck3_blood_mage_119/ + ck3_blood_mage_119.mod  ("[1.19/1.20] Blood Mages [Nicelander]", supported_version="1.20.*", remote_file_id=3470491478)
   - ck3_blood_mage_121/ + ck3_blood_mage_121.mod  ("[1.21] Blood Mages [Nicelander]", supported_version="1.21.*", placeholder remote_file_id)
 
 All 1.19 modifier renames/removals are driven declaratively from the `compat_119`
@@ -289,14 +289,18 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
 
     # 1. Remove 1.20/1.21-only subsystems listed in compat_119_symbols.json.
     for rel in symbols.get("strip_paths", []):
-        target = dest_dir / rel
-        if target.is_dir():
-            shutil.rmtree(target)
-        elif target.is_file():
-            target.unlink()
+        targets = [dest_dir / rel]
+        if rel.startswith("localization/english/") and rel.endswith("_l_english.yml"):
+            russian_rel = rel.replace("localization/english/", "localization/russian/", 1)
+            targets.append(dest_dir / (russian_rel.removesuffix("_l_english.yml") + "_l_russian.yml"))
+        for target in targets:
+            if target.is_dir():
+                shutil.rmtree(target)
+            elif target.is_file():
+                target.unlink()
 
     # Prune now-empty parent dirs.
-    for maybe_empty in ("history/cultures", "history", "common/buildings"):
+    for maybe_empty in ("history/cultures", "history", "common/buildings", "localization/english/culture"):
         p = dest_dir / maybe_empty
         if p.is_dir() and not any(p.iterdir()):
             p.rmdir()
@@ -317,12 +321,6 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
     print(f"  1.19 transforms: {renamed} symbol rename(s), {stripped} modifier line(s) stripped, {copied} override file(s)")
 
     # 4. Structural religion decouplings (since custom faiths are removed in 1.19).
-    remove_lines_matching(
-        dest_dir / "common/domiciles/buildings/bm_domicile_buildings.txt",
-        r"religion:blodtru_religion",
-        expected_min=10,
-    )
-
     rel_trig_path = dest_dir / "common/scripted_triggers/bm_religion_compatibility_triggers.txt"
     _, has_bom = read_text_preserve_bom(rel_trig_path)
     rel_trig_119 = (
@@ -376,15 +374,10 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
         raise RuntimeError(f"Failed to strip convert_to_blodtru in {dbg_path} (c1={c1}, c2={c2}, c3={c3})")
     write_text_preserve_bom(dbg_path, dbg_text, dbg_bom)
 
-    # 5. Strip 1.20/1.21-only tokens and duplicate scholar alongside lifestyle_scholar for 1.19 + 1.20 support.
+    # 5. Strip 1.20/1.21-only tokens and support both 1.19 scholar + 1.20 lifestyle_scholar.
     remove_lines_matching(
         dest_dir / "common/scripted_effects/bm_egill_effects.txt",
         r"^\s*rite\s*=",
-        expected_min=1,
-    )
-    remove_lines_matching(
-        dest_dir / "common/character_interaction_categories/bm_character_interaction_categories.txt",
-        r"^\s*icon\s*=",
         expected_min=1,
     )
     for rel_path, pat, repl in [
@@ -427,27 +420,87 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
     )
 
 
+def remove_markdown_section(text: str, heading: str) -> str:
+    """Remove a top-level `# <heading>` section (up to the next `# ` heading or EOF)."""
+    pattern = re.compile(rf"(?m)^# {re.escape(heading)}\n.*?(?=^# |\Z)", flags=re.DOTALL)
+    new_text, count = pattern.subn("", text, count=1)
+    if count != 1:
+        raise RuntimeError(f"Expected to remove Markdown section '# {heading}' from README, found {count}")
+    return new_text
+
+
 def build_readme_for_edition(repo_readme: str, edition: str) -> str:
-    """Keep README identical except the top version banner and tested-on line."""
+    """Adapt README for the target edition (banner, tagline, compatibility list, and 1.19 stripped sections)."""
     lines = repo_readme.replace("\r\n", "\n").split("\n")
     if edition == "119":
         banner = (
-            f"This is the **CK3 1.19 / 1.20** Overhaul edition, based on the CK3 1.21 version with custom religions, Icelandic culture, and 1.20/1.21-only modifiers removed (compatible with CK3 1.19 overhauls like AGOT and LotR: Realms in Exile, and CK3 1.20 overhauls like EK2). "
+            f"This is the **CK3 1.19 / 1.20** Overhaul edition, based on the CK3 1.21 version with custom religions, Icelandic culture, buildings, and 1.20/1.21-only modifiers removed (compatible with CK3 1.19 overhauls like AGOT and LotR: Realms in Exile, and CK3 1.20 overhauls like EK2). "
             f"[Click here for the CK3 1.21 Vanilla+ edition]({URL_121})."
+        )
+        tagline = (
+            "Compatible with all mods + has built-in support for **AGOT**, **EK2**, **LOTR**, "
+            "and a couple of others (suggestions welcome!)."
         )
         tested = "Tested on **CK3 1.19 / 1.20**."
     elif edition == "121":
         banner = (
             f"This is the **CK3 1.21** Vanilla+ edition. "
-            f"[Click here for the CK3 1.19 / 1.20 Overhaul edition]({URL_119})."
+            f"[Click here for the CK3 1.19 / 1.20 Overhaul edition]({URL_119}) (for AGOT, LotR: Realms in Exile, and EK2)."
+        )
+        tagline = (
+            "Compatible with most Vanilla+ mods and **[Princes of Darkness (PoD)](https://steamcommunity.com/sharedfiles/filedetails/?id=2216659254)** "
+            "(suggestions welcome!)."
         )
         tested = "Tested on **CK3 1.21**."
     else:
         raise ValueError(f"Unknown edition: {edition}")
 
     lines[0] = banner
+    if len(lines) < 3 or not lines[2].startswith("Compatible with "):
+        raise RuntimeError(f"Expected compatibility tagline on line 3 of README.md, got: {lines[2] if len(lines) > 2 else '<missing>'!r}")
+    lines[2] = tagline
     text = "\n".join(lines)
     text = re.sub(r"Tested on \*\*CK3 [^*]+\*\*\.", tested, text)
+
+    if edition == "119":
+        text, c_pod = re.subn(r"(?m)^- [^\n]*\*\(CK3 1\.21\)\*[^\n]*\n", "", text)
+        text, c_tag = re.subn(r" \*\(CK3 1\.19 / 1\.20\)\*", "", text)
+        if c_pod < 1 or c_tag < 3:
+            raise RuntimeError(
+                f"Failed to adapt 1.19 compatibility list in README (c_pod={c_pod}, c_tag={c_tag})"
+            )
+        text, c_bldg = re.subn(r"(?m)^- \*\*Buildings\*\*:[^\n]*\n", "", text)
+        text = remove_markdown_section(text, "Blood Faiths")
+        text = remove_markdown_section(text, "Icelander Culture")
+        text, c_rules = re.subn(
+            r"(Includes game rules to tune prevalence, visuals, )faiths, (starting Blood Mages)",
+            r"\1\2",
+            text,
+        )
+        text, c_init = re.subn(
+            r"Join a Blood Faith \(or a witchcraft-accepting faith via game rule\)",
+            "Join a witchcraft-accepting faith",
+            text,
+        )
+        if c_bldg != 1 or c_rules != 1 or c_init != 1:
+            raise RuntimeError(
+                f"Failed to strip 1.19-excluded references from README (c_bldg={c_bldg}, c_rules={c_rules}, c_init={c_init})"
+            )
+    elif edition == "121":
+        text, c_ovh = re.subn(r"(?m)^- [^\n]*\*\(CK3 1\.19 / 1\.20\)\*[^\n]*\n", "", text)
+        text, c_tag = re.subn(r" \*\(CK3 1\.21\)\*", "", text)
+        if c_ovh < 3 or c_tag < 1:
+            raise RuntimeError(
+                f"Failed to adapt 1.21 compatibility list in README (c_ovh={c_ovh}, c_tag={c_tag})"
+            )
+        overhaul_note = (
+            f"For **AGOT**, **LotR: Realms in Exile**, and **Elder Kings 2 (EK2)**, "
+            f"use the [CK3 1.19 / 1.20 Overhaul edition]({URL_119}).\n"
+        )
+        text, c_note = re.subn(r"(?m)(?=^# Miscellaneous\n)", overhaul_note + "\n", text, count=1)
+        if c_note != 1:
+            raise RuntimeError(f"Failed to insert 1.21 overhaul pointer before '# Miscellaneous' (c_note={c_note})")
+
     if not text.endswith("\n"):
         text += "\n"
     return text
@@ -557,7 +610,7 @@ def main() -> int:
             folder_name=FOLDER_119,
             mod_name=NAME_119,
             version="1.19/1.20",
-            supported_version="1.*",
+            supported_version="1.20.*",
             tags=TAGS_119,
             remote_file_id=WORKSHOP_ID_119,
         )

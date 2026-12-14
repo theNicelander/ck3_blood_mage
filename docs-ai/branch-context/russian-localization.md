@@ -1,15 +1,17 @@
-# russian-localization: Add complete Russian localization for Blood Mages v1.21.23
-
-PR: #111
+# russian-localization: Russian localization for Blood Mages v1.21.23
 
 ## Motivation
 
-- Make Blood Mages v1.21.23 available in Russian for both CK3 editions.
+- Keep both playable editions current in Russian without restoring removed features.
 
 ## Changes
 
-- Cover 3,039 English localization keys for CK3 1.21 and 2,981 for CK3 1.19/1.20.
-  - Match artifact forging tooltips to the skill checks for each discipline.
-  - Cover court tasks, expeditions, events, and Blood Riders.
-  - Preserve the seven-tier Blood Temple translation in CK3 1.19/1.20 and match English key order in both editions.
-- Built and audited both editions. Repository and CK3 1.19/1.20 compatibility checks passed. In-game validation is pending.
+- Sync Russian localization with upstream main at `ce39520`.
+- Translate Blood Shaping and the revised Blood Magic, Lifeforce, and Blood Drain interactions; remove retired keys.
+- Match the English files in both editions: 3,039 entries in 51 files for CK3 1.21 and 2,343 entries in 43 files for CK3 1.19/1.20.
+- Exclude Russian building, faith and culture localization from the older edition where the upstream builder excludes the corresponding English files. The Blood Temple remains translated in the 1.21 edition only.
+
+## Validation
+
+- Built both editions. Checked file and key order, UTF-8 BOM, and game tokens in changed entries.
+- Repository validation and CK3 1.19/1.20 compatibility checks passed. In-game verification is pending.

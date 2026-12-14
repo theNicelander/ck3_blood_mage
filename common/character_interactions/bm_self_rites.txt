@@ -1,5 +1,5 @@
 ﻿bm_bleed_own_vein_interaction = {
-	category = interaction_category_bm_blood_magic
+	category = interaction_category_friendly
 	icon = bm_bleed_own_vein_interaction
 	auto_accept = yes
 	common_interaction = yes
@@ -18,7 +18,7 @@
 	}
 
 	is_valid_showing_failures_only = {
-		custom_description = {
+		custom_tooltip = {
 			text = bm_bleed_own_vein_interaction_requirement_tt
 			scope:actor = {
 				NOT = { has_trait = wounded_2 }

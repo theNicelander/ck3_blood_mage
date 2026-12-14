@@ -30,6 +30,7 @@ bm_bestow_traits.0001 = {
 		show_as_unavailable = {
 			scope:actor = { has_trait = intellect_good }
 		}
+		add_piety = -250
 		blood_magic_used_major = yes
 		if = {
 			limit = {
@@ -117,6 +118,7 @@ bm_bestow_traits.0001 = {
 		show_as_unavailable = {
 			scope:actor = { has_trait = physique_good }
 		}
+		add_piety = -250
 		blood_magic_used_major = yes
 		if = {
 			limit = {
@@ -204,6 +206,7 @@ bm_bestow_traits.0001 = {
 		show_as_unavailable = {
 			scope:actor = { has_trait = beauty_good }
 		}
+		add_piety = -250
 		blood_magic_used_major = yes
 		if = {
 			limit = {
@@ -291,6 +294,7 @@ bm_bestow_traits.0001 = {
 		show_as_unavailable = {
 			scope:actor = { has_trait = fecund }
 		}
+		add_piety = -250
 		blood_magic_used_major = yes
 		duel = {
 			skill = learning
@@ -348,6 +352,7 @@ bm_bestow_traits.0001 = {
 		show_as_unavailable = {
 			scope:actor = { has_trait = pure_blooded }
 		}
+		add_piety = -250
 		blood_magic_used_major = yes
 		duel = {
 			skill = learning
@@ -404,6 +409,7 @@ bm_bestow_traits.0001 = {
 		show_as_unavailable = {
 			scope:actor = { has_trait = giant }
 		}
+		add_piety = -250
 		blood_magic_used_major = yes
 		duel = {
 			skill = learning
@@ -461,6 +467,7 @@ bm_bestow_traits.0001 = {
 		show_as_unavailable = {
 			scope:actor = { has_trait = strong }
 		}
+		add_piety = -250
 		blood_magic_used_major = yes
 		duel = {
 			skill = learning
@@ -518,6 +525,7 @@ bm_bestow_traits.0001 = {
 		show_as_unavailable = {
 			scope:actor = { has_trait = shrewd }
 		}
+		add_piety = -250
 		blood_magic_used_major = yes
 		duel = {
 			skill = learning
@@ -566,11 +574,7 @@ bm_bestow_traits.0001 = {
 	# Cancel
 	option = {
 		name = bm_bestow_traits.0001.cancel
-		add_piety = 250
-		remove_interaction_cooldown_against = {
-			target = scope:recipient
-			interaction = bm_bestow_traits_interaction
-		}
+		trigger_event = bm_blood_shaping.0001
 		ai_chance = { base = 0 }
 	}
 }

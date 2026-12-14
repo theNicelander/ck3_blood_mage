@@ -1,7 +1,7 @@
 ﻿l_english:
   bm_bleed_own_vein_interaction: "Bleed Own Veins"
-  bm_bleed_own_vein_interaction_desc: "Cut into your own flesh and draw forth living blood to crystallize into Lifeforce."
-  bm_bleed_own_vein_interaction_requirement_tt: "You must not be severely wounded, brutally mauled, or maimed."
+  bm_bleed_own_vein_interaction_desc: "Draw your own blood to gain Lifeforce at the cost of [health|E]"
+  bm_bleed_own_vein_interaction_requirement_tt: "You cannot be [GetTrait('wounded_2').GetName(GetNullCharacter)], [GetTrait('wounded_3').GetName(GetNullCharacter)], or [GetTrait('maimed').GetName(GetNullCharacter)]"
   bm_bleed_own_vein_interaction.minor_bleed: "Minor Bleed"
   bm_bleed_own_vein_interaction.minor_bleed_desc: "Draw Minor Lifeforce from your own veins, worsening wounds by 1 tier."
   bm_bleed_own_vein_interaction.minor_bleed.toast: "@bm_ancient_discipline_icon! Minor Lifeforce Drawn"
