@@ -168,7 +168,7 @@ def check_yaml_syntax(text: str) -> list[str]:
         issues.append(f"Odd number of double-quote characters ({qc}) - likely unclosed string")
     for line_num, line in enumerate(text.splitlines(), 1):
         s = line.strip()
-        if not s or s.startswith("#") or s.startswith("l_english:"):
+        if not s or s.startswith("#") or re.match(r"^l_[a-z_]+:$", s):
             continue
         m = re.match(r'^[a-zA-Z0-9_.:]+:\d*\s*".*"(\S+.*)$', s)
         if m:
