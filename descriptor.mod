@@ -14,4 +14,3 @@ tags={
 }
 name="Blood Mages [Nicelander]"
 supported_version="1.21.*"
-remote_file_id="3470491478"
