@@ -1,6 +1,6 @@
 # Localization (`localization/`)
 
-- **English only**: edit `localization/english/` exclusively; other languages generated separately. Grep loc to verify intended mechanics.
+- **English only**: edit `localization/english/` exclusively; never update non-English files unless explicitly requested (use skill `translate-localization` for `#src:<hash>` incremental sync). Grep loc to verify intended mechanics.
 - **Sibling keys** (never omit):
   - Decision: `<id>`, `_desc`, `_tooltip`, `_confirm`
   - Trait track: `<trait>_<track>`, `<trait>_<track>_desc`
