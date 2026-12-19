@@ -1,0 +1,36 @@
+﻿l_spanish:
+  # Blood Rune Modifiers
+  minor_blood_rune_modifier: "Runa de Sangre menor" #src:3b52b13d
+  minor_blood_rune_modifier_desc: "Estos símbolos rudimentarios de sangre tienen la probabilidad de otorgar poder cada año.\n\nSímbolos arcanos grabados con sangre sobre tu corazón laten suavemente bajo tu piel como un segundo corazón lento, permitiéndote cosechar de forma pasiva [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] del mundo que te rodea." #src:f3fb8d07
+
+  major_blood_rune_modifier: "Runa de Sangre mayor" #src:57a41be9
+  major_blood_rune_modifier_desc: "Estas runas complejas otorgan reservas mayores y más frecuentes cada año.\n\nElaborados tatuajes de sangre recorren tu torso y brazos como venas vivas, permitiéndote cosechar de forma pasiva [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] y [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] del mundo que te rodea." #src:ad1311b4
+
+  superior_blood_rune_modifier: "Runa de Sangre superior" #src:0f56c1c7
+  superior_blood_rune_modifier_desc: "Estas magistrales inscripciones de sangre otorgan reservas anuales supremas y desbloquean la sintonía con los signos Galdrastafir.\n\nMagistrales inscripciones de sangre cubren tus puntos vitales y se desplazan bajo tu piel con vida propia mientras cosechas de forma pasiva [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] y [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] del mundo que te rodea." #src:21cc72f2
+
+  blood_runes_effects_list.effects_list: "Obtén Runas de Sangre cada vez más poderosas (cada nivel reemplaza al anterior):\n#indent_newline: $EFFECT_LIST_BULLET$ [GetModifier('minor_blood_rune_modifier').GetNameWithTooltip]\n#indent_newline: $EFFECT_LIST_BULLET$ [GetModifier('major_blood_rune_modifier').GetNameWithTooltip]\n#indent_newline: $EFFECT_LIST_BULLET$ [GetModifier('superior_blood_rune_modifier').GetNameWithTooltip]" #src:e9430973
+  blood_runes_effects_list.minor: "Inscribe la [GetModifier('minor_blood_rune_modifier').GetNameWithTooltip] en tu carne para cosechar de forma pasiva [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] del mundo que te rodea." #src:7a933cd6
+  blood_runes_effects_list.major: "Mejora a la [GetModifier('major_blood_rune_modifier').GetNameWithTooltip] para cosechar de forma pasiva [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] y [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] del mundo que te rodea." #src:22da3d95
+  blood_runes_effects_list.superior: "Mejora a la [GetModifier('superior_blood_rune_modifier').GetNameWithTooltip] para cosechar de forma pasiva [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] y [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] del mundo que te rodea, desbloqueando la sintonía con los signos Galdrastafir." #src:757fed52
+
+  # Blood Rune Event
+  bm_blood_rune.001.title: "Inscribir las Runas de Sangre" #src:160a3ad7
+  bm_blood_rune.001.desc: "Extiendo el viejo pergamino sobre la mesa y pongo agujas de hierro sobre las brasas. Una vez mezclada con mi propia sangre, la tinta fijará la runa en mi piel y absorberá Fuerza vital mientras viva.\n\nDolerá como el #EMP infierno#!, y la marca no se borrará jamás. ¿Qué signo grabaré?" #src:55a72e93
+
+  bm_blood_rune.001.minor: "Runa de Sangre menor" #src:3b52b13d
+  bm_blood_rune.001.major: "Runa de Sangre mayor" #src:57a41be9
+  bm_blood_rune.001.superior: "Runa de Sangre superior" #src:0f56c1c7
+  bm_blood_rune.001.z: "Volver" #src:76900f1b
+  bm_blood_rune_yearly_event_popup.title: "@bm_ancient_discipline_icon! La Runa de Sangre ha cosechado Fuerza vital" #src:6a5b34c5
+  bm_blood_rune_minor_toast: "@bm_ancient_discipline_icon! Runa de Sangre menor inscrita" #src:3acc36af
+  bm_blood_rune_major_toast: "@bm_ancient_discipline_icon! Runa de Sangre mayor inscrita" #src:d398c322
+  bm_blood_rune_superior_toast: "@bm_ancient_discipline_icon! Runa de Sangre superior inscrita" #src:6038348c
+
+  # Decision
+  bm_blood_rune_decision: "Inscribir Runas de Sangre" #src:b5b8f820
+  bm_blood_rune_decision_confirm: "Inscribir runa" #src:03af5c2c
+  bm_blood_rune_decision_desc: "Usa magia de sangre ancestral para inscribir runas permanentes en tu carne. Estas marcas arcanas te permiten cosechar de forma pasiva Fuerza vital del mundo que te rodea con el paso del tiempo." #src:b90f99ff
+  bm_blood_rune_decision_tooltip: "Marca permanentemente tu cuerpo con Runas de Sangre para cosechar de forma pasiva Fuerza vital del mundo que te rodea" #src:6d17a39f
+  bm_blood_rune_decision_xp_requirement: "Necesitas al menos [GetPlayer.MakeScope.ScriptValue('bm_blood_rune_minimum_xp')|0] de experiencia en Magia de Sangre" #src:073a756b
+  NOT_bm_blood_rune_decision_xp_requirement: "Necesitas al menos [GetPlayer.MakeScope.ScriptValue('bm_blood_rune_minimum_xp')|0] de experiencia en Magia de Sangre" #src:073a756b

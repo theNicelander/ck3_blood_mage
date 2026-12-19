@@ -1,0 +1,30 @@
+﻿l_spanish:
+
+  bm_spar_honed_modifier: "Templado por el combate de sangre" #src:275d6b10
+  bm_spar_honed_modifier_desc: "Afilado mediante duelos rituales con un maestro de la magia de sangre, mejorando la eficacia en combate y la templanza táctica." #src:4262a669
+
+  bm_ritual_spar_decision: "Círculo de combate de sangre" #src:5dd17c94
+  bm_ritual_spar_decision_desc: "Convoca a tus caballeros Magos de Sangre juramentados al círculo del patio para un duelo ritual de práctica, poniendo a prueba los instintos y la maestría marcial en combate no letal." #src:7e359ed0
+  bm_ritual_spar_decision_tooltip: "Entra en el círculo de combate contra uno de tus caballeros Magos de Sangre para perfeccionar habilidades de maestro de esgrima y condensar Fuerza vital mayor." #src:1a11cbf1
+  bm_ritual_spar_decision_confirm: "Iniciar combate" #src:7e7a7c27
+  bm_need_minor_lifeforce_spar_req: "Requiere al menos 1 acumulación de Fuerza vital menor." #src:2330badb
+  bm_no_knights_available_req: "Requiere al menos un caballero juramentado elegible que sea Mago de Sangre." #src:359ee313
+
+  bm_ritual_spar_events.0001.t: "El círculo de combate de sangre" #src:73b4aa48
+  bm_ritual_spar_events.0001.desc: "Un amplio círculo de tiza y sangre está trazado sobre las piedras del patio. Mis caballeros Magos de Sangre juramentados aguardan con acero romo, ansiosos por medir su filo contra el mío.\n\n¿Con quién entraré en el círculo?" #src:97e1923e
+  bm_ritual_spar_events.0001.opt_spar_1: "Combatir contra [spar_partner_1.GetShortUIName] ([spar_partner_1.GetProwess] de Destreza)" #src:ccf3c320
+  bm_ritual_spar_events.0001.opt_spar_2: "Combatir contra [spar_partner_2.GetShortUIName] ([spar_partner_2.GetProwess] de Destreza)" #src:1312e862
+  bm_ritual_spar_events.0001.opt_spar_3: "Combatir contra [spar_partner_3.GetShortUIName] ([spar_partner_3.GetProwess] de Destreza)" #src:1639ef51
+  bm_ritual_spar_events.0001.opt_cancel: "Volver" #src:76900f1b
+
+  bm_ritual_spar_events.0002.t: "Combate concluido" #src:0031ea56
+  bm_ritual_spar_events.0002.victor_desc: "El acero romo resuena contra las losas hasta que sorprendo a [sc_defender.GetShortUIName] con la guardia baja y [sc_defender.GetHerHim] derribo contra el suelo. Magullado, sudoroso y sonriente, extraigo del combate la Fuerza vital mayor condensada." #src:560d6ea2
+  bm_ritual_spar_events.0002.loser_desc: "[sc_defender.GetShortUIName] se cuela tras mi guardia y me derriba con fuerza sobre las piedras del patio. Las costillas me dolerán hasta la semana que viene, y [sc_defender.GetFirstNameNoTooltip] se marcha con la Fuerza vital mayor del combate. Aun así, mejor descubrir ese fallo aquí que en un campo de batalla." #src:04a1b3fb
+  bm_ritual_spar_events.0002.opt: "Continuar" #src:31fbef16
+  bm_ritual_spar_victor_toast: "@bm_ancient_discipline_icon! Victoria en el combate de práctica" #src:132c5692
+  bm_ritual_spar_loser_toast: "@bm_ancient_discipline_icon! Derrota en el combate de práctica" #src:2d4c3320
+
+  bm_ritual_spar_events.0003.t: "Combate interrumpido" #src:e35ad5b4
+  bm_ritual_spar_events.0003.desc: "El combate de práctica se interrumpió antes de que ninguno de los dos pudiera terminarlo. Mi Fuerza vital gastada vuelve a asentarse en mi sangre." #src:8e857353
+  bm_ritual_spar_events.0003.opt: "Volver" #src:76900f1b
+  bm_ritual_spar_invalidated_toast: "@bm_ancient_discipline_icon! Combate de práctica interrumpido" #src:c8303008

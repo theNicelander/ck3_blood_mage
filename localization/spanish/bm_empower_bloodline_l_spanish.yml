@@ -1,0 +1,105 @@
+﻿l_spanish:
+  # Standalone Decision: Empower Dynasty Bloodline
+  bm_empower_bloodline_decision: "Potenciar linaje dinástico" #src:422123eb
+  bm_empower_bloodline_decision_desc: "Realiza antiguos pactos de sangre para potenciar la sangre de tu casa." #src:d03fbc39
+  bm_empower_bloodline_decision_tooltip: "Selecciona un Pacto de casa para mejorar" #src:a1c6b846
+  BM_EMPOWER_BLOODLINE_DECISION_NEXT_STEP_BUTTON: "Potenciar linaje" #src:f0edf2b2
+  bm_empower_bloodline_decision_confirm: "$BM_EMPOWER_BLOODLINE_DECISION_NEXT_STEP_BUTTON$" #src:1243ddc0
+  bm_empower_bloodline_decision_effect: "Tejes magia de sangre en el linaje de tu casa." #src:0f1b2862
+  bm_empower_bloodline_interaction: "$bm_empower_bloodline_decision$" #src:2a10cf16
+  bm_empower_bloodline_interaction_desc: "Mejora un Pacto de Sangre para la [house|lE] [actor.GetHouse.GetNameNoTooltip]" #src:99947c1e
+  bm_empower_bloodline_cooldown_tt: "Ya has potenciado tu linaje en el último año" #src:28d144ed
+  NOT_bm_empower_bloodline_cooldown_tt: "Ya has potenciado tu linaje en el último año" #src:28d144ed
+
+  # Dynamic Button Labels
+  bm_covenant_radiance_button: "[GetPlayer.Custom('BM_COVENANT_RADIANCE_BUTTON_LABEL')]" #src:6db9b169
+  bm_covenant_radiance_label_minor: "Pacto de Resplandor (Menor)" #src:4c79ed25
+  bm_covenant_radiance_label_major: "Pacto de Resplandor (Mayor)" #src:e17f0e63
+  bm_covenant_radiance_label_superior: "Pacto de Resplandor (Superior)" #src:a29b2bc0
+
+  bm_covenant_fury_button: "[GetPlayer.Custom('BM_COVENANT_FURY_BUTTON_LABEL')]" #src:5f3a5358
+  bm_covenant_fury_label_minor: "Pacto de Furia (Menor)" #src:e8b7388d
+  bm_covenant_fury_label_major: "Pacto de Furia (Mayor)" #src:bb4b1b4f
+  bm_covenant_fury_label_superior: "Pacto de Furia (Superior)" #src:3f757352
+
+  bm_covenant_fortune_button: "[GetPlayer.Custom('BM_COVENANT_FORTUNE_BUTTON_LABEL')]" #src:e6f8e942
+  bm_covenant_fortune_label_minor: "Pacto de Fortuna (Menor)" #src:e45b67fc
+  bm_covenant_fortune_label_major: "Pacto de Fortuna (Mayor)" #src:964ade98
+  bm_covenant_fortune_label_superior: "Pacto de Fortuna (Superior)" #src:2f9e2ad8
+
+  bm_covenant_cunning_button: "[GetPlayer.Custom('BM_COVENANT_CUNNING_BUTTON_LABEL')]" #src:a6cc887c
+  bm_covenant_cunning_label_minor: "Pacto de Astucia (Menor)" #src:87f8c1b8
+  bm_covenant_cunning_label_major: "Pacto de Astucia (Mayor)" #src:cb32d47a
+  bm_covenant_cunning_label_superior: "Pacto de Astucia (Superior)" #src:2892761a
+
+  bm_covenant_wisdom_button: "[GetPlayer.Custom('BM_COVENANT_WISDOM_BUTTON_LABEL')]" #src:04dd20e1
+  bm_covenant_wisdom_label_minor: "Pacto de Sabiduría (Menor)" #src:978669a7
+  bm_covenant_wisdom_label_major: "Pacto de Sabiduría (Mayor)" #src:c8ec8d6d
+  bm_covenant_wisdom_label_superior: "Pacto de Sabiduría (Superior)" #src:712d7a12
+
+  bm_covenant_ancient_button: "[GetPlayer.Custom('BM_COVENANT_ANCIENT_BUTTON_LABEL')]" #src:78be7bf8
+  bm_covenant_ancient_label_minor: "Pacto Ancestral (Menor)" #src:7ca017de
+  bm_covenant_ancient_label_major: "Pacto Ancestral (Mayor)" #src:afbec59f
+  bm_covenant_ancient_label_superior: "Pacto Ancestral (Superior)" #src:8910417e
+
+  # Covenant Options & Tooltips
+  bm_covenant_radiance: "Pacto de Resplandor" #src:6d250fbe
+  bm_covenant_radiance_tooltip: "Pacto de casa permanente que mejora Diplomacia, opinión, conjuras personales y legitimidad." #src:241090b0
+
+  bm_covenant_fury: "Pacto de Furia" #src:ace213e1
+  bm_covenant_fury_tooltip: "Pacto de casa permanente que mejora Marcial, Destreza, caballeros y fuerza del ejército." #src:42f84031
+
+  bm_covenant_fortune: "Pacto de Fortuna" #src:76d79a69
+  bm_covenant_fortune_tooltip: "Pacto de casa permanente que mejora Administración, ingresos, construcción y prosperidad." #src:639da919
+
+  bm_covenant_cunning: "Pacto de Astucia" #src:f416deca
+  bm_covenant_cunning_tooltip: "Pacto de casa permanente que mejora Intriga, así como el poder y la defensa ante conjuras hostiles." #src:0f894f29
+
+  bm_covenant_wisdom: "Pacto de Sabiduría" #src:9550a74a
+  bm_covenant_wisdom_tooltip: "Pacto de casa permanente que mejora Aprendizaje, experiencia de estilo de vida, control del estrés y piedad." #src:52bd1983
+
+  bm_covenant_ancient: "Pacto Ancestral" #src:a467adc5
+  bm_covenant_ancient_tooltip: "Pacto de casa permanente que mejora salud, longevidad, fertilidad y herencia congénita." #src:e1cb8f94
+
+  bm_covenant_acolyte: "Pacto de Iniciación" #src:0c45e8d8
+  bm_covenant_acolyte_button: "Pacto de Iniciación" #src:0c45e8d8
+  bm_covenant_acolyte_tooltip: "Pacto de casa permanente que otorga Piedad y desbloquea una decisión para que los miembros de la casa se conviertan en Acólitos de Sangre." #src:f06a8135
+
+  # Toasts
+  bm_empower_bloodline_tier_1_toast: "@bm_ancient_discipline_icon! Pacto Menor (Nivel I)" #src:75094ace
+  bm_empower_bloodline_tier_2_toast: "@bm_ancient_discipline_icon! Pacto Mayor (Nivel II)" #src:2926cab5
+  bm_empower_bloodline_tier_3_toast: "@bm_ancient_discipline_icon! Pacto Superior (Nivel III)" #src:dcd14bb9
+  bm_empower_bloodline_acolyte_toast: "@bm_ancient_discipline_icon! Pacto de Iniciación" #src:16eed99a
+
+  bm_covenant_acolyte_decision: "@bm_ancient_discipline_icon! Pacto de casa: Convertirse en Acólito" #src:e9db4943
+  bm_covenant_acolyte_decision_desc: "Tu casa se ha vinculado al Pacto de Iniciación. Gasta Piedad para despertar como Acólito de Sangre." #src:d8b907bc
+  bm_covenant_acolyte_decision_tooltip: "Conviértete en Acólito de Sangre mediante el Pacto de Iniciación de tu casa" #src:4d81d647
+  bm_covenant_acolyte_decision_confirm: "Convertirse en Acólito" #src:8301cbcd
+
+  # Tooltips on completion
+  bm_covenant_radiance_tier_1_tt: "Tu casa ha tejido el Pacto de Resplandor Menor (Nivel I)." #src:dadc5cd5
+  bm_covenant_radiance_tier_2_tt: "Tu casa ha elevado el Pacto de Resplandor Mayor (Nivel II)." #src:c4473005
+  bm_covenant_radiance_tier_3_tt: "¡Tu casa ha perfeccionado el Pacto de Resplandor Superior (Nivel III)!" #src:b125f723
+
+  bm_covenant_fury_tier_1_tt: "Tu casa ha tejido el Pacto de Furia Menor (Nivel I)." #src:a58068f1
+  bm_covenant_fury_tier_2_tt: "Tu casa ha elevado el Pacto de Furia Mayor (Nivel II)." #src:c0aeb676
+  bm_covenant_fury_tier_3_tt: "¡Tu casa ha perfeccionado el Pacto de Furia Superior (Nivel III)!" #src:9b1b64d2
+
+  bm_covenant_fortune_tier_1_tt: "Tu casa ha tejido el Pacto de Fortuna Menor (Nivel I)." #src:6657f469
+  bm_covenant_fortune_tier_2_tt: "Tu casa ha elevado el Pacto de Fortuna Mayor (Nivel II)." #src:90973854
+  bm_covenant_fortune_tier_3_tt: "¡Tu casa ha perfeccionado el Pacto de Fortuna Superior (Nivel III)!" #src:b62af378
+
+  bm_covenant_cunning_tier_1_tt: "Tu casa ha tejido el Pacto de Astucia Menor (Nivel I)." #src:7fa68bcb
+  bm_covenant_cunning_tier_2_tt: "Tu casa ha elevado el Pacto de Astucia Mayor (Nivel II)." #src:ccbfa2ca
+  bm_covenant_cunning_tier_3_tt: "¡Tu casa ha perfeccionado el Pacto de Astucia Superior (Nivel III)!" #src:68a765d8
+
+  bm_covenant_wisdom_tier_1_tt: "Tu casa ha tejido el Pacto de Sabiduría Menor (Nivel I)." #src:21b71526
+  bm_covenant_wisdom_tier_2_tt: "Tu casa ha elevado el Pacto de Sabiduría Mayor (Nivel II)." #src:9a67314e
+  bm_covenant_wisdom_tier_3_tt: "¡Tu casa ha perfeccionado el Pacto de Sabiduría Superior (Nivel III)!" #src:fb38df84
+
+  bm_covenant_ancient_tier_1_tt: "Tu casa ha tejido el Pacto Ancestral Menor (Nivel I)." #src:3829e2f2
+  bm_covenant_ancient_tier_2_tt: "Tu casa ha elevado el Pacto Ancestral Mayor (Nivel II)." #src:3c44d824
+  bm_covenant_ancient_tier_3_tt: "¡Tu casa ha perfeccionado el Pacto Ancestral Superior (Nivel III)!" #src:168076d7
+
+  # Yearly fortune XP
+  blood_mage_yearly_events.002.success: "@bm_ancient_discipline_icon! Experiencia de Pacto de casa obtenida" #src:40739900

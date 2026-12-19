@@ -1,0 +1,184 @@
+﻿l_spanish:
+ # Modifiers
+ bm_guided_pulse_child_modifier: "Pulso de sangre guiado" #src:0b7f267c
+ bm_guided_pulse_child_modifier_desc: "La guía temprana de la sangre ha agudizado los instintos marciales, el vigor físico y la aptitud erudita de este niño." #src:ed2cba7b
+ bm_golem_aegis_modifier: "Égida del gólem" #src:ecc15c90
+ bm_golem_aegis_modifier_desc: "Un Gólem de Sangre vela como un guardián incansable, desviando hojas enemigas y frustrando conjuras." #src:fcf36e27
+ bm_siphoned_golem_modifier: "Núcleo de gólem drenado" #src:0ce4ebfc
+ bm_siphoned_golem_modifier_desc: "Se extrajo sangre sobrante del cuerpo del gólem para alimentar a su amo, debilitando su fuerza por ahora." #src:d3d9952a
+ bm_reinforced_golem_modifier: "Ataduras de gólem reforzadas" #src:f0fce657
+ bm_reinforced_golem_modifier_desc: "Runas de Sangre frescas sellan las fracturas en el cuerpo del constructo, afinando su fuerza y estabilidad." #src:013a64b0
+
+ # Event 1: A Drop on the Lips
+ bm_interpersonal_events.0001.t: "Una gota en los labios" #src:260fc641
+ bm_interpersonal_events.0001.desc: "En la quietud de mis aposentos, [partner.GetFirstName] se acerca y sus dedos rozan el leve calor bajo mi piel. No hay miedo en [partner.GetHerHis] mirada, solo hambre. [partner.GetSheHe|U] echa hacia atrás [partner.GetHerHis] cabeza, descubre [partner.GetHerHis] garganta y pide probar lo que corre por mi sangre." #src:9d6541ab
+ bm_interpersonal_events.0001.a: "Otorgar Fuerza vital" #src:f152cb60
+ bm_interpersonal_events.0001.a.toast: "@bm_ancient_discipline_icon! Fuerza vital otorgada a [partner.GetFirstName]" #src:d42a18cc
+ bm_interpersonal_events.0001.b: "Drenar Fuerza vital" #src:b7fe2614
+ bm_interpersonal_events.0001.b.toast: "@bm_ancient_discipline_icon! Fuerza vital drenada de [partner.GetFirstName]" #src:1ebab0cf
+ bm_interpersonal_events.0001.c: "Otorgar Magia de Sangre" #src:91fb83e6
+ bm_interpersonal_events.0001.c.toast: "@bm_ancient_discipline_icon! Magia de Sangre otorgada a [partner.GetFirstName]" #src:9a67d6fe
+
+ # Event 2: The Fever of Awakening
+ bm_interpersonal_events.0002.t: "La fiebre del despertar" #src:2587d402
+ bm_interpersonal_events.0002.desc: "[child.GetFirstName] yace tiritando bajo las pieles, con la piel ardiendo. Los sirvientes murmuran sobre una fiebre, pero yo conozco bien este calor: la sangre que [child.GetHerHim] recorre está despertando antes de tiempo, y si la dejo sola podría consumir un cuerpo infantil." #src:0e9a2eb1
+ bm_interpersonal_events.0002.a: "Guiar con Fuerza vital menor" #src:0d15c4f7
+ bm_interpersonal_events.0002.a.toast: "@bm_ancient_discipline_icon! Sangre de [child.GetFirstName] guiada" #src:3b9f032f
+ bm_interpersonal_events.0002.b: "Otorgar Magia de Sangre antes de tiempo" #src:3064367b
+ bm_interpersonal_events.0002.b.toast: "@bm_ancient_discipline_icon! Despertar de [child.GetFirstName]" #src:62b4c45d
+ bm_interpersonal_events.0002.c: "Sanar fiebre con oración" #src:1372e101
+ bm_interpersonal_events.0002.c.toast: "@bm_ancient_discipline_icon! Fiebre de [child.GetFirstName] sanada" #src:b669c385
+
+ # Event 3: The Red Banquet After Battle
+ bm_interpersonal_events.0003.t: "El banquete rojo tras la batalla" #src:5a75e4cd
+ bm_interpersonal_events.0003.desc: "El combate ha terminado y el campo resbala con los muertos y moribundos. Entre el humo que se disipa, [knight.GetFirstName] busca [knight.GetHerHis] camino hacia mí sobre el barro. Aquí hay suficiente sangre fresca derramada para alimentar una docena de ritos." #src:5a818ffb
+ bm_interpersonal_events.0003.a: "Compartir Fuerza vital" #src:28c62f49
+ bm_interpersonal_events.0003.a.toast: "@bm_ancient_discipline_icon! Fuerza vital del campo de batalla compartida" #src:2f78506e
+ bm_interpersonal_events.0003.b: "Reclamar toda la Fuerza vital" #src:c97ef9d5
+ bm_interpersonal_events.0003.b.toast: "@bm_ancient_discipline_icon! Fuerza vital del campo de batalla reclamada" #src:8f1b8248
+ bm_interpersonal_events.0003.c: "Consagrar a los caídos" #src:d59f52e8
+ bm_interpersonal_events.0003.c.toast: "@bm_ancient_discipline_icon! Caídos consagrados" #src:ad41422a
+
+ # Event 4: Echoes in the Clay
+ bm_interpersonal_events.0004.t: "Ecos en la arcilla" #src:ec28c143
+ bm_interpersonal_events.0004.desc: "Mi Gólem de Sangre permanece inmóvil en el rincón de mi cámara, silencioso y cubierto de arcilla seca. Al acercarme, las marcas de sus brazos laten al compás de mi propio pulso, asentándose en los ritos de sangre de la corte." #src:7e03ffb7
+ bm_interpersonal_events.0004.a: "Proteger a [ward_target.GetFirstName]" #src:b5c2225b
+ bm_interpersonal_events.0004.a.toast: "@bm_ancient_discipline_icon! Gólem vinculado a [ward_target.GetFirstName]" #src:80a88e38
+ bm_interpersonal_events.0004.b: "Entrenar al gólem" #src:3ba54186
+ bm_interpersonal_events.0004.b.toast: "@bm_ancient_discipline_icon! Gólem entrenado" #src:d52110a5
+ bm_interpersonal_events.0004.c: "Drenar Fuerza vital mayor" #src:b22ae815
+ bm_interpersonal_events.0004.c.toast: "@bm_ancient_discipline_icon! Fuerza vital del gólem drenada" #src:d0401051
+
+ # Event 5: The Whispering Sanctum
+ bm_interpersonal_events.0005.t: "El santuario susurrante" #src:789473d6
+ bm_interpersonal_events.0005.desc: "Una tabla cruje en el pasillo exterior. Deslizándome entre las sombras de mi santuario privado, sorprendo a [courtier.GetFirstName] espiando por la puerta entreabierta, con los ojos abiertos de par en par ante los círculos rúnicos, los frascos de sangre y la niebla persistente de mis ritos. [courtier.GetSheHe|U] se queda inmóvil, comprendiendo demasiado tarde que [courtier.GetSheHe] ha puesto el pie donde ningún cortesano no iniciado debería pisar jamás." #src:461b09e4
+ bm_interpersonal_events.0005.a: "Drenar a [courtier.GetFirstNameNoTooltip]" #src:289f9676
+ bm_interpersonal_events.0005.a.win: "Sometes a [courtier.GetFirstName] y drenas su Fuerza vital" #src:443abdcd
+ bm_interpersonal_events.0005.a.win.toast: "@bm_ancient_discipline_icon! Fuerza vital drenada de [courtier.GetFirstName]" #src:eb241329
+ bm_interpersonal_events.0005.a.lose: "[courtier.GetFirstName] escapa presa del pánico" #src:c057b0cf
+ bm_interpersonal_events.0005.a.lose.toast: "@bm_ancient_discipline_icon! [courtier.GetFirstName] escapó" #src:bb113852
+ bm_interpersonal_events.0005.b: "Sobornar con Fuerza vital" #src:c54a51ef
+ bm_interpersonal_events.0005.b.toast: "@bm_ancient_discipline_icon! Soborno a [courtier.GetFirstName]" #src:3d803cb9
+ bm_interpersonal_events.0005.c: "Despedir a [courtier.GetFirstNameNoTooltip]" #src:050a6334
+ bm_interpersonal_events.0005.c.toast: "@bm_ancient_discipline_icon! Despido de [courtier.GetFirstName]" #src:e9c69609
+
+ # Event 6: The Red Thirst
+ bm_interpersonal_events.0006.t: "La sed roja" #src:56e11c9e
+ bm_interpersonal_events.0006.desc: "Me tiemblan las manos sobre la fría barandilla de piedra mientras un dolor seco me araña detrás de los ojos. Demasiados ritos me han dejado hueco por dentro, y [prey.GetFirstName], al caminar por el salón, huele más intenso que el vino especiado." #src:9d1fd401
+ bm_interpersonal_events.0006.a: "Soportar la sed" #src:0d7750d7
+ bm_interpersonal_events.0006.a.toast: "@bm_ancient_discipline_icon! Sed roja soportada" #src:038a3e52
+ bm_interpersonal_events.0006.b: "Drenar a [prey.GetFirstNameNoTooltip]" #src:f4725caa
+ bm_interpersonal_events.0006.b.win: "Te acercas sin ser visto y drenas su Fuerza vital" #src:01cae5cf
+ bm_interpersonal_events.0006.b.win.toast: "@bm_ancient_discipline_icon! Fuerza vital drenada de [prey.GetFirstNameNoTooltip]" #src:7703b241
+ bm_interpersonal_events.0006.b.lose: "[prey.GetFirstNameNoTooltip] da la voz de alarma y escapa" #src:595175bb
+ bm_interpersonal_events.0006.b.lose.toast: "@bm_ancient_discipline_icon! [prey.GetFirstNameNoTooltip] reveló el asalto" #src:95b4b9d5
+ bm_interpersonal_events.0006.c: "Gastar Fuerza vital menor" #src:0c749f3f
+ bm_interpersonal_events.0006.c.toast: "@bm_ancient_discipline_icon! Sobredrenaje estabilizado" #src:9ad443ff
+
+ # Event 7: Weight of Eighty-Five Winters (Age 85+ Milestone)
+ bm_interpersonal_events.0007.t: "Ochenta y cinco inviernos en la sangre" #src:e041bbe7
+ bm_interpersonal_events.0007.desc: "Ochenta y cinco inviernos, y sigo en pie. Décadas de trabajo con la sangre me han dejado la mente clara y el pulso firme.\n\n¿Qué disciplina debo profundizar?" #src:d8629771
+ bm_interpersonal_events.0007.a: "Sabiduría" #src:83445908
+ bm_interpersonal_events.0007.b: "Fortuna" #src:3f61e153
+ bm_interpersonal_events.0007.c: "Resplandor" #src:b891e1e7
+ bm_interpersonal_events.0007.d: "Astucia" #src:2f8403b8
+ bm_interpersonal_events.0007.e: "Furia" #src:8d6b26d9
+ bm_interpersonal_events.0007.toast: "@bm_ancient_discipline_icon! Hito de los 85 años" #src:7da9db17
+
+ # Event 8: A Challenger in Blood
+ bm_interpersonal_events.0008.t: "Un desafío de sangre" #src:588af435
+ bm_interpersonal_events.0008.desc: "Llega a mi salón la noticia de un mago curtido por el camino que aguarda ante la puerta. [challenger.GetUIName] alza una mano llena de cicatrices y runas y me reta, ansioso por comprobar si mi reputación vale algo." #src:70be1a81
+ bm_interpersonal_events.0008.a: "Batirse en duelo con [challenger.GetFirstNameNoTooltip]" #src:5d483b9a
+ bm_interpersonal_events.0008.a.win: "Rompes la guardia de [challenger.GetFirstNameNoTooltip] y cosechas su esencia" #src:a2205751
+ bm_interpersonal_events.0008.a.win.toast: "@bm_ancient_discipline_icon! Victoria sobre [challenger.GetFirstNameNoTooltip]" #src:a2e80df5
+ bm_interpersonal_events.0008.a.lose: "[challenger.GetFirstNameNoTooltip] atraviesa tus defensas" #src:67db713a
+ bm_interpersonal_events.0008.a.lose.toast: "@bm_ancient_discipline_icon! Derrota ante [challenger.GetFirstNameNoTooltip]" #src:1e994208
+ bm_interpersonal_events.0008.b: "Reclutar a [challenger.GetFirstNameNoTooltip]" #src:0b3f027d
+ bm_interpersonal_events.0008.b.win: "[challenger.GetFirstNameNoTooltip] acepta tu mecenazgo" #src:990ac732
+ bm_interpersonal_events.0008.b.win.toast: "@bm_ancient_discipline_icon! Reclutamiento de [challenger.GetFirstNameNoTooltip]" #src:c40e2b87
+ bm_interpersonal_events.0008.b.lose: "[challenger.GetFirstNameNoTooltip] se burla y se marcha" #src:fe90aae9
+ bm_interpersonal_events.0008.b.lose.toast: "@bm_ancient_discipline_icon! Desafiante rechazó la oferta" #src:686ea177
+ bm_interpersonal_events.0008.c: "Despedir" #src:48845bff
+
+ # Event 9: Fractured Clay
+ bm_interpersonal_events.0009.t: "Arcilla fracturada" #src:9f8b924e
+ bm_interpersonal_events.0009.desc: "Finas grietas se extienden como telarañas por los hombros de [golem.GetFirstNamePossessive] mientras sangre oscura se filtra entre las marcas grabadas. Sin nuevas ataduras, la criatura empezará a desmoronarse." #src:4b6d1668
+ bm_interpersonal_events.0009.a: "Reparar con Fuerza vital menor" #src:ca8f4c1b
+ bm_interpersonal_events.0009.a.toast: "@bm_ancient_discipline_icon! [golem.GetFirstName] reparado" #src:f8e298f7
+ bm_interpersonal_events.0009.b: "Reparar por fuerza de voluntad" #src:e649d3fb
+ bm_interpersonal_events.0009.b.win: "Los sellos fracturados encajan de nuevo con limpieza" #src:37f5d008
+ bm_interpersonal_events.0009.b.win.toast: "@bm_ancient_discipline_icon! [golem.GetFirstName] reparado" #src:f8e298f7
+ bm_interpersonal_events.0009.b.lose: "Las runas inestables se vuelven contra tu carne" #src:7c5b19f5
+ bm_interpersonal_events.0009.b.lose.toast: "@bm_ancient_discipline_icon! Fallo al reparar el gólem" #src:ea7efbf2
+ bm_interpersonal_events.0009.c: "Dejar sin reparar" #src:4276e390
+ bm_interpersonal_events.0009.c.toast: "@bm_ancient_discipline_icon! [golem.GetFirstName] quedó sin reparar" #src:77ed349e
+
+ # Event 10: The Eager Acolyte
+ bm_interpersonal_events.0010.t: "El acólito impaciente" #src:aaf936ba
+ bm_interpersonal_events.0010.desc: "[acolyte.GetFirstName] ronda junto a mi mesa de estudio con los dedos manchados de tinta y demasiada ambición. Tras haber probado la Magia de Sangre por primera vez, [acolyte.GetSheHe] busca instrucción directa para acelerar [acolyte.GetHerHis] aprendizaje." #src:207c8362
+ bm_interpersonal_events.0010.a: "Entrenar Furia" #src:c62b76f0
+ bm_interpersonal_events.0010.a.toast: "@bm_ancient_discipline_icon! [acolyte.GetFirstName]: entrenamiento en Furia" #src:72ac4a7f
+ bm_interpersonal_events.0010.b: "Entrenar Sabiduría" #src:798f2dda
+ bm_interpersonal_events.0010.b.toast: "@bm_ancient_discipline_icon! [acolyte.GetFirstName]: entrenamiento en Sabiduría" #src:e721da27
+ bm_interpersonal_events.0010.c: "Otorgar Fuerza vital mayor" #src:76ebf262
+ bm_interpersonal_events.0010.c.toast: "@bm_ancient_discipline_icon! Poder otorgado a [acolyte.GetFirstName]" #src:3018413f
+
+ # Event 11: A Century in Blood (Age 100+ Milestone)
+ bm_interpersonal_events.0011.t: "Un siglo en la sangre" #src:81a8d5f9
+ bm_interpersonal_events.0011.desc: "Un siglo entero ha pasado mientras todos los que nacieron conmigo se convertían en polvo. Los he sobrevivido a todos, y cuento con cien años de saber sobre la sangre para demostrarlo.\n\n¿Qué disciplina recogerá el fruto?" #src:7b49a28d
+ bm_interpersonal_events.0011.a: "Sabiduría" #src:83445908
+ bm_interpersonal_events.0011.b: "Fortuna" #src:3f61e153
+ bm_interpersonal_events.0011.c: "Resplandor" #src:b891e1e7
+ bm_interpersonal_events.0011.d: "Astucia" #src:2f8403b8
+ bm_interpersonal_events.0011.e: "Furia" #src:8d6b26d9
+ bm_interpersonal_events.0011.toast: "@bm_ancient_discipline_icon! Hito de los 100 años" #src:a03971ef
+
+ # Event 12: A Midnight Knock
+ bm_interpersonal_events.0012.t: "Llamada a medianoche" #src:a4fef525
+ bm_interpersonal_events.0012.desc: "Unos golpes fuertes me despiertan pasada la medianoche. Quito la tranca con una lámpara de sebo y encuentro a [visitor.GetTitledFirstName] bajo el aguacero, con el rostro pálido por la fiebre y apretando un trapo ensangrentado contra [visitor.GetHerHis] costado.\n\n«Todos susurran que remiendas lo que los médicos entierran», jadea [visitor.GetSheHe]. «Pon tu precio. Solo mantenme con vida.»" #src:0ceb510c
+ bm_interpersonal_events.0012.a: "Sanar con Fuerza vital menor" #src:34eb00c3
+ bm_interpersonal_events.0012.a.toast: "@bm_ancient_discipline_icon! Sanación de sangre a medianoche" #src:c74458e7
+ bm_interpersonal_events.0012.b: "Ofrecer vendajes y monedas" #src:4f3407a4
+ bm_interpersonal_events.0012.c: "Rechazar" #src:b66cc94b
+
+ # Event 13: Whispers of Blood Sorcery
+ bm_interpersonal_events.0013.t: "Susurros de hechicería de sangre" #src:6350491b
+ bm_interpersonal_events.0013.desc: "[zealot.GetTitledFirstName] irrumpe en mi salón con la boca fruncida y la mirada fría. «Cuencos de hierro, palmas cortadas y marcas extrañas tras puertas atrancadas», espeta [zealot.GetSheHe]. «Medio reino murmura que practicas magia de sangre prohibida. Responde con claridad antes de que el clero lo haga por ti.»" #src:6ff91972
+ bm_interpersonal_events.0013.a: "Alegar filosofía natural" #src:6b7ef585
+ bm_interpersonal_events.0013.a.success: "Tu razonamiento convence a [zealot.GetShortUIName]" #src:175d6a22
+ bm_interpersonal_events.0013.a.success_toast: "@bm_ancient_discipline_icon! Erudito reivindicado" #src:5124756e
+ bm_interpersonal_events.0013.a.fail: "[zealot.GetShortUIName] se marcha sin convencerse" #src:cd96b4bf
+ bm_interpersonal_events.0013.a.fail_toast: "@bm_ancient_discipline_icon! Sospecha persistente" #src:09d616ee
+ bm_interpersonal_events.0013.b: "Sanar su parroquia" #src:29b2de16
+ bm_interpersonal_events.0013.b.toast: "@bm_ancient_discipline_icon! Parroquia sanada" #src:ccf52c3c
+ bm_interpersonal_events.0013.c: "Aprovechar su miedo" #src:1bc8a64d
+
+ # Event 14: Whispers of Ancient Blood
+ bm_interpersonal_events.0014.t: "Susurros de sangre ancestral" #src:9bf8f2d8
+ bm_interpersonal_events.0014.desc_battlefield: "Un explorador lleno de cicatrices me busca al anochecer, aún con tierra bajo las uñas. A las afueras de [expedition_province.GetName], las lluvias de primavera destaparon una antigua fosa común donde el suelo sigue tibio y con olor a hierro por la Fuerza vital atrapada." #src:7d3814df
+ bm_interpersonal_events.0014.desc_cairn: "Un pastor me trae una piedra rúnica astillada de las colinas cercanas a [expedition_province.GetName]. Medio enterrado bajo el brezo hay un antiguo túmulo tallado con símbolos de sangre, que zumba suavemente cuando se acercan nubes de tormenta." #src:6049ea2b
+ bm_interpersonal_events.0014.desc_hollow: "Un monje errante me habla en voz baja de una hondonada cubierta de niebla cerca de [expedition_province.GetName], donde yace intacta una antigua fosa de peste, cargada de Fuerza vital persistente a la espera de una mano firme." #src:d795c547
+ bm_interpersonal_events.0014.desc_abbey: "Un viajero manchado de hollín trae noticias de la bodega derrumbada de una abadía cerca de [expedition_province.GetName]. Bajo la piedra caída descansan relicarios de hierro sellados y pergaminos antiguos manchados de sangre." #src:10c30071
+ bm_interpersonal_events.0014.a: "Cabalgar a [expedition_province.GetName]" #src:65d5fe2d
+ bm_interpersonal_events.0014.a_tt: "Inicia un viaje de ida y vuelta a [expedition_province.GetName] para reclamar el lugar por tu cuenta." #src:129fc3e3
+ bm_interpersonal_events.0014.b: "Enviar a [blood_seeker.GetShortUIName]" #src:24a4b525
+ bm_interpersonal_events.0014.b_tt: "Envía a tu Buscador de Sangre durante 30 días para cosechar el lugar con seguridad." #src:2bc5a4de
+ bm_interpersonal_events.0014.c: "Ignorar el rumor" #src:2cb2e935
+
+ # Event 15: At the Rumored Site
+ bm_interpersonal_events.0015.t: "En el lugar del rumor" #src:d53c74bc
+ bm_interpersonal_events.0015.desc: "Llego al terreno a las afueras de [ROOT.Char.GetCurrentLocation.GetName] cuando la luz mengua. El aire sabe a hierro húmedo y ceniza vieja. La Fuerza vital está aquí mismo, cruda e inestable; unas manos descuidadas la derramarán o se abrirán su propia sangre." #src:aefbaae5
+ bm_interpersonal_events.0015.a: "Extraer con precisión" #src:2900ff0d
+ bm_interpersonal_events.0015.a.success: "Extraes la Fuerza vital con limpieza" #src:756e8dae
+ bm_interpersonal_events.0015.a.success_toast: "@bm_ancient_discipline_icon! Lugar cosechado" #src:ce6e84ad
+ bm_interpersonal_events.0015.a.partial: "La mayor parte se escapa y solo obtienes una pequeña parte" #src:09c01e16
+ bm_interpersonal_events.0015.a.partial_toast: "@bm_ancient_discipline_icon! Cosecha parcial" #src:9da5ed3a
+ bm_interpersonal_events.0015.b: "Tomar por la fuerza" #src:de87d441
+ bm_interpersonal_events.0015.b.success: "Reclamas el lugar y saqueas monedas olvidadas" #src:0542a45c
+ bm_interpersonal_events.0015.b.success_toast: "@bm_ancient_discipline_icon! Toma audaz" #src:28d2c1f4
+ bm_interpersonal_events.0015.b.fail: "Te llevas el botín pero sufres una herida al escapar" #src:401d2e0c
+ bm_interpersonal_events.0015.b.fail_toast: "@bm_ancient_discipline_icon! Toma costosa" #src:e00b9386
+ bm_interpersonal_events.0015.c: "Volver" #src:76900f1b
+
+ # Event 16: Blood Seeker Return Toast
+ bm_interpersonal_events.0016.toast: "@bm_ancient_discipline_icon! Buscador de Sangre regresó" #src:af8fe245
