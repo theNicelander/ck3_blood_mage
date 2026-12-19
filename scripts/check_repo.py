@@ -179,7 +179,7 @@ def check_yaml_syntax(text: str) -> list[str]:
 
 
 ENGLISH_LOC_FORBIDDEN_RE = re.compile(
-    r"\b(?:crimson|scarlet|sanguine|vermilion|carmine|ichor|lifeblood|vitae|hemomanc[a-z]*|"
+    r"\b(?:crimson|scarlet|sanguine|sanguimanc[a-z]*|vermilion|carmine|ichor|lifeblood|vitae|hemomanc[a-z]*|"
     r"vitality|vital essence|life-essence|life essence|"
     r"not merely|air grows thick|tendrils|superhuman|biology|neural pathways|mortal vessel)\b|"
     r"[“”’]",

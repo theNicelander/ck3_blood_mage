@@ -77,7 +77,7 @@ def is_passthrough(english_value: str) -> bool:
     stripped = FORMAT_CLOSE_RE.sub("", stripped)
     stripped = stripped.replace(r"\n", "")
     # Remove whitespace, punctuation, and standalone digits/symbols
-    stripped = re.sub(r"[\s\d.,;:!?()/\-+%='&|]+", "", stripped)
+    stripped = re.sub(r"[\s\d.,;:!?()/\-+%='&|$]+", "", stripped)
     return len(stripped) == 0
 
 
