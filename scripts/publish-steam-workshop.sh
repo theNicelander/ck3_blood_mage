@@ -417,11 +417,6 @@ for ed in "${editions[@]}"; do
   [[ -d "${edition_dir}" ]] || fail "expected built folder not found: ${edition_dir}"
   [[ -f "${descriptor}" ]] || fail "descriptor.mod not found in ${edition_dir}"
 
-  if [[ "${ed}" == "119" ]]; then
-    printf 'Validating 119 edition compatibility...\n'
-    python3 "${SCRIPT_DIR}/check_119_compat.py" "${edition_dir}"
-  fi
-
   descriptor_id="$(extract_descriptor_remote_id "${descriptor}")"
   configured_id=""
   id_var_name=""

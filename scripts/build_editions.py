@@ -565,8 +565,11 @@ def main() -> int:
     repo_root = Path(__file__).resolve().parent.parent
     mod_parent = args.mod_dir if args.mod_dir else repo_root.parent
 
+    from check_119_compat import check_braces_and_bom, run_checks as run_119_checks
+
+    rc = 0
     if args.only in (None, "119"):
-        write_edition(
+        dest_119 = write_edition(
             repo_root,
             mod_parent,
             edition="119",
@@ -577,9 +580,11 @@ def main() -> int:
             tags=TAGS_119,
             remote_file_id=WORKSHOP_ID_119,
         )
+        if run_119_checks(dest_119, repo_root) != 0:
+            rc = 1
 
     if args.only in (None, "121"):
-        write_edition(
+        dest_121 = write_edition(
             repo_root,
             mod_parent,
             edition="121",
@@ -590,8 +595,16 @@ def main() -> int:
             tags=TAGS_121,
             remote_file_id=WORKSHOP_ID_121,
         )
+        errors_121 = check_braces_and_bom(dest_121)
+        if errors_121:
+            print(f"FAILED: {len(errors_121)} error(s) found in {dest_121}:", file=sys.stderr)
+            for err in errors_121[:50]:
+                print(f"  - {err}", file=sys.stderr)
+            rc = 1
+        else:
+            print(f"OK: {dest_121} passed BOM and brace checks.")
 
-    return 0
+    return rc
 
 
 if __name__ == "__main__":
