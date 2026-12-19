@@ -7,7 +7,7 @@ Single source of truth for engine/script differences across **CK3 1.19 ("Scribe"
 | Edition | Folder | Workshop Name | `supported_version` | Target | Included Subsystems |
 | --- | --- | --- | --- | --- | --- |
 | **1.21 (Vanilla+)** | `ck3_blood_mage_121` | `[1.21] Blood Mages [Nicelander]` | `1.21.*` | CK3 1.21 vanilla+ & PoD | Full repo: custom religions (`blodtru`/`ketsudo`/`xuedao`), Icelandic culture (`bm_icelandic`), 1.21 Blood Temple districts & sub-buildings, trade/prosperity/settlement-size modifiers |
-| **1.19/1.20 (Overhaul)** | `ck3_blood_mage_119` | `[1.19/1.20] Blood Mages [Nicelander]` | `1.20.*` | CK3 1.19 overhauls (AGOT, LotR: Realms in Exile) & CK3 1.20 overhauls (EK2) | Core Blood Magic, Lifeforce, Blood Seeker, Golems, Galdrastafir, MaA. Strips custom religions, Icelandic culture, all landed + domicile buildings, 1.21 districts, trade, and 1.20/1.21-only tokens |
+| **1.19/1.20 (Overhaul)** | `ck3_blood_mage_119` | `[1.19/1.20] Blood Mages [Nicelander]` | `1.*` | CK3 1.19 overhauls (AGOT, LotR: Realms in Exile) & CK3 1.20 overhauls (EK2) | Core Blood Magic, Lifeforce, Blood Seeker, Golems, Galdrastafir, MaA. Strips custom religions, Icelandic culture, all landed + domicile buildings, 1.21 districts, trade, and 1.20/1.21-only tokens |
 
 ## CK3 1.19 vs 1.20 vs 1.21 Matrix
 
@@ -61,4 +61,4 @@ Verified against local Steam 1.19.0.6, `ck3-full` commit `86dd4280` (1.20), and 
 - Every new 1.20/1.21-only modifier added to an allowlist MUST declare `compat_119` (`"<1.19_and_1.20_name>"` or `null`); `check_119_compat.py` verifies every output modifier exists in **both** `vanilla_119_definitions.json` and `vanilla_120_definitions.json`.
 - Overhaul map safety: always guard vanilla title lookups (`exists = title:d_iceland`, `exists = title:b_olafsvik`) with fallbacks so non-vanilla maps (AGOT, LotR, EK2) never hit null title scopes.
 - Overhaul `character_interaction_categories` CTD: CK3 requires contiguous `0..N-1` indices with zero gaps (`DO NOT LEAVE GAPS IN "index" OR THE GAME WILL CRASH`). Vanilla/LotR/AGOT end at `15`, EK2 ends at `16`, PoD ends at `32`. Shipping any custom category in the base repo collides with overhauls (and any other mod adding a category) and causes an immediate CTD on character right-click; both editions use vanilla `interaction_category_friendly` / `interaction_category_hostile` with `common_interaction = yes` + `interface_priority = 150..999` so BM rites pin to the top.
-- Descriptor `supported_version`: CK3's `dlc_descriptor.cpp` only accepts `*` in the 3rd (patch) segment (`1.20.*`, `1.21.*`); both `1.*` and `1.*.*` log `Invalid supported_version`.
+- Descriptor `supported_version`: CK3's `dlc_descriptor.cpp` only accepts `*` in the 3rd (patch) segment (`1.20.*`, `1.21.*`); `1.*` logs a harmless `Invalid supported_version` warning in `error.log`, which is intentionally accepted on the 1.19/1.20 Overhaul edition for broad multi-version compatibility.

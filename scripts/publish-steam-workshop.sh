@@ -4,10 +4,14 @@ set -euo pipefail
 
 readonly SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 readonly MOD_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
+readonly MOD_PARENT_DIR="$(cd "${MOD_DIR}/.." && pwd)"
+readonly DEFAULT_CK3_APP_ID="1158310"
 
+edition_arg=""
 app_id="${STEAM_APP_ID:-}"
-published_file_id="${STEAM_PUBLISHED_FILE_ID:-}"
-workshop_url=""
+published_file_id_legacy="${STEAM_PUBLISHED_FILE_ID:-}"
+published_file_id_119="${STEAM_PUBLISHED_FILE_ID_119:-}"
+published_file_id_121="${STEAM_PUBLISHED_FILE_ID_121:-}"
 notes=""
 notes_file=""
 steam_username=""
@@ -17,28 +21,37 @@ steam_guard_mode=""
 env_file="${STEAM_WORKSHOP_ENV_FILE:-${MOD_DIR}/.env}"
 assume_yes=false
 dry_run=false
+update_description=true
 
 usage() {
   cat <<'EOF'
-Publish this mod to an existing Steam Workshop item with release notes.
+Build and publish one or both Blood Mages editions (1.19/1.20 Overhaul and/or
+1.21 Vanilla+) to Steam Workshop via scripts/build_editions.py and SteamCMD.
 
 Usage:
-  ./scripts/publish-steam-workshop.sh --notes "Release notes" [options]
-  ./scripts/publish-steam-workshop.sh --notes-file RELEASE_NOTES.md [options]
+  ./scripts/publish-steam-workshop.sh --edition <119|121|both> [options]
+  ./scripts/publish-steam-workshop.sh --edition <119|121|both> --notes "Release notes" [options]
+  ./scripts/publish-steam-workshop.sh --edition <119|121|both> --notes-file RELEASE_NOTES.md [options]
 
 Options:
-  --notes TEXT          Release notes to attach to this Workshop update.
-  --notes-file PATH     Read release notes from a UTF-8 text file.
+  --edition TARGET      Edition to publish: 119, 121, or both (required).
+  --notes TEXT             Optional release notes to attach to this Workshop update.
+  --notes-file PATH        Optional path to a UTF-8 text file with release notes.
+  --no-update-description  Skip pushing each edition's generated description.txt BBCode.
+  --update-description     Push each edition's generated description.txt BBCode (default).
   --username USERNAME   Override the Steam account configured in the env file.
   --env-file PATH       Configuration file (default: .env).
   --yes                 Skip the final confirmation prompt.
-  --dry-run             Build and inspect the upload without publishing it.
+  --dry-run             Build, validate, and inspect staged uploads without publishing.
   -h, --help            Show this help.
 
 Configuration:
-  STEAM_APP_ID and STEAM_PUBLISHED_FILE_ID select the target Workshop item.
-  Missing or invalid IDs are requested interactively. Non-interactive runs
-  require valid IDs in the environment or configuration file.
+  STEAM_APP_ID defaults to 1158310 (Crusader Kings III).
+  Each edition's Workshop item ID defaults to remote_file_id from its built
+  descriptor.mod (configured via WORKSHOP_ID_119 / WORKSHOP_ID_121 in
+  scripts/build_editions.py). Optional STEAM_PUBLISHED_FILE_ID_119 and
+  STEAM_PUBLISHED_FILE_ID_121 in .env or the environment are cross-checked
+  against descriptor.mod to prevent publishing to the wrong item.
 
 Authentication:
   The configuration file accepts STEAM_USERNAME, STEAM_PASSWORD, and
@@ -214,8 +227,18 @@ load_account_env() {
         fi
         ;;
       STEAM_PUBLISHED_FILE_ID)
-        if [[ -n "${value}" && -z "${published_file_id}" ]]; then
-          published_file_id="${value}"
+        if [[ -n "${value}" && -z "${published_file_id_legacy}" ]]; then
+          published_file_id_legacy="${value}"
+        fi
+        ;;
+      STEAM_PUBLISHED_FILE_ID_119)
+        if [[ -n "${value}" && -z "${published_file_id_119}" ]]; then
+          published_file_id_119="${value}"
+        fi
+        ;;
+      STEAM_PUBLISHED_FILE_ID_121)
+        if [[ -n "${value}" && -z "${published_file_id_121}" ]]; then
+          published_file_id_121="${value}"
         fi
         ;;
       STEAM_USERNAME)
@@ -245,8 +268,20 @@ load_account_env() {
   done <"${env_file}"
 }
 
+extract_descriptor_remote_id() {
+  local descriptor_path="$1"
+  local match=""
+  match="$(sed -nE 's/^remote_file_id="([0-9]+)"$/\1/p' "${descriptor_path}" | head -n 1)"
+  printf '%s' "${match}"
+}
+
 while [[ $# -gt 0 ]]; do
   case "$1" in
+    --edition)
+      [[ $# -ge 2 ]] || fail "--edition requires a value (119, 121, or both)"
+      edition_arg="$2"
+      shift 2
+      ;;
     --notes)
       [[ $# -ge 2 ]] || fail "--notes requires a value"
       notes="$2"
@@ -256,6 +291,14 @@ while [[ $# -gt 0 ]]; do
       [[ $# -ge 2 ]] || fail "--notes-file requires a path"
       notes_file="$2"
       shift 2
+      ;;
+    --update-description)
+      update_description=true
+      shift
+      ;;
+    --no-update-description)
+      update_description=false
+      shift
       ;;
     --username)
       [[ $# -ge 2 ]] || fail "--username requires a value"
@@ -285,6 +328,25 @@ while [[ $# -gt 0 ]]; do
   esac
 done
 
+editions=()
+case "${edition_arg}" in
+  119)
+    editions=(119)
+    ;;
+  121)
+    editions=(121)
+    ;;
+  both)
+    editions=(119 121)
+    ;;
+  '')
+    fail "--edition is required (use --edition 119, --edition 121, or --edition both)"
+    ;;
+  *)
+    fail "unsupported --edition '${edition_arg}' (expected 119, 121, or both)"
+    ;;
+esac
+
 if [[ -z "${steam_username}" && -n "${STEAM_USERNAME:-}" ]]; then
   steam_username="${STEAM_USERNAME}"
 fi
@@ -302,15 +364,10 @@ fi
 if [[ -f "${env_file}" ]]; then
   load_account_env
 fi
+
+app_id="${app_id:-${DEFAULT_CK3_APP_ID}}"
 app_id="$(resolve_numeric_id "STEAM_APP_ID" "Steam app ID" "${app_id}")"
-published_file_id="$(
-  resolve_numeric_id \
-    "STEAM_PUBLISHED_FILE_ID" \
-    "Steam Workshop item ID" \
-    "${published_file_id}"
-)"
-workshop_url="https://steamcommunity.com/sharedfiles/filedetails/?id=${published_file_id}"
-readonly app_id published_file_id workshop_url
+readonly app_id
 
 steam_guard_mode="${steam_guard_mode:-auto}"
 case "${steam_guard_mode}" in
@@ -333,70 +390,107 @@ if [[ -n "${notes_file}" ]]; then
   notes="$(<"${notes_file}")"
 fi
 
-[[ -n "${notes}" ]] || fail "release notes are required; use --notes or --notes-file"
+command -v python3 >/dev/null 2>&1 \
+  || fail "python3 is required to build and validate editions"
 
-readonly DESCRIPTOR="${MOD_DIR}/descriptor.mod"
-[[ -f "${DESCRIPTOR}" ]] || fail "descriptor.mod not found in ${MOD_DIR}"
-grep -Fq "remote_file_id=\"${published_file_id}\"" "${DESCRIPTOR}" \
-  || fail "descriptor.mod is not linked to Workshop item ${published_file_id}"
-
-build_dir="$(mktemp -d "${TMPDIR:-/tmp}/ck3-workshop-content.XXXXXX")"
-vdf_file="$(mktemp "${TMPDIR:-/tmp}/ck3-workshop-vdf.XXXXXX")"
+vdf_dir="$(mktemp -d "${TMPDIR:-/tmp}/ck3-workshop-vdf.XXXXXX")"
 
 cleanup() {
-  rm -rf "${build_dir}"
-  rm -f "${vdf_file}"
+  rm -rf "${vdf_dir}"
 }
 trap cleanup EXIT INT TERM
 
-# SteamCMD uploads every file in contentfolder. Stage only the distributable
-# mod files so repository metadata, source artwork, and maintainer docs are not
-# shipped to subscribers.
-rsync -a \
-  --exclude '/.git/' \
-  --exclude '/.gitignore' \
-  --exclude '/.env*' \
-  --exclude '/.agents/' \
-  --exclude 'AGENTS.md' \
-  --exclude '/.codex/' \
-  --exclude '/scripts/' \
-  --exclude '/docs/' \
-  --exclude '/README.md' \
-  --exclude '/WORKSHOP_DESCRIPTION.txt' \
-  --exclude '/thumbnail-source.png' \
-  --exclude '/ck3-tiger.conf' \
-  --exclude '/local-assets/' \
-  --exclude '*.log' \
-  --exclude '.DS_Store' \
-  --exclude '._*' \
-  --exclude '*.tmp' \
-  --exclude '*.temp' \
-  --exclude '*.bak' \
-  --exclude '*.old' \
-  "${MOD_DIR}/" "${build_dir}/"
-
-[[ -f "${build_dir}/descriptor.mod" ]] || fail "staged upload has no descriptor.mod"
-
-escaped_contentfolder="$(vdf_escape "${build_dir}")"
+staged_editions=()
+staged_dirs=()
+staged_ids=()
+staged_urls=()
+staged_vdfs=()
+staged_file_counts=()
 escaped_notes="$(vdf_escape "${notes}")"
 
-cat >"${vdf_file}" <<EOF
-"workshopitem"
-{
-    "appid" "${app_id}"
-    "publishedfileid" "${published_file_id}"
-    "contentfolder" "${escaped_contentfolder}"
-    "changenote" "${escaped_notes}"
-}
-EOF
+for ed in "${editions[@]}"; do
+  printf 'Building %s edition in %s...\n' "${ed}" "${MOD_PARENT_DIR}"
+  python3 "${SCRIPT_DIR}/build_editions.py" --only "${ed}"
 
-file_count="$(find "${build_dir}" -type f | wc -l | tr -d ' ')"
-printf 'Steam Workshop update ready\n'
-printf '  App:     %s\n' "${app_id}"
-printf '  Item:    %s\n' "${published_file_id}"
-printf '  URL:     %s\n' "${workshop_url}"
-printf '  Files:   %s\n' "${file_count}"
-printf '  Notes:\n%s\n' "${notes}"
+  edition_dir="${MOD_PARENT_DIR}/ck3_blood_mage_${ed}"
+  descriptor="${edition_dir}/descriptor.mod"
+  [[ -d "${edition_dir}" ]] || fail "expected built folder not found: ${edition_dir}"
+  [[ -f "${descriptor}" ]] || fail "descriptor.mod not found in ${edition_dir}"
+
+  descriptor_id="$(extract_descriptor_remote_id "${descriptor}")"
+  configured_id=""
+  id_var_name=""
+  case "${ed}" in
+    119)
+      configured_id="${published_file_id_119}"
+      id_var_name="STEAM_PUBLISHED_FILE_ID_119"
+      ;;
+    121)
+      configured_id="${published_file_id_121}"
+      id_var_name="STEAM_PUBLISHED_FILE_ID_121"
+      ;;
+  esac
+
+  if [[ -z "${descriptor_id}" ]]; then
+    fail "edition ${ed} descriptor.mod has no remote_file_id; set WORKSHOP_ID_${ed} in scripts/build_editions.py first"
+  fi
+  if [[ -n "${configured_id}" && "${configured_id}" != "${descriptor_id}" ]]; then
+    fail "${id_var_name} (${configured_id}) does not match edition ${ed} descriptor.mod remote_file_id (${descriptor_id})"
+  fi
+
+  target_id="${configured_id:-${descriptor_id}}"
+  [[ "${target_id}" =~ ^[1-9][0-9]*$ ]] \
+    || fail "edition ${ed} Workshop item ID '${target_id}' must be a positive integer"
+
+  description_text=""
+  if ${update_description}; then
+    [[ -f "${edition_dir}/description.txt" ]] \
+      || fail "description.txt not found in ${edition_dir}"
+    description_text="$(<"${edition_dir}/description.txt")"
+  fi
+
+  vdf_file="${vdf_dir}/workshop_${ed}.vdf"
+  escaped_contentfolder="$(vdf_escape "${edition_dir}")"
+  {
+    printf '"workshopitem"\n'
+    printf '{\n'
+    printf '    "appid" "%s"\n' "${app_id}"
+    printf '    "publishedfileid" "%s"\n' "${target_id}"
+    printf '    "contentfolder" "%s"\n' "${escaped_contentfolder}"
+    if ${update_description}; then
+      escaped_description="$(vdf_escape "${description_text}")"
+      printf '    "description" "%s"\n' "${escaped_description}"
+    fi
+    if [[ -n "${notes}" ]]; then
+      printf '    "changenote" "%s"\n' "${escaped_notes}"
+    fi
+    printf '}\n'
+  } >"${vdf_file}"
+
+  file_count="$(find "${edition_dir}" -type f | wc -l | tr -d ' ')"
+  staged_editions+=("${ed}")
+  staged_dirs+=("${edition_dir}")
+  staged_ids+=("${target_id}")
+  staged_urls+=("https://steamcommunity.com/sharedfiles/filedetails/?id=${target_id}")
+  staged_vdfs+=("${vdf_file}")
+  staged_file_counts+=("${file_count}")
+done
+
+printf '\nSteam Workshop update ready\n'
+printf '  App:         %s\n' "${app_id}"
+printf '  Description: %s\n' "$(${update_description} && printf 'update from description.txt' || printf 'unchanged')"
+for i in "${!staged_editions[@]}"; do
+  printf '  Edition %s:\n' "${staged_editions[$i]}"
+  printf '    Folder:    %s\n' "${staged_dirs[$i]}"
+  printf '    Item:      %s\n' "${staged_ids[$i]}"
+  printf '    URL:       %s\n' "${staged_urls[$i]}"
+  printf '    Files:     %s\n' "${staged_file_counts[$i]}"
+done
+if [[ -n "${notes}" ]]; then
+  printf '  Notes:\n%s\n' "${notes}"
+else
+  printf '  Notes:       (none)\n'
+fi
 
 if ${dry_run}; then
   printf '\nDry run only; nothing was uploaded.\n'
@@ -412,7 +506,7 @@ fi
 [[ -n "${steam_username}" ]] || fail "Steam account name is required"
 
 if ! ${assume_yes}; then
-  printf '\nThis will replace the content of Workshop item %s.\n' "${published_file_id}"
+  printf '\nThis will replace the content of Workshop item(s): %s\n' "${staged_ids[*]}"
   read -r -p 'Publish this update? [y/N] ' confirmation
   [[ "${confirmation}" == "y" || "${confirmation}" == "Y" ]] || fail "upload cancelled"
 fi
@@ -456,12 +550,18 @@ elif [[ -n "${steam_password}" ]]; then
   fi
 fi
 
+build_item_args=()
+for vdf_file in "${staged_vdfs[@]}"; do
+  build_item_args+=(+workshop_build_item "${vdf_file}")
+done
+
 steamcmd \
   "${login_args[@]}" \
-  +workshop_build_item "${vdf_file}" \
+  "${build_item_args[@]}" \
   +quit
 
-grep -Fq "\"publishedfileid\" \"${published_file_id}\"" "${vdf_file}" \
-  || fail "SteamCMD changed the Workshop item ID unexpectedly; inspect its output before retrying"
-
-printf '\nPublished Workshop update: %s\n' "${workshop_url}"
+for i in "${!staged_editions[@]}"; do
+  grep -Fq "\"publishedfileid\" \"${staged_ids[$i]}\"" "${staged_vdfs[$i]}" \
+    || fail "SteamCMD changed the Workshop item ID for edition ${staged_editions[$i]} unexpectedly; inspect its output before retrying"
+  printf '\nPublished %s edition Workshop update: %s\n' "${staged_editions[$i]}" "${staged_urls[$i]}"
+done
