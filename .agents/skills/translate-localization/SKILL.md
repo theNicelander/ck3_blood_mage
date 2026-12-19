@@ -37,7 +37,11 @@ Supported CK3 languages: `french`, `german`, `japanese`, `korean`, `polish`, `ru
    python3 scripts/sync_localization.py validate --lang <lang>
    python3 scripts/check_repo.py
    ```
-7. **Full-language parallel batching (`run_workflow`)**: for >5 files, partition untranslated files into disjoint ~150-300 key batches (~12-15 workers) and fan out via `run_workflow` (`parallel`, `workspace="inherit"`). Each worker reads this skill, writes its own scratch JSON, runs `sync_localization.py apply --lang <lang>`, and never runs `git`; parent validates (`status`, `validate`, `check_repo.py`) and commits once.
+7. **Full-language consistency-first batching (`run_workflow`)**: for >5 files, consistency is king; never fan out blindly before anchoring core terms:
+   - **Lock glossary first**: ensure recurring mod terms (`Minor/Major/Superior Lifeforce`, `Drain Memory`, `Blood Curse`, `House Covenant`, `health/coping/old-age traits`, `inscribe`) are locked in the Glossary or worker prompt before fanning out.
+   - **Anchor core UI files first** (single sequential batch): translate `bm_traits`, `bm_interactions`, `bm_decisions`, `bm_game_rules`, and `bm_modifiers` together so interaction/decision names match 1:1 with AI rules and modifiers.
+   - **Fan out remaining files in parallel**: partition the rest into disjoint ~150-300 key batches via `run_workflow` (`parallel`, `workspace="inherit"`), passing the locked glossary + core UI names; each worker applies its own scratch JSON and never runs `git`.
+   - **Run a duplicate-hash consistency audit** after all batches finish: group target strings by `#src:<8hex>` and inspect any English string that got >1 translation across files, unifying genuine drift before committing.
 
 ## Translation Rules
 
