@@ -55,37 +55,37 @@ Keep untranslated: `Blóðtrú`, `Ketsudo`, `Xuedao`, `Galdrastafir` (and Icelan
 
 | English | `french` | `german` | `japanese` | `korean` | `polish` | `russian` | `simp_chinese` | `spanish` |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `Blood` | - | - | - | - | - | - | - | - |
-| `Blood Acolyte` | - | - | - | - | - | - | - | - |
-| `Blood Mage` | - | - | - | - | - | - | - | - |
-| `Blood Archmage` | - | - | - | - | - | - | - | - |
-| `Blood Magic` | - | - | - | - | - | - | - | - |
-| `Blood Rune` | - | - | - | - | - | - | - | - |
-| `Blood Artifact` | - | - | - | - | - | - | - | - |
-| `Blood Shrine` | - | - | - | - | - | - | - | - |
-| `Blood Golem` | - | - | - | - | - | - | - | - |
-| `Blood Focus` | - | - | - | - | - | - | - | - |
-| `Blood Blessing` | - | - | - | - | - | - | - | - |
-| `Blood Hunt` | - | - | - | - | - | - | - | - |
-| `Blood Seeker` | - | - | - | - | - | - | - | - |
-| `Blood Pit Duel` | - | - | - | - | - | - | - | - |
-| `Blood Shaping` | - | - | - | - | - | - | - | - |
-| `Lifeforce` | - | - | - | - | - | - | - | - |
-| `Lifedrain` | - | - | - | - | - | - | - | - |
-| `Attunement` | - | - | - | - | - | - | - | - |
-| `Covenant` | - | - | - | - | - | - | - | - |
-| `Ancient` (discipline) | - | - | - | - | - | - | - | - |
-| `Wisdom` (discipline) | - | - | - | - | - | - | - | - |
-| `Fortune` (discipline) | - | - | - | - | - | - | - | - |
-| `Radiance` (discipline) | - | - | - | - | - | - | - | - |
-| `Cunning` (discipline) | - | - | - | - | - | - | - | - |
-| `Fury` (discipline) | - | - | - | - | - | - | - | - |
-| `Grant` | - | - | - | - | - | - | - | - |
-| `Drain` | - | - | - | - | - | - | - | - |
-| `Heal` | - | - | - | - | - | - | - | - |
-| `Convert to` | - | - | - | - | - | - | - | - |
-| `Upgrade` / `Gain` / `Master` | - | - | - | - | - | - | - | - |
-| `Back` | - | - | - | - | - | - | - | - |
+| `Blood` | - | - | - | - | - | - | - | `Sangre` |
+| `Blood Acolyte` | - | - | - | - | - | - | - | `Acólito de Sangre` |
+| `Blood Mage` | - | - | - | - | - | - | - | `Mago de Sangre` |
+| `Blood Archmage` | - | - | - | - | - | - | - | `Archimago de Sangre` |
+| `Blood Magic` | - | - | - | - | - | - | - | `Magia de Sangre` |
+| `Blood Rune` | - | - | - | - | - | - | - | `Runa de Sangre` |
+| `Blood Artifact` | - | - | - | - | - | - | - | `Artefacto de Sangre` |
+| `Blood Shrine` | - | - | - | - | - | - | - | `Santuario de Sangre` |
+| `Blood Golem` | - | - | - | - | - | - | - | `Gólem de Sangre` |
+| `Blood Focus` | - | - | - | - | - | - | - | `Enfoque de Sangre` |
+| `Blood Blessing` | - | - | - | - | - | - | - | `Bendición de Sangre` |
+| `Blood Hunt` | - | - | - | - | - | - | - | `Cacería de Sangre` |
+| `Blood Seeker` | - | - | - | - | - | - | - | `Buscador de Sangre` |
+| `Blood Pit Duel` | - | - | - | - | - | - | - | `Duelo en el Foso de Sangre` |
+| `Blood Shaping` | - | - | - | - | - | - | - | `Moldeado de Sangre` |
+| `Lifeforce` | - | - | - | - | - | - | - | `Fuerza vital` |
+| `Lifedrain` | - | - | - | - | - | - | - | `Drenaje vital` |
+| `Attunement` | - | - | - | - | - | - | - | `Sintonía` |
+| `Covenant` | - | - | - | - | - | - | - | `Pacto` |
+| `Ancient` (discipline) | - | - | - | - | - | - | - | `Ancestral` |
+| `Wisdom` (discipline) | - | - | - | - | - | - | - | `Sabiduría` |
+| `Fortune` (discipline) | - | - | - | - | - | - | - | `Fortuna` |
+| `Radiance` (discipline) | - | - | - | - | - | - | - | `Resplandor` |
+| `Cunning` (discipline) | - | - | - | - | - | - | - | `Astucia` |
+| `Fury` (discipline) | - | - | - | - | - | - | - | `Furia` |
+| `Grant` | - | - | - | - | - | - | - | `Otorgar` |
+| `Drain` | - | - | - | - | - | - | - | `Drenar` |
+| `Heal` | - | - | - | - | - | - | - | `Sanar` |
+| `Convert to` | - | - | - | - | - | - | - | `Convertir a` |
+| `Upgrade` / `Gain` / `Master` | - | - | - | - | - | - | - | `Mejorar` / `Obtener` / `Dominar` |
+| `Back` | - | - | - | - | - | - | - | `Volver` |
 
 ## Other Commands
 
