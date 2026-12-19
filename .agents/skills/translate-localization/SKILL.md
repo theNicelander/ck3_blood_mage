@@ -37,6 +37,7 @@ Supported CK3 languages: `french`, `german`, `japanese`, `korean`, `polish`, `ru
    python3 scripts/sync_localization.py validate --lang <lang>
    python3 scripts/check_repo.py
    ```
+7. **Full-language parallel batching (`run_workflow`)**: for >5 files, partition untranslated files into disjoint ~150-300 key batches (~12-15 workers) and fan out via `run_workflow` (`parallel`, `workspace="inherit"`). Each worker reads this skill, writes its own scratch JSON, runs `sync_localization.py apply --lang <lang>`, and never runs `git`; parent validates (`status`, `validate`, `check_repo.py`) and commits once.
 
 ## Translation Rules
 
