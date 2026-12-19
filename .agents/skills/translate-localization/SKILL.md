@@ -48,6 +48,10 @@ Supported CK3 languages: `french`, `german`, `japanese`, `korean`, `polish`, `ru
 - **Consistent terminology**: reuse the exact translations from the Glossary table below across batches and updates; keep proper nouns (`Blóðtrú`, `Ketsudo`, `Xuedao`, `Galdrastafir`, and Icelandic stave names like `Ægishjálmur`, `Vegvísir`) untranslated unless the user specifies otherwise.
 - **Orphans**: `apply` automatically removes orphan keys inside matched target files and logs `PRUNED <file>: <key>`. Orphan target files (no matching English file) are only reported as `ORPHAN FILE`.
 - **Line breaks**: keep `\n` escape counts aligned with English unless grammar requires adjustment (emits a non-blocking warning).
+- **Spanish CK3 tokens**:
+  - `[scope.GetHerHim]` renders clitic `lo`/`la` (not `él`/`ella`). `WRONG:` `en [recipient.GetHerHim]` (`en lo`/`en la`); `RIGHT:` enclitic/pre-verbal (`moldear[recipient.GetHerHim]`, `matar[recipient.GetHerHim]`).
+  - Character `*Possessive` tokens (`GetShortUINamePossessive`, `GetUINamePossessive`) omit `de` in Spanish (unlike deity `*GodNamePossessive`, which includes `de`/`del`), and `sync_localization.py` requires exact `[...]` parity. `WRONG:` `[recipient.GetShortUINamePossessive] pies`; `RIGHT:` `los pies de [recipient.GetShortUINamePossessive]`.
+  - Use `|lE` on mid-sentence concepts (`[piety|lE]`, `[culture|lE]`), `tú` in UI/tooltips, and first-person `yo`/`mi` in event `_desc`.
 
 ## Glossary
 
