@@ -23,7 +23,7 @@ Full 1.19 vs 1.20 vs 1.21 diff matrix: `docs-ai/architecture/blood-mage-version-
   `python3 scripts/build_editions.py` (or `--only 119` / `--only 121`)
 - Validate 1.19/1.20 output against **both** `scripts/vanilla_119_definitions.json` and `scripts/vanilla_120_definitions.json`:
   `python3 scripts/check_119_compat.py` (or `--build-tmp` for hermetic temp-dir verification; runs automatically in pre-commit hook `check-ck3-119-compat`).
-- Publish to Steam Workshop (hermetic temp build + 1.19 compat check + pushes `description.txt` by default; add `--dry-run` to inspect, `--no-update-description` to skip description):
+- Publish to Steam Workshop (builds sibling folder in top-level `mod/` dir + 1.19 compat check + pushes `description.txt` by default; add `--dry-run` to inspect, `--no-update-description` to skip description):
   `./scripts/publish-steam-workshop.sh --edition <119|121|both> [--notes-file RELEASE_NOTES.md] [--dry-run]`
 
 ## Declarative `compat_119` Rules

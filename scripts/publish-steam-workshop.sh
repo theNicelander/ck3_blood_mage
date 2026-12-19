@@ -4,6 +4,7 @@ set -euo pipefail
 
 readonly SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 readonly MOD_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
+readonly MOD_PARENT_DIR="$(cd "${MOD_DIR}/.." && pwd)"
 readonly DEFAULT_CK3_APP_ID="1158310"
 
 edition_arg=""
@@ -392,14 +393,15 @@ fi
 command -v python3 >/dev/null 2>&1 \
   || fail "python3 is required to build and validate editions"
 
-stage_root="$(mktemp -d "${TMPDIR:-/tmp}/ck3-workshop-stage.XXXXXX")"
+vdf_dir="$(mktemp -d "${TMPDIR:-/tmp}/ck3-workshop-vdf.XXXXXX")"
 
 cleanup() {
-  rm -rf "${stage_root}"
+  rm -rf "${vdf_dir}"
 }
 trap cleanup EXIT INT TERM
 
 staged_editions=()
+staged_dirs=()
 staged_ids=()
 staged_urls=()
 staged_vdfs=()
@@ -407,10 +409,10 @@ staged_file_counts=()
 escaped_notes="$(vdf_escape "${notes}")"
 
 for ed in "${editions[@]}"; do
-  printf 'Building %s edition into staging directory...\n' "${ed}"
-  python3 "${SCRIPT_DIR}/build_editions.py" --only "${ed}" --mod-dir "${stage_root}"
+  printf 'Building %s edition in %s...\n' "${ed}" "${MOD_PARENT_DIR}"
+  python3 "${SCRIPT_DIR}/build_editions.py" --only "${ed}"
 
-  edition_dir="${stage_root}/ck3_blood_mage_${ed}"
+  edition_dir="${MOD_PARENT_DIR}/ck3_blood_mage_${ed}"
   descriptor="${edition_dir}/descriptor.mod"
   [[ -d "${edition_dir}" ]] || fail "expected built folder not found: ${edition_dir}"
   [[ -f "${descriptor}" ]] || fail "descriptor.mod not found in ${edition_dir}"
@@ -452,10 +454,7 @@ for ed in "${editions[@]}"; do
     description_text="$(<"${edition_dir}/description.txt")"
   fi
 
-  # Exclude maintainer/storefront docs from the uploaded mod folder.
-  rm -f "${edition_dir}/README.md" "${edition_dir}/description.txt"
-
-  vdf_file="${stage_root}/workshop_${ed}.vdf"
+  vdf_file="${vdf_dir}/workshop_${ed}.vdf"
   escaped_contentfolder="$(vdf_escape "${edition_dir}")"
   {
     printf '"workshopitem"\n'
@@ -475,6 +474,7 @@ for ed in "${editions[@]}"; do
 
   file_count="$(find "${edition_dir}" -type f | wc -l | tr -d ' ')"
   staged_editions+=("${ed}")
+  staged_dirs+=("${edition_dir}")
   staged_ids+=("${target_id}")
   staged_urls+=("https://steamcommunity.com/sharedfiles/filedetails/?id=${target_id}")
   staged_vdfs+=("${vdf_file}")
@@ -486,6 +486,7 @@ printf '  App:         %s\n' "${app_id}"
 printf '  Description: %s\n' "$(${update_description} && printf 'update from description.txt' || printf 'unchanged')"
 for i in "${!staged_editions[@]}"; do
   printf '  Edition %s:\n' "${staged_editions[$i]}"
+  printf '    Folder:    %s\n' "${staged_dirs[$i]}"
   printf '    Item:      %s\n' "${staged_ids[$i]}"
   printf '    URL:       %s\n' "${staged_urls[$i]}"
   printf '    Files:     %s\n' "${staged_file_counts[$i]}"
