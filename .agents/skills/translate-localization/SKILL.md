@@ -51,41 +51,41 @@ Supported CK3 languages: `french`, `german`, `japanese`, `korean`, `polish`, `ru
 
 ## Glossary
 
-Keep untranslated: `Blóðtrú`, `Ketsudo`, `Xuedao`, `Galdrastafir` (and Icelandic stave names). Edit cells manually to lock in preferred terms for each language (`-` = not yet set).
+Keep untranslated: `Blóðtrú`, `Ketsudo`, `Xuedao`, `Galdrastafir` (and Icelandic stave names). Edit cells manually to lock in preferred terms for each language.
 
 | English | `spanish` | `simp_chinese` | `french` | `german` | `japanese` | `korean` | `polish` | `russian` |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `Blood` | `Sangre` | - | - | - | - | - | - | - |
-| `Blood Acolyte` | `Acólito de Sangre` | - | - | - | - | - | - | - |
-| `Blood Mage` | `Mago de Sangre` | - | - | - | - | - | - | - |
-| `Blood Archmage` | `Archimago de Sangre` | - | - | - | - | - | - | - |
-| `Blood Magic` | `Magia de Sangre` | - | - | - | - | - | - | - |
-| `Blood Rune` | `Runa de Sangre` | - | - | - | - | - | - | - |
-| `Blood Artifact` | `Artefacto de Sangre` | - | - | - | - | - | - | - |
-| `Blood Shrine` | `Santuario de Sangre` | - | - | - | - | - | - | - |
-| `Blood Golem` | `Gólem de Sangre` | - | - | - | - | - | - | - |
-| `Blood Focus` | `Enfoque de Sangre` | - | - | - | - | - | - | - |
-| `Blood Blessing` | `Bendición de Sangre` | - | - | - | - | - | - | - |
-| `Blood Hunt` | `Cacería de Sangre` | - | - | - | - | - | - | - |
-| `Blood Seeker` | `Buscador de Sangre` | - | - | - | - | - | - | - |
-| `Blood Pit Duel` | `Duelo en el Foso de Sangre` | - | - | - | - | - | - | - |
-| `Blood Shaping` | `Moldeado de Sangre` | - | - | - | - | - | - | - |
-| `Lifeforce` | `Fuerza vital` | - | - | - | - | - | - | - |
-| `Lifedrain` | `Drenaje vital` | - | - | - | - | - | - | - |
-| `Attunement` | `Sintonía` | - | - | - | - | - | - | - |
-| `Covenant` | `Pacto` | - | - | - | - | - | - | - |
-| `Ancient` (discipline) | `Ancestral` | - | - | - | - | - | - | - |
-| `Wisdom` (discipline) | `Sabiduría` | - | - | - | - | - | - | - |
-| `Fortune` (discipline) | `Fortuna` | - | - | - | - | - | - | - |
-| `Radiance` (discipline) | `Resplandor` | - | - | - | - | - | - | - |
-| `Cunning` (discipline) | `Astucia` | - | - | - | - | - | - | - |
-| `Fury` (discipline) | `Furia` | - | - | - | - | - | - | - |
-| `Grant` | `Otorgar` | - | - | - | - | - | - | - |
-| `Drain` | `Drenar` | - | - | - | - | - | - | - |
-| `Heal` | `Sanar` | - | - | - | - | - | - | - |
-| `Convert to` | `Convertir a` | - | - | - | - | - | - | - |
-| `Upgrade` / `Gain` / `Master` | `Mejorar` / `Obtener` / `Dominar` | - | - | - | - | - | - | - |
-| `Back` | `Volver` | - | - | - | - | - | - | - |
+| `Blood` | `Sangre` | `血` | `Sang` | `Blut` | `血` | `피` | `Krew` | `Кровь` |
+| `Blood Acolyte` | `Acólito de Sangre` | `血之侍僧` | `Acolyte de sang` | `Blutakolyth` | `血の侍祭` | `피의 시종` | `Akolita Krwi` | `Послушник Крови` |
+| `Blood Mage` | `Mago de Sangre` | `血法师` | `Mage de sang` | `Blutmagier` | `血魔術師` | `피의 마법사` | `Mag Krwi` | `Маг Крови` |
+| `Blood Archmage` | `Archimago de Sangre` | `血大法师` | `Archimage de sang` | `Bluterzmagier` | `血大魔術師` | `피의 대마법사` | `Arcymag Krwi` | `Архимаг Крови` |
+| `Blood Magic` | `Magia de Sangre` | `血魔法` | `Magie de sang` | `Blutmagie` | `血魔術` | `피의 마법` | `Magia Krwi` | `Магия Крови` |
+| `Blood Rune` | `Runa de Sangre` | `血符文` | `Rune de sang` | `Blutrune` | `血のルーン` | `피의 룬` | `Runa Krwi` | `Руна Крови` |
+| `Blood Artifact` | `Artefacto de Sangre` | `血宝物` | `Artéfact de sang` | `Blutartefakt` | `血の宝物` | `피의 유물` | `Artefakt Krwi` | `Артефакт Крови` |
+| `Blood Shrine` | `Santuario de Sangre` | `血神龛` | `Sanctuaire de sang` | `Blutschrein` | `血の祠` | `피의 성소` | `Kapliczka Krwi` | `Святилище Крови` |
+| `Blood Golem` | `Gólem de Sangre` | `血魔像` | `Golem de sang` | `Blutgolem` | `血のゴーレム` | `피의 골렘` | `Golem Krwi` | `Голем Крови` |
+| `Blood Focus` | `Enfoque de Sangre` | `血聚焦` | `Focaliseur de sang` | `Blutfokus` | `血の焦点` | `피의 집중체` | `Skupienie Krwi` | `Фокус Крови` |
+| `Blood Blessing` | `Bendición de Sangre` | `血之祝福` | `Bénédiction de sang` | `Blutsegen` | `血の祝福` | `피의 축복` | `Błogosławieństwo Krwi` | `Благословение Крови` |
+| `Blood Hunt` | `Cacería de Sangre` | `血猎` | `Chasse de sang` | `Blutjagd` | `血の狩り` | `피의 사냥` | `Polowanie Krwi` | `Охота Крови` |
+| `Blood Seeker` | `Buscador de Sangre` | `寻血者` | `Chercheur de sang` | `Blutsucher` | `血の探究者` | `피의 탐구자` | `Poszukiwacz Krwi` | `Искатель Крови` |
+| `Blood Pit Duel` | `Duelo en el Foso de Sangre` | `血坑决斗` | `Duel dans la fosse de sang` | `Blutgrubenduell` | `血の闘技場決闘` | `피의 구덩이 결투` | `Pojedynek w Jamie Krwi` | `Поединок в Яме Крови` |
+| `Blood Shaping` | `Moldeado de Sangre` | `血塑` | `Façonnage de sang` | `Blutformung` | `血の形成` | `피의 조형` | `Kształtowanie Krwi` | `Формовка Крови` |
+| `Lifeforce` | `Fuerza vital` | `生命力` | `Force vitale` | `Lebenskraft` | `生命力` | `생명력` | `Siła życiowa` | `Жизненная сила` |
+| `Lifedrain` | `Drenaje vital` | `生命汲取` | `Drain vital` | `Lebensentzug` | `生命吸収` | `생명 흡수` | `Wysysanie życia` | `Вытягивание жизни` |
+| `Attunement` | `Sintonía` | `共鸣` | `Syntonie` | `Einstimmung` | `同調` | `조율` | `Zestrojenie` | `Сонастройка` |
+| `Covenant` | `Pacto` | `契约` | `Pacte` | `Bund` | `盟約` | `서약` | `Przymierze` | `Завет` |
+| `Ancient` (discipline) | `Ancestral` | `远古` | `Ancien` | `Uralt` | `太古` | `고대` | `Pradawny` | `Древний` |
+| `Wisdom` (discipline) | `Sabiduría` | `智慧` | `Sagesse` | `Weisheit` | `叡智` | `지혜` | `Mądrość` | `Мудрость` |
+| `Fortune` (discipline) | `Fortuna` | `命运` | `Fortune` | `Glück` | `幸運` | `행운` | `Fortuna` | `Удача` |
+| `Radiance` (discipline) | `Resplandor` | `光辉` | `Éclat` | `Glanz` | `輝き` | `광휘` | `Blask` | `Сияние` |
+| `Cunning` (discipline) | `Astucia` | `诡诈` | `Ruse` | `List` | `狡猾` | `교활` | `Przebiegłość` | `Хитрость` |
+| `Fury` (discipline) | `Furia` | `狂怒` | `Fureur` | `Zorn` | `激怒` | `격노` | `Furia` | `Ярость` |
+| `Grant` | `Otorgar` | `赐予` | `Accorder` | `Gewähren` | `授ける` | `부여` | `Przyznaj` | `Даровать` |
+| `Drain` | `Drenar` | `汲取` | `Drainer` | `Entziehen` | `吸収する` | `흡수` | `Wyssij` | `Вытянуть` |
+| `Heal` | `Sanar` | `治疗` | `Guérir` | `Heilen` | `癒やす` | `치유` | `Ulecz` | `Исцелить` |
+| `Convert to` | `Convertir a` | `转为` | `Convertir en` | `Konvertieren zu` | `転じる` | `전환` | `Nawróć na` | `Обратить в` |
+| `Upgrade` / `Gain` / `Master` | `Mejorar` / `Obtener` / `Dominar` | `升级` / `获得` / `精通` | `Améliorer` / `Obtenir` / `Maîtriser` | `Verbessern` / `Erlangen` / `Meistern` | `強化` / `獲得` / `極める` | `강화` / `획득` / `숙달` | `Ulepsz` / `Zdobądź` / `Opanuj` | `Улучшить` / `Получить` / `Освоить` |
+| `Back` | `Volver` | `返回` | `Retour` | `Zurück` | `戻る` | `뒤로` | `Wstecz` | `Назад` |
 
 ## Other Commands
 
