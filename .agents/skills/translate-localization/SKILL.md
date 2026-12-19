@@ -28,7 +28,7 @@ Supported CK3 languages: `french`, `german`, `japanese`, `korean`, `polish`, `ru
      ]
      ```
    - Keep `is_passthrough: true` entries **identical** to English verbatim (the validator rejects altered pass-through values).
-5. **Apply** (validates all entries before writing, appends ` #src:<8hex>`, auto-prunes orphan keys, writes UTF-8 BOM + trailing newline):
+5. **Apply** after each batch (validates all entries before writing, appends ` #src:<8hex>`, auto-prunes orphan keys, mirrors English section comments/blank lines, writes UTF-8 BOM + trailing newline). Re-running `diff --limit 50` then automatically advances to the next untranslated batch:
    ```bash
    python3 scripts/sync_localization.py apply --lang <lang> --input <batch.json>
    ```
@@ -40,8 +40,9 @@ Supported CK3 languages: `french`, `german`, `japanese`, `korean`, `polish`, `ru
 
 ## Translation Rules
 
-- **Preserve CK3 tokens verbatim**: `$key$`, `@icon!`, `[scope.Method]` / `[concept|E]`, and balanced `#...` / `#!` formatting tags. `apply` and `validate` hard-fail on any mismatch.
-- **Forbidden characters**: never emit `\"`, smart quotes (`“”’`), or em-dashes (`U+2014`).
+- **Preserve CK3 tokens verbatim**: `$key$`, `@icon!`, `[scope.Method]` / `[concept|E]` (casing flags `|U`/`|L` may be adjusted for target-language grammar), and exact `#tag` / `#!` formatting/tooltip tags (e.g. `#EMP`, `#tooltip:<key>`). `apply` and `validate` hard-fail on any mismatch.
+- **Forbidden characters**: never emit unescaped `"`, `\"`, `\x27`, or em-dashes (`U+2014`). Target-language quotation marks (e.g. `«...»`, `„...“`, `“...”`) are allowed.
+- **Vanilla CK3 terms**: look up official translations for vanilla traits and concepts (`Wounded`, `Infirm`, `Pneumonic`, etc.) in `/Users/clarabotet/Library/Application Support/Steam/steamapps/common/Crusader Kings III/game/localization/<lang>/` rather than guessing.
 - **Voice & conciseness**: match `localization/AGENTS.md` - short, flavour-free mechanical UI labels (buttons, titles, game/AI rules, toasts); first-person `I/my` medieval prose in narrative event `_desc`.
 - **Consistent terminology**: reuse the exact translations from the Glossary table below across batches and updates; keep proper nouns (`Blóðtrú`, `Ketsudo`, `Xuedao`) untranslated unless the user specifies otherwise.
 - **Orphans**: `apply` automatically removes orphan keys inside matched target files and logs `PRUNED <file>: <key>`. Orphan target files (no matching English file) are only reported as `ORPHAN FILE`.

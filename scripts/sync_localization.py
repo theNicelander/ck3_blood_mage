@@ -46,12 +46,9 @@ LANG_HEADER_RE = re.compile(r"^l_([a-z_]+):\s*$")
 DOLLAR_TOKEN_RE = re.compile(r"\$[a-zA-Z0-9_.:+-]+\$")
 ICON_TOKEN_RE = re.compile(r"@[a-zA-Z0-9_]+!")
 BRACKET_TOKEN_RE = re.compile(r"\[[^\[\]]+\]")
-FORMAT_OPEN_RE = re.compile(
-    r"#(?:EMP|weak|bold|italic|P|N|V|high|low|warning|negative_value|positive_value|help|flavor|color_[a-z_]+|font:[a-zA-Z0-9_]+)(?=\s|$)",
-    re.IGNORECASE,
-)
+FORMAT_OPEN_RE = re.compile(r"#[a-zA-Z][a-zA-Z0-9_:;]*")
 FORMAT_CLOSE_RE = re.compile(r"#!")
-FORBIDDEN_CHARS_RE = re.compile(r'\\"|[\u201c\u201d\u2019\u2014]')
+FORBIDDEN_CHARS_RE = re.compile(r'\\"|\\x27|\u2014')
 
 
 @dataclass
@@ -158,6 +155,16 @@ def get_english_files(loc_root: Path, file_filter: str | None = None) -> list[Pa
     return files
 
 
+def normalize_bracket_token(token: str) -> str:
+    """Strip only case-formatting pipe flags (U/L/u/l) from a CK3 [...] token."""
+    inner = token[1:-1]
+    if "|" not in inner:
+        return token
+    expr, flags = inner.split("|", 1)
+    kept_flags = "".join(ch for ch in flags if ch not in "ULul")
+    return f"[{expr}|{kept_flags}]" if kept_flags else f"[{expr}]"
+
+
 def validate_translation(en_value: str, target_value: str) -> tuple[list[str], list[str]]:
     """
     Validate a translated value against its English source.
@@ -193,20 +200,20 @@ def validate_translation(en_value: str, target_value: str) -> tuple[list[str], l
             f"Mismatched @icon! refs: expected {dict(en_icons)}, got {dict(tg_icons)}"
         )
 
-    en_brackets = Counter(BRACKET_TOKEN_RE.findall(en_value))
-    tg_brackets = Counter(BRACKET_TOKEN_RE.findall(target_value))
+    en_brackets = Counter(normalize_bracket_token(t) for t in BRACKET_TOKEN_RE.findall(en_value))
+    tg_brackets = Counter(normalize_bracket_token(t) for t in BRACKET_TOKEN_RE.findall(target_value))
     if en_brackets != tg_brackets:
         errors.append(
             f"Mismatched [...] expressions: expected {dict(en_brackets)}, got {dict(tg_brackets)}"
         )
 
-    en_opens = len(FORMAT_OPEN_RE.findall(en_value))
-    tg_opens = len(FORMAT_OPEN_RE.findall(target_value))
+    en_opens = Counter(FORMAT_OPEN_RE.findall(en_value))
+    tg_opens = Counter(FORMAT_OPEN_RE.findall(target_value))
     en_closes = len(FORMAT_CLOSE_RE.findall(en_value))
     tg_closes = len(FORMAT_CLOSE_RE.findall(target_value))
     if en_opens != tg_opens or en_closes != tg_closes:
         errors.append(
-            f"Mismatched formatting tags: expected {en_opens} open / {en_closes} '#!', got {tg_opens} open / {tg_closes} '#!'"
+            f"Mismatched formatting tags: expected {dict(en_opens)} / {en_closes} '#!', got {dict(tg_opens)} / {tg_closes} '#!'"
         )
 
     en_nl = en_value.count(r"\n")
@@ -463,20 +470,43 @@ def cmd_apply(args: argparse.Namespace) -> int:
         if not updates and not file_pruned:
             continue
 
-        # Rebuild target file in English key order, preserving already-translated keys.
-        out_lines = [f"l_{args.lang}:"]
-        for en_e in en_entries:
+        # Rebuild target file mirroring English layout (comments & blank lines),
+        # preserving already-translated keys and updating supplied keys.
+        en_raw_lines = en_path.read_bytes().decode("utf-8-sig").splitlines()
+        out_lines: list[str] = []
+        header_written = False
+        for raw_line in en_raw_lines:
+            s = raw_line.strip()
+            if not s:
+                if out_lines and out_lines[-1] != "":
+                    out_lines.append("")
+                continue
+            if s.startswith("#"):
+                out_lines.append(raw_line)
+                continue
+            if LANG_HEADER_RE.match(s) and not header_written:
+                out_lines.append(f"l_{args.lang}:")
+                header_written = True
+                continue
+            m = KEY_LINE_RE.match(raw_line)
+            if not m:
+                continue
+            key = m.group("key")
+            en_e = en_map[key]
             en_hash = compute_hash(en_e.value)
             indent = en_e.indent if en_e.indent else "  "
-            if en_e.key in updates:
-                out_lines.append(build_key_line(indent, en_e.key, en_e.version, updates[en_e.key], en_hash))
+            if key in updates:
+                out_lines.append(build_key_line(indent, key, en_e.version, updates[key], en_hash))
                 updated_count += 1
-            elif en_e.key in existing_tg:
-                te = existing_tg[en_e.key]
+            elif key in existing_tg:
+                te = existing_tg[key]
                 if te.src_hash is not None:
-                    out_lines.append(build_key_line(indent, te.key, te.version, te.value, te.src_hash))
+                    out_lines.append(build_key_line(indent, te.key, en_e.version, te.value, te.src_hash))
                 else:
-                    out_lines.append(f'{indent}{te.key}:{te.version} "{te.value}"')
+                    out_lines.append(f'{indent}{te.key}:{en_e.version} "{te.value}"')
+
+        if not header_written:
+            out_lines.insert(0, f"l_{args.lang}:")
 
         write_loc_file(tg_path, out_lines)
         files_written += 1
