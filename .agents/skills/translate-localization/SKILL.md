@@ -53,39 +53,39 @@ Supported CK3 languages: `french`, `german`, `japanese`, `korean`, `polish`, `ru
 
 Keep untranslated: `Blóðtrú`, `Ketsudo`, `Xuedao`, `Galdrastafir` (and Icelandic stave names). Edit cells manually to lock in preferred terms for each language (`-` = not yet set).
 
-| English | `french` | `german` | `japanese` | `korean` | `polish` | `russian` | `simp_chinese` | `spanish` |
+| English | `spanish` | `simp_chinese` | `french` | `german` | `japanese` | `korean` | `polish` | `russian` |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `Blood` | - | - | - | - | - | - | - | `Sangre` |
-| `Blood Acolyte` | - | - | - | - | - | - | - | `Acólito de Sangre` |
-| `Blood Mage` | - | - | - | - | - | - | - | `Mago de Sangre` |
-| `Blood Archmage` | - | - | - | - | - | - | - | `Archimago de Sangre` |
-| `Blood Magic` | - | - | - | - | - | - | - | `Magia de Sangre` |
-| `Blood Rune` | - | - | - | - | - | - | - | `Runa de Sangre` |
-| `Blood Artifact` | - | - | - | - | - | - | - | `Artefacto de Sangre` |
-| `Blood Shrine` | - | - | - | - | - | - | - | `Santuario de Sangre` |
-| `Blood Golem` | - | - | - | - | - | - | - | `Gólem de Sangre` |
-| `Blood Focus` | - | - | - | - | - | - | - | `Enfoque de Sangre` |
-| `Blood Blessing` | - | - | - | - | - | - | - | `Bendición de Sangre` |
-| `Blood Hunt` | - | - | - | - | - | - | - | `Cacería de Sangre` |
-| `Blood Seeker` | - | - | - | - | - | - | - | `Buscador de Sangre` |
-| `Blood Pit Duel` | - | - | - | - | - | - | - | `Duelo en el Foso de Sangre` |
-| `Blood Shaping` | - | - | - | - | - | - | - | `Moldeado de Sangre` |
-| `Lifeforce` | - | - | - | - | - | - | - | `Fuerza vital` |
-| `Lifedrain` | - | - | - | - | - | - | - | `Drenaje vital` |
-| `Attunement` | - | - | - | - | - | - | - | `Sintonía` |
-| `Covenant` | - | - | - | - | - | - | - | `Pacto` |
-| `Ancient` (discipline) | - | - | - | - | - | - | - | `Ancestral` |
-| `Wisdom` (discipline) | - | - | - | - | - | - | - | `Sabiduría` |
-| `Fortune` (discipline) | - | - | - | - | - | - | - | `Fortuna` |
-| `Radiance` (discipline) | - | - | - | - | - | - | - | `Resplandor` |
-| `Cunning` (discipline) | - | - | - | - | - | - | - | `Astucia` |
-| `Fury` (discipline) | - | - | - | - | - | - | - | `Furia` |
-| `Grant` | - | - | - | - | - | - | - | `Otorgar` |
-| `Drain` | - | - | - | - | - | - | - | `Drenar` |
-| `Heal` | - | - | - | - | - | - | - | `Sanar` |
-| `Convert to` | - | - | - | - | - | - | - | `Convertir a` |
-| `Upgrade` / `Gain` / `Master` | - | - | - | - | - | - | - | `Mejorar` / `Obtener` / `Dominar` |
-| `Back` | - | - | - | - | - | - | - | `Volver` |
+| `Blood` | `Sangre` | - | - | - | - | - | - | - |
+| `Blood Acolyte` | `Acólito de Sangre` | - | - | - | - | - | - | - |
+| `Blood Mage` | `Mago de Sangre` | - | - | - | - | - | - | - |
+| `Blood Archmage` | `Archimago de Sangre` | - | - | - | - | - | - | - |
+| `Blood Magic` | `Magia de Sangre` | - | - | - | - | - | - | - |
+| `Blood Rune` | `Runa de Sangre` | - | - | - | - | - | - | - |
+| `Blood Artifact` | `Artefacto de Sangre` | - | - | - | - | - | - | - |
+| `Blood Shrine` | `Santuario de Sangre` | - | - | - | - | - | - | - |
+| `Blood Golem` | `Gólem de Sangre` | - | - | - | - | - | - | - |
+| `Blood Focus` | `Enfoque de Sangre` | - | - | - | - | - | - | - |
+| `Blood Blessing` | `Bendición de Sangre` | - | - | - | - | - | - | - |
+| `Blood Hunt` | `Cacería de Sangre` | - | - | - | - | - | - | - |
+| `Blood Seeker` | `Buscador de Sangre` | - | - | - | - | - | - | - |
+| `Blood Pit Duel` | `Duelo en el Foso de Sangre` | - | - | - | - | - | - | - |
+| `Blood Shaping` | `Moldeado de Sangre` | - | - | - | - | - | - | - |
+| `Lifeforce` | `Fuerza vital` | - | - | - | - | - | - | - |
+| `Lifedrain` | `Drenaje vital` | - | - | - | - | - | - | - |
+| `Attunement` | `Sintonía` | - | - | - | - | - | - | - |
+| `Covenant` | `Pacto` | - | - | - | - | - | - | - |
+| `Ancient` (discipline) | `Ancestral` | - | - | - | - | - | - | - |
+| `Wisdom` (discipline) | `Sabiduría` | - | - | - | - | - | - | - |
+| `Fortune` (discipline) | `Fortuna` | - | - | - | - | - | - | - |
+| `Radiance` (discipline) | `Resplandor` | - | - | - | - | - | - | - |
+| `Cunning` (discipline) | `Astucia` | - | - | - | - | - | - | - |
+| `Fury` (discipline) | `Furia` | - | - | - | - | - | - | - |
+| `Grant` | `Otorgar` | - | - | - | - | - | - | - |
+| `Drain` | `Drenar` | - | - | - | - | - | - | - |
+| `Heal` | `Sanar` | - | - | - | - | - | - | - |
+| `Convert to` | `Convertir a` | - | - | - | - | - | - | - |
+| `Upgrade` / `Gain` / `Master` | `Mejorar` / `Obtener` / `Dominar` | - | - | - | - | - | - | - |
+| `Back` | `Volver` | - | - | - | - | - | - | - |
 
 ## Other Commands
 
