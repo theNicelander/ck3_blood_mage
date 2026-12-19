@@ -44,25 +44,47 @@ Supported CK3 languages: `french`, `german`, `japanese`, `korean`, `polish`, `ru
 - **Forbidden characters**: never emit unescaped `"`, `\"`, `\x27`, or em-dashes (`U+2014`). Target-language quotation marks (e.g. `«...»`, `„...“`, `“...”`) are allowed.
 - **Vanilla CK3 terms**: look up official translations for vanilla traits and concepts (`Wounded`, `Infirm`, `Pneumonic`, etc.) in `/Users/clarabotet/Library/Application Support/Steam/steamapps/common/Crusader Kings III/game/localization/<lang>/` rather than guessing.
 - **Voice & conciseness**: match `localization/AGENTS.md` - short, flavour-free mechanical UI labels (buttons, titles, game/AI rules, toasts); first-person `I/my` medieval prose in narrative event `_desc`.
-- **Consistent terminology**: reuse the exact translations from the Glossary table below across batches and updates; keep proper nouns (`Blóðtrú`, `Ketsudo`, `Xuedao`) untranslated unless the user specifies otherwise.
+- **Core `"Blood"` branding rule**: always translate `Blood` literally as the plain word for blood in the target language (`Sangre`, `Blut`, `Sang`, `Кровь`, `血`, `피`, `Krew`, etc.). Never use target-language equivalents of *crimson / scarlet / sanguine / ichor / hemomancy*, and never replace `Lifeforce` with *vitality / life essence*.
+- **Consistent terminology**: reuse the exact translations from the Glossary table below across batches and updates; keep proper nouns (`Blóðtrú`, `Ketsudo`, `Xuedao`, `Galdrastafir`, and Icelandic stave names like `Ægishjálmur`, `Vegvísir`) untranslated unless the user specifies otherwise.
 - **Orphans**: `apply` automatically removes orphan keys inside matched target files and logs `PRUNED <file>: <key>`. Orphan target files (no matching English file) are only reported as `ORPHAN FILE`.
 - **Line breaks**: keep `\n` escape counts aligned with English unless grammar requires adjustment (emits a non-blocking warning).
 
 ## Glossary
 
-Keep untranslated: `Blóðtrú`, `Ketsudo`, `Xuedao`. Edit cells manually to lock in preferred terms for each language (`-` = not yet set).
+Keep untranslated: `Blóðtrú`, `Ketsudo`, `Xuedao`, `Galdrastafir` (and Icelandic stave names). Edit cells manually to lock in preferred terms for each language (`-` = not yet set).
 
 | English | `french` | `german` | `japanese` | `korean` | `polish` | `russian` | `simp_chinese` | `spanish` |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `Blood Mage` | - | - | - | - | - | - | - | - |
+| `Blood` | - | - | - | - | - | - | - | - |
 | `Blood Acolyte` | - | - | - | - | - | - | - | - |
+| `Blood Mage` | - | - | - | - | - | - | - | - |
+| `Blood Archmage` | - | - | - | - | - | - | - | - |
 | `Blood Magic` | - | - | - | - | - | - | - | - |
+| `Blood Rune` | - | - | - | - | - | - | - | - |
+| `Blood Artifact` | - | - | - | - | - | - | - | - |
+| `Blood Shrine` | - | - | - | - | - | - | - | - |
+| `Blood Golem` | - | - | - | - | - | - | - | - |
+| `Blood Focus` | - | - | - | - | - | - | - | - |
+| `Blood Blessing` | - | - | - | - | - | - | - | - |
+| `Blood Hunt` | - | - | - | - | - | - | - | - |
+| `Blood Seeker` | - | - | - | - | - | - | - | - |
+| `Blood Pit Duel` | - | - | - | - | - | - | - | - |
+| `Blood Shaping` | - | - | - | - | - | - | - | - |
 | `Lifeforce` | - | - | - | - | - | - | - | - |
 | `Lifedrain` | - | - | - | - | - | - | - | - |
+| `Attunement` | - | - | - | - | - | - | - | - |
+| `Covenant` | - | - | - | - | - | - | - | - |
+| `Ancient` (discipline) | - | - | - | - | - | - | - | - |
+| `Wisdom` (discipline) | - | - | - | - | - | - | - | - |
+| `Fortune` (discipline) | - | - | - | - | - | - | - | - |
+| `Radiance` (discipline) | - | - | - | - | - | - | - | - |
+| `Cunning` (discipline) | - | - | - | - | - | - | - | - |
+| `Fury` (discipline) | - | - | - | - | - | - | - | - |
 | `Grant` | - | - | - | - | - | - | - | - |
 | `Drain` | - | - | - | - | - | - | - | - |
 | `Heal` | - | - | - | - | - | - | - | - |
 | `Convert to` | - | - | - | - | - | - | - | - |
+| `Upgrade` / `Gain` / `Master` | - | - | - | - | - | - | - | - |
 | `Back` | - | - | - | - | - | - | - | - |
 
 ## Other Commands
