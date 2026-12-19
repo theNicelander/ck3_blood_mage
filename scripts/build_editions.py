@@ -3,7 +3,7 @@
 
 Generates both editions side-by-side next to the git repo in the CK3 mod dir:
   - ck3_blood_mage_119/ + ck3_blood_mage_119.mod  ("[1.19/1.20] Blood Mages [Nicelander]", supported_version="1.*", remote_file_id=3470491478)
-  - ck3_blood_mage_121/ + ck3_blood_mage_121.mod  ("[1.21] Blood Mages [Nicelander]", supported_version="1.21.*", placeholder remote_file_id)
+  - ck3_blood_mage_121/ + ck3_blood_mage_121.mod  ("[1.21] Blood Mages [Nicelander]", supported_version="1.21.*", remote_file_id=3859145568)
 
 All 1.19 modifier renames/removals are driven declaratively from the `compat_119`
 field in scripts/modifiers_{character,county,domicile}_allowlist.json, and non-modifier
@@ -34,7 +34,7 @@ from sync_description import markdown_to_steam_bbcode
 # Workshop configuration (update WORKSHOP_ID_121 once the 1.21 item is created)
 # =============================================================================
 WORKSHOP_ID_119 = "3470491478"
-WORKSHOP_ID_121 = ""  # Placeholder: set to the new Steam Workshop ID once created.
+WORKSHOP_ID_121 = "3859145568"
 
 WORKSHOP_URL_BASE = "https://steamcommunity.com/sharedfiles/filedetails/?id="
 URL_119 = f"{WORKSHOP_URL_BASE}{WORKSHOP_ID_119}"
