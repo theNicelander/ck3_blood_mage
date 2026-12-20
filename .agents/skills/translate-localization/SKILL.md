@@ -95,12 +95,12 @@ Keep untranslated: `Blóðtrú`, `Ketsudo`, `Xuedao`, `Galdrastafir` (and Icelan
 | `Convert to` | `Convertir a` | `转为` | `Convertir en` | `Konvertieren zu` | `転じる` | `전환` | `Nawróć na` | `Обратить в` |
 | `Upgrade` / `Gain` / `Master` | `Mejorar` / `Obtener` / `Dominar` | `升级` / `获得` / `精通` | `Améliorer` / `Obtenir` / `Maîtriser` | `Verbessern` / `Erlangen` / `Meistern` | `強化` / `獲得` / `極める` | `강화` / `획득` / `숙달` | `Ulepsz` / `Zdobądź` / `Opanuj` | `Улучшить` / `Получить` / `Освоить` |
 | `Back` | `Volver` | `返回` | `Retour` | `Zurück` | `戻る` | `뒤로` | `Wstecz` | `Назад` |
-| `Minor / Major / Superior Lifeforce` | `Fuerza vital menor / mayor / superior` | - | - | - | - | - | - | - |
-| `Drain Memory` | `Drenar recuerdos` | - | - | - | - | - | - | - |
-| `Blood Curse` | `Maldición de Sangre` | - | - | - | - | - | - | - |
-| `House Covenant` | `Pacto de Casa` | - | - | - | - | - | - | - |
-| `Covenant of the Ancient` | `Pacto Ancestral` | - | - | - | - | - | - | - |
-| `Ancient / Wise / Fortunate / Radiant / Cunning / Furious Blood` | `Sangre ancestral / sabia / afortunada / radiante / astuta / furiosa` | - | - | - | - | - | - | - |
+| `Minor / Major / Superior Lifeforce` | `Fuerza vital menor / mayor / superior` | `微弱 / 强效 / 卓越生命力` | - | - | - | - | - | - |
+| `Drain Memory` | `Drenar recuerdos` | `汲取记忆` | - | - | - | - | - | - |
+| `Blood Curse` | `Maldición de Sangre` | `血之诅咒` | - | - | - | - | - | - |
+| `House Covenant` | `Pacto de Casa` | `家族契约` | - | - | - | - | - | - |
+| `Covenant of the Ancient` | `Pacto Ancestral` | `远古契约` | - | - | - | - | - | - |
+| `Ancient / Wise / Fortunate / Radiant / Cunning / Furious Blood` | `Sangre ancestral / sabia / afortunada / radiante / astuta / furiosa` | `远古 / 智慧 / 命运 / 光辉 / 诡诈 / 狂怒之血` | - | - | - | - | - | - |
 
 ## Other Commands
 

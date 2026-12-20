@@ -1,0 +1,32 @@
+﻿l_simp_chinese:
+ bm_buy_captives_decision:0 "寻找人口牙人" #src:f2ae99b4
+ bm_buy_captives_decision_desc:0 "暗巷账册与码头酒馆里消息传得飞快。只要出价合适，口风严密的牙人便会把欠债者、流亡者与落败武夫径直送进你的地牢。" #src:1a91908b
+ bm_buy_captives_decision_tooltip:0 "查验1至3名待售的随机俘虏" #src:eb10e3c6
+ bm_buy_captives_decision_confirm:0 "会见牙人" #src:985beeed
+ bm_buy_captives_decision_effect_tooltip:0 "牙人会带来1至3名随机俘虏（[stewardship|E]越高则数量越多）。" #src:4a241510
+ bm_buy_captives_cooldown_tt:0 "近期未曾会见过人口牙人" #src:7cd4a5ab
+
+ bm_buy_captives_toast_title:0 "已购入俘虏" #src:79525cc8
+ bm_buy_captives_haggle_success_toast:0 "折价购入俘虏" #src:d5d1ac18
+ bm_buy_captives_haggle_fail_toast:0 "讨价失败：溢价成交" #src:32a54994
+ bm_buy_captives_haggle_refused_toast:0 "牙人撤回俘虏" #src:f107702c
+
+ bm_buy_captives.0002.t:0 "人口牙人" #src:906be778
+ bm_buy_captives.0002.desc:0 "一名兜帽遮面的牙人把人犯带进僻静的地窖，提灯照出铁镣冷光。不问姓名，不问来历。我可以逐个打量这些俘虏、讨价还价、全数买下，或是转身离去。" #src:92c1219b
+ bm_buy_captives.0002.desc_empty:0 "地窖空空荡荡，最后几副铁镣也已从地上收走。牙人合上账册，等着我离开。" #src:ce628dde
+ bm_buy_captives.0002.a:0 "查验[captive_1.GetFirstNameNoTooltip]" #src:7b59fa72
+ bm_buy_captives.0002.b:0 "查验[captive_2.GetFirstNameNoTooltip]" #src:6ffffff0
+ bm_buy_captives.0002.c:0 "查验[captive_3.GetFirstNameNoTooltip]" #src:fd9fa704
+ bm_buy_captives.0002.d:0 "全部买下" #src:f11b0f56
+ bm_buy_captives.0002.e:0 "返回" #src:76900f1b
+
+ bm_buy_captives.0003.t:0 "议价：[selected_captive.GetFirstNameNoTooltip]" #src:98ea874d
+ bm_buy_captives.0003.desc:0 "牙人侧身让开，方便我打量[selected_captive.GetTitledFirstName]。要价[selected_captive.MakeScope.ScriptValue('bm_captive_price_value')|0]@gold_icon!。照价付款，或是试试能不能把价压下来。" #src:984c7498
+ bm_buy_captives.0003.a:0 "买下（[selected_captive.MakeScope.ScriptValue('bm_captive_price_value')|0]@gold_icon!）" #src:e4c2b9d8
+ bm_buy_captives.0003.b:0 "讨价还价" #src:92491b89
+ bm_buy_captives.0003.c:0 "返回" #src:76900f1b
+
+ bm_buy_captives_haggle_success_tt:0 "你成功压价！以折扣价买下[selected_captive.GetFirstNameNoTooltip]（[selected_captive.MakeScope.ScriptValue('bm_captive_discounted_price_value')|0]@gold_icon!）" #src:32125274
+ bm_buy_captives_haggle_fail_tt:0 "牙人技高一筹……以更高价格买下[selected_captive.GetFirstNameNoTooltip]（[selected_captive.MakeScope.ScriptValue('bm_captive_markup_price_value')|0]@gold_icon!）" #src:31bdcbcc
+ bm_buy_captives_haggle_refused_tt:0 "牙人拂袖而去……[selected_captive.GetFirstNameNoTooltip]已撤出交易" #src:d47a7a52
+ bm_buy_captives_haggle_refused_effect_tt:0 "[selected_captive.GetTitledFirstName]不再可供购买" #src:72792384

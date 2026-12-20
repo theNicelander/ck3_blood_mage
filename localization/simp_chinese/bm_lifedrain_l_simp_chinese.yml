@@ -1,0 +1,29 @@
+﻿l_simp_chinese:
+  # Lifedrain courtier (minor)
+  lifedrain_courtier_event_interaction: "微弱生命汲取" #src:d1722fa9
+  lifedrain_courtier_event_interaction.recipient.notification.tt: "你启动血魔法仪式以部分汲取[recipient.GetShortUINameNoTooltip]的生命力，若不够谨慎可能会在过程中使其受伤" #src:dd802e9a
+  bm_lifedrain_courtier.001.title: "微弱生命汲取" #src:d1722fa9
+  bm_lifedrain_courtier.001.desc: "我的廷臣站在屋子另一头，浑然不觉。划开一道小口，行完简短仪式，不等对方察觉，生命力便已落入我手。" #src:60b8330e
+  bm_lifedrain_courtier.001.a: "汲取微弱生命力" #src:c80d4bf8
+  bm_lifedrain_courtier.001.a.success_desc: "你汲取了[recipient.GetShortUINameNoTooltip]的一部分生命力" #src:189ba89a
+  bm_lifedrain_courtier.001.a.fail_desc: "你汲取了[recipient.GetShortUINameNoTooltip]的一部分生命力，但使其受伤" #src:6ace4433
+  bm_lifedrain_courtier.001.a.critical_fail_desc: "仪式失控，你与[recipient.GetShortUINameNoTooltip]皆受了伤" #src:7e5b2906
+
+  # lifedrain prisoner (major)
+  lifedrain_prisoner_event_interaction: "强效生命汲取" #src:e6888ec8
+  lifedrain_prisoner_event_interaction.recipient.notification.tt: "你将使用血魔法汲取[recipient.GetShortUINameNoTooltip]，并在过程中将其杀死" #src:b4c75596
+  lifedrain_prisoner_interaction: "强效生命汲取" #src:e6888ec8
+  lifedrain_prisoner_interaction_desc: "彻底汲取[recipient.GetShortUINameNoTooltip]的生命力" #src:f69966a3
+  lifedrain_prisoner_interaction.recipient.notification.tt: "[recipient.GetShortUINameNoTooltip]的生命力将被汲取并归你所有" #src:bbc17a0b
+
+  # Trait drain
+  trait_drain_prisoner_event_interaction: "汲取正面特质" #src:5724a373
+  generic_drain_prisoner_trait_interaction_desc: "你将尝试汲取[recipient.GetShortUINameNoTooltip]的非凡特质化为己有，并在过程中将其杀死" #src:d05194d8
+  generic_drain_prisoner_trait_interaction.recipient.notification.tt: "[recipient.GetShortUINameNoTooltip]的非凡特质将被汲取" #src:eb09b10d
+
+  intellect_drain_prisoner_interaction: "汲取智力特质" #src:4900dada
+  physique_drain_prisoner_interaction: "汲取体格特质" #src:76dc5640
+  beauty_drain_prisoner_interaction: "汲取容貌特质" #src:916b985f
+  fertility_drain_prisoner_interaction: "汲取生育特质" #src:f45cc0e5
+  giant_drain_prisoner_interaction: "汲取巨人特质" #src:7629761a
+  pure_blooded_drain_prisoner_interaction: "汲取纯血特质" #src:fab50608
