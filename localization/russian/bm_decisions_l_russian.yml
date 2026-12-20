@@ -1,105 +1,102 @@
 ﻿l_russian:
   # Decision group type
-  decision_group_type_bm_decision_group: "Решения мага крови"
-  convert_to_blood_magic_from_witch.tooltip: "Стать магом крови"
+  decision_group_type_bm_decision_group: "Решения мага крови" #src:086021a7
+  convert_to_blood_magic_from_witch.tooltip: "Стать магом крови" #src:5393669b
 
   # Convert to blood magic from witch
-  convert_to_blood_magic_from_witch: "@bm_ancient_discipline_icon! Стать магом крови"
-  convert_to_blood_magic_from_witch_desc: "Отриньте примитивные пути колдунов и станьте магом крови!"
-  convert_to_blood_magic_from_witch_confirm: "Стать магом крови"
-  convert_to_blood_magic_from_witch_tooltip: "Стать магом крови"
+  convert_to_blood_magic_from_witch: "@bm_ancient_discipline_icon! Стать магом крови" #src:5b953c30
+  convert_to_blood_magic_from_witch_desc: "Отриньте примитивные пути колдунов и станьте магом крови!" #src:f1504499
+  convert_to_blood_magic_from_witch_confirm: "Стать магом крови" #src:5393669b
+  convert_to_blood_magic_from_witch_tooltip: "Стать магом крови" #src:5393669b
 
   # Convert to the blood cultist faith
-  become_blood_cultist_decision: "Принять веру крови"
-  become_blood_cultist_decision_confirm: "Принять веру"
-  become_blood_cultist_decision_tooltip: "Отречься от текущей конфессии и принять веру магов крови."
-  become_blood_cultist_decision_desc: "Шёпот стал слишком настойчивым, чтобы его игнорировать. Рассказы о бессмертии, о силе, черпаемой из самой сущности жизни. Старые верования  -  лишь пустые оболочки в сравнении с осязаемым могуществом культа крови. Его священные тексты говорят о возвышении через жертву, о подчинении законов природы через управление багровой валютой жизни. Возможно, пора оставить пустые обещания древних богов и принять живую истину, текущую в каждом существе."
-  become_blood_cultist_decision_effect_tooltip: "Выбрать Блодтру, Кэцудо или Сюэдао."
+  become_blood_cultist_decision: "Принять веру крови" #src:43667dbb
+  become_blood_cultist_decision_confirm: "Принять веру" #src:a5f43042
+  become_blood_cultist_decision_tooltip: "Отречься от текущей конфессии и принять веру магов крови." #src:4da84123
+  become_blood_cultist_decision_desc: "Шёпот стал слишком настойчивым, чтобы его игнорировать. Рассказы о бессмертии, о силе, черпаемой из самой сущности жизни. Старые верования  -  лишь пустые оболочки в сравнении с осязаемым могуществом культа крови. Его священные тексты говорят о возвышении через жертву, о подчинении законов природы через власть над кровью. Возможно, пора оставить пустые обещания древних богов и принять живую истину, текущую в каждом существе." #src:24e77dbb
+  become_blood_cultist_decision_effect_tooltip: "Выбрать Блодтру, Кэцудо или Сюэдао." #src:101fcf5b
 
   # Repair pre-reformation head of faith
-  bm_repair_blodtru_reformation_decision: "Восстановить возможность реформации Блодтру"
-  bm_repair_blodtru_reformation_decision_confirm: "Исправить реформирование"
-  bm_repair_blodtru_reformation_decision_tooltip: "Отделить преждевременно созданную должность светского главы веры от Блодтру, чтобы конфессию можно было реформировать; титул и держава его обладателя сохранятся"
-  bm_repair_blodtru_reformation_decision_desc: "У Блодтру появился светский глава веры ещё до формального упорядочения обрядов. Эта преждевременная должность теперь препятствует реформации. Отделение должности от конфессии восстановит традицию без главы до выбора должного религиозного устройства при реформации, сохранив титул и державу его обладателя."
+  bm_repair_blodtru_reformation_decision: "Восстановить возможность реформации Блодтру" #src:0682a96c
+  bm_repair_blodtru_reformation_decision_confirm: "Исправить реформирование" #src:c5f11734
+  bm_repair_blodtru_reformation_decision_tooltip: "Отделить преждевременно созданную должность светского главы веры от Блодтру, чтобы конфессию можно было реформировать; титул и держава его обладателя сохранятся" #src:54ec63da
+  bm_repair_blodtru_reformation_decision_desc: "У Блодтру появился светский глава веры ещё до формального упорядочения обрядов. Эта преждевременная должность теперь препятствует реформации. Отделение должности от конфессии восстановит традицию без главы до выбора должного религиозного устройства при реформации, сохранив титул и державу его обладателя." #src:075d6587
 
   # Become a blood mage
-  bm_self_initiation_decision: "Самопосвящение"
-  bm_self_initiation_decision_confirm: "Попытаться пройти посвящение"
-  bm_self_initiation_decision_desc: "Книги и свитки дают лишь обрывочные подсказки, но у меня нет ни наставника, ни подопытного. Единственный путь вперёд  -  самый опасный: провести ритуал посвящения на себе. Я стану и хирургом, и [Select_CString(ROOT.Char.IsFemale, 'пациенткой', 'пациентом')], и [Select_CString(ROOT.Char.IsFemale, 'чародейкой', 'чародеем')], и жертвой.\n\nМоя кровь станет средством, а разум  -  полем битвы, где мне предстоит покорить необузданную силу. Здесь нет догм, лишь опасное знание и сила моей воли. Успех даст мне власть над самой сущностью жизни. Неудача потребует платы разумом и телом."
-  bm_self_initiation_decision_tooltip: "Провести рискованный ритуал самопосвящения, чтобы стать магом крови."
+  bm_self_initiation_decision: "Самопосвящение" #src:fda66ee6
+  bm_self_initiation_decision_confirm: "Попытаться пройти посвящение" #src:7de36a79
+  bm_self_initiation_decision_desc: "Книги и свитки дают лишь обрывочные подсказки, но у меня нет ни наставника, ни подопытного. Единственный путь вперёд - самый опасный: провести ритуал посвящения на себе. Мне предстоит оперировать собственное тело и принести себя в жертву ради колдовства.\n\nМоя кровь станет средством, а разум - полем битвы, где мне предстоит покорить необузданную силу. Здесь нет догм, лишь опасное знание и сила моей воли. Успех даст мне власть над самой сущностью жизни. Неудача потребует платы разумом и телом." #src:24823631
+  bm_self_initiation_decision_tooltip: "Провести рискованный ритуал самопосвящения, чтобы стать магом крови." #src:8235b486
 
   # Blóðtrú Initiation Decisions
-  bm_blodtru_become_blood_mage_decision: "@bm_ancient_discipline_icon! Блодтру: пробудить магию крови"
-  bm_blodtru_become_blood_mage_decision_confirm: "Пробудить магию крови"
-  bm_blodtru_become_blood_mage_decision_tooltip: "Освятить свою кровь священным обрядом и обрести силу мага крови."
-  bm_blodtru_become_blood_mage_decision_desc: "Преданность священным традициям рода и общение с предками позволяют вам совершить обряды освящения и пробудить в себе магию крови. Для этого не придётся отправляться к далёким гейзерам."
-
+  bm_blodtru_become_blood_mage_decision: "@bm_ancient_discipline_icon! Блодтру: пробудить магию крови" #src:d7535610
+  bm_blodtru_become_blood_mage_decision_confirm: "Пробудить магию крови" #src:1af06086
+  bm_blodtru_become_blood_mage_decision_tooltip: "Освятить свою кровь священным обрядом и обрести силу мага крови." #src:9003b5f4
+  bm_blodtru_become_blood_mage_decision_desc: "Преданность священным традициям рода и общение с предками позволяют вам совершить обряды освящения и пробудить в себе магию крови. Для этого не придётся отправляться к далёким гейзерам." #src:689a4a9d
 
   # Become blood mage, from blood cultist
-  bm_blood_cultist_become_blood_mage_decision: "Культист крови: испытание кровью"
-  bm_blood_cultist_become_blood_mage_decision_confirm: "Вызвать Эгиля"
-  bm_blood_cultist_become_blood_mage_decision_tooltip: "Отправиться в Рейкьявик или Цусиму, чтобы бросить вызов Эгилю и стать магом крови."
-  bm_blood_cultist_become_blood_mage_decision_desc: "Одной преданности вере крови недостаточно, чтобы овладеть её искусством. Древние предания рассказывают об Эгиле Скаллагримссоне  -  берсерке, поэте и мастере рун крови, живущем у кипящих гейзеров Рейкьявика и вулканических источников Цусимы. У этих священных вод вы можете бросить ему вызов, испытать свою учёность и доблесть и пробудить магию крови."
+  bm_blood_cultist_become_blood_mage_decision: "Культист крови: испытание кровью" #src:1ab0924a
+  bm_blood_cultist_become_blood_mage_decision_confirm: "Вызвать Эгиля" #src:d7061cec
+  bm_blood_cultist_become_blood_mage_decision_tooltip: "Отправиться в Рейкьявик или Цусиму, чтобы бросить вызов Эгилю и стать магом крови." #src:8ca89a53
+  bm_blood_cultist_become_blood_mage_decision_desc: "Одной преданности вере крови недостаточно, чтобы овладеть её искусством. Древние предания рассказывают об Эгиле Скаллагримссоне  -  берсерке, поэте и мастере рун крови, живущем у кипящих гейзеров Рейкьявика и вулканических источников Цусимы. У этих священных вод вы можете бросить ему вызов, испытать свою учёность и доблесть и пробудить магию крови." #src:2f55dbf1
 
-
-
-  manifest_lifeforce_superior_success_tt: "@bm_ancient_discipline_icon! Воплощена высшая жизненная сила"
-  manifest_lifeforce_double_major_success_tt: "@bm_ancient_discipline_icon! Воплощены 2 большие жизненные силы"
-  manifest_lifeforce_major_success_tt: "@bm_ancient_discipline_icon! Воплощена большая жизненная сила"
-  manifest_lifeforce_minor_success_tt: "@bm_ancient_discipline_icon! Воплощена малая жизненная сила"
-  manifest_lifeforce_major_failure_tt: "@bm_ancient_discipline_icon! Сильная отдача воплощения"
-  manifest_lifeforce_minor_failure_penalty_tt: "@bm_ancient_discipline_icon! Слабая отдача воплощения"
-  manifest_lifeforce_minor_failure_tt: "@bm_ancient_discipline_icon! Воплощение не удалось"
-  manifest_lifeforce_nothing_extra_tt: "Воплощена базовая жизненная сила без бонуса."
+  manifest_lifeforce_superior_success_tt: "@bm_ancient_discipline_icon! Воплощена высшая жизненная сила" #src:aff98eca
+  manifest_lifeforce_double_major_success_tt: "@bm_ancient_discipline_icon! Воплощены 2 большие жизненные силы" #src:99dc36bf
+  manifest_lifeforce_major_success_tt: "@bm_ancient_discipline_icon! Воплощена большая жизненная сила" #src:af6d47d8
+  manifest_lifeforce_minor_success_tt: "@bm_ancient_discipline_icon! Воплощена малая жизненная сила" #src:e709d853
+  manifest_lifeforce_major_failure_tt: "@bm_ancient_discipline_icon! Сильная отдача воплощения" #src:2305088a
+  manifest_lifeforce_minor_failure_penalty_tt: "@bm_ancient_discipline_icon! Слабая отдача воплощения" #src:b6bd0442
+  manifest_lifeforce_minor_failure_tt: "@bm_ancient_discipline_icon! Воплощение не удалось" #src:db1523b2
+  manifest_lifeforce_nothing_extra_tt: "Воплощена базовая жизненная сила без бонуса." #src:ed0f9b85
 
   # Become blood mage Decision
-  bm_enhance_blood_ritual_decision: "Испытание кровью"
-  bm_enhance_blood_ritual_decision_confirm: "Вызвать Эгиля"
-  bm_enhance_blood_ritual_decision_tooltip: "Вызвать Эгиля в Исландии или на Цусиме на поединок учёности или доблести."
-  bm_enhance_blood_ritual_location_requirement_tt: "Вы должны находиться в Исландии или на Цусиме"
-  NOT_bm_enhance_blood_ritual_location_requirement_tt: "Вы должны находиться в Исландии или на Цусиме"
-  bm_enhance_blood_ritual_decision.success_tt: "$bm_geyser_duel.success_tt$"
-  bm_enhance_blood_ritual_decision.mental_failure_tt: "$bm_geyser_duel.mental_failure_tt$"
-  bm_enhance_blood_ritual_decision.physical_failure_tt: "$bm_geyser_duel.physical_failure_tt$"
-  bm_enhance_blood_ritual_decision.injury_failure_tt: "$bm_geyser_duel.injury_failure_tt$"
-  bm_enhance_blood_ritual_decision.failure_tt: "$bm_geyser_duel.failure_tt$"
+  bm_enhance_blood_ritual_decision: "Испытание кровью" #src:1be6c11b
+  bm_enhance_blood_ritual_decision_confirm: "Вызвать Эгиля" #src:d7061cec
+  bm_enhance_blood_ritual_decision_tooltip: "Вызвать Эгиля в Исландии или на Цусиме на поединок учёности или доблести." #src:2f41101a
+  bm_enhance_blood_ritual_location_requirement_tt: "Вы должны находиться в Исландии или на Цусиме" #src:c61da743
+  NOT_bm_enhance_blood_ritual_location_requirement_tt: "Вы должны находиться в Исландии или на Цусиме" #src:c61da743
+  bm_enhance_blood_ritual_decision.success_tt: "$bm_geyser_duel.success_tt$" #src:f8a14f5c
+  bm_enhance_blood_ritual_decision.mental_failure_tt: "$bm_geyser_duel.mental_failure_tt$" #src:d43c9df7
+  bm_enhance_blood_ritual_decision.physical_failure_tt: "$bm_geyser_duel.physical_failure_tt$" #src:8d2a913b
+  bm_enhance_blood_ritual_decision.injury_failure_tt: "$bm_geyser_duel.injury_failure_tt$" #src:1a9ac01c
+  bm_enhance_blood_ritual_decision.failure_tt: "$bm_geyser_duel.failure_tt$" #src:0005a23e
 
-  bm_enhance_blood_ritual_decision_desc: "Долгие исследования магии крови привели меня к этому рубежу. Древние предания рассказывают об Эгиле Скаллагримссоне  -  берсерке, поэте и мастере рун крови, охраняющем гейзеры Рейкьявика и священные источники Цусимы. Встретившись с древним мастером, вы можете испытать свою учёность и доблесть в священном поединке крови.\n\nПобеда пробудит вашу кровь. Поражение неизбежно сломит ваш разум или искалечит тело."
+  bm_enhance_blood_ritual_decision_desc: "Долгие исследования магии крови привели меня к этому рубежу. Древние предания рассказывают об Эгиле Скаллагримссоне  -  берсерке, поэте и мастере рун крови, охраняющем гейзеры Рейкьявика и священные источники Цусимы. Встретившись с древним мастером, вы можете испытать свою учёность и доблесть в священном поединке крови.\n\nПобеда пробудит вашу кровь. Поражение неизбежно сломит ваш разум или искалечит тело." #src:fdc7af7b
 
   # Blood Distillation
-  bm_blood_distillation_decision: "Перегонка крови"
-  bm_blood_distillation_decision_desc: "Вы можете извлечь силу из освоенных направлений магии крови. Накопленный в них опыт укрепит ваше тело и приблизит вас к следующей ступени."
-  bm_blood_distillation_decision_tooltip: "Превратить опыт направлений в опыт Древности"
-  bm_blood_distillation_decision_confirm: "Перегнать"
-  BM_BLOOD_DISTILLATION_DECISION_NEXT_STEP_BUTTON: "Перегнать"
-  bm_blood_distillation_ancient_not_maxed_req: "Шкала «Древность» уже достигла максимума опыта"
-  bm_blood_distillation_min_discipline_xp_req: "Нужно не менее 10 опыта в любом направлении"
-  bm_blood_distillation_decision_effect: "Преобразует опыт направления в опыт древности."
-  bm_blood_distillation_interaction: "$bm_blood_distillation_decision$"
-  bm_blood_distillation_interaction_desc: "Преобразовать опыт направления в опыт шкалы «Древность»"
+  bm_blood_distillation_decision: "Перегонка крови" #src:5852f242
+  bm_blood_distillation_decision_desc: "Вы можете извлечь силу из освоенных направлений магии крови. Накопленный в них опыт укрепит ваше тело и приблизит вас к следующей ступени." #src:cd9405bf
+  bm_blood_distillation_decision_tooltip: "Превратить опыт направлений в опыт Древности" #src:51efd5f8
+  bm_blood_distillation_decision_confirm: "Перегнать" #src:dcf318e6
+  BM_BLOOD_DISTILLATION_DECISION_NEXT_STEP_BUTTON: "Перегнать" #src:dcf318e6
+  bm_blood_distillation_ancient_not_maxed_req: "Шкала «Древность» уже достигла максимума опыта" #src:4cd07723
+  bm_blood_distillation_min_discipline_xp_req: "Нужно не менее 10 опыта в любом направлении" #src:5d55573a
+  bm_blood_distillation_decision_effect: "Преобразует опыт направления в опыт древности." #src:303e1699
+  bm_blood_distillation_interaction: "$bm_blood_distillation_decision$" #src:fe0c3090
+  bm_blood_distillation_interaction_desc: "Преобразовать опыт направления в опыт шкалы «Древность»" #src:c138ee1a
 
-  bm_distill_fury: "Перегнать опыт направления «Ярость»"
-  bm_distill_fury_desc: "Потратить 10 опыта направления «Ярость» и 1 порцию малой жизненной силы, чтобы получить +5 опыта Древности."
-  bm_distill_fury_xp_req: "Нужно не менее 10 опыта в выбранном направлении"
-  bm_distill_radiance: "Перегнать опыт направления «Сияние»"
-  bm_distill_radiance_desc: "Потратить 10 опыта направления «Сияние» и 1 порцию малой жизненной силы, чтобы получить +5 опыта Древности."
-  bm_distill_radiance_xp_req: "Нужно не менее 10 опыта в выбранном направлении"
-  bm_distill_fortune: "Перегнать удачу"
-  bm_distill_fortune_desc: "Потратить 10 опыта направления «Удача» и 1 порцию малой жизненной силы, чтобы получить +5 опыта Древности."
-  bm_distill_fortune_xp_req: "Нужно не менее 10 опыта в выбранном направлении"
-  bm_distill_cunning: "Перегнать опыт направления «Хитрость»"
-  bm_distill_cunning_desc: "Потратить 10 опыта направления «Коварство» и 1 порцию малой жизненной силы, чтобы получить +5 опыта Древности."
-  bm_distill_cunning_xp_req: "Нужно не менее 10 опыта в выбранном направлении"
-  bm_distill_wisdom: "Перегнать опыт направления «Мудрость»"
-  bm_distill_wisdom_desc: "Потратить 10 опыта направления «Мудрость» и 1 порцию малой жизненной силы, чтобы получить +5 опыта Древности."
-  bm_distill_wisdom_xp_req: "Нужно не менее 10 опыта в выбранном направлении"
+  bm_distill_fury: "Перегнать опыт направления «Ярость»" #src:19ce1d23
+  bm_distill_fury_desc: "Потратить 10 опыта направления «Ярость» и 1 порцию малой жизненной силы, чтобы получить +5 опыта Древности." #src:ec9b1729
+  bm_distill_fury_xp_req: "Нужно не менее 10 опыта в выбранном направлении" #src:ff49d6eb
+  bm_distill_radiance: "Перегнать опыт направления «Сияние»" #src:cb7b48c2
+  bm_distill_radiance_desc: "Потратить 10 опыта направления «Сияние» и 1 порцию малой жизненной силы, чтобы получить +5 опыта Древности." #src:3fe63c0a
+  bm_distill_radiance_xp_req: "Нужно не менее 10 опыта в выбранном направлении" #src:ff49d6eb
+  bm_distill_fortune: "Перегнать удачу" #src:a5458e9a
+  bm_distill_fortune_desc: "Потратить 10 опыта направления «Удача» и 1 порцию малой жизненной силы, чтобы получить +5 опыта Древности." #src:404be3d3
+  bm_distill_fortune_xp_req: "Нужно не менее 10 опыта в выбранном направлении" #src:ff49d6eb
+  bm_distill_cunning: "Перегнать опыт направления «Хитрость»" #src:bd0ac337
+  bm_distill_cunning_desc: "Потратить 10 опыта направления «Коварство» и 1 порцию малой жизненной силы, чтобы получить +5 опыта Древности." #src:e2542ff7
+  bm_distill_cunning_xp_req: "Нужно не менее 10 опыта в выбранном направлении" #src:ff49d6eb
+  bm_distill_wisdom: "Перегнать опыт направления «Мудрость»" #src:a06855af
+  bm_distill_wisdom_desc: "Потратить 10 опыта направления «Мудрость» и 1 порцию малой жизненной силы, чтобы получить +5 опыта Древности." #src:5aa580e3
+  bm_distill_wisdom_xp_req: "Нужно не менее 10 опыта в выбранном направлении" #src:ff49d6eb
 
   # Tier Elevation
-  bm_elevate_blood_mage_tier_decision: "Взойти на следующую ступень магии крови"
-  bm_elevate_blood_mage_tier_decision_desc: "Ваше тело переполнено сгущённой силой. Встретьтесь со своим отражением в Зеркале крови, чтобы преодолеть пределы нынешней ступени."
-  bm_elevate_blood_mage_tier_decision_tooltip: "Перейти на следующую ступень магии крови"
-  bm_elevate_blood_mage_tier_decision_confirm: "Повысить ранг"
-  bm_elevate_tier_ancient_req: "Древность должна достичь предела (100 опыта)"
-  bm_elevate_tier_total_xp_req: "Нужно не менее 250 опыта во всех направлениях магии крови суммарно ([GetPlayer.MakeScope.ScriptValue('bm_total_blood_mage_xp')|0]/250)"
-  bm_elevate_blood_mage_tier_toast: "@bm_ancient_discipline_icon! Достигнут ранг мага крови"
-  bm_elevate_blood_archmage_tier_toast: "@bm_ancient_discipline_icon! Достигнут ранг архимага крови"
+  bm_elevate_blood_mage_tier_decision: "Взойти на следующую ступень магии крови" #src:0170c7eb
+  bm_elevate_blood_mage_tier_decision_desc: "Ваше тело переполнено сгущённой силой. Встретьтесь со своим отражением в Зеркале крови, чтобы преодолеть пределы нынешней ступени." #src:ade4a498
+  bm_elevate_blood_mage_tier_decision_tooltip: "Перейти на следующую ступень магии крови" #src:f909cee4
+  bm_elevate_blood_mage_tier_decision_confirm: "Повысить ранг" #src:f44874ca
+  bm_elevate_tier_ancient_req: "Древность должна достичь предела (100 опыта)" #src:5b9ae6fc
+  bm_elevate_tier_total_xp_req: "Нужно не менее 250 опыта во всех направлениях магии крови суммарно ([GetPlayer.MakeScope.ScriptValue('bm_total_blood_mage_xp')|0]/250)" #src:b3a8f5af
+  bm_elevate_blood_mage_tier_toast: "@bm_ancient_discipline_icon! Достигнут ранг мага крови" #src:7ad5819a
+  bm_elevate_blood_archmage_tier_toast: "@bm_ancient_discipline_icon! Достигнут ранг архимага крови" #src:ba7167ac

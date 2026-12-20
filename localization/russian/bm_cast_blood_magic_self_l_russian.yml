@@ -1,369 +1,369 @@
 ﻿l_russian:
 ############### MINOR ###############
     # Attune lifeforce
-    bm_attune_lifeforce_interaction: "Настройка жизненной силы"
-    bm_attune_lifeforce_interaction_desc: "Настроить магию крови на выбранное направление ради постоянных бонусов и ежегодного опыта в этом направлении"
-    bm_attune_lifeforce_toast: "@bm_ancient_discipline_icon! Жизненная сила настроена"
+    bm_attune_lifeforce_interaction: "Настройка жизненной силы" #src:22d8fba9
+    bm_attune_lifeforce_interaction_desc: "Настроить магию крови на выбранное направление ради постоянных бонусов и ежегодного опыта в этом направлении" #src:a8c35dc6
+    bm_attune_lifeforce_toast: "@bm_ancient_discipline_icon! Жизненная сила настроена" #src:9bb44449
 
-    bm_attune_ancient: "Древность"
-    bm_attune_ancient_name: "$bm_attune_ancient$"
-    bm_attune_ancient_desc: "Накладывает модификатор [GetModifier('ancient_attuned').GetNameWithTooltip]."
-    bm_attune_ancient_tooltip: "$bm_attune_ancient_desc$"
+    bm_attune_ancient: "Древность" #src:64c0aff7
+    bm_attune_ancient_name: "$bm_attune_ancient$" #src:0d3d4325
+    bm_attune_ancient_desc: "Накладывает модификатор [GetModifier('ancient_attuned').GetNameWithTooltip]." #src:0ca9af9b
+    bm_attune_ancient_tooltip: "$bm_attune_ancient_desc$" #src:79fd5e80
 
-    bm_attune_wisdom: "Мудрость"
-    bm_attune_wisdom_name: "$bm_attune_wisdom$"
-    bm_attune_wisdom_desc: "Накладывает модификатор [GetModifier('wisdom_attuned').GetNameWithTooltip]."
-    bm_attune_wisdom_tooltip: "$bm_attune_wisdom_desc$"
+    bm_attune_wisdom: "Мудрость" #src:83445908
+    bm_attune_wisdom_name: "$bm_attune_wisdom$" #src:6a3c2e62
+    bm_attune_wisdom_desc: "Накладывает модификатор [GetModifier('wisdom_attuned').GetNameWithTooltip]." #src:1f6c1a17
+    bm_attune_wisdom_tooltip: "$bm_attune_wisdom_desc$" #src:abdc14d1
 
-    bm_attune_fortune: "Удача"
-    bm_attune_fortune_name: "$bm_attune_fortune$"
-    bm_attune_fortune_desc: "Накладывает модификатор [GetModifier('fortune_attuned').GetNameWithTooltip]."
-    bm_attune_fortune_tooltip: "$bm_attune_fortune_desc$"
+    bm_attune_fortune: "Удача" #src:3f61e153
+    bm_attune_fortune_name: "$bm_attune_fortune$" #src:e6a7a666
+    bm_attune_fortune_desc: "Накладывает модификатор [GetModifier('fortune_attuned').GetNameWithTooltip]." #src:742648d0
+    bm_attune_fortune_tooltip: "$bm_attune_fortune_desc$" #src:7800054e
 
-    bm_attune_radiance: "Сияние"
-    bm_attune_radiance_name: "$bm_attune_radiance$"
-    bm_attune_radiance_desc: "Накладывает модификатор [GetModifier('radiance_attuned').GetNameWithTooltip]."
-    bm_attune_radiance_tooltip: "$bm_attune_radiance_desc$"
+    bm_attune_radiance: "Сияние" #src:b891e1e7
+    bm_attune_radiance_name: "$bm_attune_radiance$" #src:960cd317
+    bm_attune_radiance_desc: "Накладывает модификатор [GetModifier('radiance_attuned').GetNameWithTooltip]." #src:d352f961
+    bm_attune_radiance_tooltip: "$bm_attune_radiance_desc$" #src:dd1d0c66
 
-    bm_attune_cunning: "Хитрость"
-    bm_attune_cunning_name: "$bm_attune_cunning$"
-    bm_attune_cunning_desc: "Накладывает модификатор [GetModifier('cunning_attuned').GetNameWithTooltip]."
-    bm_attune_cunning_tooltip: "$bm_attune_cunning_desc$"
+    bm_attune_cunning: "Хитрость" #src:2f8403b8
+    bm_attune_cunning_name: "$bm_attune_cunning$" #src:a9c1a27b
+    bm_attune_cunning_desc: "Накладывает модификатор [GetModifier('cunning_attuned').GetNameWithTooltip]." #src:486dd0fe
+    bm_attune_cunning_tooltip: "$bm_attune_cunning_desc$" #src:90203a34
 
-    bm_attune_fury: "Ярость"
-    bm_attune_fury_name: "$bm_attune_fury$"
-    bm_attune_fury_desc: "Накладывает модификатор [GetModifier('fury_attuned').GetNameWithTooltip]."
-    bm_attune_fury_tooltip: "$bm_attune_fury_desc$"
+    bm_attune_fury: "Ярость" #src:8d6b26d9
+    bm_attune_fury_name: "$bm_attune_fury$" #src:0969349c
+    bm_attune_fury_desc: "Накладывает модификатор [GetModifier('fury_attuned').GetNameWithTooltip]." #src:b2638c5f
+    bm_attune_fury_tooltip: "$bm_attune_fury_desc$" #src:497a565d
 
 ############### MAJOR ###############
     # Education improvement
-    bm_improve_education_decision: "Улучшить образование"
-    bm_improve_education_decision_desc: "Потратить [GetModifier('lifeforce_modifier_major').GetNameWithTooltip], чтобы попытаться улучшить одно из свойств образования."
-    bm_improve_education_decision_tooltip: "Попытаться повысить уровень вашего основного свойства образования"
-    bm_improve_education_decision_confirm: "Улучшить образование"
-    bm_improve_education_cooldown: "Недавно улучшалось образование"
-    bm_improve_education_cooldown_desc: "Вы недавно улучшили образование или достигли мастерства с помощью магии крови. Прежде чем повторить обряд, дайте голове проясниться."
-    bm_improve_education_cooldown_tt: "За последние 2 года попыток улучшить образование или достичь мастерства не было"
-    NOT_bm_improve_education_cooldown_tt: "За последние 2 года попыток улучшить образование или достичь мастерства не было"
+    bm_improve_education_decision: "Улучшить образование" #src:c8dedb4d
+    bm_improve_education_decision_desc: "Потратить [GetModifier('lifeforce_modifier_major').GetNameWithTooltip], чтобы попытаться улучшить одно из свойств образования." #src:f8237ea8
+    bm_improve_education_decision_tooltip: "Попытаться повысить уровень вашего основного свойства образования" #src:c68a011d
+    bm_improve_education_decision_confirm: "Улучшить образование" #src:c8dedb4d
+    bm_improve_education_cooldown: "Недавно улучшалось образование" #src:db0f148e
+    bm_improve_education_cooldown_desc: "Вы недавно улучшили образование или достигли мастерства с помощью магии крови. Прежде чем повторить обряд, дайте голове проясниться." #src:0486a0ab
+    bm_improve_education_cooldown_tt: "За последние 2 года попыток улучшить образование или достичь мастерства не было" #src:3501e4b4
+    NOT_bm_improve_education_cooldown_tt: "За последние 2 года попыток улучшить образование или достичь мастерства не было" #src:3501e4b4
 
-    bm_education_enhancement.001.title: "Улучшить образование"
-    bm_education_enhancement.001.desc: "Я кладу записи рядом с чашей для крови и вскрываю вену, чтобы отточить то, что уже знаю. Уроки для новичков даются легко. Настоящее мастерство требует усилий.\n\nКакую область знаний углубить?"
-    bm_education_enhancement.001.diplomacy: "Улучшить дипломатию"
-    bm_education_enhancement.001.martial: "Улучшить военное дело"
-    bm_education_enhancement.001.stewardship: "Улучшить управление"
-    bm_education_enhancement.001.intrigue: "Улучшить интригу"
-    bm_education_enhancement.001.learning: "Улучшить учёность"
-    bm_education_enhancement.001.back: "Назад"
-    bm_education_enhancement.success: "@bm_ancient_discipline_icon! Образование улучшено"
-    bm_education_enhancement.failure: "@bm_ancient_discipline_icon! Не удалось улучшить образование"
-    bm_education_enhancement.crit_failure: "@bm_ancient_discipline_icon! Критическая неудача при улучшении образования"
-    bm_education_master.crit_failure: "@bm_ancient_discipline_icon! Критическая неудача при достижении мастерства"
+    bm_education_enhancement.001.title: "Улучшить образование" #src:c8dedb4d
+    bm_education_enhancement.001.desc: "Я кладу записи рядом с чашей для крови и вскрываю вену, чтобы отточить то, что уже знаю. Уроки для новичков даются легко. Настоящее мастерство требует усилий.\n\nКакую область знаний углубить?" #src:2f59feb5
+    bm_education_enhancement.001.diplomacy: "Улучшить дипломатию" #src:2f392275
+    bm_education_enhancement.001.martial: "Улучшить военное дело" #src:a16580a7
+    bm_education_enhancement.001.stewardship: "Улучшить управление" #src:bcc047d3
+    bm_education_enhancement.001.intrigue: "Улучшить интригу" #src:3152c272
+    bm_education_enhancement.001.learning: "Улучшить учёность" #src:d16cd271
+    bm_education_enhancement.001.back: "Назад" #src:76900f1b
+    bm_education_enhancement.success: "@bm_ancient_discipline_icon! Образование улучшено" #src:722cb089
+    bm_education_enhancement.failure: "@bm_ancient_discipline_icon! Не удалось улучшить образование" #src:d5a19ca0
+    bm_education_enhancement.crit_failure: "@bm_ancient_discipline_icon! Критическая неудача при улучшении образования" #src:85887735
+    bm_education_master.crit_failure: "@bm_ancient_discipline_icon! Критическая неудача при достижении мастерства" #src:b1ed795b
 
     # New Education
-    bm_new_education_decision: "Новое образование"
-    bm_new_education_decision_desc: "Потратить [GetModifier('lifeforce_modifier_major').GetNameWithTooltip], чтобы попытаться освоить дополнительное свойство образования."
-    bm_new_education_decision_tooltip: "Открыть второе направление образования с помощью магии крови"
-    bm_new_education_decision_confirm: "Получить образование"
-    bm_new_education_cooldown: "Недавно получено новое образование"
-    bm_new_education_cooldown_desc: "Вы недавно освоили новую область знаний с помощью магии крови. Перед следующим обрядом нужно восстановить силы."
-    bm_new_education_cooldown_tt: "За последние 2 года новое направление образования не открыто"
-    NOT_bm_new_education_cooldown_tt: "За последние 2 года новое направление образования не открыто"
+    bm_new_education_decision: "Новое образование" #src:505d9d1b
+    bm_new_education_decision_desc: "Потратить [GetModifier('lifeforce_modifier_major').GetNameWithTooltip], чтобы попытаться освоить дополнительное свойство образования." #src:85b2b6b5
+    bm_new_education_decision_tooltip: "Открыть второе направление образования с помощью магии крови" #src:780c9d8c
+    bm_new_education_decision_confirm: "Получить образование" #src:6abfe060
+    bm_new_education_cooldown: "Недавно получено новое образование" #src:8311cde8
+    bm_new_education_cooldown_desc: "Вы недавно освоили новую область знаний с помощью магии крови. Перед следующим обрядом нужно восстановить силы." #src:0d321ab7
+    bm_new_education_cooldown_tt: "За последние 2 года новое направление образования не открыто" #src:ce40a77b
+    NOT_bm_new_education_cooldown_tt: "За последние 2 года новое направление образования не открыто" #src:ce40a77b
 
-    new_education_decision: "Новое образование"
-    bm_education_new.001.title: "Новое образование"
-    bm_education_new.001.desc: "На столе лежат чистый пергамент и заимствованные трактаты. Отточить привычное ремесло легко. Втиснуть незнакомую науку в голову с помощью крови куда труднее.\n\nЗа какую науку взяться?"
-    bm_education_new.001.diplomacy: "Освоить дипломатию"
-    bm_education_new.001.martial: "Освоить военное дело"
-    bm_education_new.001.stewardship: "Освоить управление"
-    bm_education_new.001.intrigue: "Освоить интригу"
-    bm_education_new.001.learning: "Освоить учёность"
-    bm_education_new.001.back: "Назад"
+    new_education_decision: "Новое образование" #src:505d9d1b
+    bm_education_new.001.title: "Новое образование" #src:505d9d1b
+    bm_education_new.001.desc: "На столе лежат чистый пергамент и заимствованные трактаты. Отточить привычное ремесло легко. Втиснуть незнакомую науку в голову с помощью крови куда труднее.\n\nЗа какую науку взяться?" #src:f9334101
+    bm_education_new.001.diplomacy: "Освоить дипломатию" #src:540d4c81
+    bm_education_new.001.martial: "Освоить военное дело" #src:421a059d
+    bm_education_new.001.stewardship: "Освоить управление" #src:f1609ef9
+    bm_education_new.001.intrigue: "Освоить интригу" #src:d87174ee
+    bm_education_new.001.learning: "Освоить учёность" #src:6521c653
+    bm_education_new.001.back: "Назад" #src:76900f1b
 
     # Manifest Lifeforce
-    bm_manifest_lifeforce_decision: "Проявить жизненную силу"
-    bm_manifest_lifeforce_decision_desc: "Попытаться преобразовать духовную силу в жизненную силу посредством глубокой медитации и духовной связи."
-    bm_manifest_lifeforce_decision_tooltip: "Пройти состязание учёности для воплощения жизненной силы."
-    bm_manifest_lifeforce_decision_confirm: "Воплотить жизненную силу"
+    bm_manifest_lifeforce_decision: "Воплотить жизненную силу" #src:8cee4d03
+    bm_manifest_lifeforce_decision_desc: "Попытаться преобразовать духовную силу в жизненную силу посредством глубокой медитации и духовной связи." #src:dcf7c443
+    bm_manifest_lifeforce_decision_tooltip: "Пройти состязание учёности для воплощения жизненной силы." #src:ab3f8e8a
+    bm_manifest_lifeforce_decision_confirm: "Воплотить жизненную силу" #src:8cee4d03
 
-    bm_cast_blood_magic_self_manifest_lifeforce: "Проявить жизненную силу"
-    bm_cast_blood_magic_self_manifest_lifeforce_desc: "Попытаться преобразовать духовную силу в жизненную силу посредством глубокой медитации и духовной связи."
+    bm_cast_blood_magic_self_manifest_lifeforce: "Воплотить жизненную силу" #src:8cee4d03
+    bm_cast_blood_magic_self_manifest_lifeforce_desc: "Попытаться преобразовать духовную силу в жизненную силу посредством глубокой медитации и духовной связи." #src:dcf7c443
 
-    BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON: "Провести ритуал"
-    bm_cast_blood_magic.cancel: "Назад"
+    BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON: "Провести ритуал" #src:bafbbd32
+    bm_cast_blood_magic.cancel: "Назад" #src:76900f1b
 
     # Requirements & Failure Tooltips
-    bm_purge_minor_has_ailment_tt: "Есть хотя бы одна излечимая рана, болезнь или физический изъян"
-    NOT_bm_purge_minor_has_ailment_tt: "Есть хотя бы одна излечимая рана, болезнь или физический изъян"
+    bm_purge_minor_has_ailment_tt: "Есть хотя бы одна излечимая рана, болезнь или физический изъян" #src:bdd077b8
+    NOT_bm_purge_minor_has_ailment_tt: "Есть хотя бы одна излечимая рана, болезнь или физический изъян" #src:bdd077b8
 
-    bm_improve_education_devotion_req: "Уровень набожности соответствует уровню образования (1★: уровень 1+, 2★: уровень 2+, 3★: уровень 3+)"
-    NOT_bm_improve_education_devotion_req: "Уровень набожности соответствует уровню образования (1★: уровень 1+, 2★: уровень 2+, 3★: уровень 3+)"
-    bm_improve_education_trait_req: "Есть свойство образования ниже 4-го уровня"
-    NOT_bm_improve_education_trait_req: "Есть свойство образования ниже 4-го уровня"
+    bm_improve_education_devotion_req: "Уровень набожности соответствует уровню образования (1★: уровень 1+, 2★: уровень 2+, 3★: уровень 3+)" #src:cabc1bbe
+    NOT_bm_improve_education_devotion_req: "Уровень набожности соответствует уровню образования (1★: уровень 1+, 2★: уровень 2+, 3★: уровень 3+)" #src:cabc1bbe
+    bm_improve_education_trait_req: "Есть свойство образования ниже 4-го уровня" #src:df83f100
+    NOT_bm_improve_education_trait_req: "Есть свойство образования ниже 4-го уровня" #src:df83f100
 
-    bm_master_education_trait_req: "Есть свойство образования с 4 звёздами"
-    NOT_bm_master_education_trait_req: "Есть свойство образования с 4 звёздами"
-    bm_new_education_req_5_star: "Есть свойство образования с 5 звёздами"
-    NOT_bm_new_education_req_5_star: "Есть свойство образования с 5 звёздами"
-    bm_new_education_req_no_other_star: "Нет свойств образования более низкого уровня"
-    NOT_bm_new_education_req_no_other_star: "Нет свойств образования более низкого уровня"
-    bm_manifest_apex_eligible_req: "Есть подходящее врождённое свойство (уровень 3–4)"
-    NOT_bm_manifest_apex_eligible_req: "Есть подходящее врождённое свойство (уровень 3–4)"
+    bm_master_education_trait_req: "Есть свойство образования с 4 звёздами" #src:c69aa4ee
+    NOT_bm_master_education_trait_req: "Есть свойство образования с 4 звёздами" #src:c69aa4ee
+    bm_new_education_req_5_star: "Есть свойство образования с 5 звёздами" #src:b9177f9a
+    NOT_bm_new_education_req_5_star: "Есть свойство образования с 5 звёздами" #src:b9177f9a
+    bm_new_education_req_no_other_star: "Нет свойств образования более низкого уровня" #src:f59e1d38
+    NOT_bm_new_education_req_no_other_star: "Нет свойств образования более низкого уровня" #src:f59e1d38
+    bm_manifest_apex_eligible_req: "Есть подходящее врождённое свойство (уровень 3–4)" #src:b9da0389
+    NOT_bm_manifest_apex_eligible_req: "Есть подходящее врождённое свойство (уровень 3–4)" #src:b9da0389
 
     # Transmute Lifeforce Decision
-    bm_transmute_lifeforce_decision: "Преобразовать жизненную силу"
-    bm_transmute_lifeforce_decision_desc: "Преобразуйте большую жизненную силу в особые запасы или извлеките её из них."
-    bm_transmute_lifeforce_decision_tooltip: "Преобразовать большую жизненную силу в особые запасы или извлечь её из них."
-    bm_transmute_lifeforce_decision_confirm: "Преобразовать"
+    bm_transmute_lifeforce_decision: "Преобразовать жизненную силу" #src:8f1f9ea0
+    bm_transmute_lifeforce_decision_desc: "Преобразуйте большую жизненную силу в особые запасы или извлеките её из них." #src:a7fd916e
+    bm_transmute_lifeforce_decision_tooltip: "Преобразовать большую жизненную силу в особые запасы или извлечь её из них." #src:5e4ecf93
+    bm_transmute_lifeforce_decision_confirm: "Преобразовать" #src:0e85b768
 
     # Transmute Lifeforce Events
-    bm_transmute_lifeforce.cancel: "Назад"
-    bm_transmute_lifeforce.back: "Назад"
+    bm_transmute_lifeforce.cancel: "Назад" #src:76900f1b
+    bm_transmute_lifeforce.back: "Назад" #src:76900f1b
 
-    bm_transmute_lifeforce.0001.t: "Преобразование жизненной силы"
-    bm_transmute_lifeforce.0001.desc: "Запасы жизненной силы готовы к обряду. Я могу преобразовать большую жизненную силу в особые запасы или вернуть её из них."
-    bm_transmute_lifeforce.0001.major: "Преобразовать большую жизненную силу"
-    bm_transmute_lifeforce.0001.reverse: "Вернуть жизненную силу из запасов"
+    bm_transmute_lifeforce.0001.t: "Преобразование жизненной силы" #src:8f1f9ea0
+    bm_transmute_lifeforce.0001.desc: "Запасы жизненной силы готовы к обряду. Я могу преобразовать большую жизненную силу в особые запасы или вернуть её из них." #src:b9c10a98
+    bm_transmute_lifeforce.0001.major: "Преобразовать большую жизненную силу" #src:5af88b05
+    bm_transmute_lifeforce.0001.reverse: "Вернуть жизненную силу из запасов" #src:9c4f5bcc
 
-    bm_transmute_lifeforce.0005.t: "Сжечь жизненную силу"
-    bm_transmute_lifeforce.0005.desc: "Поглотить чистую жизненную силу ради благочестия ценой истощения и стресса."
-    bm_transmute_lifeforce.0005.minor: "Сжечь малую жизненную силу"
-    bm_transmute_lifeforce.0005.major: "Сжечь большую жизненную силу"
-    bm_transmute_lifeforce.0005.superior: "Сжечь высшую жизненную силу"
-    bm_burn_lifeforce_minor_toast: "@bm_ancient_discipline_icon! Малая жизненная сила сожжена"
-    bm_burn_lifeforce_major_toast: "@bm_ancient_discipline_icon! Большая жизненная сила сожжена"
-    bm_burn_lifeforce_superior_toast: "@bm_ancient_discipline_icon! Высшая жизненная сила сожжена"
+    bm_transmute_lifeforce.0005.t: "Сжечь жизненную силу" #src:5c649a0c
+    bm_transmute_lifeforce.0005.desc: "Потратить жизненную силу, чтобы получить благочестие ценой истощения и стресса." #src:f0eee19c
+    bm_transmute_lifeforce.0005.minor: "Сжечь малую жизненную силу" #src:c90c344b
+    bm_transmute_lifeforce.0005.major: "Сжечь большую жизненную силу" #src:61984a68
+    bm_transmute_lifeforce.0005.superior: "Сжечь высшую жизненную силу" #src:b183f4ab
+    bm_burn_lifeforce_minor_toast: "@bm_ancient_discipline_icon! Малая жизненная сила сожжена" #src:3d74dc5d
+    bm_burn_lifeforce_major_toast: "@bm_ancient_discipline_icon! Большая жизненная сила сожжена" #src:33d1e424
+    bm_burn_lifeforce_superior_toast: "@bm_ancient_discipline_icon! Высшая жизненная сила сожжена" #src:cec636df
 
-    bm_transmute_lifeforce.0002.t: "Преобразование большой жизненной силы"
-    bm_transmute_lifeforce.0002.desc: "Преобразовать 1 порцию большой жизненной силы в 1 заряд выбранного запаса."
-    bm_transmute_lifeforce.0002.radiant: "Сияющая кровь"
-    bm_transmute_lifeforce.0002.furious: "Яростная кровь"
-    bm_transmute_lifeforce.0002.fortunate: "Удачливая кровь"
-    bm_transmute_lifeforce.0002.cunning: "Хитрая кровь"
-    bm_transmute_lifeforce.0002.wise: "Мудрая кровь"
-    bm_transmute_lifeforce.0002.ancient: "Древняя кровь"
+    bm_transmute_lifeforce.0002.t: "Преобразование большой жизненной силы" #src:5af88b05
+    bm_transmute_lifeforce.0002.desc: "Преобразовать 1 порцию большой жизненной силы в 1 заряд выбранного запаса." #src:bf1e0acf
+    bm_transmute_lifeforce.0002.radiant: "Сияющая кровь" #src:37b77e56
+    bm_transmute_lifeforce.0002.furious: "Яростная кровь" #src:ac0f88d7
+    bm_transmute_lifeforce.0002.fortunate: "Удачливая кровь" #src:062dfb8c
+    bm_transmute_lifeforce.0002.cunning: "Хитрая кровь" #src:bac1c2fb
+    bm_transmute_lifeforce.0002.wise: "Мудрая кровь" #src:ffa8d2b6
+    bm_transmute_lifeforce.0002.ancient: "Древняя кровь" #src:6b3fa420
 
-    bm_transmute_lifeforce.0004.t: "Вернуть жизненную силу из запасов"
-    bm_transmute_lifeforce.0004.desc: "Преобразовать 1 заряд выбранного запаса обратно в 1 порцию большой жизненной силы."
-    bm_transmute_lifeforce.0004.radiant: "Сияющая кровь"
-    bm_transmute_lifeforce.0004.furious: "Яростная кровь"
-    bm_transmute_lifeforce.0004.fortunate: "Удачливая кровь"
-    bm_transmute_lifeforce.0004.cunning: "Хитрая кровь"
-    bm_transmute_lifeforce.0004.wise: "Мудрая кровь"
-    bm_transmute_lifeforce.0004.ancient: "Древняя кровь"
+    bm_transmute_lifeforce.0004.t: "Вернуть жизненную силу из запасов" #src:9c4f5bcc
+    bm_transmute_lifeforce.0004.desc: "Преобразовать 1 заряд выбранного запаса обратно в 1 порцию большой жизненной силы." #src:9a7fbc97
+    bm_transmute_lifeforce.0004.radiant: "Сияющая кровь" #src:37b77e56
+    bm_transmute_lifeforce.0004.furious: "Яростная кровь" #src:ac0f88d7
+    bm_transmute_lifeforce.0004.fortunate: "Удачливая кровь" #src:062dfb8c
+    bm_transmute_lifeforce.0004.cunning: "Хитрая кровь" #src:bac1c2fb
+    bm_transmute_lifeforce.0004.wise: "Мудрая кровь" #src:ffa8d2b6
+    bm_transmute_lifeforce.0004.ancient: "Древняя кровь" #src:6b3fa420
 
     # Channel Minor Lifeforce (5-Year Blood Focus)
-    bm_minor_channel_focus: "Направить концентрацию крови"
-    bm_minor_channel_focus_desc: "Направить малую жизненную силу на усиление направления на 5 лет."
-    bm_minor_channel_focus_tooltip: "Направить малую жизненную силу на модификатор концентрации сроком на 5 лет."
-    bm_channel_focus_interaction: "$bm_minor_channel_focus$"
-    bm_channel_focus_interaction_desc: "Направить концентрацию крови на 5 лет"
-    bm_channel_focus_toast: "@bm_ancient_discipline_icon! Концентрация крови направлена"
-    bm_channel_focus_cooldown_tt: "Вы уже направляли концентрацию крови за последние 3 года"
-    NOT_bm_channel_focus_cooldown_tt: "Вы уже направляли концентрацию крови за последние 3 года"
+    bm_minor_channel_focus: "Задать фокус крови" #src:81cadaf5
+    bm_minor_channel_focus_desc: "Направить малую жизненную силу на усиление направления на 5 лет." #src:7ec5d90e
+    bm_minor_channel_focus_tooltip: "Направить малую жизненную силу на модификатор концентрации сроком на 5 лет." #src:eaeb10ac
+    bm_channel_focus_interaction: "$bm_minor_channel_focus$" #src:5ae3b718
+    bm_channel_focus_interaction_desc: "Задать фокус крови на 5 лет" #src:50ed944d
+    bm_channel_focus_toast: "@bm_ancient_discipline_icon! Фокус крови задан" #src:33584982
+    bm_channel_focus_cooldown_tt: "Вы уже задавали фокус крови за последние 3 года" #src:626ef1e7
+    NOT_bm_channel_focus_cooldown_tt: "Вы уже задавали фокус крови за последние 3 года" #src:626ef1e7
 
-    bm_channel_focus_radiance_opt: "Концентрация сияния"
-    bm_channel_focus_radiance_opt_desc: "Применяет [GetModifier('bm_channel_focus_radiance').GetNameWithTooltip]."
-    bm_channel_focus_fury_opt: "Концентрация ярости"
-    bm_channel_focus_fury_opt_desc: "Применяет [GetModifier('bm_channel_focus_fury').GetNameWithTooltip]."
-    bm_channel_focus_fortune_opt: "Концентрация удачи"
-    bm_channel_focus_fortune_opt_desc: "Применяет [GetModifier('bm_channel_focus_fortune').GetNameWithTooltip]."
-    bm_channel_focus_cunning_opt: "Концентрация хитрости"
-    bm_channel_focus_cunning_opt_desc: "Применяет [GetModifier('bm_channel_focus_cunning').GetNameWithTooltip]."
-    bm_channel_focus_wisdom_opt: "Концентрация мудрости"
-    bm_channel_focus_wisdom_opt_desc: "Применяет [GetModifier('bm_channel_focus_wisdom').GetNameWithTooltip]."
-    bm_channel_focus_ancient_opt: "Концентрация древности"
-    bm_channel_focus_ancient_opt_desc: "Применяет [GetModifier('bm_channel_focus_ancient').GetNameWithTooltip]."
+    bm_channel_focus_radiance_opt: "Концентрация сияния" #src:27a33f7e
+    bm_channel_focus_radiance_opt_desc: "Применяет [GetModifier('bm_channel_focus_radiance').GetNameWithTooltip]." #src:f14f6213
+    bm_channel_focus_fury_opt: "Концентрация ярости" #src:a700c995
+    bm_channel_focus_fury_opt_desc: "Применяет [GetModifier('bm_channel_focus_fury').GetNameWithTooltip]." #src:6aeb11ff
+    bm_channel_focus_fortune_opt: "Концентрация удачи" #src:ffc43c86
+    bm_channel_focus_fortune_opt_desc: "Применяет [GetModifier('bm_channel_focus_fortune').GetNameWithTooltip]." #src:94c3dcf8
+    bm_channel_focus_cunning_opt: "Концентрация хитрости" #src:e2df9bdf
+    bm_channel_focus_cunning_opt_desc: "Применяет [GetModifier('bm_channel_focus_cunning').GetNameWithTooltip]." #src:ce2ef54e
+    bm_channel_focus_wisdom_opt: "Концентрация мудрости" #src:c4e6b9d5
+    bm_channel_focus_wisdom_opt_desc: "Применяет [GetModifier('bm_channel_focus_wisdom').GetNameWithTooltip]." #src:51f1c537
+    bm_channel_focus_ancient_opt: "Концентрация древности" #src:73227e34
+    bm_channel_focus_ancient_opt_desc: "Применяет [GetModifier('bm_channel_focus_ancient').GetNameWithTooltip]." #src:a2413fa5
 
     # Cast Blood Magic Minor
-    bm_cast_blood_magic_minor_decision: "Применить малую магию крови"
-    bm_cast_blood_magic_minor_decision_desc: "Выберите малый обряд для проведения."
-    bm_cast_blood_magic_minor_decision_tooltip: "Открыть список малых ритуалов магии крови"
-    bm_cast_blood_magic_minor_decision_confirm: "$BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON$"
+    bm_cast_blood_magic_minor_decision: "Применить малую магию крови" #src:37058c3c
+    bm_cast_blood_magic_minor_decision_desc: "Выберите малый обряд для проведения." #src:d4c66a10
+    bm_cast_blood_magic_minor_decision_tooltip: "Открыть список малых ритуалов магии крови" #src:125051e6
+    bm_cast_blood_magic_minor_decision_confirm: "$BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON$" #src:b33ffa6b
 
     # Minor Options
-    bm_minor_purge: "Исцелить себя"
-    bm_minor_purge_desc: "Исцелить свойства здоровья с помощью малой жизненной силы."
-    bm_minor_purge_tooltip: "Исцелить свойства здоровья."
-    bm_minor_condense: "Сгустить жизненную силу"
-    bm_minor_condense_desc: "Преобразовать малую жизненную силу в большую."
-    bm_minor_condense_tooltip: "Преобразовать малую жизненную силу в большую."
-    bm_condense_minor_lifeforce_cooldown_tt: "Малая жизненная сила не сгущалась последние 6 месяцев"
-    NOT_bm_condense_minor_lifeforce_cooldown_tt: "Малая жизненная сила не сгущалась последние 6 месяцев"
-    bm_reclaim_radiant_toast: "@bm_ancient_discipline_icon! Большая жизненная сила возвращена"
-    bm_reclaim_fortunate_toast: "@bm_ancient_discipline_icon! Большая жизненная сила возвращена"
-    bm_reclaim_cunning_toast: "@bm_ancient_discipline_icon! Большая жизненная сила возвращена"
-    bm_reclaim_ancient_toast: "@bm_ancient_discipline_icon! Большая жизненная сила возвращена"
-    bm_reclaim_furious_toast: "@bm_ancient_discipline_icon! Большая жизненная сила возвращена"
-    bm_reclaim_wise_toast: "@bm_ancient_discipline_icon! Большая жизненная сила возвращена"
-    bm_minor_blood_rune: "Начертать малую руну крови"
-    bm_minor_blood_rune_desc: "Навсегда начертать на плоти малую руну крови, чтобы пассивно собирать [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] из окружающего мира."
-    bm_minor_blood_rune_tooltip: "Вырезать малую руну крови для пассивного сбора малой жизненной силы."
-    bm_minor_attune: "Настройка жизненной силы"
-    bm_minor_attune_desc: "Настройте магию крови на направление, чтобы ежегодно получать +1 опыта (+2 с высшим Хулинхьяльмом) и постоянный бонус."
-    bm_minor_attune_tooltip: "Настроить магию крови на направление для пассивного ежегодного опыта и модификаторов."
-    bm_attune_lifeforce_cooldown_tt: "Вы уже настраивали жизненную силу за последний год"
-    NOT_bm_attune_lifeforce_cooldown_tt: "Вы уже настраивали жизненную силу за последний год"
-    bm_minor_blood_blessing: "Благословение крови"
-    bm_minor_blood_blessing_desc: "Даровать себе постоянное благословение крови или усилить его."
-    bm_minor_blood_blessing_tooltip: "Открывает взаимодействие «Благословение крови», чтобы даровать себе постоянное благословение крови или усилить его."
-    bm_minor_blood_distillation: "Перегонка крови"
-    bm_minor_blood_distillation_desc: "Преобразовать опыт направлений в опыт Древности."
-    bm_minor_blood_distillation_tooltip: "Преобразовать опыт направлений в опыт Древности."
+    bm_minor_purge: "Исцелить себя" #src:5bf0ffb0
+    bm_minor_purge_desc: "Исцелить свойства здоровья с помощью малой жизненной силы." #src:aceb8570
+    bm_minor_purge_tooltip: "Исцелить свойства здоровья." #src:1406bb60
+    bm_minor_condense: "Сгустить жизненную силу" #src:8971f250
+    bm_minor_condense_desc: "Преобразовать малую жизненную силу в большую." #src:532d41aa
+    bm_minor_condense_tooltip: "Преобразовать малую жизненную силу в большую." #src:532d41aa
+    bm_condense_minor_lifeforce_cooldown_tt: "Малая жизненная сила не сгущалась последние 6 месяцев" #src:1ec40dfe
+    NOT_bm_condense_minor_lifeforce_cooldown_tt: "Малая жизненная сила не сгущалась последние 6 месяцев" #src:1ec40dfe
+    bm_reclaim_radiant_toast: "@bm_ancient_discipline_icon! Большая жизненная сила возвращена" #src:bffebbf3
+    bm_reclaim_fortunate_toast: "@bm_ancient_discipline_icon! Большая жизненная сила возвращена" #src:bffebbf3
+    bm_reclaim_cunning_toast: "@bm_ancient_discipline_icon! Большая жизненная сила возвращена" #src:bffebbf3
+    bm_reclaim_ancient_toast: "@bm_ancient_discipline_icon! Большая жизненная сила возвращена" #src:bffebbf3
+    bm_reclaim_furious_toast: "@bm_ancient_discipline_icon! Большая жизненная сила возвращена" #src:bffebbf3
+    bm_reclaim_wise_toast: "@bm_ancient_discipline_icon! Большая жизненная сила возвращена" #src:bffebbf3
+    bm_minor_blood_rune: "Начертать малую руну крови" #src:1e88a004
+    bm_minor_blood_rune_desc: "Навсегда начертать на плоти малую руну крови, чтобы пассивно собирать [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] из окружающего мира." #src:9ce429d9
+    bm_minor_blood_rune_tooltip: "Вырезать малую руну крови для пассивного сбора малой жизненной силы." #src:65aa4ed3
+    bm_minor_attune: "Настройка жизненной силы" #src:22d8fba9
+    bm_minor_attune_desc: "Настройте магию крови на направление, чтобы ежегодно получать +1 опыта (+2 с высшим Хулинхьяльмом) и постоянный бонус." #src:cd0abfc5
+    bm_minor_attune_tooltip: "Настроить магию крови на направление для пассивного ежегодного опыта и модификаторов." #src:b226c0b5
+    bm_attune_lifeforce_cooldown_tt: "Вы уже настраивали жизненную силу за последний год" #src:29abbf20
+    NOT_bm_attune_lifeforce_cooldown_tt: "Вы уже настраивали жизненную силу за последний год" #src:29abbf20
+    bm_minor_blood_blessing: "Благословение крови" #src:58c638c1
+    bm_minor_blood_blessing_desc: "Даровать себе постоянное благословение крови или усилить его." #src:6688a376
+    bm_minor_blood_blessing_tooltip: "Открывает взаимодействие «Благословение крови», чтобы даровать себе постоянное благословение крови или усилить его." #src:0001381b
+    bm_minor_blood_distillation: "Перегонка крови" #src:5852f242
+    bm_minor_blood_distillation_desc: "Преобразовать опыт направлений в опыт Древности." #src:a201cbfd
+    bm_minor_blood_distillation_tooltip: "Преобразовать опыт направлений в опыт Древности." #src:a201cbfd
 
     # Minor Aliases
-    bm_cast_blood_magic_minor.001.purge: "$bm_minor_purge$"
-    bm_cast_blood_magic_minor.001.purge.tt: "$bm_minor_purge_tooltip$"
-    bm_purge_impurities_toast: "@bm_ancient_discipline_icon! Исцеление завершено"
-    bm_cast_blood_magic_minor.001.condense: "$bm_minor_condense$"
-    bm_cast_blood_magic_minor.001.condense.tt: "$bm_minor_condense_tooltip$"
-    bm_condense_lifeforce_toast: "@bm_ancient_discipline_icon! Жизненная сила сгущена"
-    bm_condense_lifeforce_toast_desc: "Вы потратили благочестие и сгустили запасы крови, превратив [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] в [GetModifier('lifeforce_modifier_major').GetNameWithTooltip]."
-    bm_cast_blood_magic_minor.001.blood_rune_minor: "$bm_minor_blood_rune$"
-    bm_cast_blood_magic_minor.001.cancel: "Назад"
+    bm_cast_blood_magic_minor.001.purge: "$bm_minor_purge$" #src:bff44ef0
+    bm_cast_blood_magic_minor.001.purge.tt: "$bm_minor_purge_tooltip$" #src:cd13dbb3
+    bm_purge_impurities_toast: "@bm_ancient_discipline_icon! Исцеление завершено" #src:291ece4f
+    bm_cast_blood_magic_minor.001.condense: "$bm_minor_condense$" #src:4fba8ac8
+    bm_cast_blood_magic_minor.001.condense.tt: "$bm_minor_condense_tooltip$" #src:cddb7ac5
+    bm_condense_lifeforce_toast: "@bm_ancient_discipline_icon! Жизненная сила сгущена" #src:0b7fe857
+    bm_condense_lifeforce_toast_desc: "Вы потратили благочестие и сгустили запасы крови, превратив [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] в [GetModifier('lifeforce_modifier_major').GetNameWithTooltip]." #src:d378f494
+    bm_cast_blood_magic_minor.001.blood_rune_minor: "$bm_minor_blood_rune$" #src:8eb5cfec
+    bm_cast_blood_magic_minor.001.cancel: "Назад" #src:76900f1b
 
     # Cast Blood Magic Major
-    bm_cast_blood_magic_major_decision: "Применить большую магию крови"
-    bm_cast_blood_magic_major_decision_desc: "Выберите большой обряд для проведения."
-    bm_cast_blood_magic_major_decision_tooltip: "Открыть список больших ритуалов магии крови"
-    bm_cast_blood_magic_major_decision_confirm: "$BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON$"
+    bm_cast_blood_magic_major_decision: "Применить большую магию крови" #src:ca214f48
+    bm_cast_blood_magic_major_decision_desc: "Выберите большой обряд для проведения." #src:8936fe49
+    bm_cast_blood_magic_major_decision_tooltip: "Открыть список больших ритуалов магии крови" #src:ce1ad093
+    bm_cast_blood_magic_major_decision_confirm: "$BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON$" #src:b33ffa6b
 
     # Major Options
-    bm_major_condense: "Сгустить жизненную силу"
-    bm_major_condense_desc: "Сгустить большую жизненную силу до высшей."
-    bm_major_condense_tooltip: "Преобразовать большую жизненную силу в высшую."
-    bm_condense_major_lifeforce_cooldown_tt: "Большая жизненная сила не сгущалась последние 6 месяцев"
-    NOT_bm_condense_major_lifeforce_cooldown_tt: "Большая жизненная сила не сгущалась последние 6 месяцев"
-    bm_condense_superior_lifeforce_toast: "@bm_ancient_discipline_icon! Жизненная сила сгущена"
-    bm_condense_superior_lifeforce_toast_desc: "Вы потратили благочестие и сгустили запасы крови, превратив [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] в [GetModifier('lifeforce_modifier_superior').GetNameWithTooltip]."
-    bm_major_split: "Разделить жизненную силу"
-    bm_major_split_desc: "Разделить большую жизненную силу на две порции малой."
-    bm_major_split_tooltip: "Разделить большую жизненную силу на две малые."
-    bm_split_major_lifeforce_cooldown_tt: "Большая жизненная сила не разделялась последние 6 месяцев"
-    NOT_bm_split_major_lifeforce_cooldown_tt: "Большая жизненная сила не разделялась последние 6 месяцев"
-    bm_split_major_lifeforce_toast: "@bm_ancient_discipline_icon! Большая жизненная сила разделена"
-    bm_split_major_lifeforce_toast_desc: "Вы разделили большую жизненную силу на две порции малой."
-    bm_major_improve_education: "Улучшить образование"
-    bm_major_improve_education_desc: "Попытаться повысить уровень основного свойства образования."
-    bm_major_improve_education_tooltip: "Повысить основное свойство образования до 4 звёзд."
-    bm_major_blood_rune: "Начертать большую руну крови"
-    bm_major_blood_rune_desc: "Улучшить малую руну крови до большой, чтобы пассивно собирать больше жизненной силы из окружающего мира."
-    bm_major_blood_rune_tooltip: "Усилить малую руну крови для пассивного сбора малой и большой жизненной силы."
-    bm_major_burn_lifeforce: "Сжечь жизненную силу"
-    bm_major_burn_lifeforce_desc: "Сжечь жизненную силу, чтобы получить благочестие ценой истощения и стресса."
-    bm_major_burn_lifeforce_tooltip: "Сжечь жизненную силу, чтобы получить благочестие."
-    bm_major_transmute_lifeforce: "Преобразовать жизненную силу"
-    bm_major_transmute_lifeforce_desc: "Преобразовать большую жизненную силу в особые запасы или извлечь её из них."
-    bm_major_transmute_lifeforce_tooltip: "Преобразовать большую жизненную силу в особые запасы или извлечь её из них."
-    bm_major_channel_ancient: "Преобразовать в древнюю кровь"
-    bm_major_channel_ancient_desc: "Преобразовать 1 порцию большой жизненной силы в 1 заряд запаса «Древняя кровь»."
-    bm_major_channel_ancient_tooltip: "Преобразовать 1 большую жизненную силу в 1 древнюю кровь."
-    bm_channel_radiant_major_toast: "@bm_ancient_discipline_icon! Получен запас «Сияющая кровь»"
-    bm_channel_fortunate_major_toast: "@bm_ancient_discipline_icon! Получен запас «Удачливая кровь»"
-    bm_channel_cunning_major_toast: "@bm_ancient_discipline_icon! Получен запас «Хитрая кровь»"
-    bm_channel_ancient_major_toast: "@bm_ancient_discipline_icon! Получен запас «Древняя кровь»"
-    bm_major_channel_ancient_toast: "Получен запас «Древняя кровь»"
-    bm_major_channel_furious: "Преобразовать в яростную кровь"
-    bm_major_channel_furious_desc: "Преобразовать 1 порцию большой жизненной силы в 1 заряд запаса «Яростная кровь»."
-    bm_major_channel_furious_tooltip: "Преобразовать 1 большую жизненную силу в 1 яростную кровь."
-    bm_channel_furious_major_toast: "@bm_ancient_discipline_icon! Получен запас «Яростная кровь»"
-    bm_major_channel_furious_toast: "Получен запас «Яростная кровь»"
-    bm_major_channel_wise: "Преобразовать в мудрую кровь"
-    bm_major_channel_wise_desc: "Преобразовать 1 порцию большой жизненной силы в 1 заряд запаса «Мудрая кровь»."
-    bm_major_channel_wise_tooltip: "Преобразовать 1 большую жизненную силу в 1 мудрую кровь."
-    bm_channel_wise_major_toast: "@bm_ancient_discipline_icon! Получен запас «Мудрая кровь»"
-    bm_major_channel_wise_toast: "Получен запас «Мудрая кровь»"
+    bm_major_condense: "Сгустить жизненную силу" #src:8971f250
+    bm_major_condense_desc: "Преобразовать большую и малую жизненную силу в высшую." #src:debc23d3
+    bm_major_condense_tooltip: "Преобразовать большую и малую жизненную силу в высшую." #src:debc23d3
+    bm_condense_major_lifeforce_cooldown_tt: "Большая жизненная сила не сгущалась последние 6 месяцев" #src:0318e1c7
+    NOT_bm_condense_major_lifeforce_cooldown_tt: "Большая жизненная сила не сгущалась последние 6 месяцев" #src:0318e1c7
+    bm_condense_superior_lifeforce_toast: "@bm_ancient_discipline_icon! Жизненная сила сгущена" #src:0b7fe857
+    bm_condense_superior_lifeforce_toast_desc: "Вы потратили благочестие и сгустили запасы крови. Из двух источников ([GetModifier('lifeforce_modifier_major').GetNameWithTooltip] и [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]) получена [GetModifier('lifeforce_modifier_superior').GetNameWithTooltip]." #src:6329538c
+    bm_major_split: "Разделить жизненную силу" #src:134ffc2b
+    bm_major_split_desc: "Разделить большую жизненную силу на две порции малой." #src:0c7e0720
+    bm_major_split_tooltip: "Разделить большую жизненную силу на две малые." #src:2a54e017
+    bm_split_major_lifeforce_cooldown_tt: "Большая жизненная сила не разделялась последние 6 месяцев" #src:2c533b1b
+    NOT_bm_split_major_lifeforce_cooldown_tt: "Большая жизненная сила не разделялась последние 6 месяцев" #src:2c533b1b
+    bm_split_major_lifeforce_toast: "@bm_ancient_discipline_icon! Большая жизненная сила разделена" #src:fbb76a92
+    bm_split_major_lifeforce_toast_desc: "Вы разделили большую жизненную силу на две порции малой." #src:c971e22a
+    bm_major_improve_education: "Улучшить образование" #src:c8dedb4d
+    bm_major_improve_education_desc: "Попытаться повысить уровень основного свойства образования." #src:8b77c845
+    bm_major_improve_education_tooltip: "Повысить основное свойство образования до 4 звёзд." #src:74ca4b17
+    bm_major_blood_rune: "Начертать большую руну крови" #src:8e9f3eb5
+    bm_major_blood_rune_desc: "Улучшить малую руну крови до большой, чтобы пассивно собирать больше жизненной силы из окружающего мира." #src:618a4dad
+    bm_major_blood_rune_tooltip: "Усилить малую руну крови для пассивного сбора малой и большой жизненной силы." #src:dd7b8639
+    bm_major_burn_lifeforce: "Сжечь жизненную силу" #src:5c649a0c
+    bm_major_burn_lifeforce_desc: "Потратить жизненную силу, чтобы получить благочестие ценой истощения и стресса." #src:f0eee19c
+    bm_major_burn_lifeforce_tooltip: "Сжечь жизненную силу, чтобы получить благочестие." #src:f797f4f3
+    bm_major_transmute_lifeforce: "Преобразовать жизненную силу" #src:8f1f9ea0
+    bm_major_transmute_lifeforce_desc: "Преобразовать большую жизненную силу в особые запасы или извлечь её из них." #src:5e4ecf93
+    bm_major_transmute_lifeforce_tooltip: "Преобразовать большую жизненную силу в особые запасы или извлечь её из них." #src:5e4ecf93
+    bm_major_channel_ancient: "Преобразовать в древнюю кровь" #src:8914c45d
+    bm_major_channel_ancient_desc: "Преобразовать 1 порцию большой жизненной силы в 1 заряд запаса «Древняя кровь»." #src:526fa9a1
+    bm_major_channel_ancient_tooltip: "Преобразовать 1 порцию большой жизненной силы в 1 заряд запаса «Древняя кровь»." #src:526fa9a1
+    bm_channel_radiant_major_toast: "@bm_ancient_discipline_icon! Получен запас «Сияющая кровь»" #src:bbd3034f
+    bm_channel_fortunate_major_toast: "@bm_ancient_discipline_icon! Получен запас «Удачливая кровь»" #src:fe28fa86
+    bm_channel_cunning_major_toast: "@bm_ancient_discipline_icon! Получен запас «Хитрая кровь»" #src:eeb05943
+    bm_channel_ancient_major_toast: "@bm_ancient_discipline_icon! Получен запас «Древняя кровь»" #src:6f830e7f
+    bm_major_channel_ancient_toast: "Получен запас «Древняя кровь»" #src:636e093f
+    bm_major_channel_furious: "Преобразовать в яростную кровь" #src:b0c25981
+    bm_major_channel_furious_desc: "Преобразовать 1 порцию большой жизненной силы в 1 заряд запаса «Яростная кровь»." #src:0fbbbb81
+    bm_major_channel_furious_tooltip: "Преобразовать 1 большую жизненную силу в 1 яростную кровь." #src:a008be98
+    bm_channel_furious_major_toast: "@bm_ancient_discipline_icon! Получен запас «Яростная кровь»" #src:beb720e6
+    bm_major_channel_furious_toast: "Получен запас «Яростная кровь»" #src:a91ff82c
+    bm_major_channel_wise: "Преобразовать в мудрую кровь" #src:0b752d12
+    bm_major_channel_wise_desc: "Преобразовать 1 порцию большой жизненной силы в 1 заряд запаса «Мудрая кровь»." #src:9ff05120
+    bm_major_channel_wise_tooltip: "Преобразовать 1 большую жизненную силу в 1 мудрую кровь." #src:9e7bbc3b
+    bm_channel_wise_major_toast: "@bm_ancient_discipline_icon! Получен запас «Мудрая кровь»" #src:b16981a2
+    bm_major_channel_wise_toast: "Получен запас «Мудрая кровь»" #src:9217c144
 
     # Major Aliases
-    bm_cast_blood_magic_major.001.condense: "$bm_major_condense$"
-    bm_cast_blood_magic_major.001.condense.tt: "$bm_major_condense_tooltip$"
-    bm_cast_blood_magic_major.001.split: "$bm_major_split$"
-    bm_cast_blood_magic_major.001.split_tt: "$bm_major_split_tooltip$"
-    bm_cast_blood_magic_major.split: "$bm_major_split$"
-    bm_cast_blood_magic_major.split_tt: "$bm_major_split_tooltip$"
-    bm_cast_blood_magic_major.001.improve_education: "$bm_major_improve_education$"
-    bm_cast_blood_magic_major.001.improve_education_tt: "$bm_major_improve_education_tooltip$"
-    bm_cast_blood_magic_major.001.new_education: "Новое образование"
-    bm_cast_blood_magic_major.001.blood_rune: "Начертать руны крови"
-    bm_cast_blood_magic_major.001.blood_rune_minor: "Начертать малую руну крови"
-    bm_cast_blood_magic_major.001.blood_rune_major: "$bm_major_blood_rune$"
-    bm_cast_blood_magic_major.001.blood_rune_major_tt: "$bm_major_blood_rune_tooltip$"
-    bm_cast_blood_magic_major.001.blood_rune_superior: "Начертать высшую руну крови"
-    bm_cast_blood_magic_major.001.bloodline: "Усилить родословную династии"
+    bm_cast_blood_magic_major.001.condense: "$bm_major_condense$" #src:9965b212
+    bm_cast_blood_magic_major.001.condense.tt: "$bm_major_condense_tooltip$" #src:efaadd90
+    bm_cast_blood_magic_major.001.split: "$bm_major_split$" #src:d390d8e6
+    bm_cast_blood_magic_major.001.split_tt: "$bm_major_split_tooltip$" #src:b955f1d8
+    bm_cast_blood_magic_major.split: "$bm_major_split$" #src:d390d8e6
+    bm_cast_blood_magic_major.split_tt: "$bm_major_split_tooltip$" #src:b955f1d8
+    bm_cast_blood_magic_major.001.improve_education: "$bm_major_improve_education$" #src:d6d95ff2
+    bm_cast_blood_magic_major.001.improve_education_tt: "$bm_major_improve_education_tooltip$" #src:3d88637d
+    bm_cast_blood_magic_major.001.new_education: "Новое образование" #src:505d9d1b
+    bm_cast_blood_magic_major.001.blood_rune: "Начертать руны крови" #src:b5b8f820
+    bm_cast_blood_magic_major.001.blood_rune_minor: "Начертать малую руну крови" #src:1e88a004
+    bm_cast_blood_magic_major.001.blood_rune_major: "$bm_major_blood_rune$" #src:d53a902e
+    bm_cast_blood_magic_major.001.blood_rune_major_tt: "$bm_major_blood_rune_tooltip$" #src:f74afb53
+    bm_cast_blood_magic_major.001.blood_rune_superior: "Начертать высшую руну крови" #src:eaf8d6b9
+    bm_cast_blood_magic_major.001.bloodline: "Усилить родословную династии" #src:422123eb
 
-    bm_channel_bloodline_cooldown: "Недавно усилена родословная"
-    bm_channel_bloodline_cooldown_desc: "Вы недавно направляли жизненную силу в родословную династии. Дайте потокам поколений успокоиться."
-    bm_channel_bloodline_cooldown_tt: "За последние 5 лет родословная династии не усилена"
-    NOT_bm_channel_bloodline_cooldown_tt: "За последние 5 лет родословная династии не усилена"
-    bm_cast_blood_magic_major.001.cancel: "Назад"
+    bm_channel_bloodline_cooldown: "Недавно усилена родословная" #src:60de293c
+    bm_channel_bloodline_cooldown_desc: "Вы недавно направляли жизненную силу в родословную династии. Дайте потокам поколений успокоиться." #src:f5f04b2b
+    bm_channel_bloodline_cooldown_tt: "За последние 5 лет родословная династии не усилена" #src:ede98ea6
+    NOT_bm_channel_bloodline_cooldown_tt: "За последние 5 лет родословная династии не усилена" #src:ede98ea6
+    bm_cast_blood_magic_major.001.cancel: "Назад" #src:76900f1b
 
 ############### SUPERIOR ###############
     # Cast Blood Magic Superior
-    bm_cast_blood_magic_superior_decision: "Применить высшую магию крови"
-    bm_cast_blood_magic_superior_decision_desc: "Выберите высший обряд для проведения."
-    bm_cast_blood_magic_superior_decision_tooltip: "Открыть список высших ритуалов магии крови"
-    bm_cast_blood_magic_superior_decision_confirm: "$BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON$"
+    bm_cast_blood_magic_superior_decision: "Применить высшую магию крови" #src:bf3e0640
+    bm_cast_blood_magic_superior_decision_desc: "Выберите высший обряд для проведения." #src:60541991
+    bm_cast_blood_magic_superior_decision_tooltip: "Открыть список высших ритуалов магии крови" #src:e23315f7
+    bm_cast_blood_magic_superior_decision_confirm: "$BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON$" #src:b33ffa6b
 
     # Superior Options
-    bm_superior_master_education: "Освоить образование"
-    bm_superior_master_education_desc: "Повысить образование с 4 до 5 звёзд."
-    bm_superior_master_education_tooltip: "Повысить образование с 4 до 5 звёзд."
-    bm_superior_new_education: "Новое образование"
-    bm_superior_new_education_desc: "Освоить дополнительное направление образования."
-    bm_superior_new_education_tooltip: "Освоить дополнительное направление образования."
-    bm_superior_blood_rune: "Начертать высшую руну крови"
-    bm_superior_blood_rune_desc: "Усилить большую руну крови до высшей для пассивного сбора высшей жизненной силы."
-    bm_superior_blood_rune_tooltip: "Усилить руну крови до высшей для максимального пассивного сбора жизненной силы и настройки гальдрастава."
-    bm_superior_manifest_traits: "Воплотить высшие свойства"
-    bm_superior_manifest_traits_desc: "Преобразовать врождённые свойства за пределы возможностей смертных вплоть до высшего, 5-го уровня."
-    bm_superior_manifest_traits_tooltip: "Усилить врождённые свойства (ум, телосложение, красота) до высшего 5 ранга."
-    bm_superior_create_blood_golem: "Создать голема крови"
-    bm_superior_create_blood_golem_desc: "Создать послушного слугу-голема крови."
-    bm_superior_create_blood_golem_tooltip: "Создать послушного слугу-голема крови."
-    bm_superior_split: "Разделить жизненную силу"
-    bm_superior_split_desc: "Разделить высшую жизненную силу на две порции большой."
-    bm_superior_split_tooltip: "Разделить высшую жизненную силу на две большие."
-    bm_split_superior_lifeforce_cooldown_tt: "Высшая жизненная сила не разделялась последние 6 месяцев"
-    NOT_bm_split_superior_lifeforce_cooldown_tt: "Высшая жизненная сила не разделялась последние 6 месяцев"
-    bm_split_superior_lifeforce_toast: "@bm_ancient_discipline_icon! Высшая жизненная сила разделена"
-    bm_split_superior_lifeforce_toast_desc: "Вы разделили высшую жизненную силу на две порции большой."
+    bm_superior_master_education: "Освоить образование" #src:803537cd
+    bm_superior_master_education_desc: "Повысить образование с 4 до 5 звёзд." #src:4548996d
+    bm_superior_master_education_tooltip: "Повысить образование с 4 до 5 звёзд." #src:4548996d
+    bm_superior_new_education: "Новое образование" #src:505d9d1b
+    bm_superior_new_education_desc: "Освоить дополнительное направление образования." #src:57efd900
+    bm_superior_new_education_tooltip: "Освоить дополнительное направление образования." #src:57efd900
+    bm_superior_blood_rune: "Начертать высшую руну крови" #src:eaf8d6b9
+    bm_superior_blood_rune_desc: "Усилить большую руну крови до высшей для пассивного сбора высшей жизненной силы." #src:b73f831d
+    bm_superior_blood_rune_tooltip: "Усилить руну крови до высшей для максимального пассивного сбора жизненной силы и настройки гальдрастава." #src:e9e901a1
+    bm_superior_manifest_traits: "Воплотить высшие свойства" #src:452297d2
+    bm_superior_manifest_traits_desc: "Преобразовать врождённые свойства за пределы возможностей смертных вплоть до высшего, 5-го уровня." #src:95bac327
+    bm_superior_manifest_traits_tooltip: "Усилить врождённые свойства (ум, телосложение, красота) до высшего 5 ранга." #src:ff66c6c1
+    bm_superior_create_blood_golem: "Создать голема крови" #src:1576794b
+    bm_superior_create_blood_golem_desc: "Создать послушного слугу-голема крови." #src:ed34d4d6
+    bm_superior_create_blood_golem_tooltip: "Создать послушного слугу-голема крови." #src:ed34d4d6
+    bm_superior_split: "Разделить жизненную силу" #src:134ffc2b
+    bm_superior_split_desc: "Разделить высшую жизненную силу на две порции большой." #src:94b4a504
+    bm_superior_split_tooltip: "Разделить высшую жизненную силу на две большие." #src:421b19a3
+    bm_split_superior_lifeforce_cooldown_tt: "Высшая жизненная сила не разделялась последние 6 месяцев" #src:cdc77145
+    NOT_bm_split_superior_lifeforce_cooldown_tt: "Высшая жизненная сила не разделялась последние 6 месяцев" #src:cdc77145
+    bm_split_superior_lifeforce_toast: "@bm_ancient_discipline_icon! Высшая жизненная сила разделена" #src:61e73ec4
+    bm_split_superior_lifeforce_toast_desc: "Вы разделили высшую жизненную силу на две порции большой." #src:effaf5f9
 
     # Superior Aliases
-    bm_cast_blood_magic_superior.001.split: "$bm_superior_split$"
-    bm_cast_blood_magic_superior.001.split_tt: "$bm_superior_split_tooltip$"
-    bm_cast_blood_magic_superior.split: "$bm_superior_split$"
-    bm_cast_blood_magic_superior.split_tt: "$bm_superior_split_tooltip$"
-    bm_cast_blood_magic_superior.001.master_education: "$bm_superior_master_education$"
-    bm_cast_blood_magic_superior.001.master_education_tt: "$bm_superior_master_education_tooltip$"
-    bm_cast_blood_magic_superior.001.new_education: "$bm_superior_new_education$"
-    bm_cast_blood_magic_superior.001.new_education_tt: "$bm_superior_new_education_tooltip$"
-    bm_cast_blood_magic_superior.001.blood_rune_superior: "$bm_superior_blood_rune$"
-    bm_cast_blood_magic_superior.001.blood_rune_superior_tt: "$bm_superior_blood_rune_tooltip$"
-    bm_cast_blood_magic_superior.001.manifest_traits: "$bm_superior_manifest_traits$"
-    bm_cast_blood_magic_superior.001.manifest_traits_tt: "$bm_superior_manifest_traits_tooltip$"
-    bm_cast_blood_magic_superior.001.create_blood_golem: "$bm_superior_create_blood_golem$"
-    bm_cast_blood_magic_superior.001.create_blood_golem_tt: "$bm_superior_create_blood_golem_tooltip$"
-    bm_cast_blood_magic_superior.001.cancel: "Назад"
+    bm_cast_blood_magic_superior.001.split: "$bm_superior_split$" #src:8789cd75
+    bm_cast_blood_magic_superior.001.split_tt: "$bm_superior_split_tooltip$" #src:30121912
+    bm_cast_blood_magic_superior.split: "$bm_superior_split$" #src:8789cd75
+    bm_cast_blood_magic_superior.split_tt: "$bm_superior_split_tooltip$" #src:30121912
+    bm_cast_blood_magic_superior.001.master_education: "$bm_superior_master_education$" #src:d131efea
+    bm_cast_blood_magic_superior.001.master_education_tt: "$bm_superior_master_education_tooltip$" #src:f8c2831d
+    bm_cast_blood_magic_superior.001.new_education: "$bm_superior_new_education$" #src:e3f4800d
+    bm_cast_blood_magic_superior.001.new_education_tt: "$bm_superior_new_education_tooltip$" #src:281ab2f5
+    bm_cast_blood_magic_superior.001.blood_rune_superior: "$bm_superior_blood_rune$" #src:336195f1
+    bm_cast_blood_magic_superior.001.blood_rune_superior_tt: "$bm_superior_blood_rune_tooltip$" #src:385556d0
+    bm_cast_blood_magic_superior.001.manifest_traits: "$bm_superior_manifest_traits$" #src:f2b37ba2
+    bm_cast_blood_magic_superior.001.manifest_traits_tt: "$bm_superior_manifest_traits_tooltip$" #src:2b7fc791
+    bm_cast_blood_magic_superior.001.create_blood_golem: "$bm_superior_create_blood_golem$" #src:571557ed
+    bm_cast_blood_magic_superior.001.create_blood_golem_tt: "$bm_superior_create_blood_golem_tooltip$" #src:5718ee6f
+    bm_cast_blood_magic_superior.001.cancel: "Назад" #src:76900f1b
 
     # Superior Compatibility Aliases (without .001)
-    bm_cast_blood_magic_superior.master_education: "$bm_superior_master_education$"
-    bm_cast_blood_magic_superior.master_education_tt: "$bm_superior_master_education_tooltip$"
-    bm_cast_blood_magic_superior.new_education: "$bm_superior_new_education$"
-    bm_cast_blood_magic_superior.new_education_tt: "$bm_superior_new_education_tooltip$"
-    bm_cast_blood_magic_superior.blood_rune_superior: "$bm_superior_blood_rune$"
-    bm_cast_blood_magic_superior.blood_rune_superior_tt: "$bm_superior_blood_rune_tooltip$"
-    bm_cast_blood_magic_superior.manifest_traits: "$bm_superior_manifest_traits$"
-    bm_cast_blood_magic_superior.manifest_traits_tt: "$bm_superior_manifest_traits_tooltip$"
-    bm_cast_blood_magic_superior.create_blood_golem: "$bm_superior_create_blood_golem$"
-    bm_cast_blood_magic_superior.create_blood_golem_tt: "$bm_superior_create_blood_golem_tooltip$"
+    bm_cast_blood_magic_superior.master_education: "$bm_superior_master_education$" #src:d131efea
+    bm_cast_blood_magic_superior.master_education_tt: "$bm_superior_master_education_tooltip$" #src:f8c2831d
+    bm_cast_blood_magic_superior.new_education: "$bm_superior_new_education$" #src:e3f4800d
+    bm_cast_blood_magic_superior.new_education_tt: "$bm_superior_new_education_tooltip$" #src:281ab2f5
+    bm_cast_blood_magic_superior.blood_rune_superior: "$bm_superior_blood_rune$" #src:336195f1
+    bm_cast_blood_magic_superior.blood_rune_superior_tt: "$bm_superior_blood_rune_tooltip$" #src:385556d0
+    bm_cast_blood_magic_superior.manifest_traits: "$bm_superior_manifest_traits$" #src:f2b37ba2
+    bm_cast_blood_magic_superior.manifest_traits_tt: "$bm_superior_manifest_traits_tooltip$" #src:2b7fc791
+    bm_cast_blood_magic_superior.create_blood_golem: "$bm_superior_create_blood_golem$" #src:571557ed
+    bm_cast_blood_magic_superior.create_blood_golem_tt: "$bm_superior_create_blood_golem_tooltip$" #src:5718ee6f
 
     # Education Mastery
-    bm_master_education_decision_desc: "Попытаться повысить образование с 4 до 5 звёзд."
-    bm_education_master.001.title: "Освоить образование"
-    bm_education_master.001.desc: "Обычной учёбой я уже у предела. С высшей жизненной силой я доведу одну область знаний до мастерства в 5 звёзд.\n\nКакую выбрать?"
-    bm_education_master.001.diplomacy: "Освоить дипломатию"
-    bm_education_master.001.martial: "Освоить военное дело"
-    bm_education_master.001.stewardship: "Освоить управление"
-    bm_education_master.001.intrigue: "Освоить интригу"
-    bm_education_master.001.learning: "Освоить учёность"
-    bm_education_master.001.back: "Назад"
-    bm_education_master.success: "@bm_ancient_discipline_icon! Образование освоено"
+    bm_master_education_decision_desc: "Попытаться повысить образование с 4 до 5 звёзд." #src:e50c4ed9
+    bm_education_master.001.title: "Освоить образование" #src:803537cd
+    bm_education_master.001.desc: "Обычной учёбой я уже у предела. С высшей жизненной силой я доведу одну область знаний до мастерства в 5 звёзд.\n\nКакую выбрать?" #src:06684af6
+    bm_education_master.001.diplomacy: "Освоить дипломатию" #src:db259855
+    bm_education_master.001.martial: "Освоить военное дело" #src:daab6684
+    bm_education_master.001.stewardship: "Освоить управление" #src:66efdef9
+    bm_education_master.001.intrigue: "Освоить интригу" #src:fe71aa38
+    bm_education_master.001.learning: "Освоить учёность" #src:1c6c7218
+    bm_education_master.001.back: "Назад" #src:76900f1b
+    bm_education_master.success: "@bm_ancient_discipline_icon! Образование освоено" #src:38e500f3

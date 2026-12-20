@@ -1,190 +1,186 @@
 ﻿l_russian:
   # Give blood magic
-  grant_blood_magic_interaction: "Даровать магию крови"
-  grant_blood_magic_interaction_desc: "Даровать персонажу [recipient.GetShortUIName] [trait|E] [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)] или передать жизненную силу"
-  grant_blood_magic_interaction.minor: "Даровать магию крови (малая жизненная сила)"
-  grant_blood_magic_interaction.minor_desc: "Посвятить персонажа [recipient.GetShortUIName], используя [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]"
-  grant_blood_magic_interaction.major: "Даровать магию крови (большая жизненная сила)"
-  grant_blood_magic_interaction.major_desc: "Посвятить персонажа [recipient.GetShortUIName], используя [GetModifier('lifeforce_modifier_major').GetNameWithTooltip]"
-  grant_blood_magic_interaction_requirement: "Требуются [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] и 100 [Concept('piety', 'благочестия')|E] либо [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] и 250 [Concept('piety', 'благочестия')|E]"
-  NOT_grant_blood_magic_interaction_requirement: "Требуются [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] и 100 [Concept('piety', 'благочестия')|E] либо [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] и 250 [Concept('piety', 'благочестия')|E]"
+  grant_blood_magic_interaction: "Даровать магию крови" #src:91fb83e6
+  grant_blood_magic_interaction_desc: "Даровать персонажу [recipient.GetShortUIName] [trait|E] [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)] или передать жизненную силу" #src:657db52e
+  grant_blood_magic_interaction.minor: "Даровать магию крови (малая жизненная сила)" #src:a68c39a9
+  grant_blood_magic_interaction.minor_desc: "Посвятить персонажа [recipient.GetShortUIName], используя [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]" #src:dfffd567
+  grant_blood_magic_interaction.major: "Даровать магию крови (большая жизненная сила)" #src:9c0bf75a
+  grant_blood_magic_interaction.major_desc: "Посвятить персонажа [recipient.GetShortUIName], используя [GetModifier('lifeforce_modifier_major').GetNameWithTooltip]" #src:f6449d6a
+  grant_blood_magic_interaction_requirement: "Требуется [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] и [piety|lE] (100) либо [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] и [piety|lE] (250)" #src:ae8cd03a
+  NOT_grant_blood_magic_interaction_requirement: "Требуется [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] и [piety|lE] (100) либо [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] и [piety|lE] (250)" #src:ae8cd03a
 
   # Ask for blood magic
-  ask_for_blood_magic_interaction: "Попросить дар магии крови"
-  ask_for_blood_magic_interaction_desc: "Попросить персонажа [recipient.GetShortUIName] даровать вам [trait|E] [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]"
-  ask_for_blood_magic_interaction_requirement: "Вас и персонажа [recipient.GetShortUIName] должны связывать [Concept('friend', 'дружба')|E], [Concept('best_friend', 'близкая дружба')|E], [Concept('lover', 'любовная связь')|E] или [Concept('soulmate', 'родство душ')|E]"
-  NOT_ask_for_blood_magic_interaction_requirement: "Вас и персонажа [recipient.GetShortUIName] должны связывать [Concept('friend', 'дружба')|E], [Concept('best_friend', 'близкая дружба')|E], [Concept('lover', 'любовная связь')|E] или [Concept('soulmate', 'родство душ')|E]"
+  ask_for_blood_magic_interaction: "Попросить дар магии крови" #src:a353f53c
+  ask_for_blood_magic_interaction_desc: "Попросить персонажа [recipient.GetShortUIName] даровать вам [trait|E] [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:fb84ff9f
+  ask_for_blood_magic_interaction_requirement: "Для просьбы нужны близкие отношения с персонажем [recipient.GetShortUIName]: [friend|lE], [best_friend|lE], [lover|lE] или [soulmate|lE]" #src:7a879cb2
+  NOT_ask_for_blood_magic_interaction_requirement: "Для просьбы нужны близкие отношения с персонажем [recipient.GetShortUIName]: [friend|lE], [best_friend|lE], [lover|lE] или [soulmate|lE]" #src:7a879cb2
 
   # Get blood magic from prisoner
-  bm_get_blood_magic_from_prisoner_interaction: "Поглотить магию крови"
-  bm_get_blood_magic_from_prisoner_interaction.success: "@bm_ancient_discipline_icon! Вы стали магом крови"
-  bm_get_blood_magic_from_prisoner_interaction.fail: "@bm_ancient_discipline_icon! Не удалось поглотить магию крови"
-  bm_get_blood_magic_from_prisoner_interaction.desc: "Поглотить силу персонажа [recipient.GetShortUIName], чтобы получить [trait|E] [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]"
+  bm_get_blood_magic_from_prisoner_interaction: "Поглотить магию крови" #src:7ff3be9c
+  bm_get_blood_magic_from_prisoner_interaction.success: "@bm_ancient_discipline_icon! Вы стали магом крови" #src:f3497272
+  bm_get_blood_magic_from_prisoner_interaction.fail: "@bm_ancient_discipline_icon! Не удалось поглотить магию крови" #src:b48d4589
+  bm_get_blood_magic_from_prisoner_interaction.desc: "Поглотить силу персонажа [recipient.GetShortUIName], чтобы получить [trait|E] [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:f53c841e
 
   # Grant Lifeforce
-  grant_lifeforce_interaction: "Даровать жизненную силу"
-  grant_lifeforce_interaction_desc: "Передать жизненную силу персонажу [recipient.GetShortUINameNoTooltip] или устранить истощение."
-  grant_lifeforce_interaction.grant_minor: "Даровать малую жизненную силу"
-  grant_lifeforce_interaction.grant_major: "Даровать большую жизненную силу"
-  grant_lifeforce_interaction.reverse_lifedrain: "Обратить вытягивание жизненной силы"
-  grant_lifeforce_interaction.toast: "@bm_ancient_discipline_icon! Жизненная сила дарована"
-  grant_lifeforce_interaction_requirement: "Требуется [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] и 25 [piety|E] либо [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] и 25 [piety|E], чтобы даровать жизненную силу."
-  NOT_grant_lifeforce_interaction_requirement: "Требуется [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] и 25 [piety|E] либо [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] и 25 [piety|E], чтобы даровать жизненную силу."
-  grant_lifeforce_reverse_lifedrain_requirement: "Чтобы обратить вытягивание жизненной силы, требуется [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] и 25 [piety|E]."
-  NOT_grant_lifeforce_reverse_lifedrain_requirement: "Чтобы обратить вытягивание жизненной силы, требуется [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] и 25 [piety|E]."
-
+  grant_lifeforce_interaction: "Даровать жизненную силу" #src:f152cb60
+  grant_lifeforce_interaction_desc: "Передать жизненную силу персонажу [recipient.GetShortUINameNoTooltip] или устранить истощение." #src:dd442fd6
+  grant_lifeforce_interaction.grant_minor: "Даровать малую жизненную силу" #src:d5cdd8b3
+  grant_lifeforce_interaction.grant_major: "Даровать большую жизненную силу" #src:76ebf262
+  grant_lifeforce_interaction.reverse_lifedrain: "Обратить вытягивание жизненной силы" #src:9e580804
+  grant_lifeforce_interaction.toast: "@bm_ancient_discipline_icon! Жизненная сила дарована" #src:5c2091b9
+  grant_lifeforce_interaction_requirement: "Требуется [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] и 25 [piety|E] либо [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] и 25 [piety|E], чтобы даровать жизненную силу." #src:be22a9ee
+  NOT_grant_lifeforce_interaction_requirement: "Требуется [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] и 25 [piety|E] либо [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] и 25 [piety|E], чтобы даровать жизненную силу." #src:be22a9ee
+  grant_lifeforce_reverse_lifedrain_requirement: "Чтобы обратить вытягивание жизненной силы, требуется [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] и 25 [piety|E]." #src:8272fe26
+  NOT_grant_lifeforce_reverse_lifedrain_requirement: "Чтобы обратить вытягивание жизненной силы, требуется [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] и 25 [piety|E]." #src:8272fe26
 
   # Reverse lifedrained
-  grant_lifeforce_interaction_reversed: "Обратить вытягивание жизненной силы"
-  grant_lifeforce_interaction_reversed_desc: "Снять [GetModifier('lifedrained_modifier').GetNameWithTooltip] с персонажа [recipient.GetShortUINameNoTooltip] и даровать [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]."
+  grant_lifeforce_interaction_reversed: "Обратить вытягивание жизненной силы" #src:9e580804
+  grant_lifeforce_interaction_reversed_desc: "Снять [GetModifier('lifedrained_modifier').GetNameWithTooltip] с персонажа [recipient.GetShortUINameNoTooltip] и даровать [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]." #src:eb1d83f4
 
   # Cure illness
-  bm_heal_ailment: "Исцеление кровью"
-  bm_heal_ailment_desc: "Устранить у персонажа [recipient.GetShortUIName] [trait|E], связанное со здоровьем, старостью или преодолением стресса"
-  bm_heal_ailment_tooltip: "Провести исцеляющий ритуал магии крови."
-  bm_heal_ailment_resource_requirement_tt: "У вас должно быть достаточно жизненной силы и благочестия, чтобы исцелить хотя бы одно свойство здоровья персонажа [recipient.GetShortUINamePossessive]."
-  NOT_bm_heal_ailment_resource_requirement_tt: "У вас должно быть достаточно жизненной силы и благочестия, чтобы исцелить хотя бы одно свойство здоровья персонажа [recipient.GetShortUINamePossessive]."
-  bm_heal_ailment_highlighted_reason: "У вас достаточно жизненной силы и [Concept('piety', 'благочестия')|E], чтобы исцелить персонажа [recipient.GetShortUIName]"
+  bm_heal_ailment: "Исцеление кровью" #src:1e952be9
+  bm_heal_ailment_desc: "Устранить у персонажа [recipient.GetShortUIName] [trait|E], связанное со здоровьем, старостью или преодолением стресса" #src:32adf4d8
+  bm_heal_ailment_tooltip: "Провести исцеляющий ритуал магии крови." #src:865cd63d
+  bm_heal_ailment_resource_requirement_tt: "У вас должно быть достаточно жизненной силы и благочестия, чтобы исцелить хотя бы одно свойство здоровья персонажа [recipient.GetShortUINamePossessive]." #src:4b383633
+  NOT_bm_heal_ailment_resource_requirement_tt: "У вас должно быть достаточно жизненной силы и благочестия, чтобы исцелить хотя бы одно свойство здоровья персонажа [recipient.GetShortUINamePossessive]." #src:4b383633
+  bm_heal_ailment_highlighted_reason: "Ваши жизненная сила и [piety|lE] позволяют исцелить персонажа [recipient.GetShortUIName]" #src:1f085615
 
+  bm_duel_kill_fury_toast: "@bm_ancient_discipline_icon! Ярость: добыча поединка" #src:a1090494
+  bm_duel_kill_fury_tt: "За победу в поединке получено #P +2#! опыта направления #V «Ярость»#! и добыта [GetModifier('lifeforce_modifier_major').GetNameWithTooltip]" #src:59498d03
 
-  bm_duel_kill_fury_toast: "@bm_ancient_discipline_icon! Ярость: добыча поединка"
-  bm_duel_kill_fury_tt: "За победу в поединке получено #P +2#! опыта направления #V «Ярость»#! и добыта [GetModifier('lifeforce_modifier_major').GetNameWithTooltip]"
-
-  bm_battle_victory_lifeforce_toast: "@bm_ancient_discipline_icon! Жатва крови на поле боя"
-  bm_battle_victory_lifeforce_tt: "Из павших врагов на победном поле боя добыта [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]"
-  bm_battle_victory_major_lifeforce_toast: "@bm_ancient_discipline_icon! Великая жатва крови на поле боя"
-  bm_battle_victory_major_lifeforce_tt: "Из кровавой бойни на победном поле боя добыта [GetModifier('lifeforce_modifier_major').GetNameWithTooltip]"
-  bm_battle_victory_superior_lifeforce_toast: "@bm_ancient_discipline_icon! Высшая жизненная сила с поля боя"
+  bm_battle_victory_lifeforce_toast: "@bm_ancient_discipline_icon! Жатва крови на поле боя" #src:d14e9ffb
+  bm_battle_victory_lifeforce_tt: "Из павших врагов на победном поле боя добыта [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]" #src:779aa9db
+  bm_battle_victory_major_lifeforce_toast: "@bm_ancient_discipline_icon! Великая жатва крови на поле боя" #src:1cb2b151
+  bm_battle_victory_major_lifeforce_tt: "Из кровавой бойни на победном поле боя добыта [GetModifier('lifeforce_modifier_major').GetNameWithTooltip]" #src:80544adb
+  bm_battle_victory_superior_lifeforce_toast: "@bm_ancient_discipline_icon! Высшая жизненная сила с поля боя" #src:6dd456ae
 
   # Battle XP Toasts
-  bm_battle_victory_commander_toast: "@bm_ancient_discipline_icon! Ярость: победа полководца"
-  bm_battle_victory_commander_t1_tt: "Небольшая стычка завершилась победой.\nПолучено #P +1#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]"
-  bm_battle_victory_commander_t2_tt: "Умелая тактика принесла победу в напряжённом столкновении.\nПолучено #P +2#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]"
-  bm_battle_victory_commander_t3_tt: "Крупная битва за спорные рубежи завершилась победой.\nПолучено #P +3#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]"
-  bm_battle_victory_commander_t4_tt: "Искусное командование принесло победу в великой битве.\nПолучено #P +3#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]"
-  bm_battle_victory_commander_t5_tt: "Ваше командование решило исход грандиозного столкновения народов!\nПолучено #P +3#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]"
+  bm_battle_victory_commander_toast: "@bm_ancient_discipline_icon! Ярость: победа полководца" #src:7c5e713e
+  bm_battle_victory_commander_t1_tt: "Небольшая стычка завершилась победой.\nПолучено #P +1#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:bff18f29
+  bm_battle_victory_commander_t2_tt: "Умелая тактика принесла победу в напряжённом столкновении.\nПолучено #P +2#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:521eb02e
+  bm_battle_victory_commander_t3_tt: "Крупная битва за спорные рубежи завершилась победой.\nПолучено #P +3#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:55bf6794
+  bm_battle_victory_commander_t4_tt: "Искусное командование принесло победу в великой битве.\nПолучено #P +3#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:0d0b0015
+  bm_battle_victory_commander_t5_tt: "Ваше командование решило исход грандиозного столкновения народов!\nПолучено #P +3#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:15c5a0a4
 
-  bm_battle_victory_fury_toast: "@bm_ancient_discipline_icon! Ярость: победа в бою"
-  bm_battle_victory_fury_t1_tt: "Небольшая стычка завершилась победой.\nПолучено #P +1#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]"
-  bm_battle_victory_fury_t2_tt: "В напряжённой схватке победу принесла доблесть.\nПолучено #P +2#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]"
-  bm_battle_victory_fury_t3_tt: "Крупную битву удалось выиграть кровью и сталью.\nПолучено #P +3#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]"
-  bm_battle_victory_fury_t4_tt: "Великая битва завершилась победой на залитых кровью рубежах.\nПолучено #P +3#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]"
-  bm_battle_victory_fury_t5_tt: "В этой грандиозной бойне из крови рождаются легенды!\nПолучено #P +3#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]"
+  bm_battle_victory_fury_toast: "@bm_ancient_discipline_icon! Ярость: победа в бою" #src:8fafe921
+  bm_battle_victory_fury_t1_tt: "Небольшая стычка завершилась победой.\nПолучено #P +1#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:bff18f29
+  bm_battle_victory_fury_t2_tt: "В напряжённой схватке победу принесла доблесть.\nПолучено #P +2#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:593858cf
+  bm_battle_victory_fury_t3_tt: "Крупную битву удалось выиграть кровью и сталью.\nПолучено #P +3#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:640ec8d5
+  bm_battle_victory_fury_t4_tt: "Великая битва завершилась победой на залитых кровью рубежах.\nПолучено #P +3#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:f593f6b2
+  bm_battle_victory_fury_t5_tt: "В этой грандиозной бойне из крови рождаются легенды!\nПолучено #P +3#! опыта направления #V «Ярость»#! свойства [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:acb08022
 
   # Bless Kin
-  bm_bless_bloodline_interaction: "Благословить кровь"
-  bm_bless_bloodline_interaction_desc: "Наполнить жизненной силой ребёнка, родича по династии или присягнувшего рыцаря, благословляя тело и разум."
-  bm_recipient_already_blessed: "Кровь цели уже благословлена"
-  NOT_bm_recipient_already_blessed: "Кровь цели уже благословлена"
-  bm_bless_bloodline_toast: "Кровь благословлена"
-  bm_bless_bloodline_toast_tt: "Кровь персонажа [recipient.GetShortUINamePossessive] наполнена жизненной силой."
+  bm_bless_bloodline_interaction: "Благословить кровь" #src:c3e17a20
+  bm_bless_bloodline_interaction_desc: "Наполнить жизненной силой ребёнка, родича по династии или присягнувшего рыцаря, благословляя тело и разум." #src:4350172a
+  bm_recipient_already_blessed: "Кровь цели уже благословлена" #src:592a21f5
+  NOT_bm_recipient_already_blessed: "Кровь цели уже благословлена" #src:592a21f5
+  bm_bless_bloodline_toast: "Кровь благословлена" #src:f322ec06
+  bm_bless_bloodline_toast_tt: "Кровь персонажа [recipient.GetShortUINamePossessive] наполнена жизненной силой." #src:004f9711
 
   # Childbirth Milestones
-  bm_birth_blood_mage_child_toast: "@bm_ancient_discipline_icon! Родился наследник  -  маг крови"
-  bm_birth_blood_mage_child_tt: "В ребёнке пробуждается свойство магии крови! Вы получаете большую жизненную силу, а ваше мастерство Удачи и Древности стремительно растёт."
-  bm_birth_child_fortune_toast: "@bm_ancient_discipline_icon! В доме родился ребёнок"
-  bm_birth_child_fortune_tt: "В вашем доме рождается ребёнок, даруя большую жизненную силу и опыт древности."
-  bm_birth_mojo_consumed_toast: "@bm_ancient_discipline_icon! Древняя кровь передана при рождении"
-  bm_birth_mojo_consumed_tt: "Израсходован 1 заряд древней крови. Вы получаете дополнительный опыт Удачи, а шанс пробуждения магии крови у ребёнка повышается."
+  bm_birth_blood_mage_child_toast: "@bm_ancient_discipline_icon! Родился наследник  -  маг крови" #src:d294c1b6
+  bm_birth_blood_mage_child_tt: "В ребёнке пробуждается свойство магии крови! Вы получаете большую жизненную силу, а ваше мастерство Удачи и Древности стремительно растёт." #src:80af72ac
+  bm_birth_child_fortune_toast: "@bm_ancient_discipline_icon! В доме родился ребёнок" #src:46f09e89
+  bm_birth_child_fortune_tt: "В вашем доме рождается ребёнок. Вы получаете малую жизненную силу и опыт направления «Древность»." #src:8a4e549e
+  bm_birth_mojo_consumed_toast: "@bm_ancient_discipline_icon! Древняя кровь передана при рождении" #src:8b291635
+  bm_birth_mojo_consumed_tt: "Израсходован 1 заряд древней крови. Вы получаете дополнительный опыт Удачи, а шанс пробуждения магии крови у ребёнка повышается." #src:598239fa
 
   # Tooltips
-  IN_COURT_OR_IMPRISONED: "Можно исцелять только себя, членов своей [Concept('family', 'семьи')|E], своего [Concept('liege', 'сюзерена')|E], своих [Concept('courtiers', 'придворных')|E] и [Concept('knights', 'рыцарей')|E]"
+  IN_COURT_OR_IMPRISONED: "Исцеление доступно только вам и следующим людям из вашего окружения: [family|lE], [liege|lE], [courtiers|lE] и [knights|lE]" #src:18e60f2c
 
   # Blood Curse
-  bm_curse_blood.critical_success_title: "@bm_ancient_discipline_icon! Жизненная сила поглощена"
-  bm_curse_blood.critical_success_desc: "Ваше проклятие крови поразило вены персонажа [recipient.GetShortUINamePossessive], вызвав тяжёлую болезнь и вернув жизненную силу в ваше распоряжение."
-  bm_curse_blood.success_title: "@bm_ancient_discipline_icon! Проклятие крови наложено"
-  bm_curse_blood.success_desc: "Кровь персонажа [recipient.GetShortUINamePossessive] связана злым проклятием магии крови. Здоровье и способности жертвы незаметно увядают."
-  bm_curse_blood.fail_title: "@bm_ancient_discipline_icon! Проклятие отражено"
-  bm_curse_blood.fail_desc: "[recipient.GetShortUIName] противостоит вашему проклятию крови и узнаёт, кто пытался осквернить кровь."
+  bm_curse_blood.critical_success_title: "@bm_ancient_discipline_icon! Жизненная сила поглощена" #src:9b42a6fa
+  bm_curse_blood.critical_success_desc: "Ваше проклятие крови поразило вены персонажа [recipient.GetShortUINamePossessive], вызвав тяжёлую болезнь и вернув жизненную силу в ваше распоряжение." #src:839014ab
+  bm_curse_blood.success_title: "@bm_ancient_discipline_icon! Проклятие крови наложено" #src:ec1653c0
+  bm_curse_blood.success_desc: "Кровь персонажа [recipient.GetShortUINamePossessive] связана злым проклятием магии крови. Здоровье и способности жертвы незаметно увядают." #src:05fa592f
+  bm_curse_blood.fail_title: "@bm_ancient_discipline_icon! Проклятие отражено" #src:6dcf8b68
+  bm_curse_blood.fail_desc: "[recipient.GetShortUIName] противостоит вашему проклятию крови и узнаёт, кто пытался осквернить кровь." #src:4b9804df
 
   # Manifest Lifeforce Interaction
-  bm_manifest_lifeforce_interaction: "Воплотить жизненную силу"
-  bm_manifest_lifeforce_interaction_desc: "Преобразовать [piety|E] в жизненную силу, пройдя проверку [Concept('learning', 'учёности')|E]"
-  bm_manifest_lifeforce_requirement_tt: "Требуется 2-й уровень набожности и не менее 100 благочестия"
-  NOT_bm_manifest_lifeforce_requirement_tt: "Требуется 2-й уровень набожности и не менее 100 благочестия"
-  bm_manifest_lifeforce_cooldown_tt: "Воплощать жизненную силу можно только раз в год"
-  NOT_bm_manifest_lifeforce_cooldown_tt: "Воплощать жизненную силу можно только раз в год"
-  bm_manifest_lifeforce_interaction.tier1: "Малый транс (100 благочестия)"
-  bm_manifest_lifeforce_interaction.tier1_desc: "Рискованный транс учёности с шансом получить малую или большую жизненную силу."
-  bm_manifest_lifeforce_interaction.tier2: "Сосредоточенный транс (250 благочестия)"
-  bm_manifest_lifeforce_interaction.tier2_desc: "Гарантированная малая жизненная сила и транс учёности для получения большой."
-  bm_manifest_lifeforce_interaction.tier3: "Большой транс (500 благочестия)"
-  bm_manifest_lifeforce_interaction.tier3_desc: "Безопасный транс учёности с гарантированной большой жизненной силой и шансом получить дополнительную."
-  bm_manifest_lifeforce_interaction.tier4: "Высший транс (1000 благочестия)"
-  bm_manifest_lifeforce_interaction.tier4_desc: "Высший транс учёности с гарантированной малой и большой жизненной силой и шансом получить высшую."
-
-  # Character Interaction Category
+  bm_manifest_lifeforce_interaction: "Воплотить жизненную силу" #src:8cee4d03
+  bm_manifest_lifeforce_interaction_desc: "Преобразовать [piety|lE] в жизненную силу. Проверяемый навык: [learning|lE]" #src:ae94e530
+  bm_manifest_lifeforce_requirement_tt: "Требуется 2-й уровень набожности и не менее 100 благочестия" #src:a155b95e
+  NOT_bm_manifest_lifeforce_requirement_tt: "Требуется 2-й уровень набожности и не менее 100 благочестия" #src:a155b95e
+  bm_manifest_lifeforce_cooldown_tt: "Воплощать жизненную силу можно только раз в год" #src:018cd6a5
+  NOT_bm_manifest_lifeforce_cooldown_tt: "Воплощать жизненную силу можно только раз в год" #src:018cd6a5
+  bm_manifest_lifeforce_interaction.tier1: "Малый транс (100 благочестия)" #src:052c032a
+  bm_manifest_lifeforce_interaction.tier1_desc: "Рискованный транс учёности с шансом получить малую или большую жизненную силу." #src:b5c28bbf
+  bm_manifest_lifeforce_interaction.tier2: "Сосредоточенный транс (250 благочестия)" #src:e6fc09e0
+  bm_manifest_lifeforce_interaction.tier2_desc: "Гарантированная малая жизненная сила и транс учёности для получения большой." #src:4e6f0b1e
+  bm_manifest_lifeforce_interaction.tier3: "Большой транс (500 благочестия)" #src:0d474586
+  bm_manifest_lifeforce_interaction.tier3_desc: "Безопасный транс учёности с гарантированной большой жизненной силой и шансом получить дополнительную." #src:e876cf61
+  bm_manifest_lifeforce_interaction.tier4: "Высший транс (1000 благочестия)" #src:60c19a22
+  bm_manifest_lifeforce_interaction.tier4_desc: "Высший транс учёности с гарантированной малой и большой жизненной силой и шансом получить высшую." #src:262769c7
 
   # Cast Blood Blessing Interaction
-  bm_cast_blood_blessing_interaction: "Благословение крови"
-  bm_cast_blood_blessing_interaction_desc: "Даровать персонажу [recipient.GetShortUIName] постоянное благословение крови или начертать руну крови"
-  bm_cast_blood_blessing_interaction_tooltip: "Даровать постоянное благословение крови или начертать руну крови"
-  bm_cast_blood_blessing_interaction_requirement: "Требуется любая жизненная сила"
-  NOT_bm_cast_blood_blessing_interaction_requirement: "Требуется любая жизненная сила"
-  bm_cast_blood_blessing_option_radiance_desc: "Постоянное благословение, повышающее дипломатию и опыт соответствующего образа жизни."
-  bm_cast_blood_blessing_option_fortune_desc: "Постоянное благословение, повышающее управление, торговлю и опыт соответствующего образа жизни."
-  bm_cast_blood_blessing_option_fury_desc: "Постоянное благословение, повышающее военное дело и опыт соответствующего образа жизни."
-  bm_cast_blood_blessing_option_cunning_desc: "Постоянное благословение, повышающее интригу и опыт соответствующего образа жизни."
-  bm_cast_blood_blessing_option_wisdom_desc: "Постоянное благословение, повышающее учёность и опыт соответствующего образа жизни."
-  bm_cast_blood_blessing_option_ancient_desc: "Постоянное благословение, повышающее опыт всех образов жизни и плодовитость."
-  bm_blood_blessing_toast: "@bm_ancient_discipline_icon! Благословение крови даровано"
-  bm_blood_blessing_option_grant_lifeforce_minor: "Даровать малую жизненную силу"
-  bm_blood_blessing_option_grant_lifeforce_minor_desc: "Передать 1 малую жизненную силу персонажу [recipient.GetShortUINameNoTooltip]."
-  bm_blood_blessing_option_grant_lifeforce_major: "Даровать большую жизненную силу"
-  bm_blood_blessing_option_grant_lifeforce_major_desc: "Передать 1 большую жизненную силу персонажу [recipient.GetShortUINameNoTooltip] или устранить истощение."
-  bm_blood_blessing_option_grant_lifeforce_superior: "Даровать высшую жизненную силу"
-  bm_blood_blessing_option_grant_lifeforce_superior_desc: "Передать 1 высшую жизненную силу персонажу [recipient.GetShortUINameNoTooltip]."
-  bm_blood_blessing_option_grant_lifeforce_ancient: "Даровать древнюю кровь"
-  bm_blood_blessing_option_grant_lifeforce_ancient_desc: "Передать 1 древнюю кровь персонажу [recipient.GetShortUINameNoTooltip]."
-  bm_blood_blessing_option_inscribe_rune: "Начертать руну крови"
-  bm_blood_blessing_option_inscribe_rune_desc: "Начертать или улучшить постоянную руну крови на персонаже [recipient.GetShortUINameNoTooltip]."
+  bm_cast_blood_blessing_interaction: "Благословение крови" #src:58c638c1
+  bm_cast_blood_blessing_interaction_desc: "Даровать персонажу [recipient.GetShortUIName] постоянное благословение крови или начертать руну крови" #src:e3541a5f
+  bm_cast_blood_blessing_interaction_tooltip: "Даровать постоянное благословение крови или начертать руну крови" #src:37751d34
+  bm_cast_blood_blessing_interaction_requirement: "Требуется любая жизненная сила" #src:5ed81468
+  NOT_bm_cast_blood_blessing_interaction_requirement: "Требуется любая жизненная сила" #src:5ed81468
+  bm_cast_blood_blessing_option_radiance_desc: "Постоянное благословение, повышающее дипломатию и опыт соответствующего образа жизни." #src:6513fd09
+  bm_cast_blood_blessing_option_fortune_desc: "Постоянное благословение, повышающее управление, торговлю и опыт соответствующего образа жизни." #src:152b9c3e
+  bm_cast_blood_blessing_option_fury_desc: "Постоянное благословение, повышающее военное дело и опыт соответствующего образа жизни." #src:3f1b0024
+  bm_cast_blood_blessing_option_cunning_desc: "Постоянное благословение, повышающее интригу и опыт соответствующего образа жизни." #src:9efe1b95
+  bm_cast_blood_blessing_option_wisdom_desc: "Постоянное благословение, повышающее учёность и опыт соответствующего образа жизни." #src:5bdccb92
+  bm_cast_blood_blessing_option_ancient_desc: "Постоянное благословение, повышающее опыт всех образов жизни и плодовитость." #src:ff0b6603
+  bm_blood_blessing_toast: "@bm_ancient_discipline_icon! Благословение крови даровано" #src:e6f57744
+  bm_blood_blessing_option_grant_lifeforce_minor: "Даровать малую жизненную силу" #src:d5cdd8b3
+  bm_blood_blessing_option_grant_lifeforce_minor_desc: "Передать 1 малую жизненную силу персонажу [recipient.GetShortUINameNoTooltip]." #src:aca68933
+  bm_blood_blessing_option_grant_lifeforce_major: "Даровать большую жизненную силу" #src:76ebf262
+  bm_blood_blessing_option_grant_lifeforce_major_desc: "Передать 1 большую жизненную силу персонажу [recipient.GetShortUINameNoTooltip] или устранить истощение." #src:08430667
+  bm_blood_blessing_option_grant_lifeforce_superior: "Даровать высшую жизненную силу" #src:84f1ac9d
+  bm_blood_blessing_option_grant_lifeforce_superior_desc: "Передать 1 высшую жизненную силу персонажу [recipient.GetShortUINameNoTooltip]." #src:33d15a68
+  bm_blood_blessing_option_grant_lifeforce_ancient: "Даровать древнюю кровь" #src:dda9d089
+  bm_blood_blessing_option_grant_lifeforce_ancient_desc: "Передать 1 древнюю кровь персонажу [recipient.GetShortUINameNoTooltip]." #src:4fa62c37
+  bm_blood_blessing_option_inscribe_rune: "Начертать руну крови" #src:01a7fb71
+  bm_blood_blessing_option_inscribe_rune_desc: "Начертать или улучшить постоянную руну крови на персонаже [recipient.GetShortUINameNoTooltip]." #src:f132df57
 
   # Unified Blood Drain Interaction
-  bm_blood_drain_interaction: "Вытягивание крови"
-  bm_blood_drain_interaction_desc: "Поглотить жизненную силу, [traits|E] или воспоминания персонажа [recipient.GetShortUIName] либо наложить проклятие крови"
-  bm_blood_drain_interaction_tooltip: "Поглотить жизненную силу, [traits|E] или воспоминания персонажа [recipient.GetShortUIName]"
-  bm_blood_drain_interaction_requirement: "Вы должны иметь возможность поглотить жизненную силу этого персонажа"
-  NOT_bm_blood_drain_interaction_requirement: "Вы не можете поглотить жизненную силу этого персонажа"
-  bm_blood_drain_highlighted_reason: "У персонажа [recipient.GetShortUIName] есть положительные [traits|E] или воспоминания, которые можно поглотить"
-  bm_blood_drain_toast: "@bm_ancient_discipline_icon! Жизненная сила извлечена"
-  bm_blood_drain_secret_toast: "@bm_ancient_discipline_icon! Жизненная сила тайно извлечена"
-  bm_blood_drain_option_major: "Большое вытягивание жизненной силы"
-  bm_blood_drain_option_major_desc: "Смертельно истощить пленника ради большой жизненной силы."
-  bm_blood_drain_option_minor: "Малое вытягивание жизненной силы"
-  bm_blood_drain_option_minor_desc: "Вытянуть малую жизненную силу: гарантированный успех против пленников, поединок интриги и учёности против остальных."
-  bm_blood_drain_option_minor_empowered: "Малое вытягивание жизненной силы (усиленное)"
-  bm_blood_drain_option_minor_empowered_desc: "Потратить дополнительное благочестие, чтобы значительно повысить шансы успеха и скрытности при вытягивании жизненной силы свободного персонажа."
-  bm_blood_drain_minor_secret_success_tt: "Вы тайно вытягиваете малую жизненную силу, оставаясь незамеченным"
-  bm_blood_drain_minor_success_tt: "Вы успешно вытягиваете малую жизненную силу"
-  bm_blood_drain_minor_fail_tt: "[recipient.GetShortUINameNoTooltip] сопротивляется вашей попытке"
-  bm_blood_drain_minor_fail_toast: "@bm_ancient_discipline_icon! Вытягивание жизненной силы отражено"
-  bm_minor_lifedrain_victim_cooldown_tt: "Малая жизненная сила не вытягивалась в течение последних 3 месяцев"
-  NOT_bm_minor_lifedrain_victim_cooldown_tt: "Малая жизненная сила не вытягивалась в течение последних 3 месяцев"
-  bm_blood_drain_option_stored: "Вытянуть запасённую жизненную силу"
-  bm_blood_drain_option_stored_desc: "Вытянуть запасённую жизненную силу персонажа [recipient.GetShortUINameNoTooltip]: гарантированный успех против пленников, состязание против остальных."
-  bm_blood_drain_stored_success_tt: "Вы вытягиваете накопленную жизненную силу"
-  bm_blood_drain_stored_fail_tt: "[recipient.GetShortUINameNoTooltip] пресекает вытягивание"
-  bm_blood_drain_stored_fail_toast: "@bm_ancient_discipline_icon! Вытягивание не удалось"
-  bm_blood_drain_option_tithe: "Потребовать десятину крови #weak (дом)#!"
-  bm_blood_drain_option_tithe_desc: "[recipient.GetShortUIName] входит в ваш [house|E], а вы [house_head|E]. Вы гарантированно получите жизненную силу без поединка"
-  bm_blood_drain_option_trait: "Поглотить свойства"
-  bm_blood_drain_option_trait_desc: "Похитить положительное врождённое свойство пленника в поединке учёности."
-  bm_trait_drain_caster_cooldown_tt: "Вы не поглощали свойства последние 60 дней"
-  NOT_bm_trait_drain_caster_cooldown_tt: "Вы не поглощали свойства последние 60 дней"
-  bm_trait_drain_victim_cooldown_tt: "Свойства не поглощались в течение последних 180 дней"
-  NOT_bm_trait_drain_victim_cooldown_tt: "Свойства не поглощались в течение последних 180 дней"
-  bm_blood_drain_option_memory: "Поглотить память"
-  bm_blood_drain_option_memory_desc: "Поглотить свойство образа жизни, командования или воинской славы (либо опыт уже имеющегося свойства) пленника в поединке учёности."
-  bm_memory_drain_caster_cooldown_tt: "Вы не поглощали память последние 60 дней"
-  NOT_bm_memory_drain_caster_cooldown_tt: "Вы не поглощали память последние 60 дней"
-  bm_memory_drain_victim_cooldown_tt: "Не было сопротивления поглощению памяти последние 180 дней"
-  NOT_bm_memory_drain_victim_cooldown_tt: "Не было сопротивления поглощению памяти последние 180 дней"
-  bm_blood_drain_option_curse: "Проклятие крови"
-  bm_blood_drain_option_curse_desc: "Наложить проклятие крови на персонажа [recipient.GetShortUINameNoTooltip] в поединке интриги и учёности."
-  bm_curse_blood_cooldown_tt: "Вы не накладывали проклятие крови в течение последнего года"
-  NOT_bm_curse_blood_cooldown_tt: "Вы не накладывали проклятие крови в течение последнего года"
-  bm_blood_drain_option_major_overdrained: "Большое вытягивание жизненной силы (чрезмерное истощение)"
-  bm_blood_drain_option_major_overdrained_desc: "Смертельно истощить пленника ради большой жизненной силы без затрат благочестия, получив стресс, раны и чрезмерное истощение."
-  bm_blood_drain_option_blood_duel: "Поединок в кровавой яме"
-  bm_blood_drain_option_blood_duel_desc: "Сразиться с грозным пленником в поединке; победа убивает его и дарует большую жизненную силу с шансом получить высшую."
+  bm_blood_drain_interaction: "Вытягивание крови" #src:8155c767
+  bm_blood_drain_interaction_desc: "Поглотить жизненную силу, [traits|E] или воспоминания персонажа [recipient.GetShortUIName] либо наложить проклятие крови" #src:c468e023
+  bm_blood_drain_interaction_tooltip: "Поглотить жизненную силу, [traits|E] или воспоминания персонажа [recipient.GetShortUIName]" #src:e3875a65
+  bm_blood_drain_interaction_requirement: "Вы должны иметь возможность поглотить жизненную силу этого персонажа" #src:81a2bfb2
+  NOT_bm_blood_drain_interaction_requirement: "Вы не можете поглотить жизненную силу этого персонажа" #src:272549c7
+  bm_blood_drain_highlighted_reason: "У персонажа [recipient.GetShortUIName] есть положительные [traits|E] или воспоминания, которые можно поглотить" #src:757740a9
+  bm_blood_drain_toast: "@bm_ancient_discipline_icon! Жизненная сила извлечена" #src:1e3ba77a
+  bm_blood_drain_secret_toast: "@bm_ancient_discipline_icon! Жизненная сила тайно извлечена" #src:c1a87a4f
+  bm_blood_drain_option_major: "Большое вытягивание жизненной силы" #src:e6888ec8
+  bm_blood_drain_option_major_desc: "Смертельно истощить пленника ради большой жизненной силы." #src:d0d7767f
+  bm_blood_drain_option_minor: "Малое вытягивание жизненной силы" #src:d1722fa9
+  bm_blood_drain_option_minor_desc: "Вытянуть малую жизненную силу: гарантированный успех против пленников, поединок интриги и учёности против остальных." #src:6d565a3d
+  bm_blood_drain_option_minor_empowered: "Малое вытягивание жизненной силы (усиленное)" #src:2d657d93
+  bm_blood_drain_option_minor_empowered_desc: "Потратить дополнительное благочестие, чтобы значительно повысить шансы успеха и скрытности при вытягивании жизненной силы свободного персонажа." #src:d550aac1
+  bm_blood_drain_minor_secret_success_tt: "Вы тайно вытягиваете малую жизненную силу, оставаясь незамеченным" #src:1fbd1728
+  bm_blood_drain_minor_success_tt: "Вы успешно вытягиваете малую жизненную силу" #src:dc99bab8
+  bm_blood_drain_minor_fail_tt: "[recipient.GetShortUINameNoTooltip] сопротивляется вашей попытке" #src:6057cf89
+  bm_blood_drain_minor_fail_toast: "@bm_ancient_discipline_icon! Вытягивание жизненной силы отражено" #src:b0ea37da
+  bm_minor_lifedrain_victim_cooldown_tt: "Малая жизненная сила не вытягивалась в течение последних 3 месяцев" #src:84410426
+  NOT_bm_minor_lifedrain_victim_cooldown_tt: "Малая жизненная сила не вытягивалась в течение последних 3 месяцев" #src:84410426
+  bm_blood_drain_option_stored: "Вытянуть запасённую жизненную силу" #src:9a301fcc
+  bm_blood_drain_option_stored_desc: "Вытянуть запасённую жизненную силу персонажа [recipient.GetShortUINameNoTooltip]: гарантированный успех против пленников, состязание против остальных." #src:8d6a705c
+  bm_blood_drain_stored_success_tt: "Вы вытягиваете накопленную жизненную силу" #src:3df7294a
+  bm_blood_drain_stored_fail_tt: "[recipient.GetShortUINameNoTooltip] пресекает вытягивание" #src:545ae5b9
+  bm_blood_drain_stored_fail_toast: "@bm_ancient_discipline_icon! Вытягивание не удалось" #src:63db507e
+  bm_blood_drain_option_tithe: "Потребовать десятину крови #weak (дом)#!" #src:db274549
+  bm_blood_drain_option_tithe_desc: "[recipient.GetShortUIName] входит в ваш [house|E], а вы [house_head|E]. Вы гарантированно получите жизненную силу без поединка" #src:b426768e
+  bm_blood_drain_option_trait: "Поглотить свойства" #src:7f8e5f43
+  bm_blood_drain_option_trait_desc: "Похитить положительное врождённое свойство пленника в поединке учёности." #src:a85a273a
+  bm_trait_drain_caster_cooldown_tt: "Вы не поглощали свойства последние 60 дней" #src:56d68b07
+  NOT_bm_trait_drain_caster_cooldown_tt: "Вы не поглощали свойства последние 60 дней" #src:56d68b07
+  bm_trait_drain_victim_cooldown_tt: "Свойства не поглощались в течение последних 180 дней" #src:676a436a
+  NOT_bm_trait_drain_victim_cooldown_tt: "Свойства не поглощались в течение последних 180 дней" #src:676a436a
+  bm_blood_drain_option_memory: "Поглотить память" #src:12a77ec1
+  bm_blood_drain_option_memory_desc: "Поглотить свойство образа жизни, командования или воинской славы (либо опыт уже имеющегося свойства) пленника в поединке учёности." #src:6f7331b7
+  bm_memory_drain_caster_cooldown_tt: "Вы не поглощали память последние 60 дней" #src:44df3e44
+  NOT_bm_memory_drain_caster_cooldown_tt: "Вы не поглощали память последние 60 дней" #src:44df3e44
+  bm_memory_drain_victim_cooldown_tt: "Не было сопротивления поглощению памяти последние 180 дней" #src:e4beb59d
+  NOT_bm_memory_drain_victim_cooldown_tt: "Не было сопротивления поглощению памяти последние 180 дней" #src:e4beb59d
+  bm_blood_drain_option_curse: "Проклятие крови" #src:0c5b0621
+  bm_blood_drain_option_curse_desc: "Наложить проклятие крови на персонажа [recipient.GetShortUINameNoTooltip] в поединке интриги и учёности." #src:79a59ba3
+  bm_curse_blood_cooldown_tt: "Вы не накладывали проклятие крови в течение последнего года" #src:408e67ac
+  NOT_bm_curse_blood_cooldown_tt: "Вы не накладывали проклятие крови в течение последнего года" #src:408e67ac
+  bm_blood_drain_option_major_overdrained: "Большое вытягивание жизненной силы (чрезмерное истощение)" #src:3e176b6e
+  bm_blood_drain_option_major_overdrained_desc: "Смертельно истощить пленника ради большой жизненной силы без затрат благочестия, получив стресс, раны и чрезмерное истощение." #src:362064fc
+  bm_blood_drain_option_blood_duel: "Поединок в кровавой яме" #src:3d937ee8
+  bm_blood_drain_option_blood_duel_desc: "Сразиться с грозным пленником в поединке; победа убивает его и дарует большую жизненную силу с шансом получить высшую." #src:7e785411
