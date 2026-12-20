@@ -2,8 +2,8 @@
 """Build sibling CK3 1.19/1.20 (Overhaul) and 1.21 (Vanilla+) release mod folders and .mod descriptors.
 
 Generates both editions side-by-side next to the git repo in the CK3 mod dir:
-  - ck3_blood_mage_119/ + ck3_blood_mage_119.mod  ("[1.19/1.20] Blood Mages [Nicelander]", supported_version="1.20.*", remote_file_id=3470491478)
-  - ck3_blood_mage_121/ + ck3_blood_mage_121.mod  ("[1.21] Blood Mages [Nicelander]", supported_version="1.21.*", placeholder remote_file_id)
+  - ck3_blood_mage_119/ + ck3_blood_mage_119.mod  ("[1.19/1.20] Blood Mages [Nicelander]", supported_version="1.*", remote_file_id=3470491478)
+  - ck3_blood_mage_121/ + ck3_blood_mage_121.mod  ("[1.21] Blood Mages [Nicelander]", supported_version="1.21.*", remote_file_id=3859145568)
 
 All 1.19 modifier renames/removals are driven declaratively from the `compat_119`
 field in scripts/modifiers_{character,county,domicile}_allowlist.json, and non-modifier
@@ -34,7 +34,7 @@ from sync_description import markdown_to_steam_bbcode
 # Workshop configuration (update WORKSHOP_ID_121 once the 1.21 item is created)
 # =============================================================================
 WORKSHOP_ID_119 = "3470491478"
-WORKSHOP_ID_121 = ""  # Placeholder: set to the new Steam Workshop ID once created.
+WORKSHOP_ID_121 = "3859145568"
 
 WORKSHOP_URL_BASE = "https://steamcommunity.com/sharedfiles/filedetails/?id="
 URL_119 = f"{WORKSHOP_URL_BASE}{WORKSHOP_ID_119}"
@@ -430,45 +430,26 @@ def remove_markdown_section(text: str, heading: str) -> str:
 
 
 def build_readme_for_edition(repo_readme: str, edition: str) -> str:
-    """Adapt README for the target edition (banner, tagline, compatibility list, and 1.19 stripped sections)."""
+    """Adapt README for the target edition (banner and 1.19 stripped sections)."""
     lines = repo_readme.replace("\r\n", "\n").split("\n")
     if edition == "119":
         banner = (
-            f"This is the **CK3 1.19 / 1.20** Overhaul edition, based on the CK3 1.21 version with custom religions, Icelandic culture, buildings, and 1.20/1.21-only modifiers removed (compatible with CK3 1.19 overhauls like AGOT and LotR: Realms in Exile, and CK3 1.20 overhauls like EK2). "
-            f"[Click here for the CK3 1.21 Vanilla+ edition]({URL_121})."
+            f"This is the **CK3 1.19 / 1.20** version for backwards compatibility. "
+            f"[1.21 version here]({URL_121}).\n\n"
+            f"Difference: Religions/buildings/icelandic culture removed for better compatibility with overhaul mods."
         )
-        tagline = (
-            "Compatible with all mods + has built-in support for **AGOT**, **EK2**, **LOTR**, "
-            "and a couple of others (suggestions welcome!)."
-        )
-        tested = "Tested on **CK3 1.19 / 1.20**."
     elif edition == "121":
         banner = (
-            f"This is the **CK3 1.21** Vanilla+ edition. "
-            f"[Click here for the CK3 1.19 / 1.20 Overhaul edition]({URL_119}) (for AGOT, LotR: Realms in Exile, and EK2)."
+            f"This is the **CK3 1.21** edition. "
+            f"[1.19 / 1.20 version here, for backwards compatibility]({URL_119})."
         )
-        tagline = (
-            "Compatible with most Vanilla+ mods and **[Princes of Darkness (PoD)](https://steamcommunity.com/sharedfiles/filedetails/?id=2216659254)** "
-            "(suggestions welcome!)."
-        )
-        tested = "Tested on **CK3 1.21**."
     else:
         raise ValueError(f"Unknown edition: {edition}")
 
     lines[0] = banner
-    if len(lines) < 3 or not lines[2].startswith("Compatible with "):
-        raise RuntimeError(f"Expected compatibility tagline on line 3 of README.md, got: {lines[2] if len(lines) > 2 else '<missing>'!r}")
-    lines[2] = tagline
     text = "\n".join(lines)
-    text = re.sub(r"Tested on \*\*CK3 [^*]+\*\*\.", tested, text)
 
     if edition == "119":
-        text, c_pod = re.subn(r"(?m)^- [^\n]*\*\(CK3 1\.21\)\*[^\n]*\n", "", text)
-        text, c_tag = re.subn(r" \*\(CK3 1\.19 / 1\.20\)\*", "", text)
-        if c_pod < 1 or c_tag < 3:
-            raise RuntimeError(
-                f"Failed to adapt 1.19 compatibility list in README (c_pod={c_pod}, c_tag={c_tag})"
-            )
         text, c_bldg = re.subn(r"(?m)^- \*\*Buildings\*\*:[^\n]*\n", "", text)
         text = remove_markdown_section(text, "Blood Faiths")
         text = remove_markdown_section(text, "Icelander Culture")
@@ -486,20 +467,6 @@ def build_readme_for_edition(repo_readme: str, edition: str) -> str:
             raise RuntimeError(
                 f"Failed to strip 1.19-excluded references from README (c_bldg={c_bldg}, c_rules={c_rules}, c_init={c_init})"
             )
-    elif edition == "121":
-        text, c_ovh = re.subn(r"(?m)^- [^\n]*\*\(CK3 1\.19 / 1\.20\)\*[^\n]*\n", "", text)
-        text, c_tag = re.subn(r" \*\(CK3 1\.21\)\*", "", text)
-        if c_ovh < 3 or c_tag < 1:
-            raise RuntimeError(
-                f"Failed to adapt 1.21 compatibility list in README (c_ovh={c_ovh}, c_tag={c_tag})"
-            )
-        overhaul_note = (
-            f"For **AGOT**, **LotR: Realms in Exile**, and **Elder Kings 2 (EK2)**, "
-            f"use the [CK3 1.19 / 1.20 Overhaul edition]({URL_119}).\n"
-        )
-        text, c_note = re.subn(r"(?m)(?=^# Miscellaneous\n)", overhaul_note + "\n", text, count=1)
-        if c_note != 1:
-            raise RuntimeError(f"Failed to insert 1.21 overhaul pointer before '# Miscellaneous' (c_note={c_note})")
 
     if not text.endswith("\n"):
         text += "\n"
@@ -602,21 +569,26 @@ def main() -> int:
     repo_root = Path(__file__).resolve().parent.parent
     mod_parent = args.mod_dir if args.mod_dir else repo_root.parent
 
+    from check_119_compat import check_braces_and_bom, run_checks as run_119_checks
+
+    rc = 0
     if args.only in (None, "119"):
-        write_edition(
+        dest_119 = write_edition(
             repo_root,
             mod_parent,
             edition="119",
             folder_name=FOLDER_119,
             mod_name=NAME_119,
             version="1.19/1.20",
-            supported_version="1.20.*",
+            supported_version="1.*",
             tags=TAGS_119,
             remote_file_id=WORKSHOP_ID_119,
         )
+        if run_119_checks(dest_119, repo_root) != 0:
+            rc = 1
 
     if args.only in (None, "121"):
-        write_edition(
+        dest_121 = write_edition(
             repo_root,
             mod_parent,
             edition="121",
@@ -627,8 +599,16 @@ def main() -> int:
             tags=TAGS_121,
             remote_file_id=WORKSHOP_ID_121,
         )
+        errors_121 = check_braces_and_bom(dest_121)
+        if errors_121:
+            print(f"FAILED: {len(errors_121)} error(s) found in {dest_121}:", file=sys.stderr)
+            for err in errors_121[:50]:
+                print(f"  - {err}", file=sys.stderr)
+            rc = 1
+        else:
+            print(f"OK: {dest_121} passed BOM and brace checks.")
 
-    return 0
+    return rc
 
 
 if __name__ == "__main__":

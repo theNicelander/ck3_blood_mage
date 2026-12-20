@@ -1,0 +1,186 @@
+﻿l_spanish:
+  # Give blood magic
+  grant_blood_magic_interaction: "Otorgar Magia de Sangre" #src:91fb83e6
+  grant_blood_magic_interaction_desc: "Otorga a [recipient.GetShortUIName] el [trait|lE] [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)] o transfiérele Fuerza vital" #src:657db52e
+  grant_blood_magic_interaction.minor: "Otorgar Magia de Sangre (Fuerza vital menor)" #src:a68c39a9
+  grant_blood_magic_interaction.minor_desc: "Inicia a [recipient.GetShortUIName] usando [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]" #src:dfffd567
+  grant_blood_magic_interaction.major: "Otorgar Magia de Sangre (Fuerza vital mayor)" #src:9c0bf75a
+  grant_blood_magic_interaction.major_desc: "Inicia a [recipient.GetShortUIName] usando [GetModifier('lifeforce_modifier_major').GetNameWithTooltip]" #src:f6449d6a
+  grant_blood_magic_interaction_requirement: "Requiere [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] y 100 de [piety|lE], o [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] y 250 de [piety|lE]" #src:ae8cd03a
+  NOT_grant_blood_magic_interaction_requirement: "Requiere [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] y 100 de [piety|lE], o [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] y 250 de [piety|lE]" #src:ae8cd03a
+
+  # Ask for blood magic
+  ask_for_blood_magic_interaction: "Pedir Magia de Sangre" #src:a353f53c
+  ask_for_blood_magic_interaction_desc: "Pide a [recipient.GetShortUIName] que te otorgue el [trait|lE] [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:fb84ff9f
+  ask_for_blood_magic_interaction_requirement: "[recipient.GetShortUIName] debe ser tu [friend|lE], [best_friend|lE], [lover|lE] o [soulmate|lE]" #src:7a879cb2
+  NOT_ask_for_blood_magic_interaction_requirement: "[recipient.GetShortUIName] debe ser tu [friend|lE], [best_friend|lE], [lover|lE] o [soulmate|lE]" #src:7a879cb2
+
+  # Get blood magic from prisoner
+  bm_get_blood_magic_from_prisoner_interaction: "Drenar Magia de Sangre" #src:7ff3be9c
+  bm_get_blood_magic_from_prisoner_interaction.success: "@bm_ancient_discipline_icon! Convertido en Mago de Sangre" #src:f3497272
+  bm_get_blood_magic_from_prisoner_interaction.fail: "@bm_ancient_discipline_icon! Drenaje de Magia de Sangre fallido" #src:b48d4589
+  bm_get_blood_magic_from_prisoner_interaction.desc: "Drena a [recipient.GetShortUIName] para obtener el [trait|lE] [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:f53c841e
+
+  # Grant Lifeforce
+  grant_lifeforce_interaction: "Otorgar Fuerza vital" #src:f152cb60
+  grant_lifeforce_interaction_desc: "Transfiere Fuerza vital a [recipient.GetShortUINameNoTooltip] o restáurale la salud si sufre Drenaje vital." #src:dd442fd6
+  grant_lifeforce_interaction.grant_minor: "Otorgar Fuerza vital menor" #src:d5cdd8b3
+  grant_lifeforce_interaction.grant_major: "Otorgar Fuerza vital mayor" #src:76ebf262
+  grant_lifeforce_interaction.reverse_lifedrain: "Revertir Drenaje vital" #src:9e580804
+  grant_lifeforce_interaction.toast: "@bm_ancient_discipline_icon! Fuerza vital otorgada" #src:5c2091b9
+  grant_lifeforce_interaction_requirement: "Necesitas [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] y 25 de [piety|lE], o [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] y 25 de [piety|lE] para otorgar Fuerza vital." #src:be22a9ee
+  NOT_grant_lifeforce_interaction_requirement: "Necesitas [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] y 25 de [piety|lE], o [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] y 25 de [piety|lE] para otorgar Fuerza vital." #src:be22a9ee
+  grant_lifeforce_reverse_lifedrain_requirement: "Necesitas [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] y 25 de [piety|lE] para revertir el Drenaje vital." #src:8272fe26
+  NOT_grant_lifeforce_reverse_lifedrain_requirement: "Necesitas [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] y 25 de [piety|lE] para revertir el Drenaje vital." #src:8272fe26
+
+  # Reverse lifedrained
+  grant_lifeforce_interaction_reversed: "Revertir Drenaje vital" #src:9e580804
+  grant_lifeforce_interaction_reversed_desc: "Elimina [GetModifier('lifedrained_modifier').GetNameWithTooltip] de [recipient.GetShortUINameNoTooltip] y otórgale [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]." #src:eb1d83f4
+
+  # Cure illness
+  bm_heal_ailment: "Sanación de Sangre" #src:1e952be9
+  bm_heal_ailment_desc: "Sana un [trait|lE] de salud, vejez o afrontamiento que afecte a [recipient.GetShortUIName]" #src:32adf4d8
+  bm_heal_ailment_tooltip: "Realiza un ritual de sanación de magia de sangre." #src:865cd63d
+  bm_heal_ailment_resource_requirement_tt: "Debes poseer suficiente Fuerza vital y Piedad para sanar al menos uno de los rasgos de salud de [recipient.GetShortUINamePossessive]." #src:4b383633
+  NOT_bm_heal_ailment_resource_requirement_tt: "Debes poseer suficiente Fuerza vital y Piedad para sanar al menos uno de los rasgos de salud de [recipient.GetShortUINamePossessive]." #src:4b383633
+  bm_heal_ailment_highlighted_reason: "Tienes la Fuerza vital y la [piety|lE] necesarias para sanar a [recipient.GetShortUIName]" #src:1f085615
+
+  bm_duel_kill_fury_toast: "@bm_ancient_discipline_icon! Cosecha de duelo de Furia" #src:a1090494
+  bm_duel_kill_fury_tt: "Has ganado #P +2#! de experiencia en la senda de #V Furia#! y cosechado [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] por la victoria en combate singular" #src:59498d03
+
+  bm_battle_victory_lifeforce_toast: "@bm_ancient_discipline_icon! Cosecha de sangre en batalla" #src:d14e9ffb
+  bm_battle_victory_lifeforce_tt: "Has cosechado [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] de los enemigos caídos en el campo de batalla victorioso" #src:779aa9db
+  bm_battle_victory_major_lifeforce_toast: "@bm_ancient_discipline_icon! Cosecha mayor de sangre en batalla" #src:1cb2b151
+  bm_battle_victory_major_lifeforce_tt: "Has cosechado [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] de la matanza en el campo de batalla victorioso" #src:80544adb
+  bm_battle_victory_superior_lifeforce_toast: "@bm_ancient_discipline_icon! Cosecha superior de sangre en batalla" #src:6dd456ae
+
+  # Battle XP Toasts
+  bm_battle_victory_commander_toast: "@bm_ancient_discipline_icon! Furia: Mando victorioso" #src:7c5e713e
+  bm_battle_victory_commander_t1_tt: "Una escaramuza menor ganada en el campo.\nHas ganado #P +1#! de experiencia de #V Furia#! de [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:bff18f29
+  bm_battle_victory_commander_t2_tt: "Un choque intenso ganado mediante mando táctico.\nHas ganado #P +2#! de experiencia de #V Furia#! de [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:521eb02e
+  bm_battle_victory_commander_t3_tt: "Una gran batalla ganada a lo largo de líneas disputadas.\nHas ganado #P +3#! de experiencia de #V Furia#! de [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:55bf6794
+  bm_battle_victory_commander_t4_tt: "Una batalla colosal ganada mediante un mando magistral.\nHas ganado #P +3#! de experiencia de #V Furia#! de [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:0d0b0015
+  bm_battle_victory_commander_t5_tt: "¡Un choque épico de naciones decidido por tu mando!\nHas ganado #P +3#! de experiencia de #V Furia#! de [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:15c5a0a4
+
+  bm_battle_victory_fury_toast: "@bm_ancient_discipline_icon! Furia: Destreza victoriosa" #src:8fafe921
+  bm_battle_victory_fury_t1_tt: "Una escaramuza menor ganada en el campo.\nHas ganado #P +1#! de experiencia de #V Furia#! de [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:bff18f29
+  bm_battle_victory_fury_t2_tt: "Un choque intenso ganado mediante destreza.\nHas ganado #P +2#! de experiencia de #V Furia#! de [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:593858cf
+  bm_battle_victory_fury_t3_tt: "Una gran batalla ganada a sangre y acero.\nHas ganado #P +3#! de experiencia de #V Furia#! de [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:640ec8d5
+  bm_battle_victory_fury_t4_tt: "Una batalla colosal ganada sobre líneas empapadas de sangre.\nHas ganado #P +3#! de experiencia de #V Furia#! de [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:f593f6b2
+  bm_battle_victory_fury_t5_tt: "¡Una matanza épica donde las leyendas se forjan en sangre!\nHas ganado #P +3#! de experiencia de #V Furia#! de [GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]" #src:acb08022
+
+  # Bless Kin
+  bm_bless_bloodline_interaction: "Bendecir sangre" #src:c3e17a20
+  bm_bless_bloodline_interaction_desc: "Infunde Fuerza vital a un hijo, pariente dinástico o caballero jurado para bendecir su cuerpo y mente." #src:4350172a
+  bm_recipient_already_blessed: "La sangre del objetivo ya está bendecida" #src:592a21f5
+  NOT_bm_recipient_already_blessed: "La sangre del objetivo ya está bendecida" #src:592a21f5
+  bm_bless_bloodline_toast: "Sangre bendecida" #src:f322ec06
+  bm_bless_bloodline_toast_tt: "Has infundido Fuerza vital en la sangre de [recipient.GetShortUINamePossessive]." #src:004f9711
+
+  # Childbirth Milestones
+  bm_birth_blood_mage_child_toast: "@bm_ancient_discipline_icon! Nace un heredero Mago de Sangre" #src:d294c1b6
+  bm_birth_blood_mage_child_tt: "¡Un niño despierta con el rasgo de magia de sangre! Cosechas Fuerza vital mayor mientras tus maestrías de linaje y ancestrales avanzan." #src:80af72ac
+  bm_birth_child_fortune_toast: "@bm_ancient_discipline_icon! Nace un hijo del linaje" #src:46f09e89
+  bm_birth_child_fortune_tt: "Ha nacido un nuevo hijo en tu casa, otorgando Fuerza vital mayor y experiencia Ancestral." #src:3f065b67
+  bm_birth_mojo_consumed_toast: "@bm_ancient_discipline_icon! Sangre ancestral infundida al nacer" #src:8b291635
+  bm_birth_mojo_consumed_tt: "Se consumió 1 acumulación de Sangre ancestral para avivar el linaje del recién nacido, otorgando experiencia de Fortuna adicional y aumentando su probabilidad de despertar como Mago de Sangre." #src:598239fa
+
+  # Tooltips
+  IN_COURT_OR_IMPRISONED: "Solo puedes sanarte a ti mismo, a tu [family|lE], a tu [liege|lE], a tus [courtiers|lE] o a tus [knights|lE]" #src:18e60f2c
+
+  # Blood Curse
+  bm_curse_blood.critical_success_title: "@bm_ancient_discipline_icon! Fuerza vital absorbida" #src:9b42a6fa
+  bm_curse_blood.critical_success_desc: "Tu maldición de sangre penetró profundamente en las venas de [recipient.GetShortUINamePossessive], infligiéndole una grave enfermedad y absorbiendo su Fuerza vital hacia ti." #src:839014ab
+  bm_curse_blood.success_title: "@bm_ancient_discipline_icon! Maldición de Sangre infligida" #src:ec1653c0
+  bm_curse_blood.success_desc: "Has atado una maléfica maldición de sangre a la sangre de [recipient.GetShortUINamePossessive]. Su salud y sus aptitudes se marchitan en secreto." #src:05fa592f
+  bm_curse_blood.fail_title: "@bm_ancient_discipline_icon! Maldición repelida" #src:6dcf8b68
+  bm_curse_blood.fail_desc: "[recipient.GetShortUIName] resistió tu maldición de sangre y descubrió quién intentó corromper sus venas." #src:4b9804df
+
+  # Manifest Lifeforce Interaction
+  bm_manifest_lifeforce_interaction: "Manifestar Fuerza vital" #src:8cee4d03
+  bm_manifest_lifeforce_interaction_desc: "Convierte [piety|lE] en Fuerza vital mediante un desafío de [learning|lE]" #src:ae94e530
+  bm_manifest_lifeforce_requirement_tt: "Requiere nivel de devoción 2 (Sirviente devoto) y al menos 100 de Piedad" #src:a155b95e
+  NOT_bm_manifest_lifeforce_requirement_tt: "Requiere nivel de devoción 2 (Sirviente devoto) y al menos 100 de Piedad" #src:a155b95e
+  bm_manifest_lifeforce_cooldown_tt: "Solo se puede manifestar Fuerza vital una vez al año" #src:018cd6a5
+  NOT_bm_manifest_lifeforce_cooldown_tt: "Solo se puede manifestar Fuerza vital una vez al año" #src:018cd6a5
+  bm_manifest_lifeforce_interaction.tier1: "Trance menor (100 de Piedad)" #src:052c032a
+  bm_manifest_lifeforce_interaction.tier1_desc: "Trance de Erudición arriesgado con probabilidad de Fuerza vital menor o mayor." #src:b5c28bbf
+  bm_manifest_lifeforce_interaction.tier2: "Trance enfocado (250 de Piedad)" #src:e6fc09e0
+  bm_manifest_lifeforce_interaction.tier2_desc: "Fuerza vital menor garantizada al instante, más un trance de Erudición por Fuerza vital mayor." #src:4e6f0b1e
+  bm_manifest_lifeforce_interaction.tier3: "Trance mayor (500 de Piedad)" #src:0d474586
+  bm_manifest_lifeforce_interaction.tier3_desc: "Trance de Erudición seguro con Fuerza vital mayor garantizada y probabilidad de Fuerza vital adicional." #src:e876cf61
+  bm_manifest_lifeforce_interaction.tier4: "Trance superior (1000 de Piedad)" #src:60c19a22
+  bm_manifest_lifeforce_interaction.tier4_desc: "Trance de Erudición supremo con Fuerza vital menor y mayor garantizadas, más probabilidad de Fuerza vital superior." #src:262769c7
+
+  # Cast Blood Blessing Interaction
+  bm_cast_blood_blessing_interaction: "Bendición de Sangre" #src:58c638c1
+  bm_cast_blood_blessing_interaction_desc: "Otorga a [recipient.GetShortUIName] una Bendición de Sangre permanente o inscribe una Runa de Sangre" #src:e3541a5f
+  bm_cast_blood_blessing_interaction_tooltip: "Otorga una Bendición de Sangre permanente o inscribe una Runa de Sangre" #src:37751d34
+  bm_cast_blood_blessing_interaction_requirement: "Requiere cualquier Fuerza vital" #src:5ed81468
+  NOT_bm_cast_blood_blessing_interaction_requirement: "Requiere cualquier Fuerza vital" #src:5ed81468
+  bm_cast_blood_blessing_option_radiance_desc: "Bendición permanente de Diplomacia y EXP de estilo de vida diplomático." #src:6513fd09
+  bm_cast_blood_blessing_option_fortune_desc: "Bendición permanente de Administración, Comercio y EXP de estilo de vida de administración." #src:152b9c3e
+  bm_cast_blood_blessing_option_fury_desc: "Bendición permanente de Marcialidad y EXP de estilo de vida marcial." #src:3f1b0024
+  bm_cast_blood_blessing_option_cunning_desc: "Bendición permanente de Intriga y EXP de estilo de vida de intriga." #src:9efe1b95
+  bm_cast_blood_blessing_option_wisdom_desc: "Bendición permanente de Erudición y EXP de estilo de vida de erudición." #src:5bdccb92
+  bm_cast_blood_blessing_option_ancient_desc: "Bendición permanente de EXP en todos los estilos de vida y fertilidad." #src:ff0b6603
+  bm_blood_blessing_toast: "@bm_ancient_discipline_icon! Bendición de Sangre otorgada" #src:e6f57744
+  bm_blood_blessing_option_grant_lifeforce_minor: "Otorgar Fuerza vital menor" #src:d5cdd8b3
+  bm_blood_blessing_option_grant_lifeforce_minor_desc: "Transfiere 1 de Fuerza vital menor a [recipient.GetShortUINameNoTooltip]." #src:aca68933
+  bm_blood_blessing_option_grant_lifeforce_major: "Otorgar Fuerza vital mayor" #src:76ebf262
+  bm_blood_blessing_option_grant_lifeforce_major_desc: "Transfiere 1 de Fuerza vital mayor a [recipient.GetShortUINameNoTooltip], o restáurale la salud si sufre Drenaje vital." #src:08430667
+  bm_blood_blessing_option_grant_lifeforce_superior: "Otorgar Fuerza vital superior" #src:84f1ac9d
+  bm_blood_blessing_option_grant_lifeforce_superior_desc: "Transfiere 1 de Fuerza vital superior a [recipient.GetShortUINameNoTooltip]." #src:33d15a68
+  bm_blood_blessing_option_grant_lifeforce_ancient: "Otorgar Sangre ancestral" #src:dda9d089
+  bm_blood_blessing_option_grant_lifeforce_ancient_desc: "Transfiere 1 de Sangre ancestral a [recipient.GetShortUINameNoTooltip]." #src:4fa62c37
+  bm_blood_blessing_option_inscribe_rune: "Inscribir Runa de Sangre" #src:01a7fb71
+  bm_blood_blessing_option_inscribe_rune_desc: "Graba o mejora una Runa de Sangre permanente en [recipient.GetShortUINameNoTooltip]." #src:f132df57
+
+  # Unified Blood Drain Interaction
+  bm_blood_drain_interaction: "Drenaje de Sangre" #src:8155c767
+  bm_blood_drain_interaction_desc: "Drena Fuerza vital, [traits|lE] o recuerdos de [recipient.GetShortUIName], o aflígele con una Maldición de Sangre" #src:c468e023
+  bm_blood_drain_interaction_tooltip: "Drena Fuerza vital, [traits|lE] o recuerdos de [recipient.GetShortUIName]" #src:e3875a65
+  bm_blood_drain_interaction_requirement: "Debes ser capaz de drenar Fuerza vital de este personaje" #src:81a2bfb2
+  NOT_bm_blood_drain_interaction_requirement: "No puedes drenar Fuerza vital de este personaje" #src:272549c7
+  bm_blood_drain_highlighted_reason: "[recipient.GetShortUIName] tiene [traits|lE] positivos o recuerdos que puedes drenar" #src:757740a9
+  bm_blood_drain_toast: "@bm_ancient_discipline_icon! Fuerza vital extraída" #src:1e3ba77a
+  bm_blood_drain_secret_toast: "@bm_ancient_discipline_icon! Fuerza vital extraída en secreto" #src:c1a87a4f
+  bm_blood_drain_option_major: "Drenaje vital mayor" #src:e6888ec8
+  bm_blood_drain_option_major_desc: "Drena mortalmente a un prisionero para obtener Fuerza vital mayor." #src:d0d7767f
+  bm_blood_drain_option_minor: "Drenaje vital menor" #src:d1722fa9
+  bm_blood_drain_option_minor_desc: "Drena Fuerza vital menor; tiene éxito automático con prisioneros y se disputa por Intriga y Erudición con otros." #src:6d565a3d
+  bm_blood_drain_option_minor_empowered: "Drenaje vital menor (Potenciado)" #src:2d657d93
+  bm_blood_drain_option_minor_empowered_desc: "Gasta Piedad adicional para aumentar mucho la probabilidad de éxito y sigilo al drenar a alguien que no sea prisionero." #src:d550aac1
+  bm_blood_drain_minor_secret_success_tt: "Drenas Fuerza vital menor en secreto sin ser descubierto" #src:1fbd1728
+  bm_blood_drain_minor_success_tt: "Drenas Fuerza vital menor con éxito" #src:dc99bab8
+  bm_blood_drain_minor_fail_tt: "[recipient.GetShortUINameNoTooltip] resiste tu intento" #src:6057cf89
+  bm_blood_drain_minor_fail_toast: "@bm_ancient_discipline_icon! Drenaje de Fuerza vital resistido" #src:b0ea37da
+  bm_minor_lifedrain_victim_cooldown_tt: "No ha sufrido Drenaje vital menor en los últimos 3 meses" #src:84410426
+  NOT_bm_minor_lifedrain_victim_cooldown_tt: "No ha sufrido Drenaje vital menor en los últimos 3 meses" #src:84410426
+  bm_blood_drain_option_stored: "Drenar Fuerza vital almacenada" #src:9a301fcc
+  bm_blood_drain_option_stored_desc: "Absorbe Fuerza vital almacenada de [recipient.GetShortUINameNoTooltip]; éxito automático en prisioneros, disputado en otros." #src:8d6a705c
+  bm_blood_drain_stored_success_tt: "Absorbes su Fuerza vital almacenada" #src:3df7294a
+  bm_blood_drain_stored_fail_tt: "[recipient.GetShortUINameNoTooltip] bloquea tu absorción" #src:545ae5b9
+  bm_blood_drain_stored_fail_toast: "@bm_ancient_discipline_icon! Absorción fallida" #src:63db507e
+  bm_blood_drain_option_tithe: "Exigir Diezmo de Sangre #weak (Casa)#!" #src:db274549
+  bm_blood_drain_option_tithe_desc: "Disponible porque [recipient.GetShortUIName] pertenece a tu [house|lE] y eres [house_head|lE]; Fuerza vital garantizada sin duelo" #src:b426768e
+  bm_blood_drain_option_trait: "Drenar rasgos" #src:7f8e5f43
+  bm_blood_drain_option_trait_desc: "Roba un rasgo congénito positivo de un prisionero mediante un duelo de Erudición." #src:a85a273a
+  bm_trait_drain_caster_cooldown_tt: "No has drenado rasgos en los últimos 60 días" #src:56d68b07
+  NOT_bm_trait_drain_caster_cooldown_tt: "No has drenado rasgos en los últimos 60 días" #src:56d68b07
+  bm_trait_drain_victim_cooldown_tt: "No le han drenado rasgos en los últimos 180 días" #src:676a436a
+  NOT_bm_trait_drain_victim_cooldown_tt: "No le han drenado rasgos en los últimos 180 días" #src:676a436a
+  bm_blood_drain_option_memory: "Drenar recuerdos" #src:12a77ec1
+  bm_blood_drain_option_memory_desc: "Drena un rasgo de estilo de vida, de comandante o de fama marcial (o EXP si ya lo tienes) de un prisionero mediante un duelo de Erudición." #src:6f7331b7
+  bm_memory_drain_caster_cooldown_tt: "No has drenado recuerdos en los últimos 60 días" #src:44df3e44
+  NOT_bm_memory_drain_caster_cooldown_tt: "No has drenado recuerdos en los últimos 60 días" #src:44df3e44
+  bm_memory_drain_victim_cooldown_tt: "No ha resistido un drenaje de recuerdos en los últimos 180 días" #src:e4beb59d
+  NOT_bm_memory_drain_victim_cooldown_tt: "No ha resistido un drenaje de recuerdos en los últimos 180 días" #src:e4beb59d
+  bm_blood_drain_option_curse: "Maldición de Sangre" #src:0c5b0621
+  bm_blood_drain_option_curse_desc: "Aflige a [recipient.GetShortUINameNoTooltip] con una Maldición de Sangre mediante un duelo de Intriga y Erudición." #src:79a59ba3
+  bm_curse_blood_cooldown_tt: "No has lanzado una Maldición de Sangre en el último año" #src:408e67ac
+  NOT_bm_curse_blood_cooldown_tt: "No has lanzado una Maldición de Sangre en el último año" #src:408e67ac
+  bm_blood_drain_option_major_overdrained: "Drenaje vital mayor (Sobredrenado)" #src:3e176b6e
+  bm_blood_drain_option_major_overdrained_desc: "Drena mortalmente a un prisionero para obtener Fuerza vital mayor sin Piedad, sufriendo estrés, heridas y Sobredrenado." #src:362064fc
+  bm_blood_drain_option_blood_duel: "Duelo en el Foso de Sangre" #src:3d937ee8
+  bm_blood_drain_option_blood_duel_desc: "Lucha contra un prisionero formidable en combate singular; la victoria acaba con su vida para darte Fuerza vital mayor y probabilidad de Fuerza vital superior." #src:7e785411

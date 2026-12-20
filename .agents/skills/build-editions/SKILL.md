@@ -14,15 +14,17 @@ Full 1.19 vs 1.20 vs 1.21 diff matrix: `docs-ai/architecture/blood-mage-version-
 ## Sibling Layout (`.../Crusader Kings III/mod/`)
 
 - `ck3_blood_mage/` - git repo (1.21 source of truth).
-- `ck3_blood_mage_119/` + `.mod` - `[1.19/1.20] Blood Mages [Nicelander]`, `supported_version="1.20.*"`, `remote_file_id="3470491478"` (AGOT/LotR 1.19 + EK2 1.20).
-- `ck3_blood_mage_121/` + `.mod` - `[1.21] Blood Mages [Nicelander]`, `supported_version="1.21.*"`, placeholder ID (`WORKSHOP_ID_121` in `scripts/build_editions.py`).
+- `ck3_blood_mage_119/` + `.mod` - `[1.19/1.20] Blood Mages [Nicelander]`, `supported_version="1.*"`, `remote_file_id="3470491478"` (AGOT/LotR 1.19 + EK2 1.20).
+- `ck3_blood_mage_121/` + `.mod` - `[1.21] Blood Mages [Nicelander]`, `supported_version="1.21.*"`, `remote_file_id="3859145568"`.
 
 ## Commands
 
-- Build both editions + `.mod` + cross-linked `README.md` / `description.txt`:
+- Build + validate both editions + `.mod` + cross-linked `README.md` / `description.txt`:
   `python3 scripts/build_editions.py` (or `--only 119` / `--only 121`)
-- Validate 1.19/1.20 output against **both** `scripts/vanilla_119_definitions.json` and `scripts/vanilla_120_definitions.json`:
+- Standalone 1.19/1.20 validation against **both** `scripts/vanilla_119_definitions.json` and `scripts/vanilla_120_definitions.json`:
   `python3 scripts/check_119_compat.py` (or `--build-tmp` for hermetic temp-dir verification; runs automatically in pre-commit hook `check-ck3-119-compat`).
+- Publish to Steam Workshop (runs `scripts/build_editions.py --only <ed>` + pushes to Steam with `description.txt` by default; add `--dry-run` to inspect, `--no-update-description` to skip description):
+  `./scripts/publish-steam-workshop.sh --edition <119|121|both> [--notes-file RELEASE_NOTES.md] [--dry-run]`
 
 ## Declarative `compat_119` Rules
 

@@ -1,0 +1,51 @@
+﻿l_spanish:
+  bm_reshape_personality_can_influence_tt: "[recipient.GetShortUIName] no tiene una [culture|lE] distinta ni [personality_traits|lE] que puedas moldear" #src:8a89051f
+  bm_reshape_personality_recipient_no_traits_tt: "[recipient.GetShortUINameNoTooltip] debe poseer al menos un rasgo de personalidad" #src:745df8aa
+  bm_reshape_personality_no_new_traits_tt: "Debes poseer al menos un rasgo de personalidad que [recipient.GetShortUINameNoTooltip] no tenga ya" #src:1b952238
+  bm_influence_personality_failure_cooldown_tt: "Recientemente fallaste al intentar influir en [recipient.GetShortUIName]" #src:1ca5fc49
+
+  bm_harmonized_mind_opinion: "Naturaleza armonizada" #src:f22b26e1
+  bm_harmonized_mind_opinion_desc: "Nuestra sangre y nuestras almas han resonado juntas en comunión oculta." #src:319c81ab
+
+  bm_reshape_personality.duel.success: "Moldear la personalidad de [recipient.GetShortUINamePossessive]" #src:a9b29f75
+  bm_reshape_personality.duel.failure: "[recipient.GetShortUIName] resiste tu comunión mental" #src:79e0c90a
+  bm_reshape_personality.duel.crit_failure: "[recipient.GetShortUIName] repele violentamente tu influencia" #src:5c9fb1ec
+  bm_reshape_personality.duel.culture_success: "Convertir la cultura de [recipient.GetShortUINamePossessive]" #src:8fede49e
+  bm_reshape_personality.duel.culture_failure: "[recipient.GetShortUIName] resiste tu comunión mental" #src:79e0c90a
+  bm_reshape_personality.duel.culture_crit_failure: "[recipient.GetShortUIName] repele violentamente tu influencia" #src:5c9fb1ec
+
+  bm_reshape_personality.0001.title: "Influir en la personalidad: Eliminar rasgo" #src:38a64600
+  bm_reshape_personality.0001.desc: "[recipient.GetUIName] está atado a la silla frente a mí, con la respiración agitada y los ojos muy abiertos mientras el rito surte efecto. Si he de grabar un nuevo hábito en [recipient.GetHerHis] mente, primero debo arrancar uno antiguo.\n\n¿Qué rasgo debo arrebatar?" #src:f0e9af42
+  bm_reshape_personality.0001.option_1: "Eliminar [recipient_ptrait_1.GetNameNoTooltip( recipient )]" #src:037750af
+  bm_reshape_personality.0001.option_2: "Eliminar [recipient_ptrait_2.GetNameNoTooltip( recipient )]" #src:5f93dd6a
+  bm_reshape_personality.0001.option_3: "Eliminar [recipient_ptrait_3.GetNameNoTooltip( recipient )]" #src:91196a7a
+  bm_reshape_personality.0001.option_4: "Eliminar [recipient_ptrait_4.GetNameNoTooltip( recipient )]" #src:01a8f970
+  bm_reshape_personality.0001.culture: "Convertir a [ROOT.Char.GetCulture.GetName]" #src:e179fa1d
+  bm_reshape_personality.0001.culture.already_culture_tt: "[recipient.GetShortUINameNoTooltip] no comparte ya tu cultura [ROOT.Char.GetCulture.GetName]" #src:2aad467a
+  bm_reshape_personality.0001.cancel: "Volver" #src:76900f1b
+
+  bm_reshape_personality.0002.title: "Influir en la personalidad: Otorgar rasgo" #src:bcf92474
+  bm_reshape_personality.0002.desc: "El rasgo [trait_to_remove.GetNameNoTooltip( recipient )] de [recipient.GetFirstNamePossessive] queda expuesto ante mí. Ahora es un duelo directo de ingenio: mi Aprendizaje contra [recipient.GetHerHis] determinación.\n\n¿Cuál de mis propios rasgos pondré en su lugar?" #src:ac2a480d
+  bm_reshape_personality.0002.option_1: "Otorgar [actor_ptrait_1.GetNameNoTooltip( ROOT.Char )]" #src:53fc9861
+  bm_reshape_personality.0002.option_2: "Otorgar [actor_ptrait_2.GetNameNoTooltip( ROOT.Char )]" #src:2c48e443
+  bm_reshape_personality.0002.option_3: "Otorgar [actor_ptrait_3.GetNameNoTooltip( ROOT.Char )]" #src:afb339ef
+  bm_reshape_personality.0002.option_4: "Otorgar [actor_ptrait_4.GetNameNoTooltip( ROOT.Char )]" #src:79425785
+  bm_reshape_personality.0002.cancel: "Volver" #src:76900f1b
+
+  bm_reshape_personality.toast.title: "@bm_ancient_discipline_icon! Personalidad influenciada" #src:8f2ad689
+  bm_reshape_personality.toast.desc: "[recipient.GetFirstName] ha abandonado [recipient.GetHerHis] naturaleza [trait_to_remove.GetNameNoTooltip( recipient )] y ha adoptado [trait_to_add.GetNameNoTooltip( ROOT.Char )]." #src:8bda6bec
+
+  bm_reshape_personality.toast.culture_title: "@bm_ancient_discipline_icon! Cultura moldeada" #src:25aa36de
+  bm_reshape_personality.toast.culture_desc: "[recipient.GetFirstName] ha abandonado [recipient.GetHerHis] herencia y ha adoptado la cultura [ROOT.Char.GetCulture.GetName]." #src:78709d34
+
+  bm_reshape_personality.toast.failure.title: "Comunión resistida" #src:8b61d5d5
+  bm_reshape_personality.toast.failure.desc: "El intelecto de [recipient.GetFirstName] resistió tu voluntad. [recipient.GetHerHis|U] personalidad permanece intacta." #src:94aff7b7
+
+  bm_reshape_personality.toast.crit_failure.title: "@bm_ancient_discipline_icon! Fallo crítico al influir en la personalidad" #src:d5498049
+  bm_reshape_personality.toast.crit_failure.desc: "[recipient.GetFirstName] repelió violentamente tu influencia, dejándote agotado y volviéndo[recipient.GetHerHim] profundamente hostil." #src:9f4be48f
+
+  bm_reshape_personality.toast.culture_failure.title: "Comunión resistida" #src:8b61d5d5
+  bm_reshape_personality.toast.culture_failure.desc: "La identidad cultural de [recipient.GetFirstName] resistió tu voluntad. [recipient.GetHerHis|U] cultura permanece intacta." #src:e2a624a1
+
+  bm_reshape_personality.toast.culture_crit_failure.title: "@bm_ancient_discipline_icon! Fallo crítico al influir en la cultura" #src:86c5590f
+  bm_reshape_personality.toast.culture_crit_failure.desc: "[recipient.GetFirstName] repelió violentamente tu influencia cultural, dejándote agotado y volviéndo[recipient.GetHerHim] profundamente hostil." #src:e0567409

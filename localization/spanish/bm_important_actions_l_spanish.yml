@@ -1,0 +1,68 @@
+﻿l_spanish:
+ bm_action_can_heal: "@bm_ancient_discipline_icon! Puedes sanar a alguien" #src:132872e9
+ bm_action_can_heal_label: "@bm_ancient_discipline_icon! Puedes sanar a [recipient.GetShortUINameNoTooltip], [actor.Custom2('bm_heal_lifeforce_status_current_situation', recipient)]" #src:7b05bc0c
+ bm_action_can_heal_desc: "[recipient.GetShortUIName] sufre actualmente una enfermedad o herida. Puedes gastar Fuerza vital para sanarlo." #src:f7f6f5e5
+ bm_action_can_heal_click: "#I Clic para sanar a [recipient.GetShortUINameNoTooltip]#!" #src:c88a65fe
+ bm_action_can_heal_combined_label: "[actor.Custom2('RelationToMeShort', recipient)], [recipient.GetShortUINameNoTooltip], [actor.Custom2('bm_heal_lifeforce_status_current_situation', recipient)]" #src:13f313e2
+ bm_action_can_heal_combined_group_label: "@bm_ancient_discipline_icon! Puedes sanar a alguien" #src:132872e9
+ bm_action_can_heal_combined_group_name: "$bm_action_can_heal$" #src:20e208b1
+ bm_action_can_heal_combined_group_description: "Varias personas importantes de tu vida o señorío están heridas o aquejadas por enfermedades. Puedes gastar Fuerza vital para sanarlas." #src:4b19169e
+ bm_action_can_heal_unimportant: "@warning_icon! #X No tienes suficiente Fuerza vital para sanar[recipient.GetHerHim]#!" #src:6fab2a5c
+ bm_action_can_heal_combined_unimportant: "@warning_icon! #X No tienes suficiente Fuerza vital para sanar a ninguno#!" #src:8ee45ff6
+ bm_heal_lifeforce_status_ready: "#P @health_icon! Puede sanar#!" #src:d526e786
+ bm_heal_lifeforce_status_unready: "#low @health_icon! Requiere Fuerza vital#!" #src:07c5a845
+
+ bm_action_can_lifedrain_prisoner: "@bm_ancient_discipline_icon! Puedes realizar Drenaje vital a un prisionero" #src:3516b5f8
+ bm_action_can_lifedrain_prisoner_label: "@bm_ancient_discipline_icon! Puedes realizar Drenaje vital a [recipient.GetShortUINameNoTooltip]" #src:95ef3908
+ bm_action_can_lifedrain_prisoner_desc: "[recipient.GetShortUIName] se encuentra en tus mazmorras. Puedes extraer su sangre para obtener Fuerza vital." #src:283fa5da
+ bm_action_can_lifedrain_prisoner_click: "#I Clic para realizar Drenaje vital a [recipient.GetShortUINameNoTooltip]#!" #src:6e94dd7b
+ bm_action_can_lifedrain_prisoner_combined_label: "[actor.Custom2('RelationToMeShort', recipient)], [recipient.GetShortUINameNoTooltip]" #src:a8b41555
+ bm_action_can_lifedrain_prisoner_combined_group_label: "@bm_ancient_discipline_icon! Puedes realizar Drenaje vital a un prisionero" #src:3516b5f8
+ bm_action_can_lifedrain_prisoner_combined_group_name: "$bm_action_can_lifedrain_prisoner$" #src:1b495dc4
+ bm_action_can_lifedrain_prisoner_combined_group_description: "Varios prisioneros se encuentran en tus mazmorras. Puedes extraer su sangre para obtener Fuerza vital." #src:c5479d64
+
+ bm_action_can_blood_duel_prisoner: "@bm_ancient_discipline_icon! Puedes desafiar a un prisionero a un Duelo en el Foso de Sangre" #src:ab431029
+ bm_action_can_blood_duel_prisoner_label: "@bm_ancient_discipline_icon! Puedes batirte en duelo con [recipient.GetShortUINameNoTooltip] en el foso de sangre" #src:cc66c2d5
+ bm_action_can_blood_duel_prisoner_desc: "[recipient.GetShortUIName] es un prisionero formidable (20 o más de Destreza). Puedes desafiarle en el foso de sangre para tener la oportunidad de condensar Fuerza vital superior." #src:d8596fc8
+ bm_action_can_blood_duel_prisoner_click: "#I Clic para abrir Drenaje de Sangre con [recipient.GetShortUINameNoTooltip]#!" #src:4056adf5
+ bm_action_can_blood_duel_prisoner_combined_label: "[actor.Custom2('RelationToMeShort', recipient)], [recipient.GetShortUINameNoTooltip]" #src:a8b41555
+ bm_action_can_blood_duel_prisoner_combined_group_label: "@bm_ancient_discipline_icon! Puedes batirte en duelo con prisioneros formidables" #src:17268e66
+ bm_action_can_blood_duel_prisoner_combined_group_name: "$bm_action_can_blood_duel_prisoner$" #src:c81c723d
+ bm_action_can_blood_duel_prisoner_combined_group_description: "Varios prisioneros formidables (20 o más de Destreza) se encuentran en tus mazmorras y pueden ser desafiados a un Duelo en el Foso de Sangre para obtener Fuerza vital." #src:88afd6c9
+
+ bm_action_can_attune_lifeforce: "@bm_ancient_discipline_icon! Puedes sintonizar con la Fuerza vital" #src:976b6732
+ bm_action_can_attune_lifeforce_label: "@bm_ancient_discipline_icon! Puedes sintonizar con la Fuerza vital" #src:30bb3268
+ bm_action_can_attune_lifeforce_desc: "No estás sintonizado con ninguna disciplina de Magia de Sangre. La sintonía dirige la experiencia pasiva de Fuerza vital hacia la disciplina que elijas." #src:dc0c7c92
+ bm_action_can_attune_lifeforce_click: "#I Clic para abrir la decisión Lanzar Magia de Sangre menor#!" #src:9230bec3
+
+ bm_action_can_trait_drain_prisoner: "@bm_ancient_discipline_icon! Puedes drenar un rasgo de un prisionero" #src:6b66462d
+ bm_action_can_trait_drain_prisoner_label: "@bm_ancient_discipline_icon! Puedes drenar un rasgo de [recipient.GetShortUINameNoTooltip]" #src:28a98280
+ bm_action_can_trait_drain_prisoner_desc: "[recipient.GetShortUIName] se encuentra en tus mazmorras y posee un rasgo heredable beneficioso que puedes drenar." #src:05be49ed
+ bm_action_can_trait_drain_prisoner_click: "#I Clic para drenar un rasgo de [recipient.GetShortUINameNoTooltip]#!" #src:7a7b6389
+ bm_action_can_trait_drain_prisoner_combined_label: "[actor.Custom2('RelationToMeShort', recipient)], [recipient.GetShortUINameNoTooltip]" #src:a8b41555
+ bm_action_can_trait_drain_prisoner_combined_group_label: "@bm_ancient_discipline_icon! Puedes drenar un rasgo de un prisionero" #src:6b66462d
+ bm_action_can_trait_drain_prisoner_combined_group_name: "$bm_action_can_trait_drain_prisoner$" #src:80e811fb
+ bm_action_can_trait_drain_prisoner_combined_group_description: "Varios prisioneros en tus mazmorras poseen rasgos heredables beneficiosos que puedes drenar." #src:82a41ced
+ bm_action_can_trait_drain_prisoner_unimportant: "@warning_icon! #X No puedes drenar[recipient.GetHerHim] para obtener un rasgo ahora mismo#!" #src:99576c4a
+ bm_action_can_trait_drain_prisoner_combined_unimportant: "@warning_icon! #X No puedes drenar un rasgo de ninguno ahora mismo#!" #src:64130d86
+
+ bm_action_can_memory_drain_prisoner: "@bm_ancient_discipline_icon! Puedes drenar recuerdos de un prisionero" #src:7dd516f2
+ bm_action_can_memory_drain_prisoner_label: "@bm_ancient_discipline_icon! Puedes drenar recuerdos de [recipient.GetShortUINameNoTooltip]" #src:0eadbf1b
+ bm_action_can_memory_drain_prisoner_desc: "[recipient.GetShortUIName] se encuentra en tus mazmorras y posee un rasgo de estilo de vida, de comandante o de fama (o experiencia de rasgo) que puedes drenar." #src:234e2acf
+ bm_action_can_memory_drain_prisoner_click: "#I Clic para drenar recuerdos de [recipient.GetShortUINameNoTooltip]#!" #src:761e9c42
+ bm_action_can_memory_drain_prisoner_combined_label: "[actor.Custom2('RelationToMeShort', recipient)], [recipient.GetShortUINameNoTooltip]" #src:a8b41555
+ bm_action_can_memory_drain_prisoner_combined_group_label: "@bm_ancient_discipline_icon! Puedes drenar recuerdos de un prisionero" #src:7dd516f2
+ bm_action_can_memory_drain_prisoner_combined_group_name: "$bm_action_can_memory_drain_prisoner$" #src:62cbb95b
+ bm_action_can_memory_drain_prisoner_combined_group_description: "Varios prisioneros en tus mazmorras poseen rasgos de estilo de vida, de comandante o de fama (o experiencia de rasgo) que puedes drenar." #src:6f1a76a2
+ bm_action_can_memory_drain_prisoner_unimportant: "@warning_icon! #X No puedes drenar[recipient.GetHerHim] para obtener recuerdos ahora mismo#!" #src:6c34baee
+ bm_action_can_memory_drain_prisoner_combined_unimportant: "@warning_icon! #X No puedes drenar recuerdos de ninguno ahora mismo#!" #src:2038b5a7
+
+ bm_action_can_ascend_tier: "@bm_ancient_discipline_icon! Puedes ascender de nivel de Magia de Sangre" #src:307f50ca
+ bm_action_can_ascend_tier_label: "@bm_ancient_discipline_icon! Puedes ascender tu nivel de Magia de Sangre" #src:963bec25
+ bm_action_can_ascend_tier_desc: "Cumples los requisitos para enfrentarte a tu reflejo en el Espejo de Sangre y ascender al siguiente nivel de Magia de Sangre." #src:bcfbd40f
+ bm_action_can_ascend_tier_click: "#I Clic para abrir la decisión Ascender nivel de Magia de Sangre#!" #src:1f8afe59
+
+ bm_action_can_carve_galdrastafir: "@bm_ancient_discipline_icon! Puedes tallar un símbolo Galdrastafir" #src:5d8ecd46
+ bm_action_can_carve_galdrastafir_label: "@bm_ancient_discipline_icon! Puedes tallar un símbolo Galdrastafir" #src:60b66cae
+ bm_action_can_carve_galdrastafir_desc: "Portas una Runa de Sangre Superior sin ningún símbolo vinculado. Talla un Galdrastafir para desbloquear su poder culminante." #src:f8a182b8
+ bm_action_can_carve_galdrastafir_click: "#I Clic para abrir la decisión Tallar símbolo Galdrastafir#!" #src:1ef3dc24

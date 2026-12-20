@@ -1,0 +1,30 @@
+﻿l_simp_chinese:
+
+  bm_spar_honed_modifier: "血之切磋锤炼" #src:275d6b10
+  bm_spar_honed_modifier_desc: "通过与血魔法大师进行仪式切磋而百炼成钢，提升了战斗效率与战术定力。" #src:4262a669
+
+  bm_ritual_spar_decision: "血之切磋场" #src:5dd17c94
+  bm_ritual_spar_decision_desc: "召集宣誓效忠的血法师骑士步入庭院切磋场，在非致命的仪式较量中磨砺本能与武艺。" #src:7e359ed0
+  bm_ritual_spar_decision_tooltip: "与你的一名血法师骑士步入切磋场交手，磨砺剑术大师技艺并凝练强效生命力。" #src:1a11cbf1
+  bm_ritual_spar_decision_confirm: "开始切磋" #src:7e7a7c27
+  bm_need_minor_lifeforce_spar_req: "需要至少1层微弱生命力。" #src:2330badb
+  bm_no_knights_available_req: "需要至少一名符合条件的宣誓血法师骑士。" #src:359ee313
+
+  bm_ritual_spar_events.0001.t: "血之切磋场" #src:73b4aa48
+  bm_ritual_spar_events.0001.desc: "庭院石板上用白垩与血画出了宽阔的圆环。我手下的血法师骑士们手持钝刃严阵以待，急于同我一较高下。\n\n我该与谁步入场中？" #src:97e1923e
+  bm_ritual_spar_events.0001.opt_spar_1: "与[spar_partner_1.GetShortUIName]切磋（[spar_partner_1.GetProwess]勇武）" #src:ccf3c320
+  bm_ritual_spar_events.0001.opt_spar_2: "与[spar_partner_2.GetShortUIName]切磋（[spar_partner_2.GetProwess]勇武）" #src:1312e862
+  bm_ritual_spar_events.0001.opt_spar_3: "与[spar_partner_3.GetShortUIName]切磋（[spar_partner_3.GetProwess]勇武）" #src:1639ef51
+  bm_ritual_spar_events.0001.opt_cancel: "返回" #src:76900f1b
+
+  bm_ritual_spar_events.0002.t: "切磋结束" #src:0031ea56
+  bm_ritual_spar_events.0002.victor_desc: "钝刃敲击石板声不绝于耳，直到我抓住[sc_defender.GetShortUIName]失衡的破绽，将[sc_defender.GetHerHim]放倒在地。我浑身青紫、大汗淋漓，却忍不住咧嘴一笑，顺势将这场交手凝练出的强效生命力收入体内。" #src:560d6ea2
+  bm_ritual_spar_events.0002.loser_desc: "[sc_defender.GetShortUIName]钻进我的破绽，将我重重摔在庭院石板上。我的肋骨怕是要疼到下周，而[sc_defender.GetFirstNameNoTooltip]则带走了这场较量凝出的强效生命力。不过，在这里吃亏总比死在战场上强。" #src:04a1b3fb
+  bm_ritual_spar_events.0002.opt: "继续" #src:31fbef16
+  bm_ritual_spar_victor_toast: "@bm_ancient_discipline_icon! 切磋获胜" #src:132c5692
+  bm_ritual_spar_loser_toast: "@bm_ancient_discipline_icon! 切磋落败" #src:2d4c3320
+
+  bm_ritual_spar_events.0003.t: "切磋中断" #src:e35ad5b4
+  bm_ritual_spar_events.0003.desc: "胜负未分，切磋便被迫中止。我耗出的生命力重新归于血脉之中。" #src:8e857353
+  bm_ritual_spar_events.0003.opt: "返回" #src:76900f1b
+  bm_ritual_spar_invalidated_toast: "@bm_ancient_discipline_icon! 切磋中断" #src:c8303008

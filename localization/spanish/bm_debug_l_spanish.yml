@@ -1,0 +1,85 @@
+﻿l_spanish:
+  # Debug Decisions
+  bm_debug_menu: "MAGO DE SANGRE: Menú de depuración" #src:854cc51e
+  bm_debug_menu_desc: "Abre el menú de depuración de Mago de Sangre para otorgar rasgos, Runas de Sangre, Pactos de Casa, experiencia y Fuerza vital." #src:577c2004
+  bm_debug_menu_tooltip: "Abre el menú de depuración de Mago de Sangre." #src:116dc6aa
+  bm_debug_menu_confirm: "Abrir menú" #src:c219bbd7
+
+  # Debug Events
+  bm_debug.back: "Volver" #src:76900f1b
+
+  bm_debug.0001.title: "MAGO DE SANGRE: Menú de depuración" #src:854cc51e
+  bm_debug.0001.desc: "Selecciona una acción de depuración. Cada selección se aplicará de inmediato y actualizará este menú." #src:6f801055
+  bm_debug.0001.become_blood_mage: "Convertirse en Mago de Sangre" #src:c355c9f2
+  bm_debug.0001.become_mage: "Convertirse en Mago" #src:07614466
+  bm_debug.0001.become_archmage: "Convertirse en Archimago" #src:a71f6286
+  bm_debug.0001.increase_rune: "Aumentar nivel de Runa" #src:ef685102
+  bm_debug.0001.upgrade_covenants: "Mejorar todos los Pactos" #src:cbf6136e
+  bm_debug.0001.trait_xp: "Rasgo (20 EXP)" #src:7bc473a1
+  bm_debug.0001.ancient_xp: "100 EXP Ancestral" #src:8eafacb5
+  bm_debug.0001.lifeforce_menu: "Fuerza vital" #src:20e38ba7
+
+  bm_debug.0002.title: "MAGO DE SANGRE: Depurar Fuerza vital" #src:b4dccea4
+  bm_debug.0002.desc: "Selecciona un modificador de Fuerza vital para añadir 5 acumulaciones o eliminar todos los modificadores de Fuerza vital." #src:0dabfaf9
+  bm_debug.0002.add_minor_5: "Añadir Fuerza vital menor x5" #src:fa170e01
+  bm_debug.0002.add_major_5: "Añadir Fuerza vital mayor x5" #src:60ec4e0c
+  bm_debug.0002.add_superior_5: "Añadir Fuerza vital superior x5" #src:afd1b2fc
+  bm_debug.0002.add_radiant_5: "Añadir Sangre Radiante x5" #src:3d9fea6a
+  bm_debug.0002.add_furious_5: "Añadir Sangre Furiosa x5" #src:9d91b6ef
+  bm_debug.0002.add_fortunate_5: "Añadir Sangre Afortunada x5" #src:15da9c6a
+  bm_debug.0002.add_cunning_5: "Añadir Sangre Astuta x5" #src:86653986
+  bm_debug.0002.add_wise_5: "Añadir Sangre Sabia x5" #src:adffed0c
+  bm_debug.0002.add_ancient_5: "Añadir Sangre Ancestral x5" #src:9b87e55e
+  bm_debug.0002.remove_all_lifeforce: "Eliminar toda la Fuerza vital" #src:dc0db0a9
+
+  # Legacy debug aliases (kept for compat)
+  debug_add_lifeforce: "$bm_debug_menu$" #src:5c167600
+  debug_add_lifeforce_desc: "$bm_debug_menu_desc$" #src:9c62586c
+  debug_add_lifeforce_tooltip: "$bm_debug_menu_tooltip$" #src:3f05e462
+  debug_add_lifeforce_confirm: "$bm_debug_menu_confirm$" #src:498c129b
+  debug_add_lifeforce_minor: "$bm_debug_menu$" #src:5c167600
+  debug_add_lifeforce_minor_desc: "$bm_debug_menu_desc$" #src:9c62586c
+  debug_add_lifeforce_minor_tooltip: "$bm_debug_menu_tooltip$" #src:3f05e462
+  debug_add_lifeforce_minor_confirm: "$bm_debug_menu_confirm$" #src:498c129b
+  debug_remove_lifeforce: "$bm_debug_menu$" #src:5c167600
+  debug_remove_lifeforce_desc: "$bm_debug_menu_desc$" #src:9c62586c
+  debug_remove_lifeforce_tooltip: "$bm_debug_menu_tooltip$" #src:3f05e462
+  debug_remove_lifeforce_confirm: "$bm_debug_menu_confirm$" #src:498c129b
+  debug_add_exp_blood_mage_exp: "$bm_debug_menu$" #src:5c167600
+  debug_add_exp_blood_mage_exp_desc: "$bm_debug_menu_desc$" #src:9c62586c
+  debug_add_exp_blood_mage_exp_tooltip: "$bm_debug_menu_tooltip$" #src:3f05e462
+  debug_add_exp_blood_mage_exp_confirm: "$bm_debug_menu_confirm$" #src:498c129b
+
+  # Debug interactions
+  bm_debug_character_interaction: "DEPURACIÓN: Magia de Sangre" #src:41794a3c
+  bm_debug_character_interaction_desc: "Ejecuta acciones de depuración de magia de sangre sobre [recipient.GetShortUINameNoTooltip]." #src:8e1031d4
+  bm_debug_option_make_blood_mage: "Hacer Mago de Sangre" #src:be925001
+  bm_debug_option_convert_to_blodtru: "Convertir a Blóðtrú" #src:1590adf6
+
+  # Debug logging
+  debug_log.blood_mage_log: "BLOOD_MAGE_DEBUG::: Used Blood Magic" #src:519e5e1e
+
+  # Debug relationship tags
+  bm_debug_rel_self: "Uno mismo" #src:85bc0f95
+  bm_debug_rel_spouse: "Cónyuge/Consorte" #src:e45b12cc
+  bm_debug_rel_primary_heir: "Heredero principal" #src:a4c69766
+  bm_debug_rel_child: "Hijo" #src:80533212
+  bm_debug_rel_close_family: "Familia cercana" #src:6e1e98de
+  bm_debug_rel_chancellor: "Canciller" #src:83ffce9e
+  bm_debug_rel_marshal: "Mariscal" #src:533b205d
+  bm_debug_rel_steward: "Administrador" #src:492a08e5
+  bm_debug_rel_spymaster: "Jefe de espías" #src:d8be4d3b
+  bm_debug_rel_chaplain: "Capellán de la corte" #src:5b118ef2
+  bm_debug_rel_councillor: "Consejero" #src:17502e06
+  bm_debug_rel_court_position: "Puesto en la corte" #src:a1530750
+  bm_debug_rel_golem: "Gólem" #src:7801c2b3
+  bm_debug_rel_knight: "Caballero" #src:f24b5246
+  bm_debug_rel_lover: "Amante/Alma gemela" #src:a7ffa205
+  bm_debug_rel_friend: "Amigo" #src:acd8f664
+  bm_debug_rel_rival: "Rival/Némesis" #src:ec54032f
+  bm_debug_rel_liege: "Señor" #src:95e1f785
+  bm_debug_rel_prisoner: "Prisionero" #src:7dd128d0
+  bm_debug_rel_dynasty: "Dinastía" #src:3ca8c395
+  bm_debug_rel_vassal: "Vasallo" #src:e37d9575
+  bm_debug_rel_courtier: "Cortesano" #src:7e78be9c
+  bm_debug_rel_none: "Otro" #src:f97e9da0

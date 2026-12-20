@@ -1,0 +1,51 @@
+﻿l_simp_chinese:
+  bm_reshape_personality_can_influence_tt: "[recipient.GetShortUIName]没有可供你重塑的不同[culture|E]或[personality_traits|E]" #src:8a89051f
+  bm_reshape_personality_recipient_no_traits_tt: "[recipient.GetShortUINameNoTooltip]必须至少拥有一项性格特质" #src:745df8aa
+  bm_reshape_personality_no_new_traits_tt: "你必须至少拥有一项[recipient.GetShortUINameNoTooltip]尚未拥有的性格特质" #src:1b952238
+  bm_influence_personality_failure_cooldown_tt: "你近期未能成功影响[recipient.GetShortUIName]" #src:1ca5fc49
+
+  bm_harmonized_mind_opinion: "心性相谐" #src:f22b26e1
+  bm_harmonized_mind_opinion_desc: "我们的血脉与灵魂在秘法交感中产生了共鸣。" #src:319c81ab
+
+  bm_reshape_personality.duel.success: "重塑[recipient.GetShortUINamePossessive]性格" #src:a9b29f75
+  bm_reshape_personality.duel.failure: "[recipient.GetShortUIName]抗拒了你的心神交感" #src:79e0c90a
+  bm_reshape_personality.duel.crit_failure: "[recipient.GetShortUIName]猛烈排斥了你的影响" #src:5c9fb1ec
+  bm_reshape_personality.duel.culture_success: "转变[recipient.GetShortUINamePossessive]文化" #src:8fede49e
+  bm_reshape_personality.duel.culture_failure: "[recipient.GetShortUIName]抗拒了你的心神交感" #src:79e0c90a
+  bm_reshape_personality.duel.culture_crit_failure: "[recipient.GetShortUIName]猛烈排斥了你的影响" #src:5c9fb1ec
+
+  bm_reshape_personality.0001.title: "影响性格：移除特质" #src:38a64600
+  bm_reshape_personality.0001.desc: "[recipient.GetUIName]被缚在我对面的椅上，随着仪式生效，呼吸渐浅，双眼圆睁。若要将新习性压入[recipient.GetHerHis]脑中，旧的就必须先剥离出去。\n\n我要剥除哪项特质？" #src:f0e9af42
+  bm_reshape_personality.0001.option_1: "移除[recipient_ptrait_1.GetNameNoTooltip( recipient )]" #src:037750af
+  bm_reshape_personality.0001.option_2: "移除[recipient_ptrait_2.GetNameNoTooltip( recipient )]" #src:5f93dd6a
+  bm_reshape_personality.0001.option_3: "移除[recipient_ptrait_3.GetNameNoTooltip( recipient )]" #src:91196a7a
+  bm_reshape_personality.0001.option_4: "移除[recipient_ptrait_4.GetNameNoTooltip( recipient )]" #src:01a8f970
+  bm_reshape_personality.0001.culture: "转为[ROOT.Char.GetCulture.GetName]" #src:e179fa1d
+  bm_reshape_personality.0001.culture.already_culture_tt: "[recipient.GetShortUINameNoTooltip]尚未与你同属[ROOT.Char.GetCulture.GetName]文化" #src:2aad467a
+  bm_reshape_personality.0001.cancel: "返回" #src:76900f1b
+
+  bm_reshape_personality.0002.title: "影响性格：赐予特质" #src:bcf92474
+  bm_reshape_personality.0002.desc: "[recipient.GetFirstNamePossessive][trait_to_remove.GetNameNoTooltip( recipient )]习性已袒露在我面前。接下来便是心智的硬碰硬：以我的学识对抗[recipient.GetHerHis]意志。\n\n我要将自己哪一项特质植入其中？" #src:ac2a480d
+  bm_reshape_personality.0002.option_1: "赐予[actor_ptrait_1.GetNameNoTooltip( ROOT.Char )]" #src:53fc9861
+  bm_reshape_personality.0002.option_2: "赐予[actor_ptrait_2.GetNameNoTooltip( ROOT.Char )]" #src:2c48e443
+  bm_reshape_personality.0002.option_3: "赐予[actor_ptrait_3.GetNameNoTooltip( ROOT.Char )]" #src:afb339ef
+  bm_reshape_personality.0002.option_4: "赐予[actor_ptrait_4.GetNameNoTooltip( ROOT.Char )]" #src:79425785
+  bm_reshape_personality.0002.cancel: "返回" #src:76900f1b
+
+  bm_reshape_personality.toast.title: "@bm_ancient_discipline_icon! 已影响性格" #src:8f2ad689
+  bm_reshape_personality.toast.desc: "[recipient.GetFirstName]摒弃了[recipient.GetHerHis][trait_to_remove.GetNameNoTooltip( recipient )]天性，接受了[trait_to_add.GetNameNoTooltip( ROOT.Char )]。" #src:8bda6bec
+
+  bm_reshape_personality.toast.culture_title: "@bm_ancient_discipline_icon! 已重塑文化" #src:25aa36de
+  bm_reshape_personality.toast.culture_desc: "[recipient.GetFirstName]摒弃了[recipient.GetHerHis]传统，接受了[ROOT.Char.GetCulture.GetName]文化。" #src:78709d34
+
+  bm_reshape_personality.toast.failure.title: "交感被抗拒" #src:8b61d5d5
+  bm_reshape_personality.toast.failure.desc: "[recipient.GetFirstName]的心智抗拒了你的意志。[recipient.GetHerHis|U]性格未受改变。" #src:94aff7b7
+
+  bm_reshape_personality.toast.crit_failure.title: "@bm_ancient_discipline_icon! 影响性格大败" #src:d5498049
+  bm_reshape_personality.toast.crit_failure.desc: "[recipient.GetFirstName]猛烈排斥了你的影响，令你心神受挫，也让[recipient.GetHerHim]对你深怀敌意。" #src:9f4be48f
+
+  bm_reshape_personality.toast.culture_failure.title: "交感被抗拒" #src:8b61d5d5
+  bm_reshape_personality.toast.culture_failure.desc: "[recipient.GetFirstName]的文化认同抗拒了你的意志。[recipient.GetHerHis|U]文化未受改变。" #src:e2a624a1
+
+  bm_reshape_personality.toast.culture_crit_failure.title: "@bm_ancient_discipline_icon! 影响文化大败" #src:86c5590f
+  bm_reshape_personality.toast.culture_crit_failure.desc: "[recipient.GetFirstName]猛烈排斥了你的文化影响，令你心神受挫，也让[recipient.GetHerHim]对你深怀敌意。" #src:e0567409

@@ -1,0 +1,369 @@
+﻿l_simp_chinese:
+############### MINOR ###############
+    # Attune lifeforce
+    bm_attune_lifeforce_interaction: "生命力共鸣" #src:22d8fba9
+    bm_attune_lifeforce_interaction_desc: "将你的血魔法与某一流派共鸣，以获得被动加成与年度流派经验" #src:a8c35dc6
+    bm_attune_lifeforce_toast: "@bm_ancient_discipline_icon! 生命力已共鸣" #src:9bb44449
+
+    bm_attune_ancient: "远古" #src:64c0aff7
+    bm_attune_ancient_name: "$bm_attune_ancient$" #src:0d3d4325
+    bm_attune_ancient_desc: "施加[GetModifier('ancient_attuned').GetNameWithTooltip]。" #src:0ca9af9b
+    bm_attune_ancient_tooltip: "$bm_attune_ancient_desc$" #src:79fd5e80
+
+    bm_attune_wisdom: "智慧" #src:83445908
+    bm_attune_wisdom_name: "$bm_attune_wisdom$" #src:6a3c2e62
+    bm_attune_wisdom_desc: "施加[GetModifier('wisdom_attuned').GetNameWithTooltip]。" #src:1f6c1a17
+    bm_attune_wisdom_tooltip: "$bm_attune_wisdom_desc$" #src:abdc14d1
+
+    bm_attune_fortune: "命运" #src:3f61e153
+    bm_attune_fortune_name: "$bm_attune_fortune$" #src:e6a7a666
+    bm_attune_fortune_desc: "施加[GetModifier('fortune_attuned').GetNameWithTooltip]。" #src:742648d0
+    bm_attune_fortune_tooltip: "$bm_attune_fortune_desc$" #src:7800054e
+
+    bm_attune_radiance: "光辉" #src:b891e1e7
+    bm_attune_radiance_name: "$bm_attune_radiance$" #src:960cd317
+    bm_attune_radiance_desc: "施加[GetModifier('radiance_attuned').GetNameWithTooltip]。" #src:d352f961
+    bm_attune_radiance_tooltip: "$bm_attune_radiance_desc$" #src:dd1d0c66
+
+    bm_attune_cunning: "诡诈" #src:2f8403b8
+    bm_attune_cunning_name: "$bm_attune_cunning$" #src:a9c1a27b
+    bm_attune_cunning_desc: "施加[GetModifier('cunning_attuned').GetNameWithTooltip]。" #src:486dd0fe
+    bm_attune_cunning_tooltip: "$bm_attune_cunning_desc$" #src:90203a34
+
+    bm_attune_fury: "狂怒" #src:8d6b26d9
+    bm_attune_fury_name: "$bm_attune_fury$" #src:0969349c
+    bm_attune_fury_desc: "施加[GetModifier('fury_attuned').GetNameWithTooltip]。" #src:b2638c5f
+    bm_attune_fury_tooltip: "$bm_attune_fury_desc$" #src:497a565d
+
+############### MAJOR ###############
+    # Education improvement
+    bm_improve_education_decision: "升级教育特质" #src:c8dedb4d
+    bm_improve_education_decision_desc: "消耗[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]，尝试升级你的一项教育特质。" #src:f8237ea8
+    bm_improve_education_decision_tooltip: "尝试将你的主教育特质提升至更高阶位" #src:c68a011d
+    bm_improve_education_decision_confirm: "升级教育特质" #src:c8dedb4d
+    bm_improve_education_cooldown: "近期升级过教育特质" #src:db0f148e
+    bm_improve_education_cooldown_desc: "你近期通过血魔法升级或精通了一项教育特质，必须让头脑清醒后再行尝试。" #src:0486a0ab
+    bm_improve_education_cooldown_tt: "过去2年内未尝试过升级或精通教育特质" #src:3501e4b4
+    NOT_bm_improve_education_cooldown_tt: "过去2年内未尝试过升级或精通教育特质" #src:3501e4b4
+
+    bm_education_enhancement.001.title: "升级教育特质" #src:c8dedb4d
+    bm_education_enhancement.001.desc: "我将笔记摊在血碗旁，割开静脉，好磨砺我早已掌握的学问。初学者的功课容易屈服，真正的精通却会反噬其主。\n\n我该将哪门学问更进一步？" #src:2f59feb5
+    bm_education_enhancement.001.diplomacy: "升级外交" #src:2f392275
+    bm_education_enhancement.001.martial: "升级军事" #src:a16580a7
+    bm_education_enhancement.001.stewardship: "升级管理" #src:bcc047d3
+    bm_education_enhancement.001.intrigue: "升级谋略" #src:3152c272
+    bm_education_enhancement.001.learning: "升级学识" #src:d16cd271
+    bm_education_enhancement.001.back: "返回" #src:76900f1b
+    bm_education_enhancement.success: "@bm_ancient_discipline_icon! 教育特质已升级" #src:722cb089
+    bm_education_enhancement.failure: "@bm_ancient_discipline_icon! 教育特质升级失败" #src:d5a19ca0
+    bm_education_enhancement.crit_failure: "@bm_ancient_discipline_icon! 教育特质升级大失败" #src:85887735
+    bm_education_master.crit_failure: "@bm_ancient_discipline_icon! 教育特质精通大失败" #src:b1ed795b
+
+    # New Education
+    bm_new_education_decision: "新教育特质" #src:505d9d1b
+    bm_new_education_decision_desc: "消耗[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]，尝试解锁一项额外的教育特质。" #src:85b2b6b5
+    bm_new_education_decision_tooltip: "使用血魔法解锁第二门教育领域" #src:780c9d8c
+    bm_new_education_decision_confirm: "获得教育特质" #src:6abfe060
+    bm_new_education_cooldown: "近期获得过新教育特质" #src:8311cde8
+    bm_new_education_cooldown_desc: "你近期通过血魔法将一门新的教育领域强行灌入脑海，必须休养恢复后再行尝试。" #src:0d321ab7
+    bm_new_education_cooldown_tt: "过去2年内未解锁过新的教育领域" #src:ce40a77b
+    NOT_bm_new_education_cooldown_tt: "过去2年内未解锁过新的教育领域" #src:ce40a77b
+
+    new_education_decision: "新教育特质" #src:505d9d1b
+    bm_education_new.001.title: "新教育特质" #src:505d9d1b
+    bm_education_new.001.desc: "崭新的羊皮纸和借来的典籍堆满了我的案头。精进旧业是一回事，用血将一门陌生的学问硬塞进我的脑子里，则是全然不同的另一回事。\n\n我该研习哪一门？" #src:f9334101
+    bm_education_new.001.diplomacy: "获得外交" #src:540d4c81
+    bm_education_new.001.martial: "获得军事" #src:421a059d
+    bm_education_new.001.stewardship: "获得管理" #src:f1609ef9
+    bm_education_new.001.intrigue: "获得谋略" #src:d87174ee
+    bm_education_new.001.learning: "获得学识" #src:6521c653
+    bm_education_new.001.back: "返回" #src:76900f1b
+
+    # Manifest Lifeforce
+    bm_manifest_lifeforce_decision: "显化生命力" #src:8cee4d03
+    bm_manifest_lifeforce_decision_desc: "通过深度冥想与精神连结，尝试将精神力量直接转化为有形的生命力。" #src:dcf7c443
+    bm_manifest_lifeforce_decision_tooltip: "尝试通过学识检定显化生命力。" #src:ab3f8e8a
+    bm_manifest_lifeforce_decision_confirm: "显化生命力" #src:8cee4d03
+
+    bm_cast_blood_magic_self_manifest_lifeforce: "显化生命力" #src:8cee4d03
+    bm_cast_blood_magic_self_manifest_lifeforce_desc: "通过深度冥想与精神连结，尝试将精神力量直接转化为有形的生命力。" #src:dcf7c443
+
+    BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON: "施放仪式" #src:bafbbd32
+    bm_cast_blood_magic.cancel: "返回" #src:76900f1b
+
+    # Requirements & Failure Tooltips
+    bm_purge_minor_has_ailment_tt: "至少拥有一项可治疗的伤势、疾病或身体缺陷" #src:bdd077b8
+    NOT_bm_purge_minor_has_ailment_tt: "至少拥有一项可治疗的伤势、疾病或身体缺陷" #src:bdd077b8
+
+    bm_improve_education_devotion_req: "奉献等级满足教育星级要求（1★：1级以上，2★：2级以上，3★：3级以上）" #src:cabc1bbe
+    NOT_bm_improve_education_devotion_req: "奉献等级满足教育星级要求（1★：1级以上，2★：2级以上，3★：3级以上）" #src:cabc1bbe
+    bm_improve_education_trait_req: "拥有低于4级的教育特质" #src:df83f100
+    NOT_bm_improve_education_trait_req: "拥有低于4级的教育特质" #src:df83f100
+
+    bm_master_education_trait_req: "拥有4星教育特质" #src:c69aa4ee
+    NOT_bm_master_education_trait_req: "拥有4星教育特质" #src:c69aa4ee
+    bm_new_education_req_5_star: "拥有5星教育特质" #src:b9177f9a
+    NOT_bm_new_education_req_5_star: "拥有5星教育特质" #src:b9177f9a
+    bm_new_education_req_no_other_star: "尚未拥有任何低阶教育特质" #src:f59e1d38
+    NOT_bm_new_education_req_no_other_star: "尚未拥有任何低阶教育特质" #src:f59e1d38
+    bm_manifest_apex_eligible_req: "拥有符合条件的先天特质（3至4级）" #src:b9da0389
+    NOT_bm_manifest_apex_eligible_req: "拥有符合条件的先天特质（3至4级）" #src:b9da0389
+
+    # Transmute Lifeforce Decision
+    bm_transmute_lifeforce_decision: "转化生命力" #src:8f1f9ea0
+    bm_transmute_lifeforce_decision_desc: "引导或回收你的生命力储备，在强效生命力与专属血脉储备之间转换生命能量。" #src:a7fd916e
+    bm_transmute_lifeforce_decision_tooltip: "将强效生命力转化为专属储备，或回收已储存的效力。" #src:5e4ecf93
+    bm_transmute_lifeforce_decision_confirm: "转化" #src:0e85b768
+
+    # Transmute Lifeforce Events
+    bm_transmute_lifeforce.cancel: "返回" #src:76900f1b
+    bm_transmute_lifeforce.back: "返回" #src:76900f1b
+
+    bm_transmute_lifeforce.0001.t: "转化生命力" #src:8f1f9ea0
+    bm_transmute_lifeforce.0001.desc: "我的生命力储备已蓄势待发，随时可供调遣。我可以将强效生命力分流为专属储备，或将已储存的层数重新溶解为原始储备。" #src:b9c10a98
+    bm_transmute_lifeforce.0001.major: "转化强效生命力" #src:5af88b05
+    bm_transmute_lifeforce.0001.reverse: "回收储备生命力" #src:9c4f5bcc
+
+    bm_transmute_lifeforce.0005.t: "燃烧生命力" #src:5c649a0c
+    bm_transmute_lifeforce.0005.desc: "消耗原始生命力，以力竭与压力为代价生成可支配的虔诚。" #src:f0eee19c
+    bm_transmute_lifeforce.0005.minor: "燃烧微弱生命力" #src:c90c344b
+    bm_transmute_lifeforce.0005.major: "燃烧强效生命力" #src:61984a68
+    bm_transmute_lifeforce.0005.superior: "燃烧卓越生命力" #src:b183f4ab
+    bm_burn_lifeforce_minor_toast: "@bm_ancient_discipline_icon! 微弱生命力已燃烧" #src:3d74dc5d
+    bm_burn_lifeforce_major_toast: "@bm_ancient_discipline_icon! 强效生命力已燃烧" #src:33d1e424
+    bm_burn_lifeforce_superior_toast: "@bm_ancient_discipline_icon! 卓越生命力已燃烧" #src:cec636df
+
+    bm_transmute_lifeforce.0002.t: "转化强效生命力" #src:5af88b05
+    bm_transmute_lifeforce.0002.desc: "将1层强效生命力转化为1层专属储备。" #src:bf1e0acf
+    bm_transmute_lifeforce.0002.radiant: "光辉之血" #src:37b77e56
+    bm_transmute_lifeforce.0002.furious: "狂怒之血" #src:ac0f88d7
+    bm_transmute_lifeforce.0002.fortunate: "命运之血" #src:062dfb8c
+    bm_transmute_lifeforce.0002.cunning: "诡诈之血" #src:bac1c2fb
+    bm_transmute_lifeforce.0002.wise: "智慧之血" #src:ffa8d2b6
+    bm_transmute_lifeforce.0002.ancient: "远古之血" #src:6b3fa420
+
+    bm_transmute_lifeforce.0004.t: "回收储备生命力" #src:9c4f5bcc
+    bm_transmute_lifeforce.0004.desc: "将1层专属储备重新溶解为1层强效生命力。" #src:9a7fbc97
+    bm_transmute_lifeforce.0004.radiant: "光辉之血" #src:37b77e56
+    bm_transmute_lifeforce.0004.furious: "狂怒之血" #src:ac0f88d7
+    bm_transmute_lifeforce.0004.fortunate: "命运之血" #src:062dfb8c
+    bm_transmute_lifeforce.0004.cunning: "诡诈之血" #src:bac1c2fb
+    bm_transmute_lifeforce.0004.wise: "智慧之血" #src:ffa8d2b6
+    bm_transmute_lifeforce.0004.ancient: "远古之血" #src:6b3fa420
+
+    # Channel Minor Lifeforce (5-Year Blood Focus)
+    bm_minor_channel_focus: "引导血聚焦" #src:81cadaf5
+    bm_minor_channel_focus_desc: "将微弱生命力引导为持续5年的流派涌动。" #src:7ec5d90e
+    bm_minor_channel_focus_tooltip: "将微弱生命力引导为持续5年的聚焦修正。" #src:eaeb10ac
+    bm_channel_focus_interaction: "$bm_minor_channel_focus$" #src:5ae3b718
+    bm_channel_focus_interaction_desc: "引导持续5年的临时血聚焦" #src:50ed944d
+    bm_channel_focus_toast: "@bm_ancient_discipline_icon! 血聚焦已引导" #src:33584982
+    bm_channel_focus_cooldown_tt: "你在过去3年内已引导过血聚焦" #src:626ef1e7
+    NOT_bm_channel_focus_cooldown_tt: "你在过去3年内已引导过血聚焦" #src:626ef1e7
+
+    bm_channel_focus_radiance_opt: "光辉聚焦" #src:27a33f7e
+    bm_channel_focus_radiance_opt_desc: "施加[GetModifier('bm_channel_focus_radiance').GetNameWithTooltip]。" #src:f14f6213
+    bm_channel_focus_fury_opt: "狂怒聚焦" #src:a700c995
+    bm_channel_focus_fury_opt_desc: "施加[GetModifier('bm_channel_focus_fury').GetNameWithTooltip]。" #src:6aeb11ff
+    bm_channel_focus_fortune_opt: "命运聚焦" #src:ffc43c86
+    bm_channel_focus_fortune_opt_desc: "施加[GetModifier('bm_channel_focus_fortune').GetNameWithTooltip]。" #src:94c3dcf8
+    bm_channel_focus_cunning_opt: "诡诈聚焦" #src:e2df9bdf
+    bm_channel_focus_cunning_opt_desc: "施加[GetModifier('bm_channel_focus_cunning').GetNameWithTooltip]。" #src:ce2ef54e
+    bm_channel_focus_wisdom_opt: "智慧聚焦" #src:c4e6b9d5
+    bm_channel_focus_wisdom_opt_desc: "施加[GetModifier('bm_channel_focus_wisdom').GetNameWithTooltip]。" #src:51f1c537
+    bm_channel_focus_ancient_opt: "远古聚焦" #src:73227e34
+    bm_channel_focus_ancient_opt_desc: "施加[GetModifier('bm_channel_focus_ancient').GetNameWithTooltip]。" #src:a2413fa5
+
+    # Cast Blood Magic Minor
+    bm_cast_blood_magic_minor_decision: "施放微弱血魔法" #src:37058c3c
+    bm_cast_blood_magic_minor_decision_desc: "选择一项微弱仪式施放。" #src:d4c66a10
+    bm_cast_blood_magic_minor_decision_tooltip: "打开微弱血魔法仪式选项列表" #src:125051e6
+    bm_cast_blood_magic_minor_decision_confirm: "$BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON$" #src:b33ffa6b
+
+    # Minor Options
+    bm_minor_purge: "治疗自身" #src:5bf0ffb0
+    bm_minor_purge_desc: "使用微弱生命力治疗健康特质。" #src:aceb8570
+    bm_minor_purge_tooltip: "治疗健康特质。" #src:1406bb60
+    bm_minor_condense: "凝练生命力" #src:8971f250
+    bm_minor_condense_desc: "将微弱生命力转化为强效生命力。" #src:532d41aa
+    bm_minor_condense_tooltip: "将微弱生命力转化为强效生命力。" #src:532d41aa
+    bm_condense_minor_lifeforce_cooldown_tt: "过去6个月内未凝练过微弱生命力" #src:1ec40dfe
+    NOT_bm_condense_minor_lifeforce_cooldown_tt: "过去6个月内未凝练过微弱生命力" #src:1ec40dfe
+    bm_reclaim_radiant_toast: "@bm_ancient_discipline_icon! 强效生命力已回收" #src:bffebbf3
+    bm_reclaim_fortunate_toast: "@bm_ancient_discipline_icon! 强效生命力已回收" #src:bffebbf3
+    bm_reclaim_cunning_toast: "@bm_ancient_discipline_icon! 强效生命力已回收" #src:bffebbf3
+    bm_reclaim_ancient_toast: "@bm_ancient_discipline_icon! 强效生命力已回收" #src:bffebbf3
+    bm_reclaim_furious_toast: "@bm_ancient_discipline_icon! 强效生命力已回收" #src:bffebbf3
+    bm_reclaim_wise_toast: "@bm_ancient_discipline_icon! 强效生命力已回收" #src:bffebbf3
+    bm_minor_blood_rune: "铭刻微弱血符文" #src:1e88a004
+    bm_minor_blood_rune_desc: "在你的血肉上铭刻永久的微弱血符文，从周围世界被动收割[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]。" #src:9ce429d9
+    bm_minor_blood_rune_tooltip: "铭刻微弱血符文以被动收割微弱生命力。" #src:65aa4ed3
+    bm_minor_attune: "生命力共鸣" #src:22d8fba9
+    bm_minor_attune_desc: "将你的血魔法与某一流派共鸣，每年获得+1点经验（拥有卓越Hulinhjálmur时为+2点）以及一项被动修正。" #src:cd0abfc5
+    bm_minor_attune_tooltip: "将你的血魔法与某一流派共鸣，以获得年度被动经验与修正。" #src:b226c0b5
+    bm_attune_lifeforce_cooldown_tt: "你在过去1年内已共鸣过生命力" #src:29abbf20
+    NOT_bm_attune_lifeforce_cooldown_tt: "你在过去1年内已共鸣过生命力" #src:29abbf20
+    bm_minor_blood_blessing: "血之祝福" #src:58c638c1
+    bm_minor_blood_blessing_desc: "为自身赐予或升级一项永久血之祝福。" #src:6688a376
+    bm_minor_blood_blessing_tooltip: "打开血之祝福互动，为自身赐予或升级一项永久血之祝福。" #src:0001381b
+    bm_minor_blood_distillation: "血之提炼" #src:5852f242
+    bm_minor_blood_distillation_desc: "将流派经验转化为远古路线经验。" #src:a201cbfd
+    bm_minor_blood_distillation_tooltip: "将流派经验转化为远古路线经验。" #src:a201cbfd
+
+    # Minor Aliases
+    bm_cast_blood_magic_minor.001.purge: "$bm_minor_purge$" #src:bff44ef0
+    bm_cast_blood_magic_minor.001.purge.tt: "$bm_minor_purge_tooltip$" #src:cd13dbb3
+    bm_purge_impurities_toast: "@bm_ancient_discipline_icon! 自身已治疗" #src:291ece4f
+    bm_cast_blood_magic_minor.001.condense: "$bm_minor_condense$" #src:4fba8ac8
+    bm_cast_blood_magic_minor.001.condense.tt: "$bm_minor_condense_tooltip$" #src:cddb7ac5
+    bm_condense_lifeforce_toast: "@bm_ancient_discipline_icon! 生命力已凝练" #src:0b7fe857
+    bm_condense_lifeforce_toast_desc: "你凝练了自身血脉储备，消耗虔诚将[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]转化为[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]。" #src:d378f494
+    bm_cast_blood_magic_minor.001.blood_rune_minor: "$bm_minor_blood_rune$" #src:8eb5cfec
+    bm_cast_blood_magic_minor.001.cancel: "返回" #src:76900f1b
+
+    # Cast Blood Magic Major
+    bm_cast_blood_magic_major_decision: "施放强效血魔法" #src:ca214f48
+    bm_cast_blood_magic_major_decision_desc: "选择一项强效仪式施放。" #src:8936fe49
+    bm_cast_blood_magic_major_decision_tooltip: "打开强效血魔法仪式选项列表" #src:ce1ad093
+    bm_cast_blood_magic_major_decision_confirm: "$BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON$" #src:b33ffa6b
+
+    # Major Options
+    bm_major_condense: "凝练生命力" #src:8971f250
+    bm_major_condense_desc: "将强效生命力转化为卓越生命力。" #src:4118d739
+    bm_major_condense_tooltip: "将强效生命力转化为卓越生命力。" #src:4118d739
+    bm_condense_major_lifeforce_cooldown_tt: "过去6个月内未凝练过强效生命力" #src:0318e1c7
+    NOT_bm_condense_major_lifeforce_cooldown_tt: "过去6个月内未凝练过强效生命力" #src:0318e1c7
+    bm_condense_superior_lifeforce_toast: "@bm_ancient_discipline_icon! 生命力已凝练" #src:0b7fe857
+    bm_condense_superior_lifeforce_toast_desc: "你凝练了自身血脉储备，消耗虔诚将[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]转化为[GetModifier('lifeforce_modifier_superior').GetNameWithTooltip]。" #src:9af89bf1
+    bm_major_split: "拆分生命力" #src:134ffc2b
+    bm_major_split_desc: "将一层强效生命力溶解为两层微弱生命力。" #src:0c7e0720
+    bm_major_split_tooltip: "将强效生命力溶解为两层微弱生命力。" #src:2a54e017
+    bm_split_major_lifeforce_cooldown_tt: "过去6个月内未拆分过强效生命力" #src:2c533b1b
+    NOT_bm_split_major_lifeforce_cooldown_tt: "过去6个月内未拆分过强效生命力" #src:2c533b1b
+    bm_split_major_lifeforce_toast: "@bm_ancient_discipline_icon! 强效生命力已拆分" #src:fbb76a92
+    bm_split_major_lifeforce_toast_desc: "你谨慎地将一层强效生命力拆分为两份微弱生命能量储备。" #src:c971e22a
+    bm_major_improve_education: "升级教育特质" #src:c8dedb4d
+    bm_major_improve_education_desc: "尝试将你的主教育特质提升至更高阶位。" #src:8b77c845
+    bm_major_improve_education_tooltip: "将你的主教育特质最高提升至4星。" #src:74ca4b17
+    bm_major_blood_rune: "铭刻强效血符文" #src:8e9f3eb5
+    bm_major_blood_rune_desc: "将你的微弱血符文升级为强效血符文，从周围世界被动收割更强的生命力。" #src:618a4dad
+    bm_major_blood_rune_tooltip: "升级你的微弱血符文，以被动收割微弱与强效生命力。" #src:dd7b8639
+    bm_major_burn_lifeforce: "燃烧生命力" #src:5c649a0c
+    bm_major_burn_lifeforce_desc: "消耗原始生命力，以力竭与压力为代价生成可支配的虔诚。" #src:f0eee19c
+    bm_major_burn_lifeforce_tooltip: "消耗原始生命力以生成可支配的虔诚。" #src:f797f4f3
+    bm_major_transmute_lifeforce: "转化生命力" #src:8f1f9ea0
+    bm_major_transmute_lifeforce_desc: "将强效生命力转化为专属储备，或回收已储存的效力。" #src:5e4ecf93
+    bm_major_transmute_lifeforce_tooltip: "将强效生命力转化为专属储备，或回收已储存的效力。" #src:5e4ecf93
+    bm_major_channel_ancient: "转为远古之血" #src:8914c45d
+    bm_major_channel_ancient_desc: "将1层强效生命力转化为1层远古之血。" #src:526fa9a1
+    bm_major_channel_ancient_tooltip: "将1层强效生命力转化为1层远古之血。" #src:526fa9a1
+    bm_channel_radiant_major_toast: "@bm_ancient_discipline_icon! 光辉之血已引导" #src:bbd3034f
+    bm_channel_fortunate_major_toast: "@bm_ancient_discipline_icon! 命运之血已引导" #src:fe28fa86
+    bm_channel_cunning_major_toast: "@bm_ancient_discipline_icon! 诡诈之血已引导" #src:eeb05943
+    bm_channel_ancient_major_toast: "@bm_ancient_discipline_icon! 远古之血已引导" #src:6f830e7f
+    bm_major_channel_ancient_toast: "远古之血已引导" #src:636e093f
+    bm_major_channel_furious: "转为狂怒之血" #src:b0c25981
+    bm_major_channel_furious_desc: "将1层强效生命力转化为1层狂怒之血。" #src:0fbbbb81
+    bm_major_channel_furious_tooltip: "将1层强效生命力转化为1层狂怒之血。" #src:a008be98
+    bm_channel_furious_major_toast: "@bm_ancient_discipline_icon! 狂怒之血已引导" #src:beb720e6
+    bm_major_channel_furious_toast: "狂怒之血已引导" #src:a91ff82c
+    bm_major_channel_wise: "转为智慧之血" #src:0b752d12
+    bm_major_channel_wise_desc: "将1层强效生命力转化为1层智慧之血。" #src:9ff05120
+    bm_major_channel_wise_tooltip: "将1层强效生命力转化为1层智慧之血。" #src:9e7bbc3b
+    bm_channel_wise_major_toast: "@bm_ancient_discipline_icon! 智慧之血已引导" #src:b16981a2
+    bm_major_channel_wise_toast: "智慧之血已引导" #src:9217c144
+
+    # Major Aliases
+    bm_cast_blood_magic_major.001.condense: "$bm_major_condense$" #src:9965b212
+    bm_cast_blood_magic_major.001.condense.tt: "$bm_major_condense_tooltip$" #src:efaadd90
+    bm_cast_blood_magic_major.001.split: "$bm_major_split$" #src:d390d8e6
+    bm_cast_blood_magic_major.001.split_tt: "$bm_major_split_tooltip$" #src:b955f1d8
+    bm_cast_blood_magic_major.split: "$bm_major_split$" #src:d390d8e6
+    bm_cast_blood_magic_major.split_tt: "$bm_major_split_tooltip$" #src:b955f1d8
+    bm_cast_blood_magic_major.001.improve_education: "$bm_major_improve_education$" #src:d6d95ff2
+    bm_cast_blood_magic_major.001.improve_education_tt: "$bm_major_improve_education_tooltip$" #src:3d88637d
+    bm_cast_blood_magic_major.001.new_education: "新教育特质" #src:505d9d1b
+    bm_cast_blood_magic_major.001.blood_rune: "铭刻血符文" #src:b5b8f820
+    bm_cast_blood_magic_major.001.blood_rune_minor: "铭刻微弱血符文" #src:1e88a004
+    bm_cast_blood_magic_major.001.blood_rune_major: "$bm_major_blood_rune$" #src:d53a902e
+    bm_cast_blood_magic_major.001.blood_rune_major_tt: "$bm_major_blood_rune_tooltip$" #src:f74afb53
+    bm_cast_blood_magic_major.001.blood_rune_superior: "铭刻卓越血符文" #src:eaf8d6b9
+    bm_cast_blood_magic_major.001.bloodline: "强化宗族血脉" #src:422123eb
+
+    bm_channel_bloodline_cooldown: "近期强化过血脉" #src:60de293c
+    bm_channel_bloodline_cooldown_desc: "你近期向宗族血脉引导了生命力，必须等待代际血脉之流平息。" #src:f5f04b2b
+    bm_channel_bloodline_cooldown_tt: "过去5年内未强化过宗族血脉" #src:ede98ea6
+    NOT_bm_channel_bloodline_cooldown_tt: "过去5年内未强化过宗族血脉" #src:ede98ea6
+    bm_cast_blood_magic_major.001.cancel: "返回" #src:76900f1b
+
+############### SUPERIOR ###############
+    # Cast Blood Magic Superior
+    bm_cast_blood_magic_superior_decision: "施放卓越血魔法" #src:bf3e0640
+    bm_cast_blood_magic_superior_decision_desc: "选择一项卓越仪式施放。" #src:60541991
+    bm_cast_blood_magic_superior_decision_tooltip: "打开卓越血魔法仪式选项列表" #src:e23315f7
+    bm_cast_blood_magic_superior_decision_confirm: "$BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON$" #src:b33ffa6b
+
+    # Superior Options
+    bm_superior_master_education: "精通教育特质" #src:803537cd
+    bm_superior_master_education_desc: "将你的4星教育特质提升至5星精通。" #src:4548996d
+    bm_superior_master_education_tooltip: "将你的4星教育特质提升至5星精通。" #src:4548996d
+    bm_superior_new_education: "新教育特质" #src:505d9d1b
+    bm_superior_new_education_desc: "解锁一项额外的教育领域。" #src:57efd900
+    bm_superior_new_education_tooltip: "解锁一项额外的教育领域。" #src:57efd900
+    bm_superior_blood_rune: "铭刻卓越血符文" #src:eaf8d6b9
+    bm_superior_blood_rune_desc: "将你的强效血符文升级为卓越血符文，以被动收割顶阶生命力。" #src:b73f831d
+    bm_superior_blood_rune_tooltip: "升级为卓越血符文，以被动收割顶阶生命力并获得Galdrastafir共鸣。" #src:e9e901a1
+    bm_superior_manifest_traits: "显化巅峰特质" #src:452297d2
+    bm_superior_manifest_traits_desc: "将先天特质转化至超越凡俗极限的巅峰5阶。" #src:95bac327
+    bm_superior_manifest_traits_tooltip: "将先天特质（智力、体格、容貌）转化至巅峰5阶。" #src:ff66c6c1
+    bm_superior_create_blood_golem: "制造血魔像" #src:1576794b
+    bm_superior_create_blood_golem_desc: "制造一名顺从的血魔像仆从。" #src:ed34d4d6
+    bm_superior_create_blood_golem_tooltip: "制造一名顺从的血魔像仆从。" #src:ed34d4d6
+    bm_superior_split: "拆分生命力" #src:134ffc2b
+    bm_superior_split_desc: "将一层卓越生命力溶解为两层强效生命力。" #src:94b4a504
+    bm_superior_split_tooltip: "将卓越生命力溶解为两层强效生命力。" #src:421b19a3
+    bm_split_superior_lifeforce_cooldown_tt: "过去6个月内未拆分过卓越生命力" #src:cdc77145
+    NOT_bm_split_superior_lifeforce_cooldown_tt: "过去6个月内未拆分过卓越生命力" #src:cdc77145
+    bm_split_superior_lifeforce_toast: "@bm_ancient_discipline_icon! 卓越生命力已拆分" #src:61e73ec4
+    bm_split_superior_lifeforce_toast_desc: "你谨慎地将一层卓越生命力拆分为两份强效生命能量储备。" #src:effaf5f9
+
+    # Superior Aliases
+    bm_cast_blood_magic_superior.001.split: "$bm_superior_split$" #src:8789cd75
+    bm_cast_blood_magic_superior.001.split_tt: "$bm_superior_split_tooltip$" #src:30121912
+    bm_cast_blood_magic_superior.split: "$bm_superior_split$" #src:8789cd75
+    bm_cast_blood_magic_superior.split_tt: "$bm_superior_split_tooltip$" #src:30121912
+    bm_cast_blood_magic_superior.001.master_education: "$bm_superior_master_education$" #src:d131efea
+    bm_cast_blood_magic_superior.001.master_education_tt: "$bm_superior_master_education_tooltip$" #src:f8c2831d
+    bm_cast_blood_magic_superior.001.new_education: "$bm_superior_new_education$" #src:e3f4800d
+    bm_cast_blood_magic_superior.001.new_education_tt: "$bm_superior_new_education_tooltip$" #src:281ab2f5
+    bm_cast_blood_magic_superior.001.blood_rune_superior: "$bm_superior_blood_rune$" #src:336195f1
+    bm_cast_blood_magic_superior.001.blood_rune_superior_tt: "$bm_superior_blood_rune_tooltip$" #src:385556d0
+    bm_cast_blood_magic_superior.001.manifest_traits: "$bm_superior_manifest_traits$" #src:f2b37ba2
+    bm_cast_blood_magic_superior.001.manifest_traits_tt: "$bm_superior_manifest_traits_tooltip$" #src:2b7fc791
+    bm_cast_blood_magic_superior.001.create_blood_golem: "$bm_superior_create_blood_golem$" #src:571557ed
+    bm_cast_blood_magic_superior.001.create_blood_golem_tt: "$bm_superior_create_blood_golem_tooltip$" #src:5718ee6f
+    bm_cast_blood_magic_superior.001.cancel: "返回" #src:76900f1b
+
+    # Superior Compatibility Aliases (without .001)
+    bm_cast_blood_magic_superior.master_education: "$bm_superior_master_education$" #src:d131efea
+    bm_cast_blood_magic_superior.master_education_tt: "$bm_superior_master_education_tooltip$" #src:f8c2831d
+    bm_cast_blood_magic_superior.new_education: "$bm_superior_new_education$" #src:e3f4800d
+    bm_cast_blood_magic_superior.new_education_tt: "$bm_superior_new_education_tooltip$" #src:281ab2f5
+    bm_cast_blood_magic_superior.blood_rune_superior: "$bm_superior_blood_rune$" #src:336195f1
+    bm_cast_blood_magic_superior.blood_rune_superior_tt: "$bm_superior_blood_rune_tooltip$" #src:385556d0
+    bm_cast_blood_magic_superior.manifest_traits: "$bm_superior_manifest_traits$" #src:f2b37ba2
+    bm_cast_blood_magic_superior.manifest_traits_tt: "$bm_superior_manifest_traits_tooltip$" #src:2b7fc791
+    bm_cast_blood_magic_superior.create_blood_golem: "$bm_superior_create_blood_golem$" #src:571557ed
+    bm_cast_blood_magic_superior.create_blood_golem_tt: "$bm_superior_create_blood_golem_tooltip$" #src:5718ee6f
+
+    # Education Mastery
+    bm_master_education_decision_desc: "尝试将你的4星教育特质提升至5星精通。" #src:e50c4ed9
+    bm_education_master.001.title: "精通教育特质" #src:803537cd
+    bm_education_master.001.desc: "寻常研习已将我的技艺推至尽头。凭借卓越生命力，我能将一门学问一路推向5星精通。\n\n我该臻于何道？" #src:06684af6
+    bm_education_master.001.diplomacy: "精通外交" #src:db259855
+    bm_education_master.001.martial: "精通军事" #src:daab6684
+    bm_education_master.001.stewardship: "精通管理" #src:66efdef9
+    bm_education_master.001.intrigue: "精通谋略" #src:fe71aa38
+    bm_education_master.001.learning: "精通学识" #src:1c6c7218
+    bm_education_master.001.back: "返回" #src:76900f1b
+    bm_education_master.success: "@bm_ancient_discipline_icon! 教育特质已精通" #src:38e500f3

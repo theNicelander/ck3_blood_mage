@@ -1,0 +1,68 @@
+﻿l_simp_chinese:
+ bm_action_can_heal: "@bm_ancient_discipline_icon! 你可以治疗某人" #src:132872e9
+ bm_action_can_heal_label: "@bm_ancient_discipline_icon! 你可以治疗[recipient.GetShortUINameNoTooltip]，[actor.Custom2('bm_heal_lifeforce_status_current_situation', recipient)]" #src:7b05bc0c
+ bm_action_can_heal_desc: "[recipient.GetShortUIName]目前正遭受疾病或伤痛折磨。你可以消耗生命力治疗对方。" #src:f7f6f5e5
+ bm_action_can_heal_click: "#I 点击治疗[recipient.GetShortUINameNoTooltip]#!" #src:c88a65fe
+ bm_action_can_heal_combined_label: "[actor.Custom2('RelationToMeShort', recipient)], [recipient.GetShortUINameNoTooltip], [actor.Custom2('bm_heal_lifeforce_status_current_situation', recipient)]" #src:13f313e2
+ bm_action_can_heal_combined_group_label: "@bm_ancient_discipline_icon! 你可以治疗某人" #src:132872e9
+ bm_action_can_heal_combined_group_name: "$bm_action_can_heal$" #src:20e208b1
+ bm_action_can_heal_combined_group_description: "你身边或领地内有数名重要人物目前受伤或染病。你可以消耗生命力治疗他们。" #src:4b19169e
+ bm_action_can_heal_unimportant: "@warning_icon! #X 你没有足够的生命力治疗[recipient.GetHerHim]#!" #src:6fab2a5c
+ bm_action_can_heal_combined_unimportant: "@warning_icon! #X 你没有足够的生命力治疗其中任何人#!" #src:8ee45ff6
+ bm_heal_lifeforce_status_ready: "#P @health_icon! 可治疗#!" #src:d526e786
+ bm_heal_lifeforce_status_unready: "#low @health_icon! 需要生命力#!" #src:07c5a845
+
+ bm_action_can_lifedrain_prisoner: "@bm_ancient_discipline_icon! 你可以对囚犯施展生命汲取" #src:3516b5f8
+ bm_action_can_lifedrain_prisoner_label: "@bm_ancient_discipline_icon! 你可以对[recipient.GetShortUINameNoTooltip]施展生命汲取" #src:95ef3908
+ bm_action_can_lifedrain_prisoner_desc: "[recipient.GetShortUIName]目前被关押在你的地牢中。你可以采集其血以获取生命力。" #src:283fa5da
+ bm_action_can_lifedrain_prisoner_click: "#I 点击对[recipient.GetShortUINameNoTooltip]施展生命汲取#!" #src:6e94dd7b
+ bm_action_can_lifedrain_prisoner_combined_label: "[actor.Custom2('RelationToMeShort', recipient)], [recipient.GetShortUINameNoTooltip]" #src:a8b41555
+ bm_action_can_lifedrain_prisoner_combined_group_label: "@bm_ancient_discipline_icon! 你可以对囚犯施展生命汲取" #src:3516b5f8
+ bm_action_can_lifedrain_prisoner_combined_group_name: "$bm_action_can_lifedrain_prisoner$" #src:1b495dc4
+ bm_action_can_lifedrain_prisoner_combined_group_description: "你的地牢中目前关押着数名囚犯。你可以采集他们的血以获取生命力。" #src:c5479d64
+
+ bm_action_can_blood_duel_prisoner: "@bm_ancient_discipline_icon! 你可以向囚犯发起血坑决斗" #src:ab431029
+ bm_action_can_blood_duel_prisoner_label: "@bm_ancient_discipline_icon! 你可以与[recipient.GetShortUINameNoTooltip]进行血坑决斗" #src:cc66c2d5
+ bm_action_can_blood_duel_prisoner_desc: "[recipient.GetShortUIName]是一名强悍的囚犯（勇武20+）。你可以在血坑中向其挑战，有机会凝练卓越生命力。" #src:d8596fc8
+ bm_action_can_blood_duel_prisoner_click: "#I 点击对[recipient.GetShortUINameNoTooltip]打开血之汲取#!" #src:4056adf5
+ bm_action_can_blood_duel_prisoner_combined_label: "[actor.Custom2('RelationToMeShort', recipient)], [recipient.GetShortUINameNoTooltip]" #src:a8b41555
+ bm_action_can_blood_duel_prisoner_combined_group_label: "@bm_ancient_discipline_icon! 你可以与强悍囚犯决斗" #src:17268e66
+ bm_action_can_blood_duel_prisoner_combined_group_name: "$bm_action_can_blood_duel_prisoner$" #src:c81c723d
+ bm_action_can_blood_duel_prisoner_combined_group_description: "你的地牢中关押着数名强悍的囚犯（勇武20+），可向其发起血坑决斗以获取生命力。" #src:88afd6c9
+
+ bm_action_can_attune_lifeforce: "@bm_ancient_discipline_icon! 你可以与生命力共鸣" #src:976b6732
+ bm_action_can_attune_lifeforce_label: "@bm_ancient_discipline_icon! 你可以与生命力共鸣" #src:30bb3268
+ bm_action_can_attune_lifeforce_desc: "你目前尚未与任何血魔法流派共鸣。共鸣可将每月的生命力经验导向你所选的流派。" #src:dc0c7c92
+ bm_action_can_attune_lifeforce_click: "#I 点击打开施放微弱血魔法决议#!" #src:9230bec3
+
+ bm_action_can_trait_drain_prisoner: "@bm_ancient_discipline_icon! 你可以从囚犯身上汲取特质" #src:6b66462d
+ bm_action_can_trait_drain_prisoner_label: "@bm_ancient_discipline_icon! 你可以从[recipient.GetShortUINameNoTooltip]身上汲取特质" #src:28a98280
+ bm_action_can_trait_drain_prisoner_desc: "[recipient.GetShortUIName]被关押在你的地牢中，且拥有你可以汲取的正面先天特质。" #src:05be49ed
+ bm_action_can_trait_drain_prisoner_click: "#I 点击从[recipient.GetShortUINameNoTooltip]身上汲取特质#!" #src:7a7b6389
+ bm_action_can_trait_drain_prisoner_combined_label: "[actor.Custom2('RelationToMeShort', recipient)], [recipient.GetShortUINameNoTooltip]" #src:a8b41555
+ bm_action_can_trait_drain_prisoner_combined_group_label: "@bm_ancient_discipline_icon! 你可以从囚犯身上汲取特质" #src:6b66462d
+ bm_action_can_trait_drain_prisoner_combined_group_name: "$bm_action_can_trait_drain_prisoner$" #src:80e811fb
+ bm_action_can_trait_drain_prisoner_combined_group_description: "你地牢中的数名囚犯拥有你可以汲取的正面先天特质。" #src:82a41ced
+ bm_action_can_trait_drain_prisoner_unimportant: "@warning_icon! #X 你目前无法从[recipient.GetHerHim]身上汲取特质#!" #src:99576c4a
+ bm_action_can_trait_drain_prisoner_combined_unimportant: "@warning_icon! #X 你目前无法从其中任何人身上汲取特质#!" #src:64130d86
+
+ bm_action_can_memory_drain_prisoner: "@bm_ancient_discipline_icon! 你可以从囚犯身上汲取记忆" #src:7dd516f2
+ bm_action_can_memory_drain_prisoner_label: "@bm_ancient_discipline_icon! 你可以从[recipient.GetShortUINameNoTooltip]身上汲取记忆" #src:0eadbf1b
+ bm_action_can_memory_drain_prisoner_desc: "[recipient.GetShortUIName]被关押在你的地牢中，且拥有你可以汲取的生活方式、指挥官或声望特质（或特质经验）。" #src:234e2acf
+ bm_action_can_memory_drain_prisoner_click: "#I 点击从[recipient.GetShortUINameNoTooltip]身上汲取记忆#!" #src:761e9c42
+ bm_action_can_memory_drain_prisoner_combined_label: "[actor.Custom2('RelationToMeShort', recipient)], [recipient.GetShortUINameNoTooltip]" #src:a8b41555
+ bm_action_can_memory_drain_prisoner_combined_group_label: "@bm_ancient_discipline_icon! 你可以从囚犯身上汲取记忆" #src:7dd516f2
+ bm_action_can_memory_drain_prisoner_combined_group_name: "$bm_action_can_memory_drain_prisoner$" #src:62cbb95b
+ bm_action_can_memory_drain_prisoner_combined_group_description: "你地牢中的数名囚犯拥有你可以汲取的生活方式、指挥官或声望特质（或特质经验）。" #src:6f1a76a2
+ bm_action_can_memory_drain_prisoner_unimportant: "@warning_icon! #X 你目前无法从[recipient.GetHerHim]身上汲取记忆#!" #src:6c34baee
+ bm_action_can_memory_drain_prisoner_combined_unimportant: "@warning_icon! #X 你目前无法从其中任何人身上汲取记忆#!" #src:2038b5a7
+
+ bm_action_can_ascend_tier: "@bm_ancient_discipline_icon! 你可以晋升血魔法阶位" #src:307f50ca
+ bm_action_can_ascend_tier_label: "@bm_ancient_discipline_icon! 你可以晋升血魔法阶位" #src:963bec25
+ bm_action_can_ascend_tier_desc: "你已满足条件，可在血镜中直面自身倒影并晋升至下一血魔法阶位。" #src:bcfbd40f
+ bm_action_can_ascend_tier_click: "#I 点击打开晋升血魔法阶位决议#!" #src:1f8afe59
+
+ bm_action_can_carve_galdrastafir: "@bm_ancient_discipline_icon! 你可以雕刻Galdrastafir符印" #src:5d8ecd46
+ bm_action_can_carve_galdrastafir_label: "@bm_ancient_discipline_icon! 你可以雕刻Galdrastafir符印" #src:60b66cae
+ bm_action_can_carve_galdrastafir_desc: "你身负尚未绑定符印的卓越血符文。雕刻一道Galdrastafir即可解锁其终极力量。" #src:f8a182b8
+ bm_action_can_carve_galdrastafir_click: "#I 点击打开雕刻Galdrastafir符印决议#!" #src:1ef3dc24

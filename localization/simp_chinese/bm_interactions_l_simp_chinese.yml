@@ -1,0 +1,186 @@
+﻿l_simp_chinese:
+  # Give blood magic
+  grant_blood_magic_interaction: "赐予血魔法" #src:91fb83e6
+  grant_blood_magic_interaction_desc: "赐予[recipient.GetShortUIName][GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)][trait|E]或转移生命力" #src:657db52e
+  grant_blood_magic_interaction.minor: "赐予血魔法（微弱生命力）" #src:a68c39a9
+  grant_blood_magic_interaction.minor_desc: "消耗[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]引导[recipient.GetShortUIName]入门" #src:dfffd567
+  grant_blood_magic_interaction.major: "赐予血魔法（强效生命力）" #src:9c0bf75a
+  grant_blood_magic_interaction.major_desc: "消耗[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]引导[recipient.GetShortUIName]入门" #src:f6449d6a
+  grant_blood_magic_interaction_requirement: "需要[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]和100[piety|E]，或[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]和250[piety|E]" #src:ae8cd03a
+  NOT_grant_blood_magic_interaction_requirement: "需要[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]和100[piety|E]，或[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]和250[piety|E]" #src:ae8cd03a
+
+  # Ask for blood magic
+  ask_for_blood_magic_interaction: "请求赐予血魔法" #src:a353f53c
+  ask_for_blood_magic_interaction_desc: "请求[recipient.GetShortUIName]赐予你[GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)][trait|E]" #src:fb84ff9f
+  ask_for_blood_magic_interaction_requirement: "[recipient.GetShortUIName]必须是你的[friend|E]、[best_friend|E]、[lover|E]或[soulmate|E]" #src:7a879cb2
+  NOT_ask_for_blood_magic_interaction_requirement: "[recipient.GetShortUIName]必须是你的[friend|E]、[best_friend|E]、[lover|E]或[soulmate|E]" #src:7a879cb2
+
+  # Get blood magic from prisoner
+  bm_get_blood_magic_from_prisoner_interaction: "汲取血魔法" #src:7ff3be9c
+  bm_get_blood_magic_from_prisoner_interaction.success: "@bm_ancient_discipline_icon! 成为血法师" #src:f3497272
+  bm_get_blood_magic_from_prisoner_interaction.fail: "@bm_ancient_discipline_icon! 汲取血魔法失败" #src:b48d4589
+  bm_get_blood_magic_from_prisoner_interaction.desc: "汲取[recipient.GetShortUIName]以获得[GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)][trait|E]" #src:f53c841e
+
+  # Grant Lifeforce
+  grant_lifeforce_interaction: "赐予生命力" #src:f152cb60
+  grant_lifeforce_interaction_desc: "向[recipient.GetShortUINameNoTooltip]转移生命力，或在其遭受生命汲取时令其恢复。" #src:dd442fd6
+  grant_lifeforce_interaction.grant_minor: "赐予微弱生命力" #src:d5cdd8b3
+  grant_lifeforce_interaction.grant_major: "赐予强效生命力" #src:76ebf262
+  grant_lifeforce_interaction.reverse_lifedrain: "逆转生命汲取" #src:9e580804
+  grant_lifeforce_interaction.toast: "@bm_ancient_discipline_icon! 已赐予生命力" #src:5c2091b9
+  grant_lifeforce_interaction_requirement: "你需要[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]和25[piety|E]，或[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]和25[piety|E]，才能赐予生命力。" #src:be22a9ee
+  NOT_grant_lifeforce_interaction_requirement: "你需要[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]和25[piety|E]，或[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]和25[piety|E]，才能赐予生命力。" #src:be22a9ee
+  grant_lifeforce_reverse_lifedrain_requirement: "你需要[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]和25[piety|E]才能逆转生命汲取。" #src:8272fe26
+  NOT_grant_lifeforce_reverse_lifedrain_requirement: "你需要[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]和25[piety|E]才能逆转生命汲取。" #src:8272fe26
+
+  # Reverse lifedrained
+  grant_lifeforce_interaction_reversed: "逆转生命汲取" #src:9e580804
+  grant_lifeforce_interaction_reversed_desc: "移除[recipient.GetShortUINameNoTooltip]身上的[GetModifier('lifedrained_modifier').GetNameWithTooltip]，并赐予[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]。" #src:eb1d83f4
+
+  # Cure illness
+  bm_heal_ailment: "血之治疗" #src:1e952be9
+  bm_heal_ailment_desc: "治疗影响[recipient.GetShortUIName]的健康特质、衰老特质或应对特质[trait|E]" #src:32adf4d8
+  bm_heal_ailment_tooltip: "施行血魔法治疗仪式。" #src:865cd63d
+  bm_heal_ailment_resource_requirement_tt: "你必须拥有足够的生命力与虔诚，以治疗[recipient.GetShortUINamePossessive]的至少一项健康特质。" #src:4b383633
+  NOT_bm_heal_ailment_resource_requirement_tt: "你必须拥有足够的生命力与虔诚，以治疗[recipient.GetShortUINamePossessive]的至少一项健康特质。" #src:4b383633
+  bm_heal_ailment_highlighted_reason: "你拥有足够的生命力和[piety|E]来治疗[recipient.GetShortUIName]" #src:1f085615
+
+  bm_duel_kill_fury_toast: "@bm_ancient_discipline_icon! 狂怒决斗收割" #src:a1090494
+  bm_duel_kill_fury_tt: "凭借单挑胜利，获得#P +2#!#V 狂怒#!经验，并收割[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]" #src:59498d03
+
+  bm_battle_victory_lifeforce_toast: "@bm_ancient_discipline_icon! 战场血之收割" #src:d14e9ffb
+  bm_battle_victory_lifeforce_tt: "从胜战沙场的阵亡敌军身上收割了[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]" #src:779aa9db
+  bm_battle_victory_major_lifeforce_toast: "@bm_ancient_discipline_icon! 强效战场血之收割" #src:1cb2b151
+  bm_battle_victory_major_lifeforce_tt: "从胜战沙场的屠戮中收割了[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]" #src:80544adb
+  bm_battle_victory_superior_lifeforce_toast: "@bm_ancient_discipline_icon! 卓越战场血之收割" #src:6dd456ae
+
+  # Battle XP Toasts
+  bm_battle_victory_commander_toast: "@bm_ancient_discipline_icon! 狂怒：统御告捷" #src:7c5e713e
+  bm_battle_victory_commander_t1_tt: "在野战中赢得一场小型遭遇战。\n获得#P +1#![GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]#V 狂怒#!经验" #src:bff18f29
+  bm_battle_victory_commander_t2_tt: "凭借战术指挥赢得一场激烈交锋。\n获得#P +2#![GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]#V 狂怒#!经验" #src:521eb02e
+  bm_battle_victory_commander_t3_tt: "在争夺激烈的战线上赢得一场大战。\n获得#P +3#![GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]#V 狂怒#!经验" #src:55bf6794
+  bm_battle_victory_commander_t4_tt: "凭借精湛指挥赢得一场宏大会战。\n获得#P +3#![GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]#V 狂怒#!经验" #src:0d0b0015
+  bm_battle_victory_commander_t5_tt: "你的指挥主宰了一场决定国运的史诗大战！\n获得#P +3#![GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]#V 狂怒#!经验" #src:15c5a0a4
+
+  bm_battle_victory_fury_toast: "@bm_ancient_discipline_icon! 狂怒：武勇告捷" #src:8fafe921
+  bm_battle_victory_fury_t1_tt: "在野战中赢得一场小型遭遇战。\n获得#P +1#![GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]#V 狂怒#!经验" #src:bff18f29
+  bm_battle_victory_fury_t2_tt: "凭借过人武勇赢得一场激烈交锋。\n获得#P +2#![GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]#V 狂怒#!经验" #src:593858cf
+  bm_battle_victory_fury_t3_tt: "以血与铁赢得一场大战。\n获得#P +3#![GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]#V 狂怒#!经验" #src:640ec8d5
+  bm_battle_victory_fury_t4_tt: "在血染的战线上赢得一场宏大会战。\n获得#P +3#![GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]#V 狂怒#!经验" #src:f593f6b2
+  bm_battle_victory_fury_t5_tt: "一场以血铸就传奇的史诗屠戮！\n获得#P +3#![GetTrait('lifestyle_blood_mage').GetName(GetNullCharacter)]#V 狂怒#!经验" #src:acb08022
+
+  # Bless Kin
+  bm_bless_bloodline_interaction: "祝福血脉" #src:c3e17a20
+  bm_bless_bloodline_interaction_desc: "向子女、宗族亲属或誓约骑士灌注生命力，祝福其身心。" #src:4350172a
+  bm_recipient_already_blessed: "目标的血脉已受祝福" #src:592a21f5
+  NOT_bm_recipient_already_blessed: "目标的血脉已受祝福" #src:592a21f5
+  bm_bless_bloodline_toast: "血脉受福" #src:f322ec06
+  bm_bless_bloodline_toast_tt: "你向[recipient.GetShortUINamePossessive]的血脉灌注了生命力。" #src:004f9711
+
+  # Childbirth Milestones
+  bm_birth_blood_mage_child_toast: "@bm_ancient_discipline_icon! 血法师子嗣降生" #src:d294c1b6
+  bm_birth_blood_mage_child_tt: "一名带有血魔法特质的子嗣降生！你收割了强效生命力，你的血脉与远古修为也随之大进。" #src:80af72ac
+  bm_birth_child_fortune_toast: "@bm_ancient_discipline_icon! 血脉新嗣降生" #src:46f09e89
+  bm_birth_child_fortune_tt: "你的家族迎来一名新生儿，使你获得强效生命力与远古经验。" #src:3f065b67
+  bm_birth_mojo_consumed_toast: "@bm_ancient_discipline_icon! 分娩灌注远古之血" #src:8b291635
+  bm_birth_mojo_consumed_tt: "消耗了1层远古之血以激发新生儿的血脉，为你带来额外命运经验，并提高其觉醒为血法师的概率。" #src:598239fa
+
+  # Tooltips
+  IN_COURT_OR_IMPRISONED: "你只能治疗你自己、你的[family|E]、你的[liege|E]、你的[courtiers|E]或你的[knights|E]" #src:18e60f2c
+
+  # Blood Curse
+  bm_curse_blood.critical_success_title: "@bm_ancient_discipline_icon! 生命力被虹吸" #src:9b42a6fa
+  bm_curse_blood.critical_success_desc: "你的血之诅咒深入[recipient.GetShortUINamePossessive]的血脉，令其身染重疾，并将其生命力虹吸至你掌中。" #src:839014ab
+  bm_curse_blood.success_title: "@bm_ancient_discipline_icon! 施加血之诅咒" #src:ec1653c0
+  bm_curse_blood.success_desc: "你将一道恶毒的血之诅咒烙印在[recipient.GetShortUINamePossessive]的血脉之中。其健康与能力正在暗中枯萎。" #src:05fa592f
+  bm_curse_blood.fail_title: "@bm_ancient_discipline_icon! 诅咒被击退" #src:6dcf8b68
+  bm_curse_blood.fail_desc: "[recipient.GetShortUIName]抵挡了你的血之诅咒，并察觉到了是谁企图污染其血脉。" #src:4b9804df
+
+  # Manifest Lifeforce Interaction
+  bm_manifest_lifeforce_interaction: "显化生命力" #src:8cee4d03
+  bm_manifest_lifeforce_interaction_desc: "通过[learning|E]检定将[piety|E]转化为生命力" #src:ae94e530
+  bm_manifest_lifeforce_requirement_tt: "需要奉献等级2级（虔诚仆从）且至少拥有100虔诚" #src:a155b95e
+  NOT_bm_manifest_lifeforce_requirement_tt: "需要奉献等级2级（虔诚仆从）且至少拥有100虔诚" #src:a155b95e
+  bm_manifest_lifeforce_cooldown_tt: "每年只能显化一次生命力" #src:018cd6a5
+  NOT_bm_manifest_lifeforce_cooldown_tt: "每年只能显化一次生命力" #src:018cd6a5
+  bm_manifest_lifeforce_interaction.tier1: "微弱冥想（100虔诚）" #src:052c032a
+  bm_manifest_lifeforce_interaction.tier1_desc: "高风险的学识冥想，有几率获得微弱生命力或强效生命力。" #src:b5c28bbf
+  bm_manifest_lifeforce_interaction.tier2: "专注冥想（250虔诚）" #src:e6fc09e0
+  bm_manifest_lifeforce_interaction.tier2_desc: "立即必定获得微弱生命力，随后进行学识冥想以争取强效生命力。" #src:4e6f0b1e
+  bm_manifest_lifeforce_interaction.tier3: "强效冥想（500虔诚）" #src:0d474586
+  bm_manifest_lifeforce_interaction.tier3_desc: "安全的学识冥想，必定获得强效生命力，并有几率获得额外生命力。" #src:e876cf61
+  bm_manifest_lifeforce_interaction.tier4: "卓越冥想（1000虔诚）" #src:60c19a22
+  bm_manifest_lifeforce_interaction.tier4_desc: "至高学识冥想，必定获得微弱生命力与强效生命力，并有几率获得卓越生命力。" #src:262769c7
+
+  # Cast Blood Blessing Interaction
+  bm_cast_blood_blessing_interaction: "血之祝福" #src:58c638c1
+  bm_cast_blood_blessing_interaction_desc: "赐予[recipient.GetShortUIName]永久血之祝福或铭刻血符文" #src:e3541a5f
+  bm_cast_blood_blessing_interaction_tooltip: "赐予永久血之祝福或铭刻血符文" #src:37751d34
+  bm_cast_blood_blessing_interaction_requirement: "需要任意生命力" #src:5ed81468
+  NOT_bm_cast_blood_blessing_interaction_requirement: "需要任意生命力" #src:5ed81468
+  bm_cast_blood_blessing_option_radiance_desc: "永久外交与外交生活方式经验祝福。" #src:6513fd09
+  bm_cast_blood_blessing_option_fortune_desc: "永久管理、贸易与管理生活方式经验祝福。" #src:152b9c3e
+  bm_cast_blood_blessing_option_fury_desc: "永久军事与军事生活方式经验祝福。" #src:3f1b0024
+  bm_cast_blood_blessing_option_cunning_desc: "永久谋略与谋略生活方式经验祝福。" #src:9efe1b95
+  bm_cast_blood_blessing_option_wisdom_desc: "永久学识与学识生活方式经验祝福。" #src:5bdccb92
+  bm_cast_blood_blessing_option_ancient_desc: "永久全生活方式经验与生育力祝福。" #src:ff0b6603
+  bm_blood_blessing_toast: "@bm_ancient_discipline_icon! 已赐予血之祝福" #src:e6f57744
+  bm_blood_blessing_option_grant_lifeforce_minor: "赐予微弱生命力" #src:d5cdd8b3
+  bm_blood_blessing_option_grant_lifeforce_minor_desc: "向[recipient.GetShortUINameNoTooltip]转移1点微弱生命力。" #src:aca68933
+  bm_blood_blessing_option_grant_lifeforce_major: "赐予强效生命力" #src:76ebf262
+  bm_blood_blessing_option_grant_lifeforce_major_desc: "向[recipient.GetShortUINameNoTooltip]转移1点强效生命力，或在其遭受生命汲取时令其恢复。" #src:08430667
+  bm_blood_blessing_option_grant_lifeforce_superior: "赐予卓越生命力" #src:84f1ac9d
+  bm_blood_blessing_option_grant_lifeforce_superior_desc: "向[recipient.GetShortUINameNoTooltip]转移1点卓越生命力。" #src:33d15a68
+  bm_blood_blessing_option_grant_lifeforce_ancient: "赐予远古之血" #src:dda9d089
+  bm_blood_blessing_option_grant_lifeforce_ancient_desc: "向[recipient.GetShortUINameNoTooltip]转移1点远古之血。" #src:4fa62c37
+  bm_blood_blessing_option_inscribe_rune: "铭刻血符文" #src:01a7fb71
+  bm_blood_blessing_option_inscribe_rune_desc: "在[recipient.GetShortUINameNoTooltip]身上刻画或升级永久血符文。" #src:f132df57
+
+  # Unified Blood Drain Interaction
+  bm_blood_drain_interaction: "血之汲取" #src:8155c767
+  bm_blood_drain_interaction_desc: "从[recipient.GetShortUIName]身上汲取生命力、[traits|E]或记忆，或对其施加血之诅咒" #src:c468e023
+  bm_blood_drain_interaction_tooltip: "从[recipient.GetShortUIName]身上汲取生命力、[traits|E]或记忆" #src:e3875a65
+  bm_blood_drain_interaction_requirement: "你必须能够汲取该角色的生命力" #src:81a2bfb2
+  NOT_bm_blood_drain_interaction_requirement: "你无法汲取该角色的生命力" #src:272549c7
+  bm_blood_drain_highlighted_reason: "[recipient.GetShortUIName]拥有可供汲取的正面[traits|E]或记忆" #src:757740a9
+  bm_blood_drain_toast: "@bm_ancient_discipline_icon! 已汲取生命力" #src:1e3ba77a
+  bm_blood_drain_secret_toast: "@bm_ancient_discipline_icon! 秘密汲取生命力" #src:c1a87a4f
+  bm_blood_drain_option_major: "强效生命汲取" #src:e6888ec8
+  bm_blood_drain_option_major_desc: "致命汲取一名囚犯以获取强效生命力。" #src:d0d7767f
+  bm_blood_drain_option_minor: "微弱生命汲取" #src:d1722fa9
+  bm_blood_drain_option_minor_desc: "汲取微弱生命力；对囚犯必定成功，对其他角色则进行谋略与学识对抗。" #src:6d565a3d
+  bm_blood_drain_option_minor_empowered: "微弱生命汲取（强化）" #src:2d657d93
+  bm_blood_drain_option_minor_empowered_desc: "消耗额外虔诚，在汲取非囚犯角色时大幅提升成功率与隐蔽性。" #src:d550aac1
+  bm_blood_drain_minor_secret_success_tt: "你秘密汲取了微弱生命力而未被察觉" #src:1fbd1728
+  bm_blood_drain_minor_success_tt: "你成功汲取了微弱生命力" #src:dc99bab8
+  bm_blood_drain_minor_fail_tt: "[recipient.GetShortUINameNoTooltip]抵挡了你的企图" #src:6057cf89
+  bm_blood_drain_minor_fail_toast: "@bm_ancient_discipline_icon! 生命力汲取受阻" #src:b0ea37da
+  bm_minor_lifedrain_victim_cooldown_tt: "过去3个月内未曾遭受微弱生命汲取" #src:84410426
+  NOT_bm_minor_lifedrain_victim_cooldown_tt: "过去3个月内未曾遭受微弱生命汲取" #src:84410426
+  bm_blood_drain_option_stored: "汲取储备生命力" #src:9a301fcc
+  bm_blood_drain_option_stored_desc: "虹吸[recipient.GetShortUINameNoTooltip]储备的生命力；对囚犯必定成功，对其他角色则需对抗。" #src:8d6a705c
+  bm_blood_drain_stored_success_tt: "你虹吸了对方储备的生命力" #src:3df7294a
+  bm_blood_drain_stored_fail_tt: "[recipient.GetShortUINameNoTooltip]阻断了你的虹吸" #src:545ae5b9
+  bm_blood_drain_stored_fail_toast: "@bm_ancient_discipline_icon! 虹吸失败" #src:63db507e
+  bm_blood_drain_option_tithe: "征收血税#weak （家族）#!" #src:db274549
+  bm_blood_drain_option_tithe_desc: "因[recipient.GetShortUIName]隶属于你的[house|E]且你为[house_head|E]而可用；无需对抗，必定获得生命力" #src:b426768e
+  bm_blood_drain_option_trait: "汲取特质" #src:7f8e5f43
+  bm_blood_drain_option_trait_desc: "通过学识决斗从囚犯身上窃取一项正面先天特质。" #src:a85a273a
+  bm_trait_drain_caster_cooldown_tt: "过去60天内未曾汲取特质" #src:56d68b07
+  NOT_bm_trait_drain_caster_cooldown_tt: "过去60天内未曾汲取特质" #src:56d68b07
+  bm_trait_drain_victim_cooldown_tt: "过去180天内未曾被汲取特质" #src:676a436a
+  NOT_bm_trait_drain_victim_cooldown_tt: "过去180天内未曾被汲取特质" #src:676a436a
+  bm_blood_drain_option_memory: "汲取记忆" #src:12a77ec1
+  bm_blood_drain_option_memory_desc: "通过学识决斗从囚犯身上汲取一项生活方式、指挥官或军事声望特质（若已拥有则改为获得经验）。" #src:6f7331b7
+  bm_memory_drain_caster_cooldown_tt: "过去60天内未曾汲取记忆" #src:44df3e44
+  NOT_bm_memory_drain_caster_cooldown_tt: "过去60天内未曾汲取记忆" #src:44df3e44
+  bm_memory_drain_victim_cooldown_tt: "过去180天内未曾抵御过记忆汲取" #src:e4beb59d
+  NOT_bm_memory_drain_victim_cooldown_tt: "过去180天内未曾抵御过记忆汲取" #src:e4beb59d
+  bm_blood_drain_option_curse: "血之诅咒" #src:0c5b0621
+  bm_blood_drain_option_curse_desc: "通过谋略与学识决斗对[recipient.GetShortUINameNoTooltip]施加血之诅咒。" #src:79a59ba3
+  bm_curse_blood_cooldown_tt: "过去1年内未曾施放血之诅咒" #src:408e67ac
+  NOT_bm_curse_blood_cooldown_tt: "过去1年内未曾施放血之诅咒" #src:408e67ac
+  bm_blood_drain_option_major_overdrained: "强效生命汲取（汲取过载）" #src:3e176b6e
+  bm_blood_drain_option_major_overdrained_desc: "无需虔诚即可致命汲取囚犯以获取强效生命力，但会承受压力、创伤与汲取过载。" #src:362064fc
+  bm_blood_drain_option_blood_duel: "血坑决斗" #src:3d937ee8
+  bm_blood_drain_option_blood_duel_desc: "在单挑中迎战强悍囚犯；获胜可斩杀对方以获取强效生命力，并有几率获得卓越生命力。" #src:7e785411

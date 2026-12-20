@@ -23,7 +23,7 @@ Reference table of all actions that consume Minor, Major, or Superior Lifeforce,
 
 | Name | Piety Cost | XP Gain |
 | --- | --- | --- |
-| Condense Major Lifeforce (into Superior) | 100 | +2 ancient |
+| Condense Major Lifeforce (into Superior; +1 Minor) | 250 | +2 wisdom |
 | Split Major Lifeforce (into 2 Minor) | 50 | +1 ancient |
 | Enhance Education (Tiers 1-4) | 75 (1->2) / 125 (2->3) / 200 (3->4) | +4 wisdom |
 | Inscribe Major Blood Rune (Self) | 200 | +10 ancient |

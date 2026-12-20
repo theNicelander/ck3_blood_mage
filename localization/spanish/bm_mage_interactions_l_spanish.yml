@@ -1,0 +1,31 @@
+﻿l_spanish:
+  # Empower Blood Mage
+  empower_blood_mage_interaction: "Potenciar Mago de Sangre" #src:8d5e7976
+  empower_blood_mage_interaction_desc: "Canaliza Fuerza vital sobrenatural hacia [recipient.GetShortUINameNoTooltip] para hacer avanzar sus sendas de sabiduría y linaje." #src:8717447f
+  empower_blood_mage_interaction.major: "Fuerza vital mayor (+10 EXP de Sabiduría y Fortuna)" #src:e5d3244b
+  empower_blood_mage_interaction.minor: "Fuerza vital menor (+5 EXP de Sabiduría y Fortuna)" #src:2e9a303d
+  empower_blood_mage_interaction.cancel: "Volver" #src:76900f1b
+  empower_blood_mage_interaction_requirement: "Debes poseer [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] o [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]." #src:5a395900
+  NOT_empower_blood_mage_interaction_requirement: "Debes poseer [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] o [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]." #src:5a395900
+
+  # Siphon Stored Lifeforce
+  bm_siphon_lifeforce_reserves_interaction: "Absorber Fuerza vital almacenada" #src:af2096db
+  bm_siphon_lifeforce_reserves_interaction_desc: "Somete y extrae reservas condensadas de Fuerza vital directamente de la sangre de [recipient.GetShortUINameNoTooltip]." #src:c71021d6
+  bm_recipient_has_lifeforce_reserves: "[CHARACTER.GetShortUINameNoTooltip] posee Fuerza vital almacenada" #src:2b66862e
+  NOT_bm_recipient_has_lifeforce_reserves: "[CHARACTER.GetShortUINameNoTooltip] posee Fuerza vital almacenada" #src:2b66862e
+  bm_siphon_lifeforce_reserves.toast_success: "Reservas de Fuerza vital absorbidas" #src:e1a35141
+  bm_siphon_lifeforce_reserves.toast_failure: "Ritual de absorción fallido" #src:84b82abd
+  bm_siphon_lifeforce_reserves.success_desc: "Doblegas su espíritu y arrancas su Fuerza vital almacenada" #src:c1ed093a
+  bm_siphon_lifeforce_reserves.failure_desc: "La absorción fracasa violentamente y drena tu propia Fuerza vital" #src:b56532dd
+
+  # Blood Magic Duel
+  bm_occult_mage_duel_interaction: "Duelo de Magia de Sangre" #src:5e14566f
+  bm_occult_mage_duel_interaction_desc: "Desafía a [recipient.GetShortUIName] a un duelo de magia de sangre para drenar [recipient.GetHerHis] Fuerza vital" #src:1034248e
+  bm_requires_minor_lifeforce: "Debes poseer [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]" #src:956d99cd
+  NOT_bm_requires_minor_lifeforce: "Debes poseer [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]" #src:956d99cd
+  bm_occult_mage_duel.critical_success_title: "@bm_ancient_discipline_icon! Triunfo oculto aplastante" #src:0207876f
+  bm_occult_mage_duel.critical_success_desc: "Aplastas por completo a [recipient.GetShortUINameNoTooltip], cosechando Fuerza vital mayor y maldiciendo su sangre" #src:c4f3cac4
+  bm_occult_mage_duel.success_title: "@bm_ancient_discipline_icon! Contienda ganada" #src:c11a8692
+  bm_occult_mage_duel.success_desc: "Superas a [recipient.GetShortUINameNoTooltip] con maestría oculta, infligiéndole un grave drenaje de sangre" #src:39741498
+  bm_occult_mage_duel.defeat_title: "@bm_ancient_discipline_icon! Derrota en duelo oculto" #src:f99cf5a5
+  bm_occult_mage_duel.defeat_desc: "Te ves superado por las artes de sangre de [recipient.GetShortUINameNoTooltip] y sufres un contragolpe vital" #src:f89457bb
