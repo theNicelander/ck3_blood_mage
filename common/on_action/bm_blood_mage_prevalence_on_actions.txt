@@ -174,7 +174,13 @@ bm_on_birth_fortune_xp = {
 				}
 			}
 			scope:mother = {
-				add_character_modifier = { modifier = lifeforce_modifier_major }
+				if = {
+					limit = { root = { is_blood_mage_any_tier_trigger = yes } }
+					add_character_modifier = { modifier = lifeforce_modifier_major }
+				}
+				else = {
+					add_character_modifier = { modifier = lifeforce_modifier_minor }
+				}
 				if = {
 					limit = { has_character_modifier = lifeforce_modifier_ancient }
 					remove_character_modifier = lifeforce_modifier_ancient
@@ -255,7 +261,13 @@ bm_on_birth_fortune_xp = {
 				}
 			}
 			scope:real_father = {
-				add_character_modifier = { modifier = lifeforce_modifier_major }
+				if = {
+					limit = { root = { is_blood_mage_any_tier_trigger = yes } }
+					add_character_modifier = { modifier = lifeforce_modifier_major }
+				}
+				else = {
+					add_character_modifier = { modifier = lifeforce_modifier_minor }
+				}
 				if = {
 					limit = { has_character_modifier = lifeforce_modifier_ancient }
 					remove_character_modifier = lifeforce_modifier_ancient

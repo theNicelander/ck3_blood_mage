@@ -461,20 +461,21 @@ bm_cast_blood_magic_major_decision = {
 					NOT = { has_character_flag = bm_condense_major_lifeforce_cooldown }
 				}
 				piety_level >= 2
-				piety >= 100
+				piety >= 250
 				has_character_modifier = lifeforce_modifier_major
+				has_character_modifier = lifeforce_modifier_minor
 			}
 			ai_chance = {
 				value = 25
 				if = {
 					limit = {
 						NOT = { has_character_modifier = lifeforce_modifier_superior }
-						piety > 300
+						piety > 400
 					}
 					add = 50
 				}
 				if = {
-					limit = { piety < 250 }
+					limit = { piety < 350 }
 					multiply = 0
 				}
 			}
@@ -760,7 +761,7 @@ bm_cast_blood_magic_major_decision = {
 		if = {
 			limit = { scope:bm_major_condense = yes }
 			debug_log = "BloodMageDecision: bm_cast_blood_magic_major_decision (condense)"
-			add_piety = -100
+			add_piety = -250
 			add_character_flag = {
 				flag = bm_condense_major_lifeforce_cooldown
 				days = 180
@@ -770,6 +771,7 @@ bm_cast_blood_magic_major_decision = {
 				title = bm_condense_superior_lifeforce_toast
 				left_icon = root
 				remove_character_modifier = lifeforce_modifier_major
+				remove_character_modifier = lifeforce_modifier_minor
 				add_character_modifier = { modifier = lifeforce_modifier_superior }
 				add_xp_bm_dynamic = {
 					TRACK = wisdom

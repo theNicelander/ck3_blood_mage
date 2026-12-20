@@ -40,7 +40,7 @@ Acquisition (Game Start / Character Created / Birth / Decision / Event)
         +-> add_character_flag = bm_blood_mage_prevalence_reviewed
 ```
 
-- **Childbirth Milestone:** When a child is born (`on_birth_child` -> `bm_on_birth_fortune_xp`), any blood mage parent receives **+1 Major Lifeforce** (`lifeforce_modifier_major`) and +2 `ancient` XP (+4 if the newborn inherits the trait; doubled by Superior Feingur). Superior Feingur adds a 33% fallback awakening roll for single-parent births (~25% -> ~50% on `default`).
+- **Childbirth Milestone:** When a child is born (`on_birth_child` -> `bm_on_birth_fortune_xp`), any blood mage parent receives **+1 Minor Lifeforce** (`lifeforce_modifier_minor`) or **+1 Major Lifeforce** (`lifeforce_modifier_major`) if the newborn inherits Blood Magic, and +2 `ancient` XP (+4 if the newborn inherits the trait; doubled by Superior Feingur). Superior Feingur adds a 33% fallback awakening roll for single-parent births (~25% -> ~50% on `default`).
 
 ## Where the details live
 
