@@ -41,7 +41,7 @@ Supported CK3 languages: `french`, `german`, `japanese`, `korean`, `polish`, `ru
    - **Lock glossary first**: ensure recurring mod terms (`Minor/Major/Superior Lifeforce`, `Drain Memory`, `Blood Curse`, `House Covenant`, `health/coping/old-age traits`, `inscribe`) are locked in the Glossary or worker prompt before fanning out.
    - **Anchor core UI files first** (single sequential batch): translate `bm_traits`, `bm_interactions`, `bm_decisions`, `bm_game_rules`, and `bm_modifiers` together so interaction/decision names match 1:1 with AI rules and modifiers.
    - **Fan out remaining files in parallel**: partition the rest into disjoint ~150-300 key batches via `run_workflow` (`parallel`, `workspace="inherit"`), passing the locked glossary + core UI names; each worker applies its own scratch JSON and never runs `git`.
-   - **Run a duplicate-hash consistency audit** after all batches finish: group target strings by `#src:<8hex>` and inspect any English string that got >1 translation across files, unifying genuine drift before committing.
+   - **Run a duplicate-hash consistency audit** after all batches finish (`python3 scripts/sync_localization.py audit --lang <lang>`) and unify any genuine drift before committing.
 
 ## Translation Rules
 
@@ -95,6 +95,12 @@ Keep untranslated: `Blóðtrú`, `Ketsudo`, `Xuedao`, `Galdrastafir` (and Icelan
 | `Convert to` | `Convertir a` | `转为` | `Convertir en` | `Konvertieren zu` | `転じる` | `전환` | `Nawróć na` | `Обратить в` |
 | `Upgrade` / `Gain` / `Master` | `Mejorar` / `Obtener` / `Dominar` | `升级` / `获得` / `精通` | `Améliorer` / `Obtenir` / `Maîtriser` | `Verbessern` / `Erlangen` / `Meistern` | `強化` / `獲得` / `極める` | `강화` / `획득` / `숙달` | `Ulepsz` / `Zdobądź` / `Opanuj` | `Улучшить` / `Получить` / `Освоить` |
 | `Back` | `Volver` | `返回` | `Retour` | `Zurück` | `戻る` | `뒤로` | `Wstecz` | `Назад` |
+| `Minor / Major / Superior Lifeforce` | `Fuerza vital menor / mayor / superior` | - | - | - | - | - | - | - |
+| `Drain Memory` | `Drenar recuerdos` | - | - | - | - | - | - | - |
+| `Blood Curse` | `Maldición de Sangre` | - | - | - | - | - | - | - |
+| `House Covenant` | `Pacto de Casa` | - | - | - | - | - | - | - |
+| `Covenant of the Ancient` | `Pacto Ancestral` | - | - | - | - | - | - | - |
+| `Ancient / Wise / Fortunate / Radiant / Cunning / Furious Blood` | `Sangre ancestral / sabia / afortunada / radiante / astuta / furiosa` | - | - | - | - | - | - | - |
 
 ## Other Commands
 
