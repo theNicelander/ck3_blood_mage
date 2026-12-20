@@ -1,0 +1,32 @@
+﻿l_spanish:
+ bm_buy_captives_decision:0 "Buscar tratantes de cautivos" #src:f2ae99b4
+ bm_buy_captives_decision_desc:0 "La voz corre rápido por libros de cuentas clandestinos y tabernas portuarias. Por la suma adecuada, discretos tratantes llevarán deudores, proscritos y guerreros caídos directamente a tus mazmorras." #src:1a91908b
+ bm_buy_captives_decision_tooltip:0 "Inspecciona de 1–3 cautivos aleatorios ofrecidos en venta" #src:eb10e3c6
+ bm_buy_captives_decision_confirm:0 "Reunirse con los tratantes" #src:985beeed
+ bm_buy_captives_decision_effect_tooltip:0 "Un tratante presenta de 1–3 cautivos aleatorios (más cuanto mayor sea tu [stewardship|lE])." #src:4a241510
+ bm_buy_captives_cooldown_tt:0 "No se ha reunido con tratantes de cautivos recientemente" #src:7cd4a5ab
+
+ bm_buy_captives_toast_title:0 "Cautivo comprado" #src:79525cc8
+ bm_buy_captives_haggle_success_toast:0 "Cautivo comprado con descuento" #src:d5d1ac18
+ bm_buy_captives_haggle_fail_toast:0 "Regateo fallido: Pagado con recargo" #src:32a54994
+ bm_buy_captives_haggle_refused_toast:0 "El tratante retiró al cautivo" #src:f107702c
+
+ bm_buy_captives.0002.t:0 "El tratante de cautivos" #src:906be778
+ bm_buy_captives.0002.desc:0 "Un tratante encapuchado conduce a la mercancía a un sótano silencioso, mientras los faroles arrancan destellos a los grilletes de hierro. Ni nombres ni preguntas. Puedo examinar a cada cautivo, regatear, comprar el lote entero o marcharme." #src:92c1219b
+ bm_buy_captives.0002.desc_empty:0 "El sótano queda vacío, con los últimos grilletes retirados del suelo. El tratante cierra su libro de cuentas y espera a que me marche." #src:ce628dde
+ bm_buy_captives.0002.a:0 "Inspeccionar a [captive_1.GetFirstNameNoTooltip]" #src:7b59fa72
+ bm_buy_captives.0002.b:0 "Inspeccionar a [captive_2.GetFirstNameNoTooltip]" #src:6ffffff0
+ bm_buy_captives.0002.c:0 "Inspeccionar a [captive_3.GetFirstNameNoTooltip]" #src:fd9fa704
+ bm_buy_captives.0002.d:0 "Comprar a todos" #src:f11b0f56
+ bm_buy_captives.0002.e:0 "Volver" #src:76900f1b
+
+ bm_buy_captives.0003.t:0 "Negociando por [selected_captive.GetFirstNameNoTooltip]" #src:98ea874d
+ bm_buy_captives.0003.desc:0 "El tratante se hace a un lado para que evalúe a [selected_captive.GetTitledFirstName]. El precio pedido es de [selected_captive.MakeScope.ScriptValue('bm_captive_price_value')|0]@gold_icon!. Puedo pagarlo o intentar rebajarlo." #src:984c7498
+ bm_buy_captives.0003.a:0 "Comprar ([selected_captive.MakeScope.ScriptValue('bm_captive_price_value')|0]@gold_icon!)" #src:e4c2b9d8
+ bm_buy_captives.0003.b:0 "Regatear" #src:92491b89
+ bm_buy_captives.0003.c:0 "Volver" #src:76900f1b
+
+ bm_buy_captives_haggle_success_tt:0 "¡Convences al tratante de rebajar el precio! Compras a [selected_captive.GetFirstNameNoTooltip] a precio reducido ([selected_captive.MakeScope.ScriptValue('bm_captive_discounted_price_value')|0]@gold_icon!)" #src:32125274
+ bm_buy_captives_haggle_fail_tt:0 "El tratante te supera en astucia... compras a [selected_captive.GetFirstNameNoTooltip] a un precio mayor ([selected_captive.MakeScope.ScriptValue('bm_captive_markup_price_value')|0]@gold_icon!)" #src:31bdcbcc
+ bm_buy_captives_haggle_refused_tt:0 "El tratante se marcha... [selected_captive.GetFirstNameNoTooltip] queda fuera de la oferta" #src:d47a7a52
+ bm_buy_captives_haggle_refused_effect_tt:0 "[selected_captive.GetTitledFirstName] ya no está disponible para la compra" #src:72792384

@@ -37,6 +37,11 @@ Supported CK3 languages: `french`, `german`, `japanese`, `korean`, `polish`, `ru
    python3 scripts/sync_localization.py validate --lang <lang>
    python3 scripts/check_repo.py
    ```
+7. **Full-language consistency-first batching (`run_workflow`)**: for >5 files, consistency is king; never fan out blindly before anchoring core terms:
+   - **Lock glossary first**: ensure recurring mod terms (`Minor/Major/Superior Lifeforce`, `Drain Memory`, `Blood Curse`, `House Covenant`, `health/coping/old-age traits`, `inscribe`) are locked in the Glossary or worker prompt before fanning out.
+   - **Anchor core UI files first** (single sequential batch): translate `bm_traits`, `bm_interactions`, `bm_decisions`, `bm_game_rules`, and `bm_modifiers` together so interaction/decision names match 1:1 with AI rules and modifiers.
+   - **Fan out remaining files in parallel**: partition the rest into disjoint ~150-300 key batches via `run_workflow` (`parallel`, `workspace="inherit"`), passing the locked glossary + core UI names; each worker applies its own scratch JSON and never runs `git`.
+   - **Run a duplicate-hash consistency audit** after all batches finish (`python3 scripts/sync_localization.py audit --lang <lang>`) and unify any genuine drift before committing.
 
 ## Translation Rules
 
@@ -48,6 +53,10 @@ Supported CK3 languages: `french`, `german`, `japanese`, `korean`, `polish`, `ru
 - **Consistent terminology**: reuse the exact translations from the Glossary table below across batches and updates; keep proper nouns (`Blóðtrú`, `Ketsudo`, `Xuedao`, `Galdrastafir`, and Icelandic stave names like `Ægishjálmur`, `Vegvísir`) untranslated unless the user specifies otherwise.
 - **Orphans**: `apply` automatically removes orphan keys inside matched target files and logs `PRUNED <file>: <key>`. Orphan target files (no matching English file) are only reported as `ORPHAN FILE`.
 - **Line breaks**: keep `\n` escape counts aligned with English unless grammar requires adjustment (emits a non-blocking warning).
+- **Spanish CK3 tokens**:
+  - `[scope.GetHerHim]` renders clitic `lo`/`la` (not `él`/`ella`). `WRONG:` `en [recipient.GetHerHim]` (`en lo`/`en la`); `RIGHT:` enclitic/pre-verbal (`moldear[recipient.GetHerHim]`, `matar[recipient.GetHerHim]`).
+  - Character `*Possessive` tokens (`GetShortUINamePossessive`, `GetUINamePossessive`) omit `de` in Spanish (unlike deity `*GodNamePossessive`, which includes `de`/`del`), and `sync_localization.py` requires exact `[...]` parity. `WRONG:` `[recipient.GetShortUINamePossessive] pies`; `RIGHT:` `los pies de [recipient.GetShortUINamePossessive]`.
+  - Use `|lE` on mid-sentence concepts (`[piety|lE]`, `[culture|lE]`), `tú` in UI/tooltips, and first-person `yo`/`mi` in event `_desc`.
 
 ## Glossary
 
@@ -86,6 +95,12 @@ Keep untranslated: `Blóðtrú`, `Ketsudo`, `Xuedao`, `Galdrastafir` (and Icelan
 | `Convert to` | `Convertir a` | `转为` | `Convertir en` | `Konvertieren zu` | `転じる` | `전환` | `Nawróć na` | `Обратить в` |
 | `Upgrade` / `Gain` / `Master` | `Mejorar` / `Obtener` / `Dominar` | `升级` / `获得` / `精通` | `Améliorer` / `Obtenir` / `Maîtriser` | `Verbessern` / `Erlangen` / `Meistern` | `強化` / `獲得` / `極める` | `강화` / `획득` / `숙달` | `Ulepsz` / `Zdobądź` / `Opanuj` | `Улучшить` / `Получить` / `Освоить` |
 | `Back` | `Volver` | `返回` | `Retour` | `Zurück` | `戻る` | `뒤로` | `Wstecz` | `Назад` |
+| `Minor / Major / Superior Lifeforce` | `Fuerza vital menor / mayor / superior` | - | - | - | - | - | - | - |
+| `Drain Memory` | `Drenar recuerdos` | - | - | - | - | - | - | - |
+| `Blood Curse` | `Maldición de Sangre` | - | - | - | - | - | - | - |
+| `House Covenant` | `Pacto de Casa` | - | - | - | - | - | - | - |
+| `Covenant of the Ancient` | `Pacto Ancestral` | - | - | - | - | - | - | - |
+| `Ancient / Wise / Fortunate / Radiant / Cunning / Furious Blood` | `Sangre ancestral / sabia / afortunada / radiante / astuta / furiosa` | - | - | - | - | - | - | - |
 
 ## Other Commands
 

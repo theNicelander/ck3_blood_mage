@@ -1,0 +1,369 @@
+﻿l_spanish:
+############### MINOR ###############
+    # Attune lifeforce
+    bm_attune_lifeforce_interaction: "Sintonía de Fuerza vital" #src:22d8fba9
+    bm_attune_lifeforce_interaction_desc: "Sintoniza tu Magia de Sangre con una disciplina para obtener bonificaciones pasivas y experiencia anual de disciplina" #src:a8c35dc6
+    bm_attune_lifeforce_toast: "@bm_ancient_discipline_icon! Fuerza vital sintonizada" #src:9bb44449
+
+    bm_attune_ancient: "Ancestral" #src:64c0aff7
+    bm_attune_ancient_name: "$bm_attune_ancient$" #src:0d3d4325
+    bm_attune_ancient_desc: "Aplica [GetModifier('ancient_attuned').GetNameWithTooltip]." #src:0ca9af9b
+    bm_attune_ancient_tooltip: "$bm_attune_ancient_desc$" #src:79fd5e80
+
+    bm_attune_wisdom: "Sabiduría" #src:83445908
+    bm_attune_wisdom_name: "$bm_attune_wisdom$" #src:6a3c2e62
+    bm_attune_wisdom_desc: "Aplica [GetModifier('wisdom_attuned').GetNameWithTooltip]." #src:1f6c1a17
+    bm_attune_wisdom_tooltip: "$bm_attune_wisdom_desc$" #src:abdc14d1
+
+    bm_attune_fortune: "Fortuna" #src:3f61e153
+    bm_attune_fortune_name: "$bm_attune_fortune$" #src:e6a7a666
+    bm_attune_fortune_desc: "Aplica [GetModifier('fortune_attuned').GetNameWithTooltip]." #src:742648d0
+    bm_attune_fortune_tooltip: "$bm_attune_fortune_desc$" #src:7800054e
+
+    bm_attune_radiance: "Resplandor" #src:b891e1e7
+    bm_attune_radiance_name: "$bm_attune_radiance$" #src:960cd317
+    bm_attune_radiance_desc: "Aplica [GetModifier('radiance_attuned').GetNameWithTooltip]." #src:d352f961
+    bm_attune_radiance_tooltip: "$bm_attune_radiance_desc$" #src:dd1d0c66
+
+    bm_attune_cunning: "Astucia" #src:2f8403b8
+    bm_attune_cunning_name: "$bm_attune_cunning$" #src:a9c1a27b
+    bm_attune_cunning_desc: "Aplica [GetModifier('cunning_attuned').GetNameWithTooltip]." #src:486dd0fe
+    bm_attune_cunning_tooltip: "$bm_attune_cunning_desc$" #src:90203a34
+
+    bm_attune_fury: "Furia" #src:8d6b26d9
+    bm_attune_fury_name: "$bm_attune_fury$" #src:0969349c
+    bm_attune_fury_desc: "Aplica [GetModifier('fury_attuned').GetNameWithTooltip]." #src:b2638c5f
+    bm_attune_fury_tooltip: "$bm_attune_fury_desc$" #src:497a565d
+
+############### MAJOR ###############
+    # Education improvement
+    bm_improve_education_decision: "Mejorar educación" #src:c8dedb4d
+    bm_improve_education_decision_desc: "Gasta [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] para intentar mejorar uno de tus rasgos de educación." #src:f8237ea8
+    bm_improve_education_decision_tooltip: "Intenta elevar tu rasgo de educación principal a un rango superior" #src:c68a011d
+    bm_improve_education_decision_confirm: "Mejorar educación" #src:c8dedb4d
+    bm_improve_education_cooldown: "Educación mejorada recientemente" #src:db0f148e
+    bm_improve_education_cooldown_desc: "Has mejorado o dominado recientemente un rasgo de educación mediante magia de sangre y debes despejar tu mente antes de volver a intentarlo." #src:0486a0ab
+    bm_improve_education_cooldown_tt: "No ha intentado mejorar ni dominar una educación en los últimos 2 años" #src:3501e4b4
+    NOT_bm_improve_education_cooldown_tt: "No ha intentado mejorar ni dominar una educación en los últimos 2 años" #src:3501e4b4
+
+    bm_education_enhancement.001.title: "Mejorar educación" #src:c8dedb4d
+    bm_education_enhancement.001.desc: "Coloco mis notas junto al cuenco de sangre y me abro una vena para afilar lo que ya sé. Las lecciones de un novicio ceden con facilidad; la verdadera maestría se resiste.\n\n¿Qué estudio llevaré más lejos?" #src:2f59feb5
+    bm_education_enhancement.001.diplomacy: "Mejorar Diplomacia" #src:2f392275
+    bm_education_enhancement.001.martial: "Mejorar Marcialidad" #src:a16580a7
+    bm_education_enhancement.001.stewardship: "Mejorar Administración" #src:bcc047d3
+    bm_education_enhancement.001.intrigue: "Mejorar Intriga" #src:3152c272
+    bm_education_enhancement.001.learning: "Mejorar Aprendizaje" #src:d16cd271
+    bm_education_enhancement.001.back: "Volver" #src:76900f1b
+    bm_education_enhancement.success: "@bm_ancient_discipline_icon! Educación mejorada" #src:722cb089
+    bm_education_enhancement.failure: "@bm_ancient_discipline_icon! Mejora de educación fallida" #src:d5a19ca0
+    bm_education_enhancement.crit_failure: "@bm_ancient_discipline_icon! Fallo crítico al mejorar educación" #src:85887735
+    bm_education_master.crit_failure: "@bm_ancient_discipline_icon! Fallo crítico al dominar educación" #src:b1ed795b
+
+    # New Education
+    bm_new_education_decision: "Nueva educación" #src:505d9d1b
+    bm_new_education_decision_desc: "Gasta [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] para intentar desbloquear un rasgo de educación adicional." #src:85b2b6b5
+    bm_new_education_decision_tooltip: "Desbloquea una segunda disciplina de educación usando magia de sangre" #src:780c9d8c
+    bm_new_education_decision_confirm: "Obtener educación" #src:6abfe060
+    bm_new_education_cooldown: "Nueva educación obtenida recientemente" #src:8311cde8
+    bm_new_education_cooldown_desc: "Has forzado recientemente una nueva disciplina de educación en tu mente mediante magia de sangre y debes recuperarte antes de volver a intentarlo." #src:0d321ab7
+    bm_new_education_cooldown_tt: "No ha desbloqueado una nueva disciplina de educación en los últimos 2 años" #src:ce40a77b
+    NOT_bm_new_education_cooldown_tt: "No ha desbloqueado una nueva disciplina de educación en los últimos 2 años" #src:ce40a77b
+
+    new_education_decision: "Nueva educación" #src:505d9d1b
+    bm_education_new.001.title: "Nueva educación" #src:505d9d1b
+    bm_education_new.001.desc: "Pergaminos nuevos y tratados prestados abarrotan mi mesa. Afilar un oficio conocido es una cosa; forzar una disciplina desconocida en mi cráneo mediante sangre es asunto muy distinto.\n\n¿Qué estudio emprenderé?" #src:f9334101
+    bm_education_new.001.diplomacy: "Obtener Diplomacia" #src:540d4c81
+    bm_education_new.001.martial: "Obtener Marcialidad" #src:421a059d
+    bm_education_new.001.stewardship: "Obtener Administración" #src:f1609ef9
+    bm_education_new.001.intrigue: "Obtener Intriga" #src:d87174ee
+    bm_education_new.001.learning: "Obtener Aprendizaje" #src:6521c653
+    bm_education_new.001.back: "Volver" #src:76900f1b
+
+    # Manifest Lifeforce
+    bm_manifest_lifeforce_decision: "Manifestar Fuerza vital" #src:8cee4d03
+    bm_manifest_lifeforce_decision_desc: "Mediante profunda meditación y conexión espiritual, intenta convertir poder espiritual directamente en Fuerza vital tangible." #src:dcf7c443
+    bm_manifest_lifeforce_decision_tooltip: "Intenta una prueba de Aprendizaje para manifestar Fuerza vital." #src:ab3f8e8a
+    bm_manifest_lifeforce_decision_confirm: "Manifestar Fuerza vital" #src:8cee4d03
+
+    bm_cast_blood_magic_self_manifest_lifeforce: "Manifestar Fuerza vital" #src:8cee4d03
+    bm_cast_blood_magic_self_manifest_lifeforce_desc: "Mediante profunda meditación y conexión espiritual, intenta convertir poder espiritual directamente en Fuerza vital tangible." #src:dcf7c443
+
+    BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON: "Lanzar ritual" #src:bafbbd32
+    bm_cast_blood_magic.cancel: "Volver" #src:76900f1b
+
+    # Requirements & Failure Tooltips
+    bm_purge_minor_has_ailment_tt: "Tiene al menos una herida, enfermedad o defecto físico tratable" #src:bdd077b8
+    NOT_bm_purge_minor_has_ailment_tt: "Tiene al menos una herida, enfermedad o defecto físico tratable" #src:bdd077b8
+
+    bm_improve_education_devotion_req: "El Nivel de devoción cumple el requisito de rango de educación (1★: Nivel 1+, 2★: Nivel 2+, 3★: Nivel 3+)" #src:cabc1bbe
+    NOT_bm_improve_education_devotion_req: "El Nivel de devoción cumple el requisito de rango de educación (1★: Nivel 1+, 2★: Nivel 2+, 3★: Nivel 3+)" #src:cabc1bbe
+    bm_improve_education_trait_req: "Tiene un rasgo de educación inferior al rango 4" #src:df83f100
+    NOT_bm_improve_education_trait_req: "Tiene un rasgo de educación inferior al rango 4" #src:df83f100
+
+    bm_master_education_trait_req: "Posee un rasgo de educación de 4 estrellas" #src:c69aa4ee
+    NOT_bm_master_education_trait_req: "Posee un rasgo de educación de 4 estrellas" #src:c69aa4ee
+    bm_new_education_req_5_star: "Posee un rasgo de educación de 5 estrellas" #src:b9177f9a
+    NOT_bm_new_education_req_5_star: "Posee un rasgo de educación de 5 estrellas" #src:b9177f9a
+    bm_new_education_req_no_other_star: "No posee ya ningún rasgo de educación de rango inferior" #src:f59e1d38
+    NOT_bm_new_education_req_no_other_star: "No posee ya ningún rasgo de educación de rango inferior" #src:f59e1d38
+    bm_manifest_apex_eligible_req: "Tiene un rasgo congénito elegible (Rango 3-4)" #src:b9da0389
+    NOT_bm_manifest_apex_eligible_req: "Tiene un rasgo congénito elegible (Rango 3-4)" #src:b9da0389
+
+    # Transmute Lifeforce Decision
+    bm_transmute_lifeforce_decision: "Transmutar Fuerza vital" #src:8f1f9ea0
+    bm_transmute_lifeforce_decision_desc: "Canaliza o recupera tus reservas de Fuerza vital, desplazando la energía vital entre la Fuerza vital mayor y las reservas especializadas." #src:a7fd916e
+    bm_transmute_lifeforce_decision_tooltip: "Transmuta Fuerza vital mayor en reservas especializadas o recupera la potencia almacenada." #src:5e4ecf93
+    bm_transmute_lifeforce_decision_confirm: "Transmutar" #src:0e85b768
+
+    # Transmute Lifeforce Events
+    bm_transmute_lifeforce.cancel: "Volver" #src:76900f1b
+    bm_transmute_lifeforce.back: "Volver" #src:76900f1b
+
+    bm_transmute_lifeforce.0001.t: "Transmutar Fuerza vital" #src:8f1f9ea0
+    bm_transmute_lifeforce.0001.desc: "Mis reservas de Fuerza vital están listas para trabajarse. Puedo dividir la Fuerza vital mayor en reservas especializadas o disolver acumulaciones guardadas de nuevo en reservas en bruto." #src:b9c10a98
+    bm_transmute_lifeforce.0001.major: "Transmutar Fuerza vital mayor" #src:5af88b05
+    bm_transmute_lifeforce.0001.reverse: "Recuperar Fuerza vital almacenada" #src:9c4f5bcc
+
+    bm_transmute_lifeforce.0005.t: "Quemar Fuerza vital" #src:5c649a0c
+    bm_transmute_lifeforce.0005.desc: "Consume Fuerza vital en bruto para generar Piedad gastable a costa de agotamiento y estrés." #src:f0eee19c
+    bm_transmute_lifeforce.0005.minor: "Quemar Fuerza vital menor" #src:c90c344b
+    bm_transmute_lifeforce.0005.major: "Quemar Fuerza vital mayor" #src:61984a68
+    bm_transmute_lifeforce.0005.superior: "Quemar Fuerza vital superior" #src:b183f4ab
+    bm_burn_lifeforce_minor_toast: "@bm_ancient_discipline_icon! Fuerza vital menor quemada" #src:3d74dc5d
+    bm_burn_lifeforce_major_toast: "@bm_ancient_discipline_icon! Fuerza vital mayor quemada" #src:33d1e424
+    bm_burn_lifeforce_superior_toast: "@bm_ancient_discipline_icon! Fuerza vital superior quemada" #src:cec636df
+
+    bm_transmute_lifeforce.0002.t: "Transmutar Fuerza vital mayor" #src:5af88b05
+    bm_transmute_lifeforce.0002.desc: "Transmuta 1 de Fuerza vital mayor en 1 acumulación de una reserva especializada." #src:bf1e0acf
+    bm_transmute_lifeforce.0002.radiant: "Sangre radiante" #src:37b77e56
+    bm_transmute_lifeforce.0002.furious: "Sangre furiosa" #src:ac0f88d7
+    bm_transmute_lifeforce.0002.fortunate: "Sangre afortunada" #src:062dfb8c
+    bm_transmute_lifeforce.0002.cunning: "Sangre astuta" #src:bac1c2fb
+    bm_transmute_lifeforce.0002.wise: "Sangre sabia" #src:ffa8d2b6
+    bm_transmute_lifeforce.0002.ancient: "Sangre ancestral" #src:6b3fa420
+
+    bm_transmute_lifeforce.0004.t: "Recuperar Fuerza vital almacenada" #src:9c4f5bcc
+    bm_transmute_lifeforce.0004.desc: "Disuelve 1 acumulación de una reserva especializada de nuevo en 1 de Fuerza vital mayor." #src:9a7fbc97
+    bm_transmute_lifeforce.0004.radiant: "Sangre radiante" #src:37b77e56
+    bm_transmute_lifeforce.0004.furious: "Sangre furiosa" #src:ac0f88d7
+    bm_transmute_lifeforce.0004.fortunate: "Sangre afortunada" #src:062dfb8c
+    bm_transmute_lifeforce.0004.cunning: "Sangre astuta" #src:bac1c2fb
+    bm_transmute_lifeforce.0004.wise: "Sangre sabia" #src:ffa8d2b6
+    bm_transmute_lifeforce.0004.ancient: "Sangre ancestral" #src:6b3fa420
+
+    # Channel Minor Lifeforce (5-Year Blood Focus)
+    bm_minor_channel_focus: "Canalizar Enfoque de Sangre" #src:81cadaf5
+    bm_minor_channel_focus_desc: "Canaliza Fuerza vital menor en un impulso de disciplina de 5 años." #src:7ec5d90e
+    bm_minor_channel_focus_tooltip: "Canaliza Fuerza vital menor en un modificador de enfoque de 5 años." #src:eaeb10ac
+    bm_channel_focus_interaction: "$bm_minor_channel_focus$" #src:5ae3b718
+    bm_channel_focus_interaction_desc: "Canaliza un Enfoque de Sangre temporal durante 5 años" #src:50ed944d
+    bm_channel_focus_toast: "@bm_ancient_discipline_icon! Enfoque de Sangre canalizado" #src:33584982
+    bm_channel_focus_cooldown_tt: "Ya has canalizado un Enfoque de Sangre en los últimos 3 años" #src:626ef1e7
+    NOT_bm_channel_focus_cooldown_tt: "Ya has canalizado un Enfoque de Sangre en los últimos 3 años" #src:626ef1e7
+
+    bm_channel_focus_radiance_opt: "Enfoque de Resplandor" #src:27a33f7e
+    bm_channel_focus_radiance_opt_desc: "Aplica [GetModifier('bm_channel_focus_radiance').GetNameWithTooltip]." #src:f14f6213
+    bm_channel_focus_fury_opt: "Enfoque de Furia" #src:a700c995
+    bm_channel_focus_fury_opt_desc: "Aplica [GetModifier('bm_channel_focus_fury').GetNameWithTooltip]." #src:6aeb11ff
+    bm_channel_focus_fortune_opt: "Enfoque de Fortuna" #src:ffc43c86
+    bm_channel_focus_fortune_opt_desc: "Aplica [GetModifier('bm_channel_focus_fortune').GetNameWithTooltip]." #src:94c3dcf8
+    bm_channel_focus_cunning_opt: "Enfoque de Astucia" #src:e2df9bdf
+    bm_channel_focus_cunning_opt_desc: "Aplica [GetModifier('bm_channel_focus_cunning').GetNameWithTooltip]." #src:ce2ef54e
+    bm_channel_focus_wisdom_opt: "Enfoque de Sabiduría" #src:c4e6b9d5
+    bm_channel_focus_wisdom_opt_desc: "Aplica [GetModifier('bm_channel_focus_wisdom').GetNameWithTooltip]." #src:51f1c537
+    bm_channel_focus_ancient_opt: "Enfoque Ancestral" #src:73227e34
+    bm_channel_focus_ancient_opt_desc: "Aplica [GetModifier('bm_channel_focus_ancient').GetNameWithTooltip]." #src:a2413fa5
+
+    # Cast Blood Magic Minor
+    bm_cast_blood_magic_minor_decision: "Lanzar Magia de Sangre menor" #src:37058c3c
+    bm_cast_blood_magic_minor_decision_desc: "Selecciona un rito menor para lanzar." #src:d4c66a10
+    bm_cast_blood_magic_minor_decision_tooltip: "Abre la lista de opciones de rituales menores de magia de sangre" #src:125051e6
+    bm_cast_blood_magic_minor_decision_confirm: "$BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON$" #src:b33ffa6b
+
+    # Minor Options
+    bm_minor_purge: "Sanarse" #src:5bf0ffb0
+    bm_minor_purge_desc: "Sana rasgos de salud usando Fuerza vital menor." #src:aceb8570
+    bm_minor_purge_tooltip: "Sana rasgos de salud." #src:1406bb60
+    bm_minor_condense: "Condensar Fuerza vital" #src:8971f250
+    bm_minor_condense_desc: "Transmuta Fuerza vital menor en Fuerza vital mayor." #src:532d41aa
+    bm_minor_condense_tooltip: "Transmuta Fuerza vital menor en Fuerza vital mayor." #src:532d41aa
+    bm_condense_minor_lifeforce_cooldown_tt: "No ha condensado Fuerza vital menor en los últimos 6 meses" #src:1ec40dfe
+    NOT_bm_condense_minor_lifeforce_cooldown_tt: "No ha condensado Fuerza vital menor en los últimos 6 meses" #src:1ec40dfe
+    bm_reclaim_radiant_toast: "@bm_ancient_discipline_icon! Fuerza vital mayor recuperada" #src:bffebbf3
+    bm_reclaim_fortunate_toast: "@bm_ancient_discipline_icon! Fuerza vital mayor recuperada" #src:bffebbf3
+    bm_reclaim_cunning_toast: "@bm_ancient_discipline_icon! Fuerza vital mayor recuperada" #src:bffebbf3
+    bm_reclaim_ancient_toast: "@bm_ancient_discipline_icon! Fuerza vital mayor recuperada" #src:bffebbf3
+    bm_reclaim_furious_toast: "@bm_ancient_discipline_icon! Fuerza vital mayor recuperada" #src:bffebbf3
+    bm_reclaim_wise_toast: "@bm_ancient_discipline_icon! Fuerza vital mayor recuperada" #src:bffebbf3
+    bm_minor_blood_rune: "Inscribir Runa de Sangre menor" #src:1e88a004
+    bm_minor_blood_rune_desc: "Inscribe una Runa de Sangre menor permanente en tu carne para cosechar pasivamente [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] del mundo que te rodea." #src:9ce429d9
+    bm_minor_blood_rune_tooltip: "Graba una Runa de Sangre menor para cosechar Fuerza vital menor de forma pasiva." #src:65aa4ed3
+    bm_minor_attune: "Sintonía de Fuerza vital" #src:22d8fba9
+    bm_minor_attune_desc: "Sintoniza tu Magia de Sangre con una disciplina para obtener +1 de experiencia al año (+2 con Hulinhjálmur superior) y un modificador pasivo." #src:cd0abfc5
+    bm_minor_attune_tooltip: "Sintoniza tu Magia de Sangre con una disciplina para obtener experiencia anual pasiva y modificadores." #src:b226c0b5
+    bm_attune_lifeforce_cooldown_tt: "Ya has sintonizado Fuerza vital en el último año" #src:29abbf20
+    NOT_bm_attune_lifeforce_cooldown_tt: "Ya has sintonizado Fuerza vital en el último año" #src:29abbf20
+    bm_minor_blood_blessing: "Bendición de Sangre" #src:58c638c1
+    bm_minor_blood_blessing_desc: "Otórgate o mejora una Bendición de Sangre permanente." #src:6688a376
+    bm_minor_blood_blessing_tooltip: "Abre la interacción de Bendición de Sangre para otorgarte o mejorar una Bendición de Sangre permanente." #src:0001381b
+    bm_minor_blood_distillation: "Destilación de Sangre" #src:5852f242
+    bm_minor_blood_distillation_desc: "Transmuta EXP de disciplina en EXP de la rama Ancestral." #src:a201cbfd
+    bm_minor_blood_distillation_tooltip: "Transmuta EXP de disciplina en EXP de la rama Ancestral." #src:a201cbfd
+
+    # Minor Aliases
+    bm_cast_blood_magic_minor.001.purge: "$bm_minor_purge$" #src:bff44ef0
+    bm_cast_blood_magic_minor.001.purge.tt: "$bm_minor_purge_tooltip$" #src:cd13dbb3
+    bm_purge_impurities_toast: "@bm_ancient_discipline_icon! Te has sanado" #src:291ece4f
+    bm_cast_blood_magic_minor.001.condense: "$bm_minor_condense$" #src:4fba8ac8
+    bm_cast_blood_magic_minor.001.condense.tt: "$bm_minor_condense_tooltip$" #src:cddb7ac5
+    bm_condense_lifeforce_toast: "@bm_ancient_discipline_icon! Fuerza vital condensada" #src:0b7fe857
+    bm_condense_lifeforce_toast_desc: "Has condensado tus reservas de sangre, gastando Piedad para transmutar [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip] en [GetModifier('lifeforce_modifier_major').GetNameWithTooltip]." #src:d378f494
+    bm_cast_blood_magic_minor.001.blood_rune_minor: "$bm_minor_blood_rune$" #src:8eb5cfec
+    bm_cast_blood_magic_minor.001.cancel: "Volver" #src:76900f1b
+
+    # Cast Blood Magic Major
+    bm_cast_blood_magic_major_decision: "Lanzar Magia de Sangre mayor" #src:ca214f48
+    bm_cast_blood_magic_major_decision_desc: "Selecciona un rito mayor para lanzar." #src:8936fe49
+    bm_cast_blood_magic_major_decision_tooltip: "Abre la lista de opciones de rituales mayores de magia de sangre" #src:ce1ad093
+    bm_cast_blood_magic_major_decision_confirm: "$BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON$" #src:b33ffa6b
+
+    # Major Options
+    bm_major_condense: "Condensar Fuerza vital" #src:8971f250
+    bm_major_condense_desc: "Transmuta Fuerza vital mayor en Fuerza vital superior." #src:4118d739
+    bm_major_condense_tooltip: "Transmuta Fuerza vital mayor en Fuerza vital superior." #src:4118d739
+    bm_condense_major_lifeforce_cooldown_tt: "No ha condensado Fuerza vital mayor en los últimos 6 meses" #src:0318e1c7
+    NOT_bm_condense_major_lifeforce_cooldown_tt: "No ha condensado Fuerza vital mayor en los últimos 6 meses" #src:0318e1c7
+    bm_condense_superior_lifeforce_toast: "@bm_ancient_discipline_icon! Fuerza vital condensada" #src:0b7fe857
+    bm_condense_superior_lifeforce_toast_desc: "Has condensado tus reservas de sangre, gastando Piedad para transmutar [GetModifier('lifeforce_modifier_major').GetNameWithTooltip] en [GetModifier('lifeforce_modifier_superior').GetNameWithTooltip]." #src:9af89bf1
+    bm_major_split: "Dividir Fuerza vital" #src:134ffc2b
+    bm_major_split_desc: "Disuelve una Fuerza vital mayor en dos Fuerzas vitales menores." #src:0c7e0720
+    bm_major_split_tooltip: "Disuelve Fuerza vital mayor en dos Fuerzas vitales menores." #src:2a54e017
+    bm_split_major_lifeforce_cooldown_tt: "No ha dividido Fuerza vital mayor en los últimos 6 meses" #src:2c533b1b
+    NOT_bm_split_major_lifeforce_cooldown_tt: "No ha dividido Fuerza vital mayor en los últimos 6 meses" #src:2c533b1b
+    bm_split_major_lifeforce_toast: "@bm_ancient_discipline_icon! Fuerza vital mayor dividida" #src:fbb76a92
+    bm_split_major_lifeforce_toast_desc: "Has dividido cuidadosamente una Fuerza vital mayor en dos reservas menores de energía vital." #src:c971e22a
+    bm_major_improve_education: "Mejorar educación" #src:c8dedb4d
+    bm_major_improve_education_desc: "Intenta elevar tu rasgo de educación principal a un rango superior." #src:8b77c845
+    bm_major_improve_education_tooltip: "Eleva tu rasgo de educación principal hasta 4 estrellas." #src:74ca4b17
+    bm_major_blood_rune: "Inscribir Runa de Sangre mayor" #src:8e9f3eb5
+    bm_major_blood_rune_desc: "Mejora tu Runa de Sangre menor a una Runa de Sangre mayor para cosechar pasivamente mayor Fuerza vital del mundo que te rodea." #src:618a4dad
+    bm_major_blood_rune_tooltip: "Mejora tu Runa de Sangre menor para cosechar Fuerza vital menor y mayor de forma pasiva." #src:dd7b8639
+    bm_major_burn_lifeforce: "Quemar Fuerza vital" #src:5c649a0c
+    bm_major_burn_lifeforce_desc: "Consume Fuerza vital en bruto para generar Piedad gastable a costa de agotamiento y estrés." #src:f0eee19c
+    bm_major_burn_lifeforce_tooltip: "Consume Fuerza vital en bruto para generar Piedad gastable." #src:f797f4f3
+    bm_major_transmute_lifeforce: "Transmutar Fuerza vital" #src:8f1f9ea0
+    bm_major_transmute_lifeforce_desc: "Transmuta Fuerza vital mayor en reservas especializadas o recupera la potencia almacenada." #src:5e4ecf93
+    bm_major_transmute_lifeforce_tooltip: "Transmuta Fuerza vital mayor en reservas especializadas o recupera la potencia almacenada." #src:5e4ecf93
+    bm_major_channel_ancient: "Transmutar a Sangre ancestral" #src:8914c45d
+    bm_major_channel_ancient_desc: "Transmuta 1 de Fuerza vital mayor en 1 de Sangre ancestral." #src:526fa9a1
+    bm_major_channel_ancient_tooltip: "Transmuta 1 de Fuerza vital mayor en 1 de Sangre ancestral." #src:526fa9a1
+    bm_channel_radiant_major_toast: "@bm_ancient_discipline_icon! Sangre radiante canalizada" #src:bbd3034f
+    bm_channel_fortunate_major_toast: "@bm_ancient_discipline_icon! Sangre afortunada canalizada" #src:fe28fa86
+    bm_channel_cunning_major_toast: "@bm_ancient_discipline_icon! Sangre astuta canalizada" #src:eeb05943
+    bm_channel_ancient_major_toast: "@bm_ancient_discipline_icon! Sangre ancestral canalizada" #src:6f830e7f
+    bm_major_channel_ancient_toast: "Sangre ancestral canalizada" #src:636e093f
+    bm_major_channel_furious: "Transmutar a Sangre furiosa" #src:b0c25981
+    bm_major_channel_furious_desc: "Transmuta 1 de Fuerza vital mayor en 1 acumulación de Sangre furiosa." #src:0fbbbb81
+    bm_major_channel_furious_tooltip: "Transmuta 1 de Fuerza vital mayor en 1 de Sangre furiosa." #src:a008be98
+    bm_channel_furious_major_toast: "@bm_ancient_discipline_icon! Sangre furiosa canalizada" #src:beb720e6
+    bm_major_channel_furious_toast: "Sangre furiosa canalizada" #src:a91ff82c
+    bm_major_channel_wise: "Transmutar a Sangre sabia" #src:0b752d12
+    bm_major_channel_wise_desc: "Transmuta 1 de Fuerza vital mayor en 1 acumulación de Sangre sabia." #src:9ff05120
+    bm_major_channel_wise_tooltip: "Transmuta 1 de Fuerza vital mayor en 1 de Sangre sabia." #src:9e7bbc3b
+    bm_channel_wise_major_toast: "@bm_ancient_discipline_icon! Sangre sabia canalizada" #src:b16981a2
+    bm_major_channel_wise_toast: "Sangre sabia canalizada" #src:9217c144
+
+    # Major Aliases
+    bm_cast_blood_magic_major.001.condense: "$bm_major_condense$" #src:9965b212
+    bm_cast_blood_magic_major.001.condense.tt: "$bm_major_condense_tooltip$" #src:efaadd90
+    bm_cast_blood_magic_major.001.split: "$bm_major_split$" #src:d390d8e6
+    bm_cast_blood_magic_major.001.split_tt: "$bm_major_split_tooltip$" #src:b955f1d8
+    bm_cast_blood_magic_major.split: "$bm_major_split$" #src:d390d8e6
+    bm_cast_blood_magic_major.split_tt: "$bm_major_split_tooltip$" #src:b955f1d8
+    bm_cast_blood_magic_major.001.improve_education: "$bm_major_improve_education$" #src:d6d95ff2
+    bm_cast_blood_magic_major.001.improve_education_tt: "$bm_major_improve_education_tooltip$" #src:3d88637d
+    bm_cast_blood_magic_major.001.new_education: "Nueva educación" #src:505d9d1b
+    bm_cast_blood_magic_major.001.blood_rune: "Inscribir Runas de Sangre" #src:b5b8f820
+    bm_cast_blood_magic_major.001.blood_rune_minor: "Inscribir Runa de Sangre menor" #src:1e88a004
+    bm_cast_blood_magic_major.001.blood_rune_major: "$bm_major_blood_rune$" #src:d53a902e
+    bm_cast_blood_magic_major.001.blood_rune_major_tt: "$bm_major_blood_rune_tooltip$" #src:f74afb53
+    bm_cast_blood_magic_major.001.blood_rune_superior: "Inscribir Runa de Sangre superior" #src:eaf8d6b9
+    bm_cast_blood_magic_major.001.bloodline: "Potenciar linaje dinástico" #src:422123eb
+
+    bm_channel_bloodline_cooldown: "Linaje potenciado recientemente" #src:60de293c
+    bm_channel_bloodline_cooldown_desc: "Has canalizado recientemente Fuerza vital hacia tu linaje dinástico y debes dejar que las corrientes generacionales se asienten." #src:f5f04b2b
+    bm_channel_bloodline_cooldown_tt: "No ha potenciado el linaje dinástico en los últimos 5 años" #src:ede98ea6
+    NOT_bm_channel_bloodline_cooldown_tt: "No ha potenciado el linaje dinástico en los últimos 5 años" #src:ede98ea6
+    bm_cast_blood_magic_major.001.cancel: "Volver" #src:76900f1b
+
+############### SUPERIOR ###############
+    # Cast Blood Magic Superior
+    bm_cast_blood_magic_superior_decision: "Lanzar Magia de Sangre superior" #src:bf3e0640
+    bm_cast_blood_magic_superior_decision_desc: "Selecciona un rito superior para lanzar." #src:60541991
+    bm_cast_blood_magic_superior_decision_tooltip: "Abre la lista de opciones de rituales superiores de magia de sangre" #src:e23315f7
+    bm_cast_blood_magic_superior_decision_confirm: "$BM_CAST_BLOOD_MAGIC_NEXT_STEP_BUTTON$" #src:b33ffa6b
+
+    # Superior Options
+    bm_superior_master_education: "Dominar educación" #src:803537cd
+    bm_superior_master_education_desc: "Eleva tu educación de 4 estrellas a la maestría de 5 estrellas." #src:4548996d
+    bm_superior_master_education_tooltip: "Eleva tu educación de 4 estrellas a la maestría de 5 estrellas." #src:4548996d
+    bm_superior_new_education: "Nueva educación" #src:505d9d1b
+    bm_superior_new_education_desc: "Desbloquea una disciplina de educación adicional." #src:57efd900
+    bm_superior_new_education_tooltip: "Desbloquea una disciplina de educación adicional." #src:57efd900
+    bm_superior_blood_rune: "Inscribir Runa de Sangre superior" #src:eaf8d6b9
+    bm_superior_blood_rune_desc: "Mejora tu Runa de Sangre mayor a una Runa de Sangre superior para cosechar pasivamente Fuerza vital suprema." #src:b73f831d
+    bm_superior_blood_rune_tooltip: "Mejora a una Runa de Sangre superior para cosechar Fuerza vital pasiva suprema y sintonía de Galdrastafir." #src:e9e901a1
+    bm_superior_manifest_traits: "Manifestar rasgos supremos" #src:452297d2
+    bm_superior_manifest_traits_desc: "Transmuta rasgos congénitos más allá de los límites mortales hasta el rango supremo 5." #src:95bac327
+    bm_superior_manifest_traits_tooltip: "Transmuta rasgos congénitos (Intelecto, Físico, Belleza) hasta el rango supremo 5." #src:ff66c6c1
+    bm_superior_create_blood_golem: "Crear Gólem de Sangre" #src:1576794b
+    bm_superior_create_blood_golem_desc: "Crea un sirviente Gólem de Sangre obediente." #src:ed34d4d6
+    bm_superior_create_blood_golem_tooltip: "Crea un sirviente Gólem de Sangre obediente." #src:ed34d4d6
+    bm_superior_split: "Dividir Fuerza vital" #src:134ffc2b
+    bm_superior_split_desc: "Disuelve una Fuerza vital superior en dos Fuerzas vitales mayores." #src:94b4a504
+    bm_superior_split_tooltip: "Disuelve Fuerza vital superior en dos Fuerzas vitales mayores." #src:421b19a3
+    bm_split_superior_lifeforce_cooldown_tt: "No ha dividido Fuerza vital superior en los últimos 6 meses" #src:cdc77145
+    NOT_bm_split_superior_lifeforce_cooldown_tt: "No ha dividido Fuerza vital superior en los últimos 6 meses" #src:cdc77145
+    bm_split_superior_lifeforce_toast: "@bm_ancient_discipline_icon! Fuerza vital superior dividida" #src:61e73ec4
+    bm_split_superior_lifeforce_toast_desc: "Has dividido cuidadosamente una Fuerza vital superior en dos reservas mayores de energía vital." #src:effaf5f9
+
+    # Superior Aliases
+    bm_cast_blood_magic_superior.001.split: "$bm_superior_split$" #src:8789cd75
+    bm_cast_blood_magic_superior.001.split_tt: "$bm_superior_split_tooltip$" #src:30121912
+    bm_cast_blood_magic_superior.split: "$bm_superior_split$" #src:8789cd75
+    bm_cast_blood_magic_superior.split_tt: "$bm_superior_split_tooltip$" #src:30121912
+    bm_cast_blood_magic_superior.001.master_education: "$bm_superior_master_education$" #src:d131efea
+    bm_cast_blood_magic_superior.001.master_education_tt: "$bm_superior_master_education_tooltip$" #src:f8c2831d
+    bm_cast_blood_magic_superior.001.new_education: "$bm_superior_new_education$" #src:e3f4800d
+    bm_cast_blood_magic_superior.001.new_education_tt: "$bm_superior_new_education_tooltip$" #src:281ab2f5
+    bm_cast_blood_magic_superior.001.blood_rune_superior: "$bm_superior_blood_rune$" #src:336195f1
+    bm_cast_blood_magic_superior.001.blood_rune_superior_tt: "$bm_superior_blood_rune_tooltip$" #src:385556d0
+    bm_cast_blood_magic_superior.001.manifest_traits: "$bm_superior_manifest_traits$" #src:f2b37ba2
+    bm_cast_blood_magic_superior.001.manifest_traits_tt: "$bm_superior_manifest_traits_tooltip$" #src:2b7fc791
+    bm_cast_blood_magic_superior.001.create_blood_golem: "$bm_superior_create_blood_golem$" #src:571557ed
+    bm_cast_blood_magic_superior.001.create_blood_golem_tt: "$bm_superior_create_blood_golem_tooltip$" #src:5718ee6f
+    bm_cast_blood_magic_superior.001.cancel: "Volver" #src:76900f1b
+
+    # Superior Compatibility Aliases (without .001)
+    bm_cast_blood_magic_superior.master_education: "$bm_superior_master_education$" #src:d131efea
+    bm_cast_blood_magic_superior.master_education_tt: "$bm_superior_master_education_tooltip$" #src:f8c2831d
+    bm_cast_blood_magic_superior.new_education: "$bm_superior_new_education$" #src:e3f4800d
+    bm_cast_blood_magic_superior.new_education_tt: "$bm_superior_new_education_tooltip$" #src:281ab2f5
+    bm_cast_blood_magic_superior.blood_rune_superior: "$bm_superior_blood_rune$" #src:336195f1
+    bm_cast_blood_magic_superior.blood_rune_superior_tt: "$bm_superior_blood_rune_tooltip$" #src:385556d0
+    bm_cast_blood_magic_superior.manifest_traits: "$bm_superior_manifest_traits$" #src:f2b37ba2
+    bm_cast_blood_magic_superior.manifest_traits_tt: "$bm_superior_manifest_traits_tooltip$" #src:2b7fc791
+    bm_cast_blood_magic_superior.create_blood_golem: "$bm_superior_create_blood_golem$" #src:571557ed
+    bm_cast_blood_magic_superior.create_blood_golem_tt: "$bm_superior_create_blood_golem_tooltip$" #src:5718ee6f
+
+    # Education Mastery
+    bm_master_education_decision_desc: "Intenta elevar tu educación de 4 estrellas a la maestría de 5 estrellas." #src:e50c4ed9
+    bm_education_master.001.title: "Dominar educación" #src:803537cd
+    bm_education_master.001.desc: "He llevado mi oficio tan lejos como el estudio ordinario lo permite. Con Fuerza vital superior, puedo impulsar una disciplina hasta la maestría de 5 estrellas.\n\n¿Cuál perfeccionaré?" #src:06684af6
+    bm_education_master.001.diplomacy: "Dominar Diplomacia" #src:db259855
+    bm_education_master.001.martial: "Dominar Marcialidad" #src:daab6684
+    bm_education_master.001.stewardship: "Dominar Administración" #src:66efdef9
+    bm_education_master.001.intrigue: "Dominar Intriga" #src:fe71aa38
+    bm_education_master.001.learning: "Dominar Aprendizaje" #src:1c6c7218
+    bm_education_master.001.back: "Volver" #src:76900f1b
+    bm_education_master.success: "@bm_ancient_discipline_icon! Educación dominada" #src:38e500f3

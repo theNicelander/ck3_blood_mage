@@ -11,6 +11,7 @@ Subcommands:
   diff     Emit only missing, stale, or unhashed keys needing translation.
   apply    Validate and write translated entries, auto-pruning orphan keys.
   validate Check formatting and CK3 markup parity for a target language.
+  audit    Report duplicate English hashes with multiple target translations.
   hash     Print the 8-character SHA-256 hash of an English string.
 """
 
@@ -21,7 +22,7 @@ import hashlib
 import json
 import re
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -77,7 +78,7 @@ def is_passthrough(english_value: str) -> bool:
     stripped = FORMAT_CLOSE_RE.sub("", stripped)
     stripped = stripped.replace(r"\n", "")
     # Remove whitespace, punctuation, and standalone digits/symbols
-    stripped = re.sub(r"[\s\d.,;:!?()/\-+%='&|]+", "", stripped)
+    stripped = re.sub(r"[\s\d.,;:!?()/\-+%='&|$]+", "", stripped)
     return len(stripped) == 0
 
 
@@ -577,6 +578,36 @@ def cmd_validate(args: argparse.Namespace) -> int:
     return 1 if error_count > 0 else 0
 
 
+def cmd_audit(args: argparse.Namespace) -> int:
+    loc_root = Path(args.loc_root)
+    by_hash: dict[str, dict[str, list[str]]] = defaultdict(lambda: defaultdict(list))
+    en_by_hash: dict[str, str] = {}
+
+    for en_path in get_english_files(loc_root, args.file):
+        en_rel = en_path.relative_to(loc_root)
+        _, en_entries, _ = parse_loc_file(en_path)
+        for e in en_entries:
+            en_by_hash[compute_hash(e.value)] = e.value
+        tg_path = loc_root / english_to_target_rel(en_rel, args.lang)
+        if not tg_path.is_file():
+            continue
+        _, tg_entries, _ = parse_loc_file(tg_path)
+        for te in tg_entries:
+            if te.src_hash:
+                by_hash[te.src_hash][te.value].append(f"{tg_path.name}:{te.key}")
+
+    drifts = [(h, variants) for h, variants in by_hash.items() if len(variants) > 1]
+    print(f"Found {len(drifts)} English string(s) with multiple '{args.lang}' translations:")
+    for h, variants in sorted(drifts, key=lambda x: -sum(len(v) for v in x[1].values())):
+        en_text = en_by_hash.get(h, "?")
+        print(f"\n[{h}] EN: {en_text}")
+        for val, locs in sorted(variants.items(), key=lambda x: -len(x[1])):
+            sample = ", ".join(locs[:4])
+            extra = f" (+{len(locs) - 4} more)" if len(locs) > 4 else ""
+            print(f"  ({len(locs)}x) {val}  <-- {sample}{extra}")
+    return 0
+
+
 def cmd_hash(args: argparse.Namespace) -> int:
     print(compute_hash(args.text))
     return 0
@@ -615,6 +646,13 @@ def build_parser() -> argparse.ArgumentParser:
     p_val.add_argument("--lang", required=True, choices=SUPPORTED_LANGUAGES)
     p_val.add_argument("--file", default=None, help="Optional filename/substring filter.")
     p_val.set_defaults(func=cmd_validate)
+
+    p_audit = sub.add_parser(
+        "audit", help="Report duplicate English hashes with multiple target translations."
+    )
+    p_audit.add_argument("--lang", required=True, choices=SUPPORTED_LANGUAGES)
+    p_audit.add_argument("--file", default=None, help="Optional filename/substring filter.")
+    p_audit.set_defaults(func=cmd_audit)
 
     p_hash = sub.add_parser("hash", help="Print 8-char SHA-256 hash of an English string.")
     p_hash.add_argument("text")
