@@ -103,3 +103,7 @@ Feel free to use all the code for your own work. If you do, then please give me 
 Consider buying me a coffee to support my work 😀
 
 https://www.buymeacoffee.com/TheNicelander
+
+# Translations
+
+Translations are done by **Gemini Neon**. Feedback or corrections? See the [translation skill](https://github.com/theNicelander/ck3_blood_mage/blob/main/.agents/skills/translate-localization/SKILL.md).
