@@ -2,6 +2,8 @@ Available in two editions: **CK3 1.19 / 1.20 Overhaul** ([Steam Workshop](https:
 
 Compatible with most mods + has built-in support for **AGOT**, **EK2**, **LOTR**, **Princes of Darkness (PoD)**, and a couple of others (suggestions welcome!).
 
+Languages: 🇬🇧 🇪🇸 🇨🇳
+
 # Blood Mage
 
 Blood Mages drain **Lifeforce** from others. Lifeforce is used to extend lifespan and cast blood magic. Magic can heal, bless, **absorb traits** (select genetic/commander/lifestyle traits), and more.
@@ -97,6 +99,12 @@ Has in-built compatibility with these mods:
 Feel free to use all the code for your own work. If you do, then please give me a shoutout :)
 
 - **Github repo**: https://github.com/theNicelander/ck3_blood_mage
+
+# Translations
+
+Currently translated: **Spanish**, **Simplified Chinese** (from English).
+
+Translations are done by **Gemini Neon**. Feedback or corrections? See the [translation skill](https://github.com/theNicelander/ck3_blood_mage/blob/main/.agents/skills/translate-localization/SKILL.md).
 
 # Like the mod?
 

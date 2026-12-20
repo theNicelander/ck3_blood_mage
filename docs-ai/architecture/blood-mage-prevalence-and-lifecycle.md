@@ -40,7 +40,7 @@ Acquisition (Game Start / Character Created / Birth / Decision / Event)
         +-> add_character_flag = bm_blood_mage_prevalence_reviewed
 ```
 
-- **Childbirth Milestone:** When a child is born (`on_birth_child` -> `bm_on_birth_fortune_xp`), any blood mage parent receives **+1 Major Lifeforce** (`lifeforce_modifier_major`) and +2 `ancient` XP (+4 if the newborn inherits the trait; doubled by Superior Feingur). Superior Feingur adds a 33% fallback awakening roll for single-parent births (~25% -> ~50% on `default`).
+- **Childbirth Milestone:** When a child is born (`on_birth_child` -> `bm_on_birth_fortune_xp`), any blood mage parent receives **+1 Minor Lifeforce** (`lifeforce_modifier_minor`) or **+1 Major Lifeforce** (`lifeforce_modifier_major`) if the newborn inherits Blood Magic, and +2 `ancient` XP (+4 if the newborn inherits the trait; doubled by Superior Feingur). Superior Feingur adds a 33% fallback awakening roll for single-parent births (~25% -> ~50% on `default`).
 
 ## Where the details live
 
@@ -63,3 +63,4 @@ Acquisition (Game Start / Character Created / Birth / Decision / Event)
 - **`on_character_created` landed timing:** Newly generated landed rulers may not have `is_landed = yes` at the instant `on_character_created` fires; also check `scope:creation_reason` against the 5 engine landed-ruler flags (`succession`, `grant_titles`, `great_holy_war`, `migration`, `save_file_fix`).
 - **Pre-existing script characters:** Never strip traits in `on_character_created` from characters created with a Blood Mage trait (e.g. Egill Skallagrimsson); skip characters who already satisfy `is_blood_mage_any_tier_trigger = yes`.
 - **Player Only:** Under `bm_prevalence_player_only`, trait `potential` and `bm_apply_blood_mage_prevalence_retention_effect` block all AI characters.
+- **`bm_on_birth_fortune_xp` ordering:** The Mojo child awakening roll (`bm_mojo_burned_count`) runs after the mother/father Lifeforce and toast blocks, so Mojo-awakened newborns grant parents Minor Lifeforce and the non-inheriting toast/XP.

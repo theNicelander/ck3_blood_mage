@@ -19,7 +19,7 @@ Pure script, loc, gfx; no build. Vanilla refs: `/Users/clarabotet/Petur/ck3-full
 
 - Prefix new files/IDs `bm_` (`bm_<feature>.txt`, `_effect`/`_trigger`, `has_game_rule = bm_<rule>_<setting>`). Mod is in development (no backwards compatibility needed; file names never affect saves, only modifier/script IDs do), but always ASK before renaming existing modifier or file names.
 - `.txt`/`.gui`/`.yml`: UTF-8 **with BOM**, trailing newline, balanced braces; preserve CRLF/indentation/comments.
-- Inspect: `python3 scripts/read_ck3.py {read|block|search}` (handles BOM).
+- Inspect: `python3 scripts/read_ck3.py {read|block|search}` (handles BOM; `search` takes single `--subpath <dir>`, not positional paths).
 - Modifiers: allowlist-only (`scripts/modifiers_{character,county,domicile}_allowlist.json`); add verified vanilla via `python3 scripts/check_modifiers.py --add <mod> --scope <character|county|domicile> [--compat-119 <1.19_name|null>]`.
 - Validate & editions: `python3 scripts/check_repo.py`; dual 1.19/1.21 release builds via skill `build-editions`. Logs/errors: skill `debug-ck3-logs` (always snapshot `error.log`/`debug.log` first).
 
