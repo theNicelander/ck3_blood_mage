@@ -1,0 +1,105 @@
+﻿l_simp_chinese:
+  # Standalone Decision: Empower Dynasty Bloodline
+  bm_empower_bloodline_decision: "强化宗族血脉" #src:422123eb
+  bm_empower_bloodline_decision_desc: "举行古老的血之契约仪式，强化你家族的血脉。" #src:d03fbc39
+  bm_empower_bloodline_decision_tooltip: "选择一项家族契约进行升级" #src:a1c6b846
+  BM_EMPOWER_BLOODLINE_DECISION_NEXT_STEP_BUTTON: "强化血脉" #src:f0edf2b2
+  bm_empower_bloodline_decision_confirm: "$BM_EMPOWER_BLOODLINE_DECISION_NEXT_STEP_BUTTON$" #src:1243ddc0
+  bm_empower_bloodline_decision_effect: "你将血魔法编织入家族的血统之中。" #src:0f1b2862
+  bm_empower_bloodline_interaction: "$bm_empower_bloodline_decision$" #src:2a10cf16
+  bm_empower_bloodline_interaction_desc: "为[actor.GetHouse.GetNameNoTooltip][house|E]升级一项血之契约" #src:99947c1e
+  bm_empower_bloodline_cooldown_tt: "你在过去一年内已经强化过血脉" #src:28d144ed
+  NOT_bm_empower_bloodline_cooldown_tt: "你在过去一年内已经强化过血脉" #src:28d144ed
+
+  # Dynamic Button Labels
+  bm_covenant_radiance_button: "[GetPlayer.Custom('BM_COVENANT_RADIANCE_BUTTON_LABEL')]" #src:6db9b169
+  bm_covenant_radiance_label_minor: "光辉契约（微弱）" #src:4c79ed25
+  bm_covenant_radiance_label_major: "光辉契约（强效）" #src:e17f0e63
+  bm_covenant_radiance_label_superior: "光辉契约（卓越）" #src:a29b2bc0
+
+  bm_covenant_fury_button: "[GetPlayer.Custom('BM_COVENANT_FURY_BUTTON_LABEL')]" #src:5f3a5358
+  bm_covenant_fury_label_minor: "狂怒契约（微弱）" #src:e8b7388d
+  bm_covenant_fury_label_major: "狂怒契约（强效）" #src:bb4b1b4f
+  bm_covenant_fury_label_superior: "狂怒契约（卓越）" #src:3f757352
+
+  bm_covenant_fortune_button: "[GetPlayer.Custom('BM_COVENANT_FORTUNE_BUTTON_LABEL')]" #src:e6f8e942
+  bm_covenant_fortune_label_minor: "命运契约（微弱）" #src:e45b67fc
+  bm_covenant_fortune_label_major: "命运契约（强效）" #src:964ade98
+  bm_covenant_fortune_label_superior: "命运契约（卓越）" #src:2f9e2ad8
+
+  bm_covenant_cunning_button: "[GetPlayer.Custom('BM_COVENANT_CUNNING_BUTTON_LABEL')]" #src:a6cc887c
+  bm_covenant_cunning_label_minor: "诡诈契约（微弱）" #src:87f8c1b8
+  bm_covenant_cunning_label_major: "诡诈契约（强效）" #src:cb32d47a
+  bm_covenant_cunning_label_superior: "诡诈契约（卓越）" #src:2892761a
+
+  bm_covenant_wisdom_button: "[GetPlayer.Custom('BM_COVENANT_WISDOM_BUTTON_LABEL')]" #src:04dd20e1
+  bm_covenant_wisdom_label_minor: "智慧契约（微弱）" #src:978669a7
+  bm_covenant_wisdom_label_major: "智慧契约（强效）" #src:c8ec8d6d
+  bm_covenant_wisdom_label_superior: "智慧契约（卓越）" #src:712d7a12
+
+  bm_covenant_ancient_button: "[GetPlayer.Custom('BM_COVENANT_ANCIENT_BUTTON_LABEL')]" #src:78be7bf8
+  bm_covenant_ancient_label_minor: "远古契约（微弱）" #src:7ca017de
+  bm_covenant_ancient_label_major: "远古契约（强效）" #src:afbec59f
+  bm_covenant_ancient_label_superior: "远古契约（卓越）" #src:8910417e
+
+  # Covenant Options & Tooltips
+  bm_covenant_radiance: "光辉契约" #src:6d250fbe
+  bm_covenant_radiance_tooltip: "永久家族契约，提升外交、好感、私人计谋与正统性。" #src:241090b0
+
+  bm_covenant_fury: "狂怒契约" #src:ace213e1
+  bm_covenant_fury_tooltip: "永久家族契约，提升军事、勇武、骑士与军队战力。" #src:42f84031
+
+  bm_covenant_fortune: "命运契约" #src:76d79a69
+  bm_covenant_fortune_tooltip: "永久家族契约，提升管理、收入、建造与繁荣度。" #src:639da919
+
+  bm_covenant_cunning: "诡诈契约" #src:f416deca
+  bm_covenant_cunning_tooltip: "永久家族契约，提升谋略以及敌对计谋的威力与防御。" #src:0f894f29
+
+  bm_covenant_wisdom: "智慧契约" #src:9550a74a
+  bm_covenant_wisdom_tooltip: "永久家族契约，提升学识、生活方式经验、压力控制与虔诚。" #src:52bd1983
+
+  bm_covenant_ancient: "远古契约" #src:a467adc5
+  bm_covenant_ancient_tooltip: "永久家族契约，提升健康、寿命、生育力与先天特质遗传。" #src:e1cb8f94
+
+  bm_covenant_acolyte: "入门契约" #src:0c45e8d8
+  bm_covenant_acolyte_button: "入门契约" #src:0c45e8d8
+  bm_covenant_acolyte_tooltip: "永久家族契约，提供虔诚并为家族成员解锁成为血之侍僧的决议。" #src:f06a8135
+
+  # Toasts
+  bm_empower_bloodline_tier_1_toast: "@bm_ancient_discipline_icon! 微弱契约（I阶）" #src:75094ace
+  bm_empower_bloodline_tier_2_toast: "@bm_ancient_discipline_icon! 强效契约（II阶）" #src:2926cab5
+  bm_empower_bloodline_tier_3_toast: "@bm_ancient_discipline_icon! 卓越契约（III阶）" #src:dcd14bb9
+  bm_empower_bloodline_acolyte_toast: "@bm_ancient_discipline_icon! 入门契约" #src:16eed99a
+
+  bm_covenant_acolyte_decision: "@bm_ancient_discipline_icon! 家族契约：成为血之侍僧" #src:e9db4943
+  bm_covenant_acolyte_decision_desc: "你的家族已缔结入门契约。消耗虔诚，觉醒成为血之侍僧。" #src:d8b907bc
+  bm_covenant_acolyte_decision_tooltip: "通过家族的入门契约成为血之侍僧" #src:4d81d647
+  bm_covenant_acolyte_decision_confirm: "成为血之侍僧" #src:8301cbcd
+
+  # Tooltips on completion
+  bm_covenant_radiance_tier_1_tt: "你的家族缔结了微弱光辉契约（I阶）。" #src:dadc5cd5
+  bm_covenant_radiance_tier_2_tt: "你的家族晋升了强效光辉契约（II阶）。" #src:c4473005
+  bm_covenant_radiance_tier_3_tt: "你的家族圆满成就了卓越光辉契约（III阶）！" #src:b125f723
+
+  bm_covenant_fury_tier_1_tt: "你的家族缔结了微弱狂怒契约（I阶）。" #src:a58068f1
+  bm_covenant_fury_tier_2_tt: "你的家族晋升了强效狂怒契约（II阶）。" #src:c0aeb676
+  bm_covenant_fury_tier_3_tt: "你的家族圆满成就了卓越狂怒契约（III阶）！" #src:9b1b64d2
+
+  bm_covenant_fortune_tier_1_tt: "你的家族缔结了微弱命运契约（I阶）。" #src:6657f469
+  bm_covenant_fortune_tier_2_tt: "你的家族晋升了强效命运契约（II阶）。" #src:90973854
+  bm_covenant_fortune_tier_3_tt: "你的家族圆满成就了卓越命运契约（III阶）！" #src:b62af378
+
+  bm_covenant_cunning_tier_1_tt: "你的家族缔结了微弱诡诈契约（I阶）。" #src:7fa68bcb
+  bm_covenant_cunning_tier_2_tt: "你的家族晋升了强效诡诈契约（II阶）。" #src:ccbfa2ca
+  bm_covenant_cunning_tier_3_tt: "你的家族圆满成就了卓越诡诈契约（III阶）！" #src:68a765d8
+
+  bm_covenant_wisdom_tier_1_tt: "你的家族缔结了微弱智慧契约（I阶）。" #src:21b71526
+  bm_covenant_wisdom_tier_2_tt: "你的家族晋升了强效智慧契约（II阶）。" #src:9a67314e
+  bm_covenant_wisdom_tier_3_tt: "你的家族圆满成就了卓越智慧契约（III阶）！" #src:fb38df84
+
+  bm_covenant_ancient_tier_1_tt: "你的家族缔结了微弱远古契约（I阶）。" #src:3829e2f2
+  bm_covenant_ancient_tier_2_tt: "你的家族晋升了强效远古契约（II阶）。" #src:3c44d824
+  bm_covenant_ancient_tier_3_tt: "你的家族圆满成就了卓越远古契约（III阶）！" #src:168076d7
+
+  # Yearly fortune XP
+  blood_mage_yearly_events.002.success: "@bm_ancient_discipline_icon! 获得家族契约经验" #src:40739900

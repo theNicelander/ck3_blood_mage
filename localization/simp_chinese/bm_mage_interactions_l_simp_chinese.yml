@@ -1,0 +1,31 @@
+﻿l_simp_chinese:
+  # Empower Blood Mage
+  empower_blood_mage_interaction: "强化血法师" #src:8d5e7976
+  empower_blood_mage_interaction_desc: "将超凡生命力导入[recipient.GetShortUINameNoTooltip]体内，推进其智慧与血脉道途。" #src:8717447f
+  empower_blood_mage_interaction.major: "强效生命力（+10智慧与命运经验）" #src:e5d3244b
+  empower_blood_mage_interaction.minor: "微弱生命力（+5智慧与命运经验）" #src:2e9a303d
+  empower_blood_mage_interaction.cancel: "返回" #src:76900f1b
+  empower_blood_mage_interaction_requirement: "你必须拥有[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]或[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]。" #src:5a395900
+  NOT_empower_blood_mage_interaction_requirement: "你必须拥有[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]或[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]。" #src:5a395900
+
+  # Siphon Stored Lifeforce
+  bm_siphon_lifeforce_reserves_interaction: "吸取储备生命力" #src:af2096db
+  bm_siphon_lifeforce_reserves_interaction_desc: "压制并直接从[recipient.GetShortUINameNoTooltip]的血中抽取凝练的生命力储备。" #src:c71021d6
+  bm_recipient_has_lifeforce_reserves: "[CHARACTER.GetShortUINameNoTooltip]拥有储备生命力" #src:2b66862e
+  NOT_bm_recipient_has_lifeforce_reserves: "[CHARACTER.GetShortUINameNoTooltip]拥有储备生命力" #src:2b66862e
+  bm_siphon_lifeforce_reserves.toast_success: "已吸取生命力储备" #src:e1a35141
+  bm_siphon_lifeforce_reserves.toast_failure: "吸取仪式失败" #src:84b82abd
+  bm_siphon_lifeforce_reserves.success_desc: "压垮其精神并夺走其储备生命力" #src:c1ed093a
+  bm_siphon_lifeforce_reserves.failure_desc: "吸取仪式猛烈反噬，汲取了你自身的生命力" #src:b56532dd
+
+  # Blood Magic Duel
+  bm_occult_mage_duel_interaction: "血魔法决斗" #src:5e14566f
+  bm_occult_mage_duel_interaction_desc: "向[recipient.GetShortUIName]发起血魔法决斗，汲取[recipient.GetHerHis]生命力" #src:1034248e
+  bm_requires_minor_lifeforce: "你必须拥有[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]" #src:956d99cd
+  NOT_bm_requires_minor_lifeforce: "你必须拥有[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]" #src:956d99cd
+  bm_occult_mage_duel.critical_success_title: "@bm_ancient_discipline_icon! 秘法完胜" #src:0207876f
+  bm_occult_mage_duel.critical_success_desc: "彻底碾压[recipient.GetShortUINameNoTooltip]，夺取强效生命力并诅咒其血脉" #src:c4f3cac4
+  bm_occult_mage_duel.success_title: "@bm_ancient_discipline_icon! 斗法获胜" #src:c11a8692
+  bm_occult_mage_duel.success_desc: "以秘法造诣压倒[recipient.GetShortUINameNoTooltip]，造成严重血之汲取" #src:39741498
+  bm_occult_mage_duel.defeat_title: "@bm_ancient_discipline_icon! 秘法决斗落败" #src:f99cf5a5
+  bm_occult_mage_duel.defeat_desc: "被[recipient.GetShortUINameNoTooltip]的血魔法压制，遭受生命力反噬" #src:f89457bb

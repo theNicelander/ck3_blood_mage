@@ -159,6 +159,7 @@ Annual pulse (3-year cooldown) for player Blood Mages:
 ## Version history
 
 - v1.21.28: Rebalance Lifeforce (`+0.05/+0.2/+0.4` Health, Minor loses lifespan/negate-health-penalty, trim Major/Superior durability), halve Transmuted Reservoirs, raise Condense Major->Superior to Major+Minor+250 Piety, and grant Minor (Major if inheriting) on childbirth.
+- v1.21.27-chinese: Add full Simplified Chinese (`simp_chinese`) localization across all 51 files (3,054 keys).
 - v1.21.24: Add Starting Landed Archmages game rule (0/1/5/10/25/50/100 random Count/Duke AI rulers at game start).
 - v1.21.19: Spawn Blood Acolytes at game start/creation/birth per prevalence, add Landed Only and Player Start Acolyte rules, sync README.
 - v1.21.17: Standardize English UI labels (decisions, interactions, event choices, game/AI rules, toasts) to concise mechanical verbs (`Grant`, `Drain`, `Heal`, `Convert to`, `Back`).
