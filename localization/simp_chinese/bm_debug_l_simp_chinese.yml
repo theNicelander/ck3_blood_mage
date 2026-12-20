@@ -1,0 +1,85 @@
+﻿l_simp_chinese:
+  # Debug Decisions
+  bm_debug_menu: "血法师：调试菜单" #src:854cc51e
+  bm_debug_menu_desc: "打开血法师调试菜单，以赐予特质、血符文、家族契约、历练与生命力。" #src:577c2004
+  bm_debug_menu_tooltip: "打开血法师调试菜单。" #src:116dc6aa
+  bm_debug_menu_confirm: "打开菜单" #src:c219bbd7
+
+  # Debug Events
+  bm_debug.back: "返回" #src:76900f1b
+
+  bm_debug.0001.title: "血法师：调试菜单" #src:854cc51e
+  bm_debug.0001.desc: "选择一项调试操作。每次选择将立即生效并刷新此菜单。" #src:6f801055
+  bm_debug.0001.become_blood_mage: "成为血法师" #src:c355c9f2
+  bm_debug.0001.become_mage: "成为法师" #src:07614466
+  bm_debug.0001.become_archmage: "成为大法师" #src:a71f6286
+  bm_debug.0001.increase_rune: "提升符文等级" #src:ef685102
+  bm_debug.0001.upgrade_covenants: "升级所有契约" #src:cbf6136e
+  bm_debug.0001.trait_xp: "特质（20经验）" #src:7bc473a1
+  bm_debug.0001.ancient_xp: "100远古经验" #src:8eafacb5
+  bm_debug.0001.lifeforce_menu: "生命力" #src:20e38ba7
+
+  bm_debug.0002.title: "血法师：调试生命力" #src:b4dccea4
+  bm_debug.0002.desc: "选择一项生命力修正以添加5层，或清除所有生命力修正。" #src:0dabfaf9
+  bm_debug.0002.add_minor_5: "添加微弱生命力 x5" #src:fa170e01
+  bm_debug.0002.add_major_5: "添加强效生命力 x5" #src:60ec4e0c
+  bm_debug.0002.add_superior_5: "添加卓越生命力 x5" #src:afd1b2fc
+  bm_debug.0002.add_radiant_5: "添加光辉之血 x5" #src:3d9fea6a
+  bm_debug.0002.add_furious_5: "添加狂怒之血 x5" #src:9d91b6ef
+  bm_debug.0002.add_fortunate_5: "添加命运之血 x5" #src:15da9c6a
+  bm_debug.0002.add_cunning_5: "添加诡诈之血 x5" #src:86653986
+  bm_debug.0002.add_wise_5: "添加智慧之血 x5" #src:adffed0c
+  bm_debug.0002.add_ancient_5: "添加远古之血 x5" #src:9b87e55e
+  bm_debug.0002.remove_all_lifeforce: "移除所有生命力" #src:dc0db0a9
+
+  # Legacy debug aliases (kept for compat)
+  debug_add_lifeforce: "$bm_debug_menu$" #src:5c167600
+  debug_add_lifeforce_desc: "$bm_debug_menu_desc$" #src:9c62586c
+  debug_add_lifeforce_tooltip: "$bm_debug_menu_tooltip$" #src:3f05e462
+  debug_add_lifeforce_confirm: "$bm_debug_menu_confirm$" #src:498c129b
+  debug_add_lifeforce_minor: "$bm_debug_menu$" #src:5c167600
+  debug_add_lifeforce_minor_desc: "$bm_debug_menu_desc$" #src:9c62586c
+  debug_add_lifeforce_minor_tooltip: "$bm_debug_menu_tooltip$" #src:3f05e462
+  debug_add_lifeforce_minor_confirm: "$bm_debug_menu_confirm$" #src:498c129b
+  debug_remove_lifeforce: "$bm_debug_menu$" #src:5c167600
+  debug_remove_lifeforce_desc: "$bm_debug_menu_desc$" #src:9c62586c
+  debug_remove_lifeforce_tooltip: "$bm_debug_menu_tooltip$" #src:3f05e462
+  debug_remove_lifeforce_confirm: "$bm_debug_menu_confirm$" #src:498c129b
+  debug_add_exp_blood_mage_exp: "$bm_debug_menu$" #src:5c167600
+  debug_add_exp_blood_mage_exp_desc: "$bm_debug_menu_desc$" #src:9c62586c
+  debug_add_exp_blood_mage_exp_tooltip: "$bm_debug_menu_tooltip$" #src:3f05e462
+  debug_add_exp_blood_mage_exp_confirm: "$bm_debug_menu_confirm$" #src:498c129b
+
+  # Debug interactions
+  bm_debug_character_interaction: "调试：血魔法" #src:41794a3c
+  bm_debug_character_interaction_desc: "对[recipient.GetShortUINameNoTooltip]执行血魔法调试操作。" #src:8e1031d4
+  bm_debug_option_make_blood_mage: "设为血法师" #src:be925001
+  bm_debug_option_convert_to_blodtru: "转为Blóðtrú" #src:1590adf6
+
+  # Debug logging
+  debug_log.blood_mage_log: "BLOOD_MAGE_DEBUG::: 已使用血魔法" #src:519e5e1e
+
+  # Debug relationship tags
+  bm_debug_rel_self: "自身" #src:85bc0f95
+  bm_debug_rel_spouse: "配偶/侧室" #src:e45b12cc
+  bm_debug_rel_primary_heir: "主继承人" #src:a4c69766
+  bm_debug_rel_child: "子女" #src:80533212
+  bm_debug_rel_close_family: "至亲" #src:6e1e98de
+  bm_debug_rel_chancellor: "掌玺大臣" #src:83ffce9e
+  bm_debug_rel_marshal: "军事统帅" #src:533b205d
+  bm_debug_rel_steward: "财政总管" #src:492a08e5
+  bm_debug_rel_spymaster: "间谍首脑" #src:d8be4d3b
+  bm_debug_rel_chaplain: "宫廷司祭" #src:5b118ef2
+  bm_debug_rel_councillor: "内阁成员" #src:17502e06
+  bm_debug_rel_court_position: "宫廷职位" #src:a1530750
+  bm_debug_rel_golem: "魔像" #src:7801c2b3
+  bm_debug_rel_knight: "骑士" #src:f24b5246
+  bm_debug_rel_lover: "情人/灵魂伴侣" #src:a7ffa205
+  bm_debug_rel_friend: "友人" #src:acd8f664
+  bm_debug_rel_rival: "仇敌/死敌" #src:ec54032f
+  bm_debug_rel_liege: "领主" #src:95e1f785
+  bm_debug_rel_prisoner: "囚犯" #src:7dd128d0
+  bm_debug_rel_dynasty: "宗族" #src:3ca8c395
+  bm_debug_rel_vassal: "封臣" #src:e37d9575
+  bm_debug_rel_courtier: "廷臣" #src:7e78be9c
+  bm_debug_rel_none: "其他" #src:f97e9da0

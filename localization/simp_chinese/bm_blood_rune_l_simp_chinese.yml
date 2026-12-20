@@ -1,0 +1,36 @@
+﻿l_simp_chinese:
+  # Blood Rune Modifiers
+  minor_blood_rune_modifier: "微弱血符文" #src:3b52b13d
+  minor_blood_rune_modifier_desc: "这些基础的血之印记每年都有机会为你带来力量。\n\n以血刻在心口周围的奥秘印记在皮下微弱搏动，宛如第二颗缓慢跳动的心脏，让你能从周遭世界中被动收割[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]。" #src:f3fb8d07
+
+  major_blood_rune_modifier: "强效血符文" #src:57a41be9
+  major_blood_rune_modifier_desc: "这些繁复的符文每年都能为你带来更丰厚、更频繁的储备。\n\n精巧的血纹如活体脉络般蔓延于你的躯干与双臂，让你能从周遭世界中被动收割[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]与[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]。" #src:ad1311b4
+
+  superior_blood_rune_modifier: "卓越血符文" #src:0f56c1c7
+  superior_blood_rune_modifier_desc: "这些宗师级的血之铭文每年都能带来顶阶储备，并解锁Galdrastafir符印共鸣。\n\n宗师级的血之铭文覆满你的要害之处，在皮下仿佛拥有独立生命般缓缓流转，让你能从周遭世界中被动收割[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]与[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]。" #src:21cc72f2
+
+  blood_runes_effects_list.effects_list: "获得愈发强大的血符文（每一阶都会替换前一阶）：\n#indent_newline: $EFFECT_LIST_BULLET$ [GetModifier('minor_blood_rune_modifier').GetNameWithTooltip]\n#indent_newline: $EFFECT_LIST_BULLET$ [GetModifier('major_blood_rune_modifier').GetNameWithTooltip]\n#indent_newline: $EFFECT_LIST_BULLET$ [GetModifier('superior_blood_rune_modifier').GetNameWithTooltip]" #src:e9430973
+  blood_runes_effects_list.minor: "在你的血肉上铭刻[GetModifier('minor_blood_rune_modifier').GetNameWithTooltip]，以从周遭世界中被动收割[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]。" #src:7a933cd6
+  blood_runes_effects_list.major: "升级至[GetModifier('major_blood_rune_modifier').GetNameWithTooltip]，以从周遭世界中被动收割[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]与[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]。" #src:22da3d95
+  blood_runes_effects_list.superior: "升级至[GetModifier('superior_blood_rune_modifier').GetNameWithTooltip]，以从周遭世界中被动收割[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]与[GetModifier('lifeforce_modifier_major').GetNameWithTooltip]，并解锁Galdrastafir符印共鸣。" #src:757fed52
+
+  # Blood Rune Event
+  bm_blood_rune.001.title: "铭刻血符文" #src:160a3ad7
+  bm_blood_rune.001.desc: "我在桌案上摊开泛黄的羊皮纸，将铁针架在炭火上炙烤。一旦混入我自己的血，墨汁便会把符文锁进我的皮肉，在我有生之年源源不断地汲取生命力。\n\n这会痛如#EMP 炼狱#!，而且印记永不褪去。我该刻下哪一道符印？" #src:55a72e93
+
+  bm_blood_rune.001.minor: "微弱血符文" #src:3b52b13d
+  bm_blood_rune.001.major: "强效血符文" #src:57a41be9
+  bm_blood_rune.001.superior: "卓越血符文" #src:0f56c1c7
+  bm_blood_rune.001.z: "返回" #src:76900f1b
+  bm_blood_rune_yearly_event_popup.title: "@bm_ancient_discipline_icon! 血符文收割了生命力" #src:6a5b34c5
+  bm_blood_rune_minor_toast: "@bm_ancient_discipline_icon! 已铭刻微弱血符文" #src:3acc36af
+  bm_blood_rune_major_toast: "@bm_ancient_discipline_icon! 已铭刻强效血符文" #src:d398c322
+  bm_blood_rune_superior_toast: "@bm_ancient_discipline_icon! 已铭刻卓越血符文" #src:6038348c
+
+  # Decision
+  bm_blood_rune_decision: "铭刻血符文" #src:b5b8f820
+  bm_blood_rune_decision_confirm: "铭刻符文" #src:03af5c2c
+  bm_blood_rune_decision_desc: "运用古老的血魔法在你的血肉上铭刻永久符文。这些奥秘印记能让你随着时间推移，从周遭世界中被动收割生命力。" #src:b90f99ff
+  bm_blood_rune_decision_tooltip: "在你的身体上永久铭刻血符文，从周遭世界中被动收割生命力" #src:6d17a39f
+  bm_blood_rune_decision_xp_requirement: "需要至少[GetPlayer.MakeScope.ScriptValue('bm_blood_rune_minimum_xp')|0]点血魔法历练经验" #src:073a756b
+  NOT_bm_blood_rune_decision_xp_requirement: "需要至少[GetPlayer.MakeScope.ScriptValue('bm_blood_rune_minimum_xp')|0]点血魔法历练经验" #src:073a756b

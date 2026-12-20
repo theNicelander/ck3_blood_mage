@@ -1,0 +1,184 @@
+﻿l_simp_chinese:
+ # Modifiers
+ bm_guided_pulse_child_modifier: "疏导血脉搏动" #src:0b7f267c
+ bm_guided_pulse_child_modifier_desc: "幼年时的血脉疏导磨砺了这名孩童的军事本能、体魄与学识资质。" #src:ed2cba7b
+ bm_golem_aegis_modifier: "魔像庇护" #src:ecc15c90
+ bm_golem_aegis_modifier_desc: "一具血魔像不知疲倦地担任护卫，挡开敌刃并挫败阴谋。" #src:fcf36e27
+ bm_siphoned_golem_modifier: "被汲取的魔像核心" #src:0ce4ebfc
+ bm_siphoned_golem_modifier_desc: "魔像躯体中过多的血被抽取以供给主人，使其力量暂时衰弱。" #src:d3d9952a
+ bm_reinforced_golem_modifier: "加固魔像束缚" #src:f0fce657
+ bm_reinforced_golem_modifier_desc: "新的血符文修补了造物躯体的裂痕，增强了它的力量与稳定性。" #src:013a64b0
+
+ # Event 1: A Drop on the Lips
+ bm_interpersonal_events.0001.t: "唇边一滴血" #src:260fc641
+ bm_interpersonal_events.0001.desc: "静谧的寝室内，[partner.GetFirstName]走近身前，指尖轻触我皮肤下微弱的灼热。[partner.GetHerHis]眼中没有畏惧，只有渴求。[partner.GetSheHe|U]仰起[partner.GetHerHis]头，露出[partner.GetHerHis]咽喉，祈求尝一口我血中流淌的力量。" #src:9d6541ab
+ bm_interpersonal_events.0001.a: "赐予生命力" #src:f152cb60
+ bm_interpersonal_events.0001.a.toast: "@bm_ancient_discipline_icon! 已向[partner.GetFirstName]赐予生命力" #src:d42a18cc
+ bm_interpersonal_events.0001.b: "汲取生命力" #src:b7fe2614
+ bm_interpersonal_events.0001.b.toast: "@bm_ancient_discipline_icon! 已从[partner.GetFirstName]汲取生命力" #src:1ebab0cf
+ bm_interpersonal_events.0001.c: "赐予血魔法" #src:91fb83e6
+ bm_interpersonal_events.0001.c.toast: "@bm_ancient_discipline_icon! 已向[partner.GetFirstName]赐予血魔法" #src:9a67d6fe
+
+ # Event 2: The Fever of Awakening
+ bm_interpersonal_events.0002.t: "觉醒之热" #src:2587d402
+ bm_interpersonal_events.0002.desc: "[child.GetFirstName]裹在毛皮下瑟瑟发抖，浑身滚烫。仆人们低声议论着高烧，但我再清楚不过这种燥热：[child.GetHerHim]体内的血提前苏醒了，若放任不管，足以烧垮一个孩童的身躯。" #src:0e9a2eb1
+ bm_interpersonal_events.0002.a: "以微弱生命力疏导" #src:0d15c4f7
+ bm_interpersonal_events.0002.a.toast: "@bm_ancient_discipline_icon! 已疏导[child.GetFirstName]的血脉" #src:3b9f032f
+ bm_interpersonal_events.0002.b: "提前赐予血魔法" #src:3064367b
+ bm_interpersonal_events.0002.b.toast: "@bm_ancient_discipline_icon! [child.GetFirstName]已觉醒" #src:62b4c45d
+ bm_interpersonal_events.0002.c: "以祈祷治疗高热" #src:1372e101
+ bm_interpersonal_events.0002.c.toast: "@bm_ancient_discipline_icon! 已治疗[child.GetFirstName]的高热" #src:b669c385
+
+ # Event 3: The Red Banquet After Battle
+ bm_interpersonal_events.0003.t: "战后血宴" #src:5a75e4cd
+ bm_interpersonal_events.0003.desc: "厮杀已歇，战场上遍布尸骸与垂死之人。硝烟弥漫间，[knight.GetFirstName]踩着泥泞朝我走来，沿途留下[knight.GetHerHis]的脚印。这里倾洒的血足以支撑十数场仪式。" #src:5a818ffb
+ bm_interpersonal_events.0003.a: "分享生命力" #src:28c62f49
+ bm_interpersonal_events.0003.a.toast: "@bm_ancient_discipline_icon! 已分享战场生命力" #src:2f78506e
+ bm_interpersonal_events.0003.b: "独揽全部生命力" #src:c97ef9d5
+ bm_interpersonal_events.0003.b.toast: "@bm_ancient_discipline_icon! 已独揽战场生命力" #src:8f1b8248
+ bm_interpersonal_events.0003.c: "祝圣阵亡者" #src:d59f52e8
+ bm_interpersonal_events.0003.c.toast: "@bm_ancient_discipline_icon! 已祝圣阵亡者" #src:ad41422a
+
+ # Event 4: Echoes in the Clay
+ bm_interpersonal_events.0004.t: "泥土中的回响" #src:ec28c143
+ bm_interpersonal_events.0004.desc: "我的血魔像静立在寝室角落，浑身沾满干涸泥壳，一言不发。当我走近时，它双臂上的刻痕随我的脉搏一同搏动，正渐渐融入宫廷的血之仪式。" #src:7e03ffb7
+ bm_interpersonal_events.0004.a: "护卫[ward_target.GetFirstName]" #src:b5c2225b
+ bm_interpersonal_events.0004.a.toast: "@bm_ancient_discipline_icon! 已将魔像绑定护卫[ward_target.GetFirstName]" #src:80a88e38
+ bm_interpersonal_events.0004.b: "训练魔像" #src:3ba54186
+ bm_interpersonal_events.0004.b.toast: "@bm_ancient_discipline_icon! 魔像已受训" #src:d52110a5
+ bm_interpersonal_events.0004.c: "汲取强效生命力" #src:b22ae815
+ bm_interpersonal_events.0004.c.toast: "@bm_ancient_discipline_icon! 已汲取魔像生命力" #src:d0401051
+
+ # Event 5: The Whispering Sanctum
+ bm_interpersonal_events.0005.t: "低语密室" #src:789473d6
+ bm_interpersonal_events.0005.desc: "外廊传来一声地板轻响。我闪入私人密室的阴影中，正好撞见[courtier.GetFirstName]透过半掩的门缝向内窥探，瞪大双眼盯着地上的符文法阵、血瓶与仪式残留的雾气。[courtier.GetSheHe|U]浑身一僵，这才发觉[courtier.GetSheHe]踏入了未入门廷臣绝不该涉足的禁地。" #src:461b09e4
+ bm_interpersonal_events.0005.a: "汲取[courtier.GetFirstNameNoTooltip]" #src:289f9676
+ bm_interpersonal_events.0005.a.win: "你制服了[courtier.GetFirstName]并汲取了其生命力" #src:443abdcd
+ bm_interpersonal_events.0005.a.win.toast: "@bm_ancient_discipline_icon! 已汲取[courtier.GetFirstName]" #src:eb241329
+ bm_interpersonal_events.0005.a.lose: "[courtier.GetFirstName]惊恐地挣脱逃走" #src:c057b0cf
+ bm_interpersonal_events.0005.a.lose.toast: "@bm_ancient_discipline_icon! [courtier.GetFirstName]逃脱了" #src:bb113852
+ bm_interpersonal_events.0005.b: "以生命力封口" #src:c54a51ef
+ bm_interpersonal_events.0005.b.toast: "@bm_ancient_discipline_icon! 已收买[courtier.GetFirstName]" #src:3d803cb9
+ bm_interpersonal_events.0005.c: "斥退[courtier.GetFirstNameNoTooltip]" #src:050a6334
+ bm_interpersonal_events.0005.c.toast: "@bm_ancient_discipline_icon! 已斥退[courtier.GetFirstName]" #src:e9c69609
+
+ # Event 6: The Red Thirst
+ bm_interpersonal_events.0006.t: "血渴" #src:56e11c9e
+ bm_interpersonal_events.0006.desc: "我的双手按在冰冷的石栏上微微发抖，眼眶后方传来一阵干涸的刺痛。接连不断的仪式已将我榨干，而穿过长廊的[prey.GetFirstName]身上的气息，闻起来比香料酒还要诱人。" #src:9d1fd401
+ bm_interpersonal_events.0006.a: "忍耐血渴" #src:0d7750d7
+ bm_interpersonal_events.0006.a.toast: "@bm_ancient_discipline_icon! 已忍耐血渴" #src:038a3e52
+ bm_interpersonal_events.0006.b: "汲取[prey.GetFirstNameNoTooltip]" #src:f4725caa
+ bm_interpersonal_events.0006.b.win: "你悄无声息地潜近并汲取了其生命力" #src:01cae5cf
+ bm_interpersonal_events.0006.b.win.toast: "@bm_ancient_discipline_icon! 已汲取[prey.GetFirstNameNoTooltip]" #src:7703b241
+ bm_interpersonal_events.0006.b.lose: "[prey.GetFirstNameNoTooltip]高声呼救并逃脱" #src:595175bb
+ bm_interpersonal_events.0006.b.lose.toast: "@bm_ancient_discipline_icon! [prey.GetFirstNameNoTooltip]揭发了袭击" #src:95b4b9d5
+ bm_interpersonal_events.0006.c: "消耗微弱生命力" #src:0c749f3f
+ bm_interpersonal_events.0006.c.toast: "@bm_ancient_discipline_icon! 已平复汲取过载" #src:9ad443ff
+
+ # Event 7: Weight of Eighty-Five Winters (Age 85+ Milestone)
+ bm_interpersonal_events.0007.t: "血脉八十五冬" #src:e041bbe7
+ bm_interpersonal_events.0007.desc: "八十五个寒冬过去，我依然屹立不倒。数十载的血魔法研习让我头脑清明、双手稳健。\n\n我当精进哪一脉修为？" #src:d8629771
+ bm_interpersonal_events.0007.a: "智慧" #src:83445908
+ bm_interpersonal_events.0007.b: "命运" #src:3f61e153
+ bm_interpersonal_events.0007.c: "光辉" #src:b891e1e7
+ bm_interpersonal_events.0007.d: "诡诈" #src:2f8403b8
+ bm_interpersonal_events.0007.e: "狂怒" #src:8d6b26d9
+ bm_interpersonal_events.0007.toast: "@bm_ancient_discipline_icon! 八十五岁里程碑" #src:7da9db17
+
+ # Event 8: A Challenger in Blood
+ bm_interpersonal_events.0008.t: "血脉挑战者" #src:588af435
+ bm_interpersonal_events.0008.desc: "消息传进大厅，门外候着一名风尘仆仆的法师。[challenger.GetUIName]举起一只布满伤疤与符文的手向我叫阵，急着试探我的名声是否名副其实。" #src:70be1a81
+ bm_interpersonal_events.0008.a: "与[challenger.GetFirstNameNoTooltip]决斗" #src:5d483b9a
+ bm_interpersonal_events.0008.a.win: "你击破了[challenger.GetFirstNameNoTooltip]的防线并收割其生命力" #src:a2205751
+ bm_interpersonal_events.0008.a.win.toast: "@bm_ancient_discipline_icon! 击败[challenger.GetFirstNameNoTooltip]" #src:a2e80df5
+ bm_interpersonal_events.0008.a.lose: "[challenger.GetFirstNameNoTooltip]击穿了你的防护" #src:67db713a
+ bm_interpersonal_events.0008.a.lose.toast: "@bm_ancient_discipline_icon! 败于[challenger.GetFirstNameNoTooltip]" #src:1e994208
+ bm_interpersonal_events.0008.b: "招募[challenger.GetFirstNameNoTooltip]" #src:0b3f027d
+ bm_interpersonal_events.0008.b.win: "[challenger.GetFirstNameNoTooltip]接受了你的庇护" #src:990ac732
+ bm_interpersonal_events.0008.b.win.toast: "@bm_ancient_discipline_icon! 已招募[challenger.GetFirstNameNoTooltip]" #src:c40e2b87
+ bm_interpersonal_events.0008.b.lose: "[challenger.GetFirstNameNoTooltip]冷笑一声拂袖而去" #src:fe90aae9
+ bm_interpersonal_events.0008.b.lose.toast: "@bm_ancient_discipline_icon! 挑战者拒绝了招募" #src:686ea177
+ bm_interpersonal_events.0008.c: "斥退" #src:48845bff
+
+ # Event 9: Fractured Clay
+ bm_interpersonal_events.0009.t: "龟裂陶土" #src:9f8b924e
+ bm_interpersonal_events.0009.desc: "细密的裂纹如蛛网般爬满[golem.GetFirstNamePossessive]双肩，暗黑的血从刻痕间渗出。若不重新施加束缚，这具造物很快就会崩解。" #src:4b6d1668
+ bm_interpersonal_events.0009.a: "以微弱生命力修复" #src:ca8f4c1b
+ bm_interpersonal_events.0009.a.toast: "@bm_ancient_discipline_icon! 已修复[golem.GetFirstName]" #src:f8e298f7
+ bm_interpersonal_events.0009.b: "以意志力修复" #src:e649d3fb
+ bm_interpersonal_events.0009.b.win: "断裂的符印干脆利落地重新扣合" #src:37f5d008
+ bm_interpersonal_events.0009.b.win.toast: "@bm_ancient_discipline_icon! 已修复[golem.GetFirstName]" #src:f8e298f7
+ bm_interpersonal_events.0009.b.lose: "不稳定的符文反噬了你的肉身" #src:7c5b19f5
+ bm_interpersonal_events.0009.b.lose.toast: "@bm_ancient_discipline_icon! 魔像修复发生反噬" #src:ea7efbf2
+ bm_interpersonal_events.0009.c: "暂不修复" #src:4276e390
+ bm_interpersonal_events.0009.c.toast: "@bm_ancient_discipline_icon! 未修复[golem.GetFirstName]" #src:77ed349e
+
+ # Event 10: The Eager Acolyte
+ bm_interpersonal_events.0010.t: "热切的侍僧" #src:aaf936ba
+ bm_interpersonal_events.0010.desc: "[acolyte.GetFirstName]守在我的书案旁，手指沾满墨渍，眼中满是野心。初尝血魔法滋味后，[acolyte.GetSheHe]渴望得到亲自指点，好加快[acolyte.GetHerHis]研习进度。" #src:207c8362
+ bm_interpersonal_events.0010.a: "传授狂怒" #src:c62b76f0
+ bm_interpersonal_events.0010.a.toast: "@bm_ancient_discipline_icon! 已向[acolyte.GetFirstName]传授狂怒" #src:72ac4a7f
+ bm_interpersonal_events.0010.b: "传授智慧" #src:798f2dda
+ bm_interpersonal_events.0010.b.toast: "@bm_ancient_discipline_icon! 已向[acolyte.GetFirstName]传授智慧" #src:e721da27
+ bm_interpersonal_events.0010.c: "赐予强效生命力" #src:76ebf262
+ bm_interpersonal_events.0010.c.toast: "@bm_ancient_discipline_icon! 已强化[acolyte.GetFirstName]" #src:3018413f
+
+ # Event 11: A Century in Blood (Age 100+ Milestone)
+ bm_interpersonal_events.0011.t: "血脉百载" #src:81a8d5f9
+ bm_interpersonal_events.0011.desc: "整整一个世纪过去，与我同年出生的人早已化作尘土。我熬过了他们所有人，百年积淀的血之学识正是见证。\n\n这份硕果当归于哪一脉？" #src:7b49a28d
+ bm_interpersonal_events.0011.a: "智慧" #src:83445908
+ bm_interpersonal_events.0011.b: "命运" #src:3f61e153
+ bm_interpersonal_events.0011.c: "光辉" #src:b891e1e7
+ bm_interpersonal_events.0011.d: "诡诈" #src:2f8403b8
+ bm_interpersonal_events.0011.e: "狂怒" #src:8d6b26d9
+ bm_interpersonal_events.0011.toast: "@bm_ancient_discipline_icon! 百岁里程碑" #src:a03971ef
+
+ # Event 12: A Midnight Knock
+ bm_interpersonal_events.0012.t: "午夜叩门" #src:a4fef525
+ bm_interpersonal_events.0012.desc: "午夜刚过，急促的敲门声将我惊醒。我提着油灯拔开门闩，只见[visitor.GetTitledFirstName]浑身湿透，高烧得面色惨白，死死按着[visitor.GetHerHis]肋间一块浸透血水的布条。\n\n“人人都私下传言，医师束手无策的绝症你也能治好，”[visitor.GetSheHe]嘶哑地说道，“随你开价，只要留我一口气。”" #src:0ceb510c
+ bm_interpersonal_events.0012.a: "以微弱生命力治疗" #src:34eb00c3
+ bm_interpersonal_events.0012.a.toast: "@bm_ancient_discipline_icon! 午夜血之治疗" #src:c74458e7
+ bm_interpersonal_events.0012.b: "给予绷带与钱币" #src:4f3407a4
+ bm_interpersonal_events.0012.c: "拒之门外" #src:b66cc94b
+
+ # Event 13: Whispers of Blood Sorcery
+ bm_interpersonal_events.0013.t: "血魔法流言" #src:6350491b
+ bm_interpersonal_events.0013.desc: "[zealot.GetTitledFirstName]紧抿双唇、目光冰冷地大步闯入大厅。“铁碗、割开的掌心，还有紧锁门后的古怪符印，”[zealot.GetSheHe]厉声喝道，“半个领地都在私语你涉足禁忌的血魔法。趁神职人员还没替你作答，把话说清楚。”" #src:6ff91972
+ bm_interpersonal_events.0013.a: "以自然哲学辩驳" #src:6b7ef585
+ bm_interpersonal_events.0013.a.success: "你的论辩说服了[zealot.GetShortUIName]" #src:175d6a22
+ bm_interpersonal_events.0013.a.success_toast: "@bm_ancient_discipline_icon! 正名学者" #src:5124756e
+ bm_interpersonal_events.0013.a.fail: "[zealot.GetShortUIName]将信将疑地离去" #src:cd96b4bf
+ bm_interpersonal_events.0013.a.fail_toast: "@bm_ancient_discipline_icon! 猜忌未消" #src:09d616ee
+ bm_interpersonal_events.0013.b: "治疗其教区" #src:29b2de16
+ bm_interpersonal_events.0013.b.toast: "@bm_ancient_discipline_icon! 教区已得治疗" #src:ccf52c3c
+ bm_interpersonal_events.0013.c: "顺势利用其恐惧" #src:1bc8a64d
+
+ # Event 14: Whispers of Ancient Blood
+ bm_interpersonal_events.0014.t: "远古之血的低语" #src:9bf8f2d8
+ bm_interpersonal_events.0014.desc_battlefield: "黄昏时分，一名满身伤疤的斥候找到我，指甲缝里还带着泥土。在[expedition_province.GetName]外，春雨冲开了一处古老的乱葬坑，那里的泥土至今温热，弥漫着铁锈味与郁结的生命力。" #src:7d3814df
+ bm_interpersonal_events.0014.desc_cairn: "一名牧羊人从[expedition_province.GetName]附近的山丘带来一块缺角的符文石。荒原石楠半掩着一座刻满血之符印的古石冢，每逢风暴将至便发出低沉嗡鸣。" #src:6049ea2b
+ bm_interpersonal_events.0014.desc_hollow: "一名云游修士压低声音提起[expedition_province.GetName]附近一处雾气弥漫的山坳，那里有一座无人踏足的旧瘟疫坑，充盈着经久不散的生命力，正待稳健之手采撷。" #src:d795c547
+ bm_interpersonal_events.0014.desc_abbey: "一名沾满煤灰的旅人带来了[expedition_province.GetName]附近一座坍塌修道院地窖的消息。倒塌的石块下压着密封的铁制圣骨匣，还有更古老的染血羊皮纸。" #src:10c30071
+ bm_interpersonal_events.0014.a: "策马前往[expedition_province.GetName]" #src:65d5fe2d
+ bm_interpersonal_events.0014.a_tt: "启程往返[expedition_province.GetName]，亲自夺取该处遗迹。" #src:129fc3e3
+ bm_interpersonal_events.0014.b: "派遣[blood_seeker.GetShortUIName]" #src:24a4b525
+ bm_interpersonal_events.0014.b_tt: "派遣你的寻血者外出30天，稳妥采集该处遗迹。" #src:2bc5a4de
+ bm_interpersonal_events.0014.c: "无视传闻" #src:2cb2e935
+
+ # Event 15: At the Rumored Site
+ bm_interpersonal_events.0015.t: "传闻之地" #src:d53c74bc
+ bm_interpersonal_events.0015.desc: "天色渐暗之际，我抵达了[ROOT.Char.GetCurrentLocation.GetName]外的荒地。空气中弥漫着潮湿铁锈与陈年灰烬的味道。生命力就在眼前，原始而躁动；稍有疏忽便会逸散，甚至反伤自身。" #src:aefbaae5
+ bm_interpersonal_events.0015.a: "精准抽取" #src:2900ff0d
+ bm_interpersonal_events.0015.a.success: "你干净利落地抽取了生命力" #src:756e8dae
+ bm_interpersonal_events.0015.a.success_toast: "@bm_ancient_discipline_icon! 遗迹采集成功" #src:ce6e84ad
+ bm_interpersonal_events.0015.a.partial: "大部分力量逸散，仅余少量收获" #src:09c01e16
+ bm_interpersonal_events.0015.a.partial_toast: "@bm_ancient_discipline_icon! 部分收获" #src:9da5ed3a
+ bm_interpersonal_events.0015.b: "强行夺取" #src:de87d441
+ bm_interpersonal_events.0015.b.success: "你夺取了遗迹并搜刮出遗落的钱币" #src:0542a45c
+ bm_interpersonal_events.0015.b.success_toast: "@bm_ancient_discipline_icon! 果断夺取" #src:28d2c1f4
+ bm_interpersonal_events.0015.b.fail: "你夺得了战利品，但撤离时负伤" #src:401d2e0c
+ bm_interpersonal_events.0015.b.fail_toast: "@bm_ancient_discipline_icon! 代价惨重的夺取" #src:e00b9386
+ bm_interpersonal_events.0015.c: "返回" #src:76900f1b
+
+ # Event 16: Blood Seeker Return Toast
+ bm_interpersonal_events.0016.toast: "@bm_ancient_discipline_icon! 寻血者归来" #src:af8fe245

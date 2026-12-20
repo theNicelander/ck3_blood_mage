@@ -1,0 +1,41 @@
+﻿l_simp_chinese:
+ bm_blood_mage_story:0 "血魔法" #src:a70080bc
+ bm_blood_mage_story_desc:0 "你的血液既是魔典，亦是熔炉。每一次仪式都在精进血魔法的某一修习流派。" #src:325c49d6
+ BM_BLOOD_MAGE_INFORMATION_STRING:0 "[GetPlayer.Custom('BM_BLOOD_MAGE_TIER_DISPLAY')]\n[GetPlayer.Custom('BM_BLOOD_MAGIC_DISCIPLINE_GRID')]\n[GetPlayer.Custom('BM_BLOOD_MAGE_LIFEFORCE_DISPLAY')]\n[GetPlayer.Custom('BM_BLOOD_MAGE_ATTUNEMENT_DISPLAY')]\n[GetPlayer.Custom('BM_BLOOD_MAGE_BLOOD_RUNE_DISPLAY')]   [GetPlayer.Custom('BM_BLOOD_MAGE_STAVE_DISPLAY')]\n\n#help 每个流派达到100点经验即可精通。将鼠标悬停在各流派上可查看其晋升规则。#!" #src:66886622
+ bm_blood_mage_tier_acolyte:0 "阶位：#V 血之侍僧#! #weak （一阶）#!" #src:2987321f
+ bm_blood_mage_tier_mage:0 "阶位：#V 血法师#! #weak （二阶）#!" #src:cf1fadb6
+ bm_blood_mage_tier_archmage:0 "阶位：#V 血大法师#! #weak （三阶）#!" #src:4cf94c08
+ bm_blood_mage_tier_none:0 "阶位：#weak 无#!" #src:e759b3ca
+ BM_BLOOD_MAGE_DISCIPLINE_GRID:0 "#size:15 #tooltip:trait_track_ancient_desc @bm_ancient_discipline_icon! $trait_track_ancient$#!: #V [GetPlayer.MakeScope.ScriptValue('bm_blood_mage_ancient_xp_value')|0]/100#!   #tooltip:trait_track_wisdom_desc @bm_wisdom_discipline_icon! $trait_track_wisdom$#!: #V [GetPlayer.MakeScope.ScriptValue('bm_blood_mage_wisdom_xp_value')|0]/100#!   #tooltip:trait_track_fortune_desc @bm_fortune_discipline_icon! $trait_track_fortune$#!: #V [GetPlayer.MakeScope.ScriptValue('bm_blood_mage_fortune_xp_value')|0]/100#!\n#tooltip:trait_track_radiance_desc @bm_radiance_discipline_icon! $trait_track_radiance$#!: #V [GetPlayer.MakeScope.ScriptValue('bm_blood_mage_radiance_xp_value')|0]/100#!   #tooltip:trait_track_cunning_desc @bm_cunning_discipline_icon! $trait_track_cunning$#!: #V [GetPlayer.MakeScope.ScriptValue('bm_blood_mage_cunning_xp_value')|0]/100#!   #tooltip:trait_track_fury_desc @bm_fury_discipline_icon! $trait_track_fury$#!: #V [GetPlayer.MakeScope.ScriptValue('bm_blood_mage_fury_xp_value')|0]/100#!#!" #src:2fc08f78
+ BM_DYNASTY_BLOOD_MAGES:0 "宗族血法师" #src:567902e5
+ BM_COURT_BLOOD_MAGES:0 "宫廷血法师" #src:5946359f
+ BM_OWNED_BLOOD_GOLEMS:0 "血魔像" #src:1afc1333
+ BM_REFRESH_BLOOD_MAGIC_ROSTERS_TT:0 "刷新当前记录在故事中的宗族血法师、宫廷血法师与血魔像名册" #src:2a7aead5
+ BM_REFRESH_STORY_CHARACTER_LISTS_TT:0 "刷新此故事面板中显示的角色名册" #src:8a13e830
+ BM_BLOOD_MAGIC_ROSTER_EMPTY:0 "无" #src:dc937b59
+ bm_blood_mage_lifeforce_major:0 "生命力：#P 强效储备#!" #src:d8a64646
+ bm_blood_mage_lifeforce_minor:0 "生命力：#V 微弱储备#!" #src:3d74c856
+ bm_blood_mage_lifeforce_negative_major:0 "生命力：#N 严重枯竭#!" #src:0c8ba439
+ bm_blood_mage_lifeforce_negative_minor:0 "生命力：#N 枯竭#!" #src:7cc4b3de
+ bm_blood_mage_lifeforce_none:0 "生命力：#weak 未显化#!" #src:17ffffe9
+ bm_blood_mage_lifeforce_stacks:0 "#tooltip:bm_blood_mage_lifeforce_tt 生命力层数#!：#P 卓越#!：#V [GetPlayer.MakeScope.Var('bm_lifeforce_superior_stacks').GetValue|0]#!    #P 强效#!：#V [GetPlayer.MakeScope.Var('bm_lifeforce_major_stacks').GetValue|0]#!    #V 微弱#!：#V [GetPlayer.MakeScope.Var('bm_lifeforce_minor_stacks').GetValue|0]#!\n#weak 专化：#! #V 光辉#!：#V [GetPlayer.MakeScope.Var('bm_lifeforce_radiant_stacks').GetValue|0]#!    #V 狂怒#!：#V [GetPlayer.MakeScope.Var('bm_lifeforce_furious_stacks').GetValue|0]#!    #V 命运#!：#V [GetPlayer.MakeScope.Var('bm_lifeforce_fortunate_stacks').GetValue|0]#!    #V 诡诈#!：#V [GetPlayer.MakeScope.Var('bm_lifeforce_cunning_stacks').GetValue|0]#!    #V 智慧#!：#V [GetPlayer.MakeScope.Var('bm_lifeforce_wise_stacks').GetValue|0]#!    #V 远古#!：#V [GetPlayer.MakeScope.Var('bm_lifeforce_ancient_stacks').GetValue|0]#!" #src:4a169628
+ bm_blood_mage_lifeforce_tt:0 "#tooltip_heading 生命力#!\n微弱生命力、强效生命力与卓越生命力是彼此独立、可叠加的生存储备，可通过血之仪式收割或提炼获得。卓越生命力由凝练微弱与强效储备显化而成。专化血池可将标准储备转化为专用被动与功能储备，每层提供每月+5点生活方式经验：\n\n• #V 光辉之血#!：普遍好感、威望、正统性、个人计谋与外交经验。\n• #V 狂怒之血#!：武勇、骑士效率、克制效率、行军速度、旅行安全与军事经验。\n• #V 命运之血#!：每月金币、收入修正、降低兵士维护费与管理经验。\n• #V 诡诈之血#!：敌对计谋成功率、阴谋防御、恐怖值与谋略经验。\n• #V 智慧之血#!：学识、压力抗性、生活方式经验获取与学识经验。\n• #V 远古之血#!：生育力、生育年限、先天特质遗传率、降低近亲繁育风险与当前生活方式经验。\n\n未消耗时，标准储备可提升健康、寿命与疾病抗性，并抵消健康惩罚。" #src:8c999339
+ bm_blood_mage_attunement_ancient:0 "#tooltip:bm_blood_mage_attunement_tt 共鸣#!：#V 远古#!" #src:fa4d05b6
+ bm_blood_mage_attunement_wisdom:0 "#tooltip:bm_blood_mage_attunement_tt 共鸣#!：#V 智慧#!" #src:c94ac15a
+ bm_blood_mage_attunement_fortune:0 "#tooltip:bm_blood_mage_attunement_tt 共鸣#!：#V 命运#!" #src:89bc6ee9
+ bm_blood_mage_attunement_radiance:0 "#tooltip:bm_blood_mage_attunement_tt 共鸣#!：#V 光辉#!" #src:bedd45ca
+ bm_blood_mage_attunement_cunning:0 "#tooltip:bm_blood_mage_attunement_tt 共鸣#!：#V 诡诈#!" #src:807b3835
+ bm_blood_mage_attunement_fury:0 "#tooltip:bm_blood_mage_attunement_tt 共鸣#!：#V 狂怒#!" #src:ca75f2c2
+ bm_blood_mage_attunement_none:0 "#tooltip:bm_blood_mage_attunement_tt 共鸣#!：#weak 无#!" #src:c98f3dad
+ bm_blood_mage_attunement_tt:0 "#tooltip_heading 生命力共鸣#!\n通过#V 施放微弱血魔法#!决议，使你的血魔法与某一修习流派产生共鸣。共鸣消耗[GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]与#V 50#!虔诚，并带有#V 1年冷却时间#!。你同时只能维持一种共鸣；选择新的共鸣将替换当前共鸣。\n\n每年，共鸣流派必定获得#P 1点经验#!（拥有卓越Hulinhjálmur时为#P 2点#!）。其共鸣修正还会提供对应流派的专属被动加成。" #src:2925d1e4
+ bm_blood_mage_blood_rune_superior:0 "#tooltip:bm_blood_mage_blood_rune_tt 血符文#!：[GetModifier('superior_blood_rune_modifier').GetNameWithTooltip]" #src:f4936229
+ bm_blood_mage_blood_rune_major:0 "#tooltip:bm_blood_mage_blood_rune_tt 血符文#!：[GetModifier('major_blood_rune_modifier').GetNameWithTooltip]" #src:f2cbd386
+ bm_blood_mage_blood_rune_minor:0 "#tooltip:bm_blood_mage_blood_rune_tt 血符文#!：[GetModifier('minor_blood_rune_modifier').GetNameWithTooltip]" #src:8d14be8e
+ bm_blood_mage_blood_rune_none:0 "#tooltip:bm_blood_mage_blood_rune_tt 血符文#!：#weak 无#!" #src:a115a80c
+ bm_blood_mage_blood_rune_tt:0 "#tooltip_heading 血符文#!\n血符文是通过血之仪式直接铭刻在血肉中的永久秘法纹路。这些活体印记使你每年都能被动从周围世界收割生命力。\n\n更高阶的符文可带来更丰厚、更频繁的生命力收割，最终达到作为顶阶导管的卓越血符文。" #src:9814f1bf
+ bm_stave_display_vegvisir:0 "#tooltip:bm_stave_vegvisir_desc 符印#!：#V Vegvísir#!" #src:33f9868e
+ bm_stave_display_aegishjalmur:0 "#tooltip:bm_stave_aegishjalmur_desc 符印#!：#V Ægishjálmur#!" #src:d9f87dbf
+ bm_stave_display_feingur:0 "#tooltip:bm_stave_feingur_desc 符印#!：#V Feingur#!" #src:8de51f7f
+ bm_stave_display_nabrokarstafur:0 "#tooltip:bm_stave_nabrokarstafur_desc 符印#!：#V Nábrókarstafur#!" #src:6e97c3c2
+ bm_stave_display_hulinhjalmur:0 "#tooltip:bm_stave_hulinhjalmur_desc 符印#!：#V Hulinhjálmur#!" #src:3142a612
+ bm_stave_display_none:0 "#tooltip:bm_blood_mage_blood_rune_tt 符印#!：#weak 无#!" #src:e9d5076a
