@@ -1,0 +1,29 @@
+﻿l_russian:
+  # Lifedrain courtier (minor)
+  lifedrain_courtier_event_interaction: "Малое вытягивание жизненной силы" #src:d1722fa9
+  lifedrain_courtier_event_interaction.recipient.notification.tt: "Вы начинаете ритуал магии крови, чтобы частично вытянуть жизненную силу персонажа [recipient.GetShortUINameNoTooltip]; неосторожность может привести к ранению" #src:dd802e9a
+  bm_lifedrain_courtier.001.title: "Малое вытягивание жизненной силы" #src:d1722fa9
+  bm_lifedrain_courtier.001.desc: "Мой придворный стоит на другом конце комнаты и ничего не подозревает. Хватит небольшого надреза и короткого обряда, чтобы забрать жизненную силу прежде, чем жертва поймёт, что произошло." #src:60b8330e
+  bm_lifedrain_courtier.001.a: "Вытянуть малую жизненную силу" #src:c80d4bf8
+  bm_lifedrain_courtier.001.a.success_desc: "Вы вытягиваете часть жизненной силы персонажа [recipient.GetShortUINameNoTooltip]" #src:189ba89a
+  bm_lifedrain_courtier.001.a.fail_desc: "Вы вытягиваете часть жизненной силы персонажа [recipient.GetShortUINameNoTooltip] и оставляете рану" #src:6ace4433
+  bm_lifedrain_courtier.001.a.critical_fail_desc: "Ритуал выходит из-под контроля; вы и [recipient.GetShortUINameNoTooltip] получаете ранения" #src:7e5b2906
+
+  # lifedrain prisoner (major)
+  lifedrain_prisoner_event_interaction: "Большое вытягивание жизненной силы" #src:e6888ec8
+  lifedrain_prisoner_event_interaction.recipient.notification.tt: "Вы используете магию крови, чтобы полностью вытянуть жизненную силу персонажа [recipient.GetShortUINameNoTooltip], убив его" #src:b4c75596
+  lifedrain_prisoner_interaction: "Большое вытягивание жизненной силы" #src:e6888ec8
+  lifedrain_prisoner_interaction_desc: "Полностью вытянуть жизненную силу персонажа [recipient.GetShortUINameNoTooltip]" #src:f69966a3
+  lifedrain_prisoner_interaction.recipient.notification.tt: "Жизненная сила персонажа [recipient.GetShortUINameNoTooltip] будет вытянута и добавлена к вашей" #src:bbc17a0b
+
+  # Trait drain
+  trait_drain_prisoner_event_interaction: "Поглотить положительные свойства" #src:5724a373
+  generic_drain_prisoner_trait_interaction_desc: "Вы попытаетесь поглотить необычайные свойства персонажа [recipient.GetShortUINameNoTooltip] и присвоить их, убив его" #src:d05194d8
+  generic_drain_prisoner_trait_interaction.recipient.notification.tt: "Необычайное свойство персонажа [recipient.GetShortUINameNoTooltip] будет поглощено" #src:eb09b10d
+
+  intellect_drain_prisoner_interaction: "Поглощение интеллекта" #src:4900dada
+  physique_drain_prisoner_interaction: "Поглощение телосложения" #src:76dc5640
+  beauty_drain_prisoner_interaction: "Поглощение красоты" #src:916b985f
+  fertility_drain_prisoner_interaction: "Поглощение плодовитости" #src:f45cc0e5
+  giant_drain_prisoner_interaction: "Поглощение гигантизма" #src:7629761a
+  pure_blooded_drain_prisoner_interaction: "Поглощение чистоты крови" #src:fab50608

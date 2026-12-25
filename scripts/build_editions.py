@@ -289,11 +289,15 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
 
     # 1. Remove 1.20/1.21-only subsystems listed in compat_119_symbols.json.
     for rel in symbols.get("strip_paths", []):
-        target = dest_dir / rel
-        if target.is_dir():
-            shutil.rmtree(target)
-        elif target.is_file():
-            target.unlink()
+        targets = [dest_dir / rel]
+        if rel.startswith("localization/english/") and rel.endswith("_l_english.yml"):
+            russian_rel = rel.replace("localization/english/", "localization/russian/", 1)
+            targets.append(dest_dir / (russian_rel.removesuffix("_l_english.yml") + "_l_russian.yml"))
+        for target in targets:
+            if target.is_dir():
+                shutil.rmtree(target)
+            elif target.is_file():
+                target.unlink()
 
     # Prune now-empty parent dirs.
     for maybe_empty in ("history/cultures", "history", "common/buildings", "localization/english/culture"):

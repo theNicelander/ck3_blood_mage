@@ -1,0 +1,31 @@
+﻿l_russian:
+  # Empower Blood Mage
+  empower_blood_mage_interaction: "Усилить мага крови" #src:8d5e7976
+  empower_blood_mage_interaction_desc: "Передать жизненную силу персонажу [recipient.GetShortUINameNoTooltip], чтобы развить его Мудрость и Удачу." #src:8717447f
+  empower_blood_mage_interaction.major: "Большая жизненная сила (+10 опыта Мудрости и Удачи)" #src:e5d3244b
+  empower_blood_mage_interaction.minor: "Малая жизненная сила (+5 опыта Мудрости и Удачи)" #src:2e9a303d
+  empower_blood_mage_interaction.cancel: "Назад" #src:76900f1b
+  empower_blood_mage_interaction_requirement: "Вам нужна либо [GetModifier('lifeforce_modifier_major').GetNameWithTooltip], либо [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]." #src:5a395900
+  NOT_empower_blood_mage_interaction_requirement: "Вам нужна либо [GetModifier('lifeforce_modifier_major').GetNameWithTooltip], либо [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]." #src:5a395900
+
+  # Siphon Stored Lifeforce
+  bm_siphon_lifeforce_reserves_interaction: "Вытянуть запасённую жизненную силу" #src:af2096db
+  bm_siphon_lifeforce_reserves_interaction_desc: "Подчинить и извлечь сгущённые запасы жизненной силы прямо из крови персонажа [recipient.GetShortUINameNoTooltip]." #src:c71021d6
+  bm_recipient_has_lifeforce_reserves: "[CHARACTER.GetShortUINameNoTooltip] обладает запасённой жизненной силой" #src:2b66862e
+  NOT_bm_recipient_has_lifeforce_reserves: "[CHARACTER.GetShortUINameNoTooltip] обладает запасённой жизненной силой" #src:2b66862e
+  bm_siphon_lifeforce_reserves.toast_success: "Запасы жизненной силы вытянуты" #src:e1a35141
+  bm_siphon_lifeforce_reserves.toast_failure: "Ритуал вытягивания не удался" #src:84b82abd
+  bm_siphon_lifeforce_reserves.success_desc: "Подавить чужой дух и вырвать запасённую жизненную силу" #src:c1ed093a
+  bm_siphon_lifeforce_reserves.failure_desc: "Вытягивание вызывает сильную отдачу, истощая вашу собственную жизненную силу" #src:b56532dd
+
+  # Blood Magic Duel
+  bm_occult_mage_duel_interaction: "Поединок магии крови" #src:5e14566f
+  bm_occult_mage_duel_interaction_desc: "Вызвать персонажа [recipient.GetShortUIName] на поединок магии крови, чтобы поглотить [recipient.GetHerHis] жизненную силу" #src:1034248e
+  bm_requires_minor_lifeforce: "Вам требуется [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]" #src:956d99cd
+  NOT_bm_requires_minor_lifeforce: "Вам требуется [GetModifier('lifeforce_modifier_minor').GetNameWithTooltip]" #src:956d99cd
+  bm_occult_mage_duel.critical_success_title: "@bm_ancient_discipline_icon! Сокрушительный оккультный триумф" #src:0207876f
+  bm_occult_mage_duel.critical_success_desc: "Полностью сокрушить персонажа [recipient.GetShortUINameNoTooltip], получив большую жизненную силу и прокляв его кровь" #src:c4f3cac4
+  bm_occult_mage_duel.success_title: "@bm_ancient_discipline_icon! Состязание выиграно" #src:c11a8692
+  bm_occult_mage_duel.success_desc: "Одолеть персонажа [recipient.GetShortUINameNoTooltip] оккультным мастерством, вызвав сильное истощение крови" #src:39741498
+  bm_occult_mage_duel.defeat_title: "@bm_ancient_discipline_icon! Поражение в оккультном поединке" #src:f99cf5a5
+  bm_occult_mage_duel.defeat_desc: "Искусства крови персонажа [recipient.GetShortUINameNoTooltip] одолевают вас, вызывая отдачу жизненной силы" #src:f89457bb

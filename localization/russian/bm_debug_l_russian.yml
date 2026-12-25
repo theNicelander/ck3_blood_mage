@@ -1,0 +1,85 @@
+﻿l_russian:
+  # Debug Decisions
+  bm_debug_menu: "МАГ КРОВИ: меню отладки" #src:854cc51e
+  bm_debug_menu_desc: "Открыть меню отладки, чтобы выдать свойства, руны крови, пакты дома, опыт и жизненную силу." #src:577c2004
+  bm_debug_menu_tooltip: "Открыть меню отладки магии крови." #src:116dc6aa
+  bm_debug_menu_confirm: "Открыть меню" #src:c219bbd7
+
+  # Debug Events
+  bm_debug.back: "Назад" #src:76900f1b
+
+  bm_debug.0001.title: "МАГ КРОВИ: меню отладки" #src:854cc51e
+  bm_debug.0001.desc: "Выберите действие. Изменение применится сразу, и меню обновится." #src:6f801055
+  bm_debug.0001.become_blood_mage: "Стать адептом крови" #src:c355c9f2
+  bm_debug.0001.become_mage: "Стать магом крови" #src:07614466
+  bm_debug.0001.become_archmage: "Стать архимагом" #src:a71f6286
+  bm_debug.0001.increase_rune: "Повысить ступень руны" #src:ef685102
+  bm_debug.0001.upgrade_covenants: "Улучшить все пакты" #src:cbf6136e
+  bm_debug.0001.trait_xp: "Свойство магии крови (20 опыта)" #src:7bc473a1
+  bm_debug.0001.ancient_xp: "Древность (100 опыта)" #src:8eafacb5
+  bm_debug.0001.lifeforce_menu: "Жизненная сила" #src:20e38ba7
+
+  bm_debug.0002.title: "МАГ КРОВИ: отладка жизненной силы" #src:b4dccea4
+  bm_debug.0002.desc: "Выберите, к какому запасу добавить 5 зарядов, или уберите все запасы жизненной силы." #src:0dabfaf9
+  bm_debug.0002.add_minor_5: "Добавить малую жизненную силу ×5" #src:fa170e01
+  bm_debug.0002.add_major_5: "Добавить большую жизненную силу ×5" #src:60ec4e0c
+  bm_debug.0002.add_superior_5: "Добавить высшую жизненную силу ×5" #src:afd1b2fc
+  bm_debug.0002.add_radiant_5: "Добавить запас «Сияющая кровь» ×5" #src:3d9fea6a
+  bm_debug.0002.add_furious_5: "Добавить запас «Яростная кровь» ×5" #src:9d91b6ef
+  bm_debug.0002.add_fortunate_5: "Добавить запас «Удачливая кровь» ×5" #src:15da9c6a
+  bm_debug.0002.add_cunning_5: "Добавить запас «Хитрая кровь» ×5" #src:86653986
+  bm_debug.0002.add_wise_5: "Добавить запас «Мудрая кровь» ×5" #src:adffed0c
+  bm_debug.0002.add_ancient_5: "Добавить запас «Древняя кровь» ×5" #src:9b87e55e
+  bm_debug.0002.remove_all_lifeforce: "Убрать всю жизненную силу" #src:dc0db0a9
+
+  # Legacy debug aliases (kept for compat)
+  debug_add_lifeforce: "$bm_debug_menu$" #src:5c167600
+  debug_add_lifeforce_desc: "$bm_debug_menu_desc$" #src:9c62586c
+  debug_add_lifeforce_tooltip: "$bm_debug_menu_tooltip$" #src:3f05e462
+  debug_add_lifeforce_confirm: "$bm_debug_menu_confirm$" #src:498c129b
+  debug_add_lifeforce_minor: "$bm_debug_menu$" #src:5c167600
+  debug_add_lifeforce_minor_desc: "$bm_debug_menu_desc$" #src:9c62586c
+  debug_add_lifeforce_minor_tooltip: "$bm_debug_menu_tooltip$" #src:3f05e462
+  debug_add_lifeforce_minor_confirm: "$bm_debug_menu_confirm$" #src:498c129b
+  debug_remove_lifeforce: "$bm_debug_menu$" #src:5c167600
+  debug_remove_lifeforce_desc: "$bm_debug_menu_desc$" #src:9c62586c
+  debug_remove_lifeforce_tooltip: "$bm_debug_menu_tooltip$" #src:3f05e462
+  debug_remove_lifeforce_confirm: "$bm_debug_menu_confirm$" #src:498c129b
+  debug_add_exp_blood_mage_exp: "$bm_debug_menu$" #src:5c167600
+  debug_add_exp_blood_mage_exp_desc: "$bm_debug_menu_desc$" #src:9c62586c
+  debug_add_exp_blood_mage_exp_tooltip: "$bm_debug_menu_tooltip$" #src:3f05e462
+  debug_add_exp_blood_mage_exp_confirm: "$bm_debug_menu_confirm$" #src:498c129b
+
+  # Debug interactions
+  bm_debug_character_interaction: "ОТЛАДКА: магия крови" #src:41794a3c
+  bm_debug_character_interaction_desc: "Выполнить отладочные действия магии крови над персонажем [recipient.GetShortUINameNoTooltip]." #src:8e1031d4
+  bm_debug_option_make_blood_mage: "Сделать магом крови" #src:be925001
+  bm_debug_option_convert_to_blodtru: "Обратить в Блодтру" #src:1590adf6
+
+  # Debug logging
+  debug_log.blood_mage_log: "BLOOD_MAGE_DEBUG::: Применена магия крови" #src:519e5e1e
+
+  # Debug relationship tags
+  bm_debug_rel_self: "Ваш персонаж" #src:85bc0f95
+  bm_debug_rel_spouse: "Супруг/наложник" #src:e45b12cc
+  bm_debug_rel_primary_heir: "Основной наследник" #src:a4c69766
+  bm_debug_rel_child: "Ребёнок" #src:80533212
+  bm_debug_rel_close_family: "Близкая семья" #src:6e1e98de
+  bm_debug_rel_chancellor: "Канцлер" #src:83ffce9e
+  bm_debug_rel_marshal: "Маршал" #src:533b205d
+  bm_debug_rel_steward: "Управляющий" #src:492a08e5
+  bm_debug_rel_spymaster: "Тайный советник" #src:d8be4d3b
+  bm_debug_rel_chaplain: "Придворный священник" #src:5b118ef2
+  bm_debug_rel_councillor: "Советник" #src:17502e06
+  bm_debug_rel_court_position: "Придворная должность" #src:a1530750
+  bm_debug_rel_golem: "Голем" #src:7801c2b3
+  bm_debug_rel_knight: "Рыцарь" #src:f24b5246
+  bm_debug_rel_lover: "Любовник/родственная душа" #src:a7ffa205
+  bm_debug_rel_friend: "Друг" #src:acd8f664
+  bm_debug_rel_rival: "Соперник/смертельный враг" #src:ec54032f
+  bm_debug_rel_liege: "Сюзерен" #src:95e1f785
+  bm_debug_rel_prisoner: "Узник" #src:7dd128d0
+  bm_debug_rel_dynasty: "Династия" #src:3ca8c395
+  bm_debug_rel_vassal: "Вассал" #src:e37d9575
+  bm_debug_rel_courtier: "Придворный" #src:7e78be9c
+  bm_debug_rel_none: "Прочее" #src:f97e9da0
