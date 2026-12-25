@@ -106,6 +106,8 @@ Currently translated: **Spanish**, **Simplified Chinese** (from English).
 
 Translations are done by **Gemini Neon**. Feedback or corrections? See the [translation skill](https://github.com/theNicelander/ck3_blood_mage/blob/main/.agents/skills/translate-localization/SKILL.md).
 
+Russian translation made by **im-mortal**.
+
 # Like the mod?
 
 Consider buying me a coffee to support my work 😀
