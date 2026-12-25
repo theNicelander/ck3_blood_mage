@@ -287,12 +287,20 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
     modifier_renames, modifier_strips = load_compat_119_modifier_mappings(repo_root)
     symbols = load_compat_119_symbols(repo_root)
 
+    loc_root = dest_dir / "localization"
+    other_langs = (
+        sorted(p.name for p in loc_root.iterdir() if p.is_dir() and p.name != "english")
+        if loc_root.is_dir()
+        else []
+    )
+
     # 1. Remove 1.20/1.21-only subsystems listed in compat_119_symbols.json.
     for rel in symbols.get("strip_paths", []):
         targets = [dest_dir / rel]
         if rel.startswith("localization/english/") and rel.endswith("_l_english.yml"):
-            russian_rel = rel.replace("localization/english/", "localization/russian/", 1)
-            targets.append(dest_dir / (russian_rel.removesuffix("_l_english.yml") + "_l_russian.yml"))
+            sub_rel = rel.removeprefix("localization/english/").removesuffix("_l_english.yml")
+            for lang in other_langs:
+                targets.append(loc_root / lang / f"{sub_rel}_l_{lang}.yml")
         for target in targets:
             if target.is_dir():
                 shutil.rmtree(target)
@@ -300,7 +308,9 @@ def transform_119(repo_root: Path, dest_dir: Path) -> None:
                 target.unlink()
 
     # Prune now-empty parent dirs.
-    for maybe_empty in ("history/cultures", "history", "common/buildings", "localization/english/culture"):
+    empty_candidates = ["history/cultures", "history", "common/buildings", "localization/english/culture"]
+    empty_candidates.extend(f"localization/{lang}/culture" for lang in other_langs)
+    for maybe_empty in empty_candidates:
         p = dest_dir / maybe_empty
         if p.is_dir() and not any(p.iterdir()):
             p.rmdir()
