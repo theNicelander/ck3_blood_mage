@@ -10,7 +10,7 @@ Net player-facing changes since v1.15 (2025 baseline), grouped by feature area. 
 - Awaken via bloodline, occult mentorship, witch conversion, fellow Blood Mage mentorship, or by duelling the hermit **Egill Skallagrímsson** in Iceland or Tsushima.
 - All Blood Mages are recognized as **Worthy Commanders** (`ignores_gender_army_rules = yes`), allowing them to lead armies into battle regardless of faith or cultural gender rules.
 - **Simplified Attribute-Based Tracks**: All six lifestyle tracks across Acolyte, Mage, and Archmage share identical attribute, per-Piety, health (`+0.2`/step), and extra progression across all 5 milestones (10, 30, 50, 70, 100 XP), with tier-scaled life expectancy (`+2` Acolyte, `+3` Mage, `+4` Archmage per step: `60`/`130`/`220` max with base floors). Attribute tracks grant `+0.1` monthly Piety (`+0.5` total) and `+1` skill per step (`+5`), `+1` per Piety Level at 30/70 (`+2`), and track extras at 50/100 (`+20%` income mult, `+2` max hostile/personal schemes, or `+2.0%` knight effectiveness per Learning).
-- **Ancient Track**: Grants `+0.20` monthly Piety (`+1.00` total), `+0.20` monthly Renown (`+1.00` total), `+0.01` monthly Piety per knight (`+0.05` total), and `+2%` monthly Lifestyle XP (`+10%` total) at all 5 milestones, plus `+1` max Piety Level at 100.
+- **Ancient Track**: Grants `+0.20` monthly Piety (`+1.00` total), `+0.20` monthly Renown (`+1.00` total), `+0.01` monthly Piety per knight (`+0.05` total), and `+2%` monthly Lifestyle XP (`+10%` total) at all 5 milestones.
 - **Tier Promotion Floors**: Mage and Archmage base traits preserve promotion floors (`40`/`100` life expectancy, `+3.00`/`+6.00` Piety, `+1.00`/`+2.00` Renown, `+1.0%`/`+2.0%` knight effectiveness per Learning, `+0.05`/`+0.10` Piety per knight, `+10%`/`+20%` monthly Lifestyle XP, `+3`/`+6` to all 5 main attributes, `+1`/`+2` per Piety Level, `+10%`/`+20%` income mult, and scaled track extras) alongside base health and age prowess lock.
 - **Blood Mirror Ascension Duel**: In the tier elevation ritual, face an exact mirror reflection of your mortal vessel, sharing your given name, dynasty "Blood Ghost", mirrored personality, education, physical and combat traits, 20 across mental/governing attributes, and prowess matching your own. Lifeforce is no longer required or consumed to attempt tier ascension, and unspent discipline experience is extracted into Lifeforce at 1 stack per 20 XP upon victory.
 - XP sources unified: victorious battles (+1 to +3 on 60-day cooldown, 500+ combatants, 0 on defeat), single combat duels (+2 win / +1 loss), Blood Sparring Ring (+1 win / 0 loss), and tournaments (+2) feed **Fury** directly.
@@ -90,7 +90,6 @@ Net player-facing changes since v1.15 (2025 baseline), grouped by feature area. 
 - All 58 Blóðtrú, 27 Ketsudō and 32 Xuédào holy sites are now Eminent Holy Sites (up to 80 active), granting smaller stacked global faith bonuses alongside local county holder modifiers.
 - Reformation repair decision resolves holy-site locks when creating custom faiths.
 - Blood Mage is no longer a religion virtue.
-- **Level of Devotion Cap**: Default Piety Level cap raised to 8 globally (`DEFAULT_PIETY_LEVEL_CAP = 8`), unlocking Level 6 (Divine), Level 7 (Demigod), and Level 8 (Godlike) for all rulers and governments.
 
 ## Buildings
 

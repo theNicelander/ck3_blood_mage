@@ -7,7 +7,6 @@ XP sources, Piety costs, Lifeforce sinks/sources, cooldowns for all lifestyle tr
 - **Engine cap**: 100 XP max per track (10 tiers at 10 XP steps). Overflow discarded.
 - **Traits/tracks**: `lifestyle_blood_mage` (`ancient`, `wisdom`, `fortune`, `radiance`, `cunning`, `fury`).
 - **Vitality baseline**: Tiers 10–40 and 60–90 on `lifestyle_blood_mage` give `+0.1` Health, `+2.5` Life Expectancy, `+1.25` Year Fertility, `+1` Epidemic Resistance. Tiers 50 and 100 award 4× and 8× vitality milestones.
-- **Apex Devotion (Levels 6–8)**: 100 XP capstones of `ancient`, `wisdom`, `radiance` each grant `character_max_piety_level_add = 1`.
 - **Age lock**: every track capstone at 100 XP grants `no_prowess_loss_from_age = yes`.
 - **Cost types**: Piety, Lifeforce (`lifeforce_modifier_minor` / `lifeforce_modifier_major` / `lifeforce_modifier_superior`), Piety Levels (`piety_level`), cooldowns. "Grants" = action yields Lifeforce.
 
